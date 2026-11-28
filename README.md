@@ -29,6 +29,14 @@ Usulan awal: fakta dan aturan menggunakan SWI-Prolog; Python digunakan bila dipe
 
 Tim boleh memilih pendekatan lain, tetapi representasi formal, inferensi, penjelasan, dan penanganan informasi belum diketahui harus tetap eksplisit. Jangan membuat dua implementasi aturan kelayakan yang terpisah pada program tampilan dan mesin penalaran.
 
+## Pembagian peran terbaru
+
+| Anggota | Tanggung jawab |
+|---|---|
+| Hazza | Aturan, penilaian kandidat, perhitungan biaya dan jadwal, serta penjelasan |
+| Faqih | Akuisisi data, fakta KB, sumber, dan model pengetahuan |
+| Azhar | Pembentukan kandidat, matriks perjalanan, dan integrasi program |
+
 ## Urutan meninjau persiapan
 
 1. Tinjau cakupan di atas dan tulis perubahan di bagian keputusan tim.
@@ -49,7 +57,7 @@ Catat hasil pembahasan di sini agar setiap anggota memakai keputusan yang sama s
 | Integrasi dan antarmuka | Terminal, Python jika diperlukan | Belum dicatat |
 | Format pertukaran | JSON UTF-8, versi 0.1 | Belum dicatat |
 | Batasan versus preferensi | Mengikuti dokumen aturan | Belum dicatat |
-| Penanggung jawab | Hazza, Faqih, Azhar sesuai dokumen pembagian | Belum dicatat |
+| Penanggung jawab | Hazza aturan; Faqih fakta; Azhar integrasi | Mengikuti perubahan peran dalam diskusi |
 | Pertemuan integrasi pertama | Setelah satu alur contoh dapat dinilai | Tanggal belum ditentukan |
 
 ## Hasil pertama sebelum pekerjaan dipisah

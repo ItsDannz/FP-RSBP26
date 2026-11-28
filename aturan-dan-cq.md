@@ -56,7 +56,7 @@ Untuk CQ1 yang menyebut harga di bawah Rp50.000, batas inklusif pada atribut max
 
 ## Penanganan hasil pencarian paket
 
-Azhar membentuk kandidat dan Faqih menilai setiap kandidat. Jangan membuang destinasi hanya karena ada fakta belum diketahui jika fakta itu perlu dilaporkan sebagai kebutuhan verifikasi.
+Azhar membentuk kandidat dan Hazza menilai setiap kandidat. Jangan membuang destinasi hanya karena ada fakta belum diketahui jika fakta itu perlu dilaporkan sebagai kebutuhan verifikasi.
 
 - Ada kandidat layak: tampilkan paket layak yang diurutkan. Kandidat belum pasti dapat dilaporkan terpisah.
 - Tidak ada yang layak dan ada kandidat belum pasti: hasil pencarian belum dapat dipastikan; jangan menyatakan mustahil.

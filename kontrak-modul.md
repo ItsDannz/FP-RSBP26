@@ -17,11 +17,11 @@ muat dan validasi data serta permintaan
 
 | Antarmuka | Pemilik utama | Masukan | Keluaran |
 |---|---|---|---|
-| load_knowledge | Hazza, diintegrasikan Azhar | Berkas fakta dan sumber | KB dengan ID konsisten serta laporan kelengkapan |
+| load_knowledge | Faqih, diintegrasikan Azhar | Berkas fakta dan sumber | KB dengan ID konsisten serta laporan kelengkapan |
 | generate_candidates | Azhar | Permintaan dan daftar destinasi | Urutan ID tanpa pengulangan, sesuai jumlah yang diminta |
 | load_travel_times | Azhar | Lokasi, moda, berkas estimasi | Fakta perjalanan berarah dengan sumber |
-| evaluate_candidate | Faqih | KB, permintaan, satu urutan ID | Hasil penilaian sesuai struktur di bawah |
-| rank_feasible | Faqih mendefinisikan R10; Azhar mengintegrasikan | Hasil berstatus layak | Daftar menurut skor, biaya, waktu akhir, dan urutan ID |
+| evaluate_candidate | Hazza | KB, permintaan, satu urutan ID | Hasil penilaian sesuai struktur di bawah |
+| rank_feasible | Hazza mendefinisikan R10; Azhar mengintegrasikan | Hasil berstatus layak | Daftar menurut skor, biaya, waktu akhir, dan urutan ID |
 | present_results | Azhar | Hasil penilaian serta status pencarian | Keluaran terminal yang dapat dibaca dan ditelusuri |
 
 Perhitungan dan keputusan kelayakan hanya dimiliki evaluate_candidate. Program tampilan boleh memformat 695 menjadi 11.35, tetapi tidak boleh memakai aturan jadwal atau biaya yang berbeda.
