@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1",
+  "metadata": {
+    "dataset_kind": "template_kosong",
+    "description": "Templat untuk mengumpulkan fakta destinasi nyata; belum berisi data dan belum merupakan KB formal yang selesai.",
+    "reference_date": null,
+    "timezone": "Asia/Jakarta"
+  },
+  "sources": [],
+  "locations": [],
+  "destinations": [],
+  "schedules": [],
+  "tariffs": [],
+  "travel_times": []
+}

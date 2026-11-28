@@ -1,0 +1,571 @@
+{
+  "schema_version": "0.1",
+  "metadata": {
+    "dataset_kind": "simulasi",
+    "description": "Semua tempat, harga, jadwal, fasilitas, dan waktu perjalanan merupakan rekaan untuk integrasi. Bukan data destinasi nyata Surabaya.",
+    "reference_date": "2026-12-07",
+    "timezone": "Asia/Jakarta"
+  },
+  "sources": [
+    {
+      "id": "SIM_001",
+      "kind": "simulasi",
+      "url": null,
+      "retrieved_at": null,
+      "verification_status": "simulasi",
+      "notes": "Fixture buatan untuk hitungan acuan; tidak membuktikan kondisi suatu tempat nyata."
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC_000",
+      "name": "Titik awal dan akhir simulasi",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "LOC_001",
+      "name": "Lokasi destinasi simulasi A",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "LOC_002",
+      "name": "Lokasi destinasi simulasi B",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "LOC_003",
+      "name": "Lokasi destinasi simulasi C",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "LOC_004",
+      "name": "Lokasi destinasi simulasi D",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "SIM_A",
+      "name": "Museum Simulasi A",
+      "location_id": "LOC_001",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "SIM_B",
+      "name": "Taman Simulasi B",
+      "location_id": "LOC_002",
+      "categories": [
+        "alam",
+        "edukasi"
+      ],
+      "setting": "outdoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "SIM_C",
+      "name": "Galeri Simulasi C",
+      "location_id": "LOC_003",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "SIM_D",
+      "name": "Kuliner Simulasi D",
+      "location_id": "LOC_004",
+      "categories": [
+        "kuliner"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": null
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH_A",
+      "destination_id": "SIM_A",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 540,
+          "close_min": 660
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "SCH_B",
+      "destination_id": "SIM_B",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 600,
+          "close_min": 1020
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "SCH_C",
+      "destination_id": "SIM_C",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 540,
+          "close_min": 960
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "SCH_D",
+      "destination_id": "SIM_D",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 540,
+          "close_min": 1020
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "tariffs": [
+    {
+      "id": "TAR_A_UMUM",
+      "destination_id": "SIM_A",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 20000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_A_PELAJAR",
+      "destination_id": "SIM_A",
+      "visitor_category": "pelajar",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 10000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_B_UMUM",
+      "destination_id": "SIM_B",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 10000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_B_PELAJAR",
+      "destination_id": "SIM_B",
+      "visitor_category": "pelajar",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 5000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_C_UMUM",
+      "destination_id": "SIM_C",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 15000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_C_PELAJAR",
+      "destination_id": "SIM_C",
+      "visitor_category": "pelajar",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 10000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_D_UMUM",
+      "destination_id": "SIM_D",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": null,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_D_PELAJAR",
+      "destination_id": "SIM_D",
+      "visitor_category": "pelajar",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": null,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "travel_times": [
+    {
+      "id": "TT_LOC_000_LOC_001",
+      "origin_id": "LOC_000",
+      "destination_id": "LOC_001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 20,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_000_LOC_002",
+      "origin_id": "LOC_000",
+      "destination_id": "LOC_002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 10,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_000_LOC_003",
+      "origin_id": "LOC_000",
+      "destination_id": "LOC_003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_000_LOC_004",
+      "origin_id": "LOC_000",
+      "destination_id": "LOC_004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_001_LOC_000",
+      "origin_id": "LOC_001",
+      "destination_id": "LOC_000",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 20,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_001_LOC_002",
+      "origin_id": "LOC_001",
+      "destination_id": "LOC_002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_001_LOC_003",
+      "origin_id": "LOC_001",
+      "destination_id": "LOC_003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_001_LOC_004",
+      "origin_id": "LOC_001",
+      "destination_id": "LOC_004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_002_LOC_000",
+      "origin_id": "LOC_002",
+      "destination_id": "LOC_000",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 20,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_002_LOC_001",
+      "origin_id": "LOC_002",
+      "destination_id": "LOC_001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 20,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_002_LOC_003",
+      "origin_id": "LOC_002",
+      "destination_id": "LOC_003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 10,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_002_LOC_004",
+      "origin_id": "LOC_002",
+      "destination_id": "LOC_004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_003_LOC_000",
+      "origin_id": "LOC_003",
+      "destination_id": "LOC_000",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_003_LOC_001",
+      "origin_id": "LOC_003",
+      "destination_id": "LOC_001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_003_LOC_002",
+      "origin_id": "LOC_003",
+      "destination_id": "LOC_002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 10,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_003_LOC_004",
+      "origin_id": "LOC_003",
+      "destination_id": "LOC_004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_004_LOC_000",
+      "origin_id": "LOC_004",
+      "destination_id": "LOC_000",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_004_LOC_001",
+      "origin_id": "LOC_004",
+      "destination_id": "LOC_001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_004_LOC_002",
+      "origin_id": "LOC_004",
+      "destination_id": "LOC_002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TT_LOC_004_LOC_003",
+      "origin_id": "LOC_004",
+      "destination_id": "LOC_003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 15,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ]
+}

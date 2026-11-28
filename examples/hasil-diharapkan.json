@@ -1,0 +1,166 @@
+{
+  "schema_version": "0.1",
+  "example_kind": "hasil_hitungan_acuan_simulasi",
+  "request_id": "REQ_SIM_001",
+  "route": [
+    "SIM_A",
+    "SIM_B"
+  ],
+  "status": "layak",
+  "ticket_total_rp": 60000,
+  "finish_min": 695,
+  "visits": [
+    {
+      "destination_id": "SIM_A",
+      "arrival_min": 530,
+      "wait_min": 10,
+      "start_min": 540,
+      "end_min": 600,
+      "schedule_id": "SCH_A",
+      "ticket_subtotal_rp": 40000
+    },
+    {
+      "destination_id": "SIM_B",
+      "arrival_min": 615,
+      "wait_min": 0,
+      "start_min": 615,
+      "end_min": 675,
+      "schedule_id": "SCH_B",
+      "ticket_subtotal_rp": 20000
+    }
+  ],
+  "legs": [
+    {
+      "origin_id": "LOC_000",
+      "destination_id": "LOC_001",
+      "duration_min": 20,
+      "travel_fact_id": "TT_LOC_000_LOC_001"
+    },
+    {
+      "origin_id": "LOC_001",
+      "destination_id": "LOC_002",
+      "duration_min": 15,
+      "travel_fact_id": "TT_LOC_001_LOC_002"
+    },
+    {
+      "origin_id": "LOC_002",
+      "destination_id": "LOC_000",
+      "duration_min": 20,
+      "travel_fact_id": "TT_LOC_002_LOC_000"
+    }
+  ],
+  "violations": [],
+  "missing_information": [],
+  "preference_score": 2,
+  "checks": [
+    {
+      "rule_id": "R01",
+      "outcome": "pass",
+      "references": [
+        "request.destination_count",
+        "SIM_A",
+        "SIM_B"
+      ],
+      "calculation": "Dua destinasi berbeda sesuai permintaan."
+    },
+    {
+      "rule_id": "R02",
+      "outcome": "pass",
+      "references": [
+        "request.visitor_counts",
+        "TAR_A_UMUM",
+        "TAR_B_UMUM"
+      ],
+      "calculation": "2*20000 + 2*10000 = 60000; count pelajar nol tidak menambah biaya."
+    },
+    {
+      "rule_id": "R03",
+      "outcome": "pass",
+      "references": [
+        "request.budget_total_tickets_rp"
+      ],
+      "calculation": "60000 <= 100000."
+    },
+    {
+      "rule_id": "R04",
+      "outcome": "pass",
+      "references": [
+        "SCH_A",
+        "SCH_B",
+        "request.visit_durations"
+      ],
+      "calculation": "A: mulai max(530,540)=540, selesai600<=660. B: mulai615, selesai675<=1020."
+    },
+    {
+      "rule_id": "R05",
+      "outcome": "pass",
+      "references": [
+        "TT_LOC_000_LOC_001",
+        "TT_LOC_001_LOC_002",
+        "TT_LOC_002_LOC_000"
+      ],
+      "calculation": "Tiba A510+20=530; tiba B600+15=615; akhir675+20=695."
+    },
+    {
+      "rule_id": "R06",
+      "outcome": "pass",
+      "references": [
+        "request.deadline_min",
+        "request.max_interdestination_travel_min"
+      ],
+      "calculation": "Akhir695<=780 dan perjalanan antardestinasi15<=20."
+    },
+    {
+      "rule_id": "R07",
+      "outcome": "pass",
+      "references": [
+        "SIM_A",
+        "SIM_B",
+        "request.available_payment_methods",
+        "request.required_facilities"
+      ],
+      "calculation": "Fasilitas wajib kosong; kedua destinasi menerima tunai yang dimiliki wisatawan."
+    },
+    {
+      "rule_id": "R08",
+      "outcome": "pass",
+      "references": [
+        "request.avoid_outdoor_when_raining"
+      ],
+      "calculation": "Penghindaran outdoor saat hujan tidak diminta."
+    },
+    {
+      "rule_id": "R09",
+      "outcome": "pass",
+      "references": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "calculation": "Semua batasan relevan terpenuhi; tidak ada pelanggaran atau informasi wajib belum pasti."
+    },
+    {
+      "rule_id": "R10",
+      "outcome": "pass",
+      "references": [
+        "SIM_A",
+        "SIM_B",
+        "request.preferred_categories"
+      ],
+      "calculation": "Dua minat berbeda tercakup: budaya dan alam."
+    },
+    {
+      "rule_id": "R11",
+      "outcome": "pass",
+      "references": [
+        "SIM_001"
+      ],
+      "calculation": "Jejak aturan, referensi fakta, dan hitungan tersedia; seluruh data merupakan simulasi."
+    }
+  ]
+}

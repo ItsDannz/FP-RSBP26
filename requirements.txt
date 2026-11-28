@@ -1,0 +1,3 @@
+# Python 3.10+; starter ini hanya memakai standard library.
+# Tambahkan dependensi di sini bila implementasi tim membutuhkannya.
+# SWI-Prolog merupakan runtime terpisah untuk berkas .pl.

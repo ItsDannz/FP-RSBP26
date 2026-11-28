@@ -2,6 +2,29 @@
 
 Dokumen ini merupakan rancangan kerja awal yang disusun dari proposal kelompok. Pilihan teknologi dan angka cakupan berikut adalah usulan implementasi, bukan persyaratan tambahan dari dosen. Paket ini berisi rancangan dan data contoh; mesin rekomendasi belum diimplementasikan.
 
+## Membuka dan menjalankan starter
+
+Buka folder proyek di VS Code melalui File → Open Folder, atau buka FP-RSBP26.code-workspace. Python 3.10+ cukup untuk demo acuan, pembentukan kandidat, konversi, dan pemeriksaan komponen; starter belum membutuhkan paket pip tambahan. SWI-Prolog diperlukan ketika mengerjakan dan menjalankan berkas .pl.
+
+Jalankan dari terminal pada folder proyek:
+
+```bash
+python -m src.main --demo
+python -m src.main --list-candidates
+python -m scripts.convert_facts --input examples/kb-simulasi.json --output kb/facts.pl
+python -m unittest discover -s tests -v
+```
+
+Pada sistem yang menggunakan nama python3, ganti python dengan python3. --demo hanya menampilkan hitungan acuan, dan --list-candidates belum memeriksa kelayakan. evaluate_candidate, bridge Python–Prolog, serta pengambilan OSRM masih berupa kerangka yang menampilkan pesan belum diimplementasikan. Pemeriksaan komponen Python tidak sama dengan evaluasi mesin KBS.
+
+Panduan struktur berada di docs/struktur-proyek.md. Hazza dapat mulai dari docs/mulai-aturan.md dan kb/rules.pl; Faqih mengisi data/kb-nyata.json; Azhar mengembangkan src/ serta integrasi matriks perjalanan. Data awal facts.pl menggunakan simulasi. Untuk menggantinya setelah fakta nyata siap, jalankan:
+
+```bash
+python -m scripts.convert_facts --input data/kb-nyata.json --output kb/facts.pl
+```
+
+Saat ini data nyata masih kosong. Perbarui JSON sumber dan hasilkan kembali facts.pl agar dua versi fakta tidak berbeda. Jangan menyatakan hasil contoh sebagai hasil penalaran yang sudah berjalan.
+
 ## Cakupan yang dibahas pertama
 
 | Aspek | Rancangan versi awal |
@@ -40,11 +63,11 @@ Tim boleh memilih pendekatan lain, tetapi representasi formal, inferensi, penjel
 ## Urutan meninjau persiapan
 
 1. Tinjau cakupan di atas dan tulis perubahan di bagian keputusan tim.
-2. Sepakati [model dan kamus data](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/docs/model-data.md), terutama ID, kategori tarif, sumber, satuan, dan nilai belum diketahui.
-3. Baca [aturan serta pemetaan CQ](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/docs/aturan-dan-cq.md) dan periksa apakah delapan CQ proposal sudah terwakili.
-4. Sepakati [masukan dan keluaran modul](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/docs/kontrak-modul.md). Setiap anggota memakai format yang sama.
-5. Buka [data simulasi](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/examples/kb-simulasi.json), [permintaan contoh](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/examples/permintaan.json), dan [hasil yang diharapkan](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/examples/hasil-diharapkan.json).
-6. Gunakan [pembagian tugas](/home/zdann/Documents/ChatGPT/rsbp/tourism-kbs/docs/pembagian-tugas.md) untuk menentukan hasil kerja pertama setiap anggota.
+2. Sepakati [model dan kamus data](model-data.md), terutama ID, kategori tarif, sumber, satuan, dan nilai belum diketahui.
+3. Baca [aturan serta pemetaan CQ](aturan-dan-cq.md) dan periksa apakah delapan CQ proposal sudah terwakili.
+4. Sepakati [masukan dan keluaran modul](kontrak-modul.md). Setiap anggota memakai format yang sama.
+5. Buka [data simulasi](examples/kb-simulasi.json), [permintaan contoh](examples/permintaan.json), dan [hasil yang diharapkan](examples/hasil-diharapkan.json).
+6. Gunakan [pembagian tugas](pembagian-tugas.md) untuk menentukan hasil kerja pertama setiap anggota.
 
 ## Keputusan tim
 
@@ -72,7 +95,7 @@ Catat hasil pembahasan di sini agar setiap anggota memakai keputusan yang sama s
 
 Proposal kelompok memuat tujuh entitas dan delapan competency questions. Instruksi Opsi A memberikan acuan keseluruhan proyek: lebih dari lima CQ, lebih dari tiga skenario inferensi, lebih dari sepuluh kasus uji, serta minimal 50 fakta/instance bermakna. Acuan tersebut bukan kewajiban mempunyai 50 destinasi, dan bukan klaim bahwa target tersebut sudah terpenuhi oleh data simulasi ini.
 
-- [Proposal kelompok](</home/zdann/Downloads/Proposal FP_5025241117_Hazza Danta Hermandanu_5025241255_Faqih Ali Rabbani_Azhar Abiyu R. H_5025211177.pdf>)
-- [Instruksi final project](/home/zdann/Documents/rsbp/materi/EF234505-RSBP-FP.pdf)
+- Proposal kelompok Tourism Knowledge Recommender (dokumen terpisah milik tim).
+- Instruksi final project EF234505 Rekayasa Sistem Berbasis Pengetahuan (dokumen mata kuliah, tidak disertakan dalam repo).
 - [Dokumentasi SWI-Prolog tentang constraint](https://www.swi-prolog.org/pldoc/man?section=clpfd)
 

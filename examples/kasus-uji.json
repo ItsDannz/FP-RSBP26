@@ -1,0 +1,408 @@
+{
+  "schema_version": "0.1",
+  "kind": "kasus_acuan_simulasi",
+  "description": "Kasus yang dirancang untuk implementasi mendatang, bukan hasil uji KBS yang sudah dijalankan.",
+  "base_kb": "kb-simulasi.json",
+  "base_request": "permintaan.json",
+  "override_semantics": "request_overrides mengganti atribut tingkat teratas; kb_overrides mengganti atribut pada set dari rekaman collection/id. Setiap kasus mulai dari salinan dasar baru.",
+  "cases": [
+    {
+      "id": "TC01",
+      "name": "Paket layak dengan waktu tunggu di A",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {},
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "layak",
+        "ticket_total_rp": 60000,
+        "finish_min": 695
+      },
+      "expected_visit_fields": [
+        {
+          "destination_id": "SIM_A",
+          "wait_min": 10,
+          "start_min": 540
+        }
+      ],
+      "required_pass_rules": [
+        "R03",
+        "R04",
+        "R06"
+      ],
+      "required_fail_rules": [],
+      "required_unknown_rules": []
+    },
+    {
+      "id": "TC02",
+      "name": "Total tiket melewati anggaran satu rupiah",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "budget_total_tickets_rp": 59999
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "tidak_layak",
+        "ticket_total_rp": 60000
+      },
+      "required_fail_rules": [
+        "R03"
+      ]
+    },
+    {
+      "id": "TC03",
+      "name": "Tiba akhir melewati deadline satu menit",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "deadline_min": 694
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "tidak_layak",
+        "finish_min": 695
+      },
+      "required_fail_rules": [
+        "R06"
+      ]
+    },
+    {
+      "id": "TC04",
+      "name": "Urutan terbalik gagal karena A sudah tutup",
+      "route": [
+        "SIM_B",
+        "SIM_A"
+      ],
+      "request_overrides": {},
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "tidak_layak",
+        "ticket_total_rp": 60000
+      },
+      "required_fail_rules": [
+        "R04"
+      ],
+      "notes": "B dimulai600 dan selesai660; tiba A680 sudah melewati penutupan660."
+    },
+    {
+      "id": "TC05",
+      "name": "Tarif belum diketahui berbeda dari gratis",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {},
+      "kb_overrides": [
+        {
+          "collection": "tariffs",
+          "id": "TAR_A_UMUM",
+          "set": {
+            "amount_rp": null
+          }
+        }
+      ],
+      "expected_fields": {
+        "status": "belum_dapat_dipastikan",
+        "ticket_total_rp": null,
+        "finish_min": 695
+      },
+      "required_unknown_rules": [
+        "R02"
+      ],
+      "required_missing_references": [
+        "TAR_A_UMUM"
+      ]
+    },
+    {
+      "id": "TC06",
+      "name": "Waktu perjalanan belum diketahui berbeda dari nol",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {},
+      "kb_overrides": [
+        {
+          "collection": "travel_times",
+          "id": "TT_LOC_001_LOC_002",
+          "set": {
+            "status": "unknown",
+            "duration_min": null
+          }
+        }
+      ],
+      "expected_fields": {
+        "status": "belum_dapat_dipastikan",
+        "ticket_total_rp": 60000,
+        "finish_min": null
+      },
+      "required_unknown_rules": [
+        "R05"
+      ],
+      "required_missing_references": [
+        "TT_LOC_001_LOC_002"
+      ]
+    },
+    {
+      "id": "TC07",
+      "name": "Akses kursi roda di C belum terverifikasi",
+      "route": [
+        "SIM_A",
+        "SIM_C"
+      ],
+      "request_overrides": {
+        "required_facilities": [
+          "akses_kursi_roda"
+        ]
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "belum_dapat_dipastikan",
+        "ticket_total_rp": 70000,
+        "finish_min": 690
+      },
+      "required_unknown_rules": [
+        "R07"
+      ],
+      "required_missing_references": [
+        "SIM_C.facilities.akses_kursi_roda"
+      ]
+    },
+    {
+      "id": "TC08",
+      "name": "Fasilitas wajib terbukti tidak tersedia",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "required_facilities": [
+          "tempat_ibadah"
+        ]
+      },
+      "kb_overrides": [
+        {
+          "collection": "destinations",
+          "id": "SIM_B",
+          "set": {
+            "facilities": {
+              "akses_kursi_roda": true,
+              "tempat_ibadah": false,
+              "ramah_anak": true
+            }
+          }
+        }
+      ],
+      "expected_fields": {
+        "status": "tidak_layak"
+      },
+      "required_fail_rules": [
+        "R07"
+      ]
+    },
+    {
+      "id": "TC09",
+      "name": "Pilihan menghindari outdoor saat hujan berlaku",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "weather": "hujan",
+        "avoid_outdoor_when_raining": true
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "tidak_layak"
+      },
+      "required_fail_rules": [
+        "R08"
+      ]
+    },
+    {
+      "id": "TC10",
+      "name": "Kategori tarif berbeda dan biaya tepat anggaran",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "visitor_counts": [
+          {
+            "visitor_category": "umum",
+            "count": 2
+          },
+          {
+            "visitor_category": "pelajar",
+            "count": 1
+          }
+        ],
+        "budget_total_tickets_rp": 75000
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "layak",
+        "ticket_total_rp": 75000,
+        "finish_min": 695
+      },
+      "required_pass_rules": [
+        "R02",
+        "R03"
+      ]
+    },
+    {
+      "id": "TC11",
+      "name": "Tarif nol adalah gratis yang diketahui",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {},
+      "kb_overrides": [
+        {
+          "collection": "tariffs",
+          "id": "TAR_A_UMUM",
+          "set": {
+            "amount_rp": 0
+          }
+        }
+      ],
+      "expected_fields": {
+        "status": "layak",
+        "ticket_total_rp": 20000,
+        "finish_min": 695
+      },
+      "required_pass_rules": [
+        "R02",
+        "R03"
+      ]
+    },
+    {
+      "id": "TC12",
+      "name": "Pelanggaran terbukti tetap gagal meski tarif kosong",
+      "route": [
+        "SIM_B",
+        "SIM_A"
+      ],
+      "request_overrides": {},
+      "kb_overrides": [
+        {
+          "collection": "tariffs",
+          "id": "TAR_A_UMUM",
+          "set": {
+            "amount_rp": null
+          }
+        }
+      ],
+      "expected_fields": {
+        "status": "tidak_layak",
+        "ticket_total_rp": null
+      },
+      "required_fail_rules": [
+        "R04"
+      ],
+      "required_unknown_rules": [
+        "R02"
+      ],
+      "required_missing_references": [
+        "TAR_A_UMUM"
+      ]
+    },
+    {
+      "id": "TC13",
+      "name": "Tidak ada metode pembayaran yang cocok",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "available_payment_methods": [
+          "qris"
+        ]
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "tidak_layak"
+      },
+      "required_fail_rules": [
+        "R07"
+      ]
+    },
+    {
+      "id": "TC14",
+      "name": "Batas waktu tempuh antardestinasi dilanggar",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "max_interdestination_travel_min": 14
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "tidak_layak"
+      },
+      "required_fail_rules": [
+        "R06"
+      ]
+    },
+    {
+      "id": "TC15",
+      "name": "Tiba tepat deadline diperbolehkan",
+      "route": [
+        "SIM_A",
+        "SIM_B"
+      ],
+      "request_overrides": {
+        "deadline_min": 695
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "layak",
+        "finish_min": 695
+      },
+      "required_pass_rules": [
+        "R06"
+      ]
+    },
+    {
+      "id": "TC16",
+      "name": "Tiga destinasi memenuhi kategori berbeda",
+      "route": [
+        "SIM_A",
+        "SIM_B",
+        "SIM_C"
+      ],
+      "request_overrides": {
+        "destination_count": 3,
+        "deadline_min": 900,
+        "required_categories": [
+          "budaya",
+          "alam",
+          "edukasi"
+        ],
+        "distinct_category_assignment": true
+      },
+      "kb_overrides": [],
+      "expected_fields": {
+        "status": "layak",
+        "ticket_total_rp": 90000,
+        "finish_min": 760
+      },
+      "required_pass_rules": [
+        "R01",
+        "R03",
+        "R04",
+        "R06"
+      ],
+      "notes": "Penugasan kategori yang sah: A budaya, B alam, C edukasi. Fasilitas kursi roda C tidak diminta sehingga null pada atribut itu tidak mengubah status."
+    }
+  ]
+}

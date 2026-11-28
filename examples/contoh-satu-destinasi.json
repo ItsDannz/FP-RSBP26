@@ -1,0 +1,107 @@
+{
+  "schema_version": "0.1",
+  "metadata": {
+    "dataset_kind": "simulasi",
+    "description": "Contoh satu destinasi dari fixture bersama. Seluruh informasi merupakan simulasi, bukan fakta destinasi nyata.",
+    "reference_date": "2026-12-07",
+    "timezone": "Asia/Jakarta"
+  },
+  "sources": [
+    {
+      "id": "SIM_001",
+      "kind": "simulasi",
+      "url": null,
+      "retrieved_at": null,
+      "verification_status": "simulasi",
+      "notes": "Fixture buatan untuk hitungan acuan; tidak membuktikan kondisi suatu tempat nyata."
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC_001",
+      "name": "Lokasi destinasi simulasi A",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "SIM_A",
+      "name": "Museum Simulasi A",
+      "location_id": "LOC_001",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH_A",
+      "destination_id": "SIM_A",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 540,
+          "close_min": 660
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "tariffs": [
+    {
+      "id": "TAR_A_UMUM",
+      "destination_id": "SIM_A",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 20000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    },
+    {
+      "id": "TAR_A_PELAJAR",
+      "destination_id": "SIM_A",
+      "visitor_category": "pelajar",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 10000,
+      "conditions": [],
+      "source_ids": [
+        "SIM_001"
+      ]
+    }
+  ],
+  "travel_times": []
+}

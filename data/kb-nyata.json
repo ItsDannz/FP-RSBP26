@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1",
+  "metadata": {
+    "dataset_kind": "nyata",
+    "description": "Berkas kerja fakta destinasi nyata. Semua koleksi masih kosong; isi dari sumber yang diperiksa.",
+    "reference_date": null,
+    "timezone": "Asia/Jakarta"
+  },
+  "sources": [],
+  "locations": [],
+  "destinations": [],
+  "schedules": [],
+  "tariffs": [],
+  "travel_times": []
+}
