@@ -2,6 +2,14 @@
 
 Dokumen ini merupakan rancangan kerja awal yang disusun dari proposal kelompok. Pilihan teknologi dan angka cakupan berikut adalah usulan implementasi, bukan persyaratan tambahan dari dosen. Paket ini berisi rancangan dan data contoh; mesin rekomendasi belum diimplementasikan.
 
+## Petunjuk pengerjaan
+
+Mulai dari [petunjuk setiap file dan folder](docs/petunjuk-pengerjaan.md) untuk melihat penanggung jawab, bagian yang harus diisi, urutan kerja, dan tanda siap integrasi. Setiap folder kerja memiliki README singkat yang dapat dibuka langsung di Explorer VS Code.
+
+- Hazza mulai dari [panduan aturan](docs/mulai-aturan.md), kb/rules.pl, dan tests/test_rules.pl.
+- Faqih mulai dari [panduan data](data/README.md), data/raw, dan data/kb-nyata.json.
+- Azhar mulai dari [panduan program](src/README.md), src/prolog_bridge.py, dan scripts/collect_travel_times.py.
+
 ## Membuka dan menjalankan starter
 
 Buka folder proyek di VS Code melalui File → Open Folder, atau buka FP-RSBP26.code-workspace. Python 3.10+ cukup untuk demo acuan, pembentukan kandidat, konversi, dan pemeriksaan komponen; starter belum membutuhkan paket pip tambahan. SWI-Prolog diperlukan ketika mengerjakan dan menjalankan berkas .pl.

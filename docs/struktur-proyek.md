@@ -12,7 +12,9 @@ FP-RSBP26/
 ├── aturan-dan-cq.md
 ├── kontrak-modul.md
 ├── docs/
+│   ├── README.md
 │   ├── struktur-proyek.md
+│   ├── petunjuk-pengerjaan.md
 │   └── mulai-aturan.md
 ├── data/
 │   ├── raw/
@@ -41,6 +43,8 @@ FP-RSBP26/
 ├── requirements.txt
 └── output/
 ```
+
+Setiap folder kerja memiliki README yang menjelaskan cara mengisinya. Panduan lengkap berada di docs/petunjuk-pengerjaan.md.
 
 ## Tanggung jawab
 
