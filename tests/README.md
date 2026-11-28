@@ -1,22 +1,30 @@
-# Pengerjaan Pengujian
+# Pengujian Aturan dan Komponen
 
-Hazza mengisi test_rules.pl untuk aturan dan hasil penalaran. Pemilik modul Python menambahkan pengujian pada test_project.py jika perilaku modul berubah; Azhar menggabungkan pemeriksaan integrasi setelah bridge tersedia.
+Hazza mengelola `test_rules.pl` dan data simulasi penalaran. Pengujian ini memuat `../kb/facts_simulate.pl` dan `fixtures/permintaan_simulasi.json`, kemudian aturan dari `kb/rules.pl`. Pengujian tidak memuat atau mengubah `kb/facts.pl`.
 
-1. Pilih kasus pada examples/kasus-uji.json dan baca hasil manualnya.
-2. Siapkan salinan data dasar beserta perubahan kasus, kemudian panggil mesin penalaran.
-3. Bandingkan status, biaya, jadwal, ID aturan, dan fakta yang perlu diverifikasi.
-4. Catat ketidaksesuaian sebelum memperbaiki aturan atau data. Ubah jawaban acuan hanya setelah hitungan manualnya ditinjau.
-
-Pemeriksaan komponen Python yang sudah tersedia:
+Pada Fedora, pasang SWI-Prolog jika perintah `swipl` belum tersedia:
 
 ```bash
-python -m unittest discover -s tests -v
+sudo dnf install swi-prolog
+swipl --version
 ```
 
-Setelah test_rules.pl berisi pengujian dan SWI-Prolog terpasang:
+Paket tersedia pada [Fedora Packages](https://packages.fedoraproject.org/pkgs/pl/swi-prolog/). Instalasi dilakukan sekali melalui terminal pengguna.
+
+Jalankan tes pada proses Prolog tersendiri dari folder utama:
 
 ```bash
 swipl -q -s tests/test_rules.pl -g run_tests -t halt
 ```
 
-test_rules.pl saat ini baru kerangka; 16 kasus JSON adalah rancangan acuan. Tambahkan pengujian CQ dan pencarian lengkap, termasuk kasus layak, gagal, belum pasti, batas tepat, serta alternatif permintaan.
+Tersedia 37 tes: 16 kasus acuan tim, pemeringkatan, pencarian, usulan perubahan, jadwal khusus dan mingguan, konflik serta data belum diketahui, enam kelompok aturan sederhana, dan pemisahan fixture dari fakta aplikasi. Perubahan fakta sementara pada kasus uji dipulihkan setelah kasus selesai.
+
+Fixture disimpan tetap supaya perubahan data wisata nyata tidak mengubah jawaban acuan. Bila mengubah fixture, tinjau kembali hitungan manual dan hasil yang diharapkan. Jangan mengganti `kb/facts.pl` untuk menjalankan tes.
+
+Pemeriksaan komponen Python tetap dijalankan terpisah:
+
+```bash
+python -B -m unittest discover -s tests -v
+```
+
+Pengujian ini belum mencakup seluruh delapan CQ, data wisata nyata, pencarian lengkap melalui aplikasi, atau integrasi Python–Prolog. Azhar menambahkan pengujian alur penuh setelah bridge tersedia.

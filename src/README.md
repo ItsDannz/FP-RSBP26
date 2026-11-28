@@ -17,6 +17,6 @@ python -m src.main --demo
 python -m src.main --list-candidates
 ```
 
---demo menampilkan hitungan acuan. --list-candidates baru menampilkan urutan yang belum dinilai. --evaluate masih melaporkan implementasi yang belum tersedia sampai mesin penalaran dan bridge selesai.
+--demo menampilkan hitungan acuan. --list-candidates baru menampilkan urutan yang belum dinilai. --evaluate masih melaporkan bridge yang belum tersedia. Aturan Prolog Hazza sudah dapat dipanggil melalui evaluate_candidate/3 setelah kb/muat_kb.pl dimuat.
 
 Sepakati bentuk Request, string/atom, null/unknown, serta format hasil bersama Hazza sebelum menulis bridge. Gunakan satu implementasi aturan penilaian, lalu tampilkan hasilnya dari main.py.

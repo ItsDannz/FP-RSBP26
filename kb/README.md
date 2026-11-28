@@ -1,20 +1,42 @@
-# Pengerjaan Fakta dan Aturan Prolog
+# Fakta dan Aturan Prolog
 
-facts.pl adalah hasil konversi JSON. Faqih memperbaiki data sumber, lalu mengonversikannya ulang; Hazza memakai predikat yang tersedia untuk menyusun aturan. Isi awal menggunakan simulasi, dan dapat diperiksa melalui kb_dataset_kind/1.
+Faqih mengelola data aplikasi pada `facts.pl` melalui konversi JSON. Hazza mengelola aturan dan perhitungannya. Fakta simulasi untuk pengujian tersimpan terpisah di `kb/facts_simulate.pl`.
 
-rules.pl adalah pekerjaan utama Hazza. Ganti kerangka evaluate_candidate/3 dengan penerapan aturan pada aturan-dan-cq.md. Mulai dari biaya dan jadwal satu urutan, kemudian fasilitas, pembayaran, informasi belum diketahui, preferensi, dan alternatif. Keluaran mengikuti kontrak-modul.md.
+| File | Fungsi |
+|---|---|
+| `facts.pl` | Kosong untuk pekerjaan Faqih; nantinya berisi fakta aplikasi |
+| `facts_simulate.pl` | Fakta simulasi khusus pengujian dan contoh query |
+| `rules.pl` | Enam kelompok syarat kelayakan serta tiga status keputusan |
+| `perhitungan.pl` | Tarif, biaya, jadwal, perjalanan, fasilitas, pembayaran, dan cuaca |
+| `mesin.pl` | Menyiapkan paket, menyusun hasil, pemeringkatan, dan ringkasan pencarian |
+| `muat_kb.pl` | Memuat `facts.pl` bersama aturan untuk penggunaan aplikasi |
 
-Dari folder utama, dengan SWI-Prolog terpasang:
+Dari folder utama, jalankan dengan SWI-Prolog:
 
 ```bash
-swipl -s kb/rules.pl
+swipl -s kb/muat_kb.pl
 ```
 
-Query fakta awal di prompt Prolog:
+Contoh query fakta aplikasi:
 
 ```prolog
-destination('SIM_A', Nama, Lokasi, Setting).
-visit_window('SCH_A', Buka, Tutup).
+destination(Id, Nama, Lokasi, Setting).
 ```
 
-Panduan langkah awal Hazza tersedia pada docs/mulai-aturan.md. Selesai untuk integrasi pertama ketika satu kandidat menghasilkan biaya, jadwal, status, dan jejak aturan yang sesuai hitungan manual. Jangan mengembalikan nilai acuan secara tetap di kode.
+`rules.pl` tidak memilih dataset secara otomatis. Untuk integrasi Azhar, muat `muat_kb.pl` atau muat fakta yang dipilih sebelum `rules.pl`, kemudian panggil `evaluate_candidate/3`. Alias Indonesia adalah `nilai_kandidat/3`.
+
+Untuk belajar tanpa menunggu data nyata:
+
+```bash
+swipl -q -s contoh-query.pl
+```
+
+Di prompt, jalankan `contoh_hasil(Status, Biaya, Selesai).` Hasil simulasi adalah `layak`, `60000`, dan `695` (pukul 11.35).
+
+Pengujian memakai fixture sendiri:
+
+```bash
+swipl -q -s tests/test_rules.pl -g run_tests -t halt
+```
+
+Panduan aturan berada di [docs/mulai-aturan.md](../docs/mulai-aturan.md).

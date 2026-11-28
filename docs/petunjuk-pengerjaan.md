@@ -41,14 +41,18 @@ Setelah data nyata siap, hasilkan fakta formal:
 python -m scripts.convert_facts --input data/kb-nyata.json --output kb/facts.pl
 ```
 
-Konversi mengganti isi facts.pl dengan dataset masukan. Untuk bekerja pada simulasi, gunakan masukan examples/kb-simulasi.json. Pastikan seluruh anggota mengetahui dataset mana yang sedang dipakai.
+Konversi mengganti isi facts.pl dengan dataset masukan. Untuk tes Hazza, gunakan kb/facts_simulate.pl tanpa mengganti facts.pl aplikasi. Pastikan seluruh anggota mengetahui dataset mana yang sedang dipakai.
 
 ## Folder kb
 
 | File | Cara mengerjakan | Penanggung jawab |
 |---|---|---|
-| kb/facts.pl | Periksa hasil konversi dari JSON. Perbaiki fakta melalui JSON sumber, lalu konversikan ulang | Faqih; Hazza memeriksa kebutuhan predikat |
-| kb/rules.pl | Ganti kerangka evaluate_candidate/3 dengan penalaran berdasarkan R01–R12; sertakan jejak fakta dan aturan | Hazza |
+| kb/facts.pl | Saat ini kosong untuk Faqih. Periksa hasil konversi dari JSON. Perbaiki fakta melalui JSON sumber, lalu konversikan ulang | Faqih; Hazza memeriksa kebutuhan predikat |
+| kb/facts_simulate.pl | Fakta simulasi khusus tes dan contoh query, terpisah dari facts.pl | Hazza |
+| kb/rules.pl | Enam kelompok syarat kelayakan dan tiga status keputusan | Hazza |
+| kb/perhitungan.pl | Perhitungan serta bukti tarif, jadwal, perjalanan, dan kebutuhan | Hazza |
+| kb/mesin.pl | Penyiapan paket, hasil, pemeringkatan, dan ringkasan pencarian | Hazza |
+| kb/muat_kb.pl | Pintu masuk yang memuat fakta aplikasi bersama aturan | Hazza; Azhar memakai untuk integrasi |
 
 Untuk Hazza, urutan yang disarankan adalah R02–R03 untuk biaya, R04–R06 untuk jadwal, kemudian R07–R09 untuk kebutuhan wajib dan status. Lengkapi R01, R10–R12 untuk struktur paket, preferensi, penjelasan, dan alternatif. R09 harus membedakan pelanggaran terbukti dari kebutuhan verifikasi.
 
@@ -92,7 +96,8 @@ Jika contoh diubah, hitung ulang hasil yang diharapkan secara independen dan tin
 
 | File | Pekerjaan | Penanggung jawab |
 |---|---|---|
-| tests/test_rules.pl | Tambahkan kasus penalaran sesuai aturan dan jawaban acuan | Hazza |
+| tests/test_rules.pl | Pengujian penalaran serta perbandingan dengan jawaban acuan | Hazza |
+| tests/fixtures/ | Permintaan simulasi khusus tes; faktanya berada di kb/facts_simulate.pl | Hazza |
 | tests/test_project.py | Perluas pemeriksaan konversi dan pembentukan kandidat bila implementasinya berubah; tambahkan pengujian integrasi setelah bridge tersedia | Pemilik modul yang berubah; Azhar mengintegrasikan |
 
 Jalankan pemeriksaan Python yang sudah tersedia:
@@ -101,7 +106,7 @@ Jalankan pemeriksaan Python yang sudah tersedia:
 python -m unittest discover -s tests -v
 ```
 
-Saat ini test_rules.pl masih kerangka. Setelah berisi pengujian dan SWI-Prolog tersedia, jalankan:
+test_rules.pl sudah berisi 37 tes dan memakai fixture khusus. Dengan SWI-Prolog tersedia, jalankan pada proses tersendiri:
 
 ```bash
 swipl -q -s tests/test_rules.pl -g run_tests -t halt

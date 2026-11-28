@@ -1,60 +1,79 @@
-# Mulai Mengerjakan Aturan dan Penalaran
+# Aturan dan Penalaran Bagian Hazza
 
-Hazza mengimplementasikan penilaian kandidat berdasarkan aturan R01–R12. Mulai dari satu urutan yang sudah ditentukan agar pekerjaan dapat berjalan tanpa menunggu pengumpulan data nyata.
+Implementasi Prolog dapat dijalankan tanpa menunggu data wisata nyata. Gunakan fakta simulasi pada `kb/facts_simulate.pl` dan permintaan pada `tests/fixtures/permintaan_simulasi.json`. `kb/facts.pl` dikosongkan untuk pekerjaan Faqih.
 
-## Bahan awal
+## Mulai dari aturan utama
 
-- Baca aturan-dan-cq.md dan bentuk keluaran pada kontrak-modul.md.
-- Pakai examples/kb-simulasi.json serta examples/permintaan.json.
-- Fakta Prolog awal pada kb/facts.pl berasal dari data simulasi tersebut.
-- Gunakan examples/hasil-diharapkan.json untuk mengecek hitungan SIM_A → SIM_B.
-- examples/kasus-uji.json memuat 16 kasus acuan; ini belum hasil evaluasi mesin KBS.
-
-## Target pertama
-
-Implementasikan biaya tiket, jadwal kunjungan, dan batas waktu untuk urutan SIM_A → SIM_B. Dua wisatawan umum menghasilkan total tiket Rp60.000, waktu tunggu di A sepuluh menit, dan waktu tiba akhir 11.35. Lengkapi hasil dengan referensi fakta dan aturan yang dipakai, lalu uji anggaran yang diperkecil serta urutan terbalik.
-
-Jangan mengisi hasil tersebut secara tetap dalam evaluate_candidate. Hasil harus berubah mengikuti fakta dan permintaan. Ketika modul belum tersedia, pertahankan kesalahan not_implemented agar kekurangan kode tidak disamakan dengan ketidaklengkapan pengetahuan domain.
-
-## Fakta formal yang tersedia
-
-| Predikat | Makna |
-|---|---|
-| destination/4 | ID, nama, lokasi, setting |
-| category/2 | Destinasi dan kategori |
-| facility/3 | Destinasi, fasilitas, true/false/unknown |
-| schedule/8 | ID jadwal, destinasi, tanggal, hari, awal/akhir berlaku, status, kelengkapan |
-| visit_window/3 | ID jadwal, buka, tutup dalam menit |
-| tariff/8 | ID tarif, destinasi, kategori wisatawan, tanggal, hari, awal/akhir berlaku, nominal |
-| tariff_conditions/2 | Syarat tarif sebagai daftar; objek JSON direpresentasikan dengan json dan kv |
-| travel_time/6 | ID fakta, asal, tujuan, moda, status, durasi menit |
-| payment_method/2 | Destinasi dan metode |
-| payment_list_complete/2 | Kelengkapan daftar metode |
-| fact_source/2 | ID fakta/objek dan sumber |
-| field_source/3 | Sumber khusus suatu atribut |
-
-Koordinat serta sumber tersedia melalui location/4 dan source/5. Nilai null JSON dipetakan ke atom unknown, berbeda dari false dan angka 0. Saat bridge ditulis, sepakati konversi string ke atom bersama Azhar agar ID permintaan cocok dengan fakta. Rancangan Request untuk evaluate_candidate/3 belum dikunci pada kode starter.
-
-## Menjalankan
-
-Dari folder proyek, hasilkan ulang fakta simulasi dengan:
-
-```bash
-python -m scripts.convert_facts --input examples/kb-simulasi.json --output kb/facts.pl
-```
-
-Dengan SWI-Prolog terpasang, buka fakta dan kerangka aturan:
-
-```bash
-swipl -s kb/rules.pl
-```
-
-Di prompt Prolog, query fakta yang sudah tersedia:
+Baca `kb/rules.pl` terlebih dahulu. Aturan utamanya adalah:
 
 ```prolog
-destination('SIM_A', Nama, Lokasi, Setting).
-visit_window('SCH_A', Buka, Tutup).
-tariff(Id, 'SIM_A', 'umum', Tanggal, Hari, MulaiBerlaku, AkhirBerlaku, Harga).
+paket_layak(Paket) :-
+    struktur_sesuai(Paket),
+    anggaran_cukup(Paket),
+    jadwal_sesuai(Paket),
+    waktu_cukup(Paket),
+    kebutuhan_terpenuhi(Paket),
+    kondisi_sesuai(Paket).
 ```
 
-evaluate_candidate/3 dan tests/test_rules.pl masih perlu diisi. Pengujian Python pada starter memeriksa komponen penyiapan data dan kandidat; pengujian tersebut tidak menggantikan evaluasi penalaran.
+| Kelompok | Pemeriksaan |
+|---|---|
+| Struktur | Jumlah, pengulangan destinasi, kategori wajib, dan penugasan kategori berbeda jika diminta |
+| Anggaran | Tarif kategori wisatawan, total tiket kelompok, dan batas tiket individu per destinasi jika diminta |
+| Jadwal | Seluruh kunjungan berada dalam satu sesi operasional |
+| Waktu | Perjalanan berarah, batas durasi, dan deadline termasuk kembali ke titik akhir |
+| Kebutuhan | Fasilitas wajib dan metode pembayaran |
+| Kondisi | Pilihan menghindari outdoor saat hujan |
+
+`siapkan_paket/3` menghitung nilai serta bukti dari fakta dan permintaan. `Paket` adalah hasil perhitungan itu, bukan fakta kelayakan yang dimasukkan manual. Rincian hitungan ada di `kb/perhitungan.pl`; penyusunan hasil serta antarmuka ada di `kb/mesin.pl`.
+
+## Rumus perhitungan
+
+```text
+Biaya destinasi = jumlah seluruh (jumlah wisatawan kategori × tarif kategori)
+Biaya paket     = jumlah biaya tiket seluruh destinasi
+Tiba            = selesai sebelumnya + durasi perjalanan
+Mulai           = maksimum(tiba, jam buka sesi)
+Selesai         = mulai + durasi kunjungan
+Kembali         = selesai destinasi terakhir + perjalanan ke titik akhir
+```
+
+Anggaran hanya tiket seluruh wisatawan. Waktu berupa menit sejak 00.00 pada tanggal yang sama. Tarif nol berarti gratis yang diketahui; tarif `unknown` berarti belum diketahui. Jumlah wisatawan nol tidak membutuhkan tarif kategori tersebut.
+
+## Keputusan dan penjelasan
+
+Ada pelanggaran terbukti menghasilkan `tidak_layak`. Tanpa pelanggaran, data wajib yang belum pasti menghasilkan `belum_dapat_dipastikan`. Semua syarat terbukti terpenuhi menghasilkan `layak`. Kegagalan query `paket_layak/1` saja tidak membuktikan paket tidak layak; gunakan `status_paket/2` beserta buktinya.
+
+`nilai_kandidat/3` dan alias `evaluate_candidate/3` menghasilkan biaya, jadwal, status, pelanggaran, kebutuhan verifikasi, dan jejak aturan sesuai `kontrak-modul.md`. `rank_feasible/2` serta `summarize_search/4` tetap tersedia untuk integrasi Azhar. Pembangkit kandidat menentukan kelengkapan pencarian.
+
+## Menjalankan contoh dan pengujian
+
+Dengan SWI-Prolog terpasang, dari folder utama:
+
+```bash
+swipl -q -s contoh-query.pl
+```
+
+Di prompt Prolog:
+
+```prolog
+contoh_hasil(Status, Biaya, Selesai).
+```
+
+Hasil: `Status = layak`, `Biaya = 60000`, dan `Selesai = 695` atau 11.35. Untuk memeriksa satu syarat, jalankan `contoh_anggaran(Biaya).`
+
+Tes otomatis memakai fixture tersendiri dan tidak memuat KB aplikasi:
+
+```bash
+swipl -q -s tests/test_rules.pl -g run_tests -t halt
+```
+
+Untuk menjalankan aturan dengan dataset aplikasi milik Faqih:
+
+```bash
+swipl -s kb/muat_kb.pl
+```
+
+## Batasan implementasi saat ini
+
+Tarif bersyarat nonkosong tetap belum pasti sampai bukti syaratnya disepakati. Kategori tidak kosong dianggap daftar kurasi lengkap. KB harus lolos validasi struktur tim. Estimasi perjalanan tetap, tanpa kemacetan langsung atau perjalanan lintas hari. Pengujian masih menggunakan simulasi; seluruh CQ dan alur aplikasi tetap perlu diuji bersama setelah bridge tersedia.

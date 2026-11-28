@@ -1,0 +1,95 @@
+% MESIN PENILAIAN DAN ANTARMUKA INTEGRASI
+% Muat kb/rules.pl sebagai pintu masuk. Nama antarmuka tim tetap tersedia.
+:- encoding(utf8).
+
+% Menghitung biaya, jadwal, dan bukti untuk satu kandidat urutan.
+siapkan_paket(PermintaanAwal, RuteAwal, Paket) :-
+    normalisasi_masukan(PermintaanAwal, Permintaan),
+    normalisasi_masukan(RuteAwal, Rute),
+    validasi_permintaan(Permintaan, Rute),
+    periksa_struktur(Permintaan, Rute, BuktiStruktur),
+    hitung_biaya_paket(Permintaan, Rute, Harga, TotalTiket, BuktiBiaya),
+    hitung_perjalanan(Permintaan, Rute, Harga,
+        Kunjungan, Perjalanan, Selesai, BuktiWaktu),
+    maplist(periksa_kebutuhan(Permintaan), Rute, BuktiKebutuhanPerDestinasi),
+    append(BuktiKebutuhanPerDestinasi, BuktiKebutuhan),
+    append([BuktiStruktur, BuktiBiaya, BuktiWaktu, BuktiKebutuhan], Bukti),
+    Paket = paket{permintaan:Permintaan, rute:Rute, total_tiket:TotalTiket,
+        kunjungan:Kunjungan, perjalanan:Perjalanan, selesai:Selesai,
+        pemeriksaan:Bukti}.
+
+hitung_biaya_paket(Permintaan, Rute, Harga, Total, Bukti) :-
+    maplist(biaya_destinasi(Permintaan), Rute, Harga, BuktiPerDestinasi),
+    append(BuktiPerDestinasi, BuktiTarif),
+    findall(Subtotal, member(price(_, Subtotal, _), Harga), DaftarSubtotal),
+    jumlahkan(DaftarSubtotal, Total),
+    periksa_anggaran(Permintaan, Harga, Total, BuktiAnggaran),
+    append(BuktiTarif, BuktiAnggaran, Bukti).
+
+% Keputusan memakai aturan di rules.pl. Keluaran tetap sesuai kontrak tim.
+nilai_kandidat(PermintaanAwal, RuteAwal, Hasil) :-
+    siapkan_paket(PermintaanAwal, RuteAwal, Paket),
+    status_paket(Paket, Status),
+    susun_hasil(Paket, Status, Hasil).
+
+susun_hasil(Paket, Status, Hasil) :-
+    Permintaan = Paket.permintaan,
+    hitung_preferensi(Permintaan, Paket.rute, Status, Skor, BuktiSkor),
+    buat_pemeriksaan('R09', pass, ['request.constraints'],
+        'Status diambil dari pelanggaran dan data wajib belum pasti.', [], BuktiStatus),
+    buat_pemeriksaan('R11', pass, ['checks'],
+        'Setiap pemeriksaan menyertakan referensi dan penjelasan.', [], BuktiPenjelasan),
+    append([Paket.pemeriksaan, BuktiSkor, [BuktiStatus, BuktiPenjelasan]], SemuaBukti),
+    include(pemeriksaan_gagal, Paket.pemeriksaan, Pelanggaran),
+    findall(Data,
+        (member(Bukti, SemuaBukti), member(Data, Bukti.missing_information)),
+        DataKurangAwal),
+    sort(DataKurangAwal, DataKurang),
+    nilai_json(Paket.total_tiket, TotalJSON),
+    nilai_json(Paket.selesai, SelesaiJSON),
+    nilai_json(Skor, SkorJSON),
+    Hasil = result{request_id:Permintaan.request_id, route:Paket.rute,
+        status:Status, ticket_total_rp:TotalJSON, finish_min:SelesaiJSON,
+        preference_score:SkorJSON, visits:Paket.kunjungan, legs:Paket.perjalanan,
+        violations:Pelanggaran, missing_information:DataKurang, checks:SemuaBukti}.
+
+% R10: hanya paket layak dengan skor diketahui yang diperingkat.
+urutkan_paket_layak(DaftarHasil, Terurut) :-
+    include(hasil_layak, DaftarHasil, PaketLayak),
+    maplist(kunci_peringkat, PaketLayak, Pasangan),
+    keysort(Pasangan, PasanganTerurut),
+    ambil_hasil_berurutan(PasanganTerurut, Terurut).
+
+% R12: kelengkapan pencarian ditentukan pembangkit kandidat milik Azhar.
+ringkas_pencarian(PermintaanAwal, DaftarHasil, PencarianLengkap, Ringkasan) :-
+    normalisasi_masukan(PermintaanAwal, Permintaan),
+    must_be(boolean, PencarianLengkap),
+    include(hasil_layak, DaftarHasil, PaketLayak),
+    status_pencarian(Permintaan, DaftarHasil, PencarianLengkap,
+        PaketLayak, Status, Usulan),
+    Ringkasan = summary{status:Status, search_complete:PencarianLengkap,
+        feasible_packages:PaketLayak, suggestions:Usulan}.
+
+status_pencarian(Permintaan, DaftarHasil, Lengkap, PaketLayak, Status, Usulan) :-
+    ( PaketLayak \= [] ->
+        Status = ditemukan_paket_layak, Usulan = []
+    ; Lengkap == false ->
+        Status = pencarian_belum_lengkap, Usulan = []
+    ; member(Hasil, DaftarHasil), Hasil.status == belum_dapat_dipastikan ->
+        Status = belum_dapat_dipastikan,
+        Usulan = [suggestion{action:verifikasi_data, status:usulan,
+            message:'Lengkapi missing_information sebelum menyimpulkan tidak ada paket.'}]
+    ; Status = tidak_ada_paket_layak,
+      findall(Saran,
+        (member(Hasil, DaftarHasil), usulan_perubahan(Permintaan, Hasil, Saran)),
+        UsulanAwal),
+      sort(UsulanAwal, Usulan)
+    ).
+
+% Alias agar bagian Azhar tetap dapat memakai kontrak antarmuka semula.
+evaluate_candidate(Permintaan, Rute, Hasil) :-
+    nilai_kandidat(Permintaan, Rute, Hasil).
+rank_feasible(DaftarHasil, Terurut) :-
+    urutkan_paket_layak(DaftarHasil, Terurut).
+summarize_search(Permintaan, DaftarHasil, Lengkap, Ringkasan) :-
+    ringkas_pencarian(Permintaan, DaftarHasil, Lengkap, Ringkasan).

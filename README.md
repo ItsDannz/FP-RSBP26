@@ -1,12 +1,12 @@
 # Persiapan Model dan Build Tourism Knowledge Recommender
 
-Dokumen ini merupakan rancangan kerja awal yang disusun dari proposal kelompok. Pilihan teknologi dan angka cakupan berikut adalah usulan implementasi, bukan persyaratan tambahan dari dosen. Paket ini berisi rancangan dan data contoh; mesin rekomendasi belum diimplementasikan.
+Dokumen ini merupakan rancangan kerja awal yang disusun dari proposal kelompok. Pilihan teknologi dan angka cakupan berikut adalah usulan implementasi, bukan persyaratan tambahan dari dosen. Aturan penalaran Prolog sudah tersedia dengan fixture simulasi terpisah. Integrasi Python–Prolog dan pengambilan OSRM masih perlu dilanjutkan.
 
 ## Petunjuk pengerjaan
 
 Mulai dari [petunjuk setiap file dan folder](docs/petunjuk-pengerjaan.md) untuk melihat penanggung jawab, bagian yang harus diisi, urutan kerja, dan tanda siap integrasi. Setiap folder kerja memiliki README singkat yang dapat dibuka langsung di Explorer VS Code.
 
-- Hazza mulai dari [panduan aturan](docs/mulai-aturan.md), kb/rules.pl, dan tests/test_rules.pl.
+- Hazza mulai dari [panduan aturan](docs/mulai-aturan.md), kb/rules.pl, kb/perhitungan.pl, kb/mesin.pl, dan tests/test_rules.pl.
 - Faqih mulai dari [panduan data](data/README.md), data/raw, dan data/kb-nyata.json.
 - Azhar mulai dari [panduan program](src/README.md), src/prolog_bridge.py, dan scripts/collect_travel_times.py.
 
@@ -19,19 +19,27 @@ Jalankan dari terminal pada folder proyek:
 ```bash
 python -m src.main --demo
 python -m src.main --list-candidates
-python -m scripts.convert_facts --input examples/kb-simulasi.json --output kb/facts.pl
 python -m unittest discover -s tests -v
 ```
 
-Pada sistem yang menggunakan nama python3, ganti python dengan python3. --demo hanya menampilkan hitungan acuan, dan --list-candidates belum memeriksa kelayakan. evaluate_candidate, bridge Python–Prolog, serta pengambilan OSRM masih berupa kerangka yang menampilkan pesan belum diimplementasikan. Pemeriksaan komponen Python tidak sama dengan evaluasi mesin KBS.
+Pada sistem yang menggunakan nama python3, ganti python dengan python3. --demo hanya menampilkan hitungan acuan, dan --list-candidates belum memeriksa kelayakan. evaluate_candidate/3 di Prolog sudah tersedia. Bridge Python–Prolog serta pengambilan OSRM masih berupa kerangka; --evaluate pada program Python belum tersambung ke aturan. Pemeriksaan komponen Python tidak sama dengan evaluasi mesin KBS.
 
-Panduan struktur berada di docs/struktur-proyek.md. Hazza dapat mulai dari docs/mulai-aturan.md dan kb/rules.pl; Faqih mengisi data/kb-nyata.json; Azhar mengembangkan src/ serta integrasi matriks perjalanan. Data awal facts.pl menggunakan simulasi. Untuk menggantinya setelah fakta nyata siap, jalankan:
+Aturan Prolog dan fixture simulasi dapat dijalankan langsung dengan SWI-Prolog:
+
+```bash
+swipl -q -s tests/test_rules.pl -g run_tests -t halt
+swipl -q -s contoh-query.pl
+```
+
+Di prompt contoh, jalankan `contoh_hasil(Status, Biaya, Selesai).` Hasil simulasi adalah layak, Rp60.000, dan menit 695 (11.35). Tes memakai `kb/facts_simulate.pl` serta `tests/fixtures/permintaan_simulasi.json`, sehingga tidak bergantung pada perubahan `kb/facts.pl`. Untuk dataset aplikasi, gunakan `swipl -s kb/muat_kb.pl`.
+
+Panduan struktur berada di docs/struktur-proyek.md. Hazza dapat mulai dari docs/mulai-aturan.md dan kb/rules.pl; Faqih mengisi data/kb-nyata.json; Azhar mengembangkan src/ serta integrasi matriks perjalanan. `kb/facts.pl` dikosongkan untuk pekerjaan Faqih. Fakta simulasi berada di `kb/facts_simulate.pl`. Setelah data nyata siap, hasilkan fakta aplikasi dengan:
 
 ```bash
 python -m scripts.convert_facts --input data/kb-nyata.json --output kb/facts.pl
 ```
 
-Saat ini data nyata masih kosong. Perbarui JSON sumber dan hasilkan kembali facts.pl agar dua versi fakta tidak berbeda. Jangan menyatakan hasil contoh sebagai hasil penalaran yang sudah berjalan.
+Saat ini data nyata masih kosong. Perbarui JSON sumber dan hasilkan kembali facts.pl agar dua versi fakta tidak berbeda. Hasil --demo Python tetap hitungan acuan; contoh-query.pl menjalankan penalaran Prolog pada fixture simulasi.
 
 ## Cakupan yang dibahas pertama
 
