@@ -6,10 +6,232 @@
     "reference_date": null,
     "timezone": "Asia/Jakarta"
   },
-  "sources": [],
-  "locations": [],
-  "destinations": [],
-  "schedules": [],
-  "tariffs": [],
-  "travel_times": []
+  "sources": [
+    {
+      "id": "SRC001",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/montp-monumen-tugu-pahlawan",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail tempat wisata tugu pahlawan"
+    },
+    {
+      "id": "SRC002",
+      "kind": "komunitas",
+      "url": "raw/SRC002_2026-11-29_Destinasi.csv",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail koordinat tempat-tempat wisata"
+    },
+    {
+      "id": "SRC003",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msura-museum-surabaya",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail tempat wisata museum surabaya"
+    },
+    {
+      "id": "SRC004",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msntp-museum-sepuluh-nopember",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail tempat wisata museum sepuluh november"
+    },
+    {
+      "id": "SRC005",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/2sVZwHdG9FeAVBjV6",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim akses kursi roda di museum surabaya"
+    },
+    {
+      "id": "SRC006",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/8vxRxeR4LMDPnZKw5",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim ramah anak di museum surabaya"
+    },
+    {
+      "id": "SRC007",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/EG5AkwCixuqRkwiM6",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim akses kursi roda di tugu pahlawan dan museum sepuluh november"
+    },
+    {
+      "id": "SRC008",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/uPEsQNqmVRziH6tV7",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim ramah anak di tugu pahlawan dan museum sepuluh november"
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC001",
+      "name": "Titik awal dan akhir simulasi",
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        ""
+      ]
+    },
+    {
+      "id": "LOC002",
+      "name": "Lokasi destinasi Monumen Tugu Pahlawan",
+      "latitude": -7.246925999999999,
+      "longitude": 112.73781,
+      "source_ids": [
+        "SRC002"
+      ]
+    },
+    {
+      "id": "LOC003",
+      "name": "Lokasi destinasi Museum Surabaya Gedung Siola",
+      "latitude": -7.255783854656503,
+      "longitude": 112.73767674880982,
+      "source_ids": [
+        "SRC002"
+      ]
+    },
+    {
+      "id": "LOC004",
+      "name": "Lokasi destinasi Museum Sepuluh November",
+      "latitude": -7.246925999999999,
+      "longitude": 112.73781,
+      "source_ids": [
+        "SRC002"
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "DEST001",
+      "name": "Monumen Tugu Pahlawan",
+      "location_id": "LOC002",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "outdoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC001",
+        "SRC007",
+        "SRC008"
+      ]
+    },
+    {
+      "id": "DEST002",
+      "name": "Museum Sepuluh November",
+      "location_id": "LOC004",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC004",
+        "SRC007",
+        "SRC008"
+      ]
+    },
+    {
+      "id": "DEST003",
+      "name": "Museum Surabaya Gedung Siola",
+      "location_id": "LOC003",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": null
+      },
+      "payment_methods": [
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC003"
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH001",
+      "destination_id": "DEST001",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 540,
+          "close_min": 660
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC001"
+      ]
+    }
+  ],
+  "tariffs": [
+    {
+      "id": "TAR_001_UMUM",
+      "destination_id": "DEST001",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 5000,
+      "conditions": [],
+      "source_ids": [
+        "SRC001"
+      ]
+    }
+  ],
+  "travel_times": [
+    {
+      "id": "TT_LOC000_LOC001(template)",
+      "origin_id": "LOC000",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 20,
+      "source_ids": [
+        "SRC001"
+      ]
+    }
+  ]
 }
