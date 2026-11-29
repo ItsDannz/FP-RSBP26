@@ -1,0 +1,20 @@
+.separator-session-content:before {
+  margin-right: 0 !important;
+}
+.separator-session-content:after {
+  margin-left: 0 !important;
+}
+.separator-session-content .custom-content {
+  padding: 0 .75rem;
+  border-left: 1px solid var(--bs-main);
+  border-right: 1px solid var(--bs-main);
+  line-height: .75rem;
+}
+@media (min-width: 992px) {
+  .card-content {
+    width: 70vw;
+  }
+  .card-bill {
+    width: 30vw;
+  }
+}
