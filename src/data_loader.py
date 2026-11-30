@@ -1,15 +1,72 @@
-"""Membaca format pertukaran JSON; pemilik fakta dan model: Faqih."""
+"""Membaca dan memvalidasi format pertukaran JSON KB, permintaan, dan matriks perjalanan.
 
+Pemilik fakta dan model: Faqih; diintegrasikan oleh Azhar sesuai kontrak-modul.md.
+Membedakan struktur data tidak sah (ValueError) dari ketidaklengkapan pengetahuan domain (null/unknown).
+"""
+
+from datetime import date as dt_date
 import json
 from pathlib import Path
 
 
 COLLECTIONS = (
-    "sources", "locations", "destinations", "schedules", "tariffs", "travel_times"
+    "sources",
+    "locations",
+    "destinations",
+    "schedules",
+    "tariffs",
+    "travel_times",
 )
+
+VALID_SOURCE_KINDS = {"resmi", "komunitas", "estimasi", "asumsi", "simulasi"}
+VALID_SETTINGS = {"indoor", "outdoor", "mixed", None}
+VALID_SCHEDULE_STATUSES = {"open", "closed", None}
+VALID_TRAVEL_STATUSES = {"estimated", "unreachable", "unknown"}
+VALID_DAYS_OF_WEEK = {
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+    "sunday",
+    "senin",
+    "selasa",
+    "rabu",
+    "kamis",
+    "jumat",
+    "sabtu",
+    "minggu",
+    None,
+}
+
+
+def _is_int(value):
+    """Periksa apakah value adalah integer murni (bukan boolean)."""
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
+def _is_number(value):
+    """Periksa apakah value adalah int atau float (bukan boolean)."""
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def _validate_iso_date(value, field_name):
+    if not isinstance(value, str):
+        raise ValueError(f"{field_name} harus berupa string tanggal YYYY-MM-DD.")
+    try:
+        dt_date.fromisoformat(value)
+    except ValueError as exc:
+        raise ValueError(f"{field_name} bukan tanggal YYYY-MM-DD yang sah: {value!r}.") from exc
+
+
+def _validate_minute_of_day(value, field_name):
+    if not _is_int(value) or not (0 <= value <= 1439):
+        raise ValueError(f"{field_name} harus berupa integer menit antara 0 dan 1439.")
 
 
 def load_json_object(path):
+    """Muat berkas JSON UTF-8 dan pastikan akarnya berupa objek (dict)."""
     with Path(path).open(encoding="utf-8") as stream:
         value = json.load(stream)
     if not isinstance(value, dict):
@@ -17,20 +74,414 @@ def load_json_object(path):
     return value
 
 
-def load_knowledge(path):
-    """Validasi struktur dasar; bukan evaluasi aturan kelayakan R01–R12."""
-    kb = load_json_object(path)
+def _validate_source_references(row, collection_name, known_source_ids):
+    source_ids = row.get("source_ids")
+    if source_ids is not None:
+        if not isinstance(source_ids, list) or not all(isinstance(s, str) for s in source_ids):
+            raise ValueError(f"source_ids pada {collection_name} ({row['id']}) harus berupa daftar ID string.")
+        for source_id in source_ids:
+            if source_id not in known_source_ids:
+                raise ValueError(
+                    f"Referensi source_id {source_id!r} pada {collection_name} ({row['id']}) tidak ditemukan di sources."
+                )
+    field_sources = row.get("field_sources")
+    if field_sources is not None:
+        if not isinstance(field_sources, dict):
+            raise ValueError(f"field_sources pada {collection_name} ({row['id']}) harus berupa objek.")
+        for attr, src_list in field_sources.items():
+            if not isinstance(attr, str) or not isinstance(src_list, list):
+                raise ValueError(
+                    f"Entri field_sources pada {collection_name} ({row['id']}) harus memetakan nama atribut ke daftar ID sumber."
+                )
+            for source_id in src_list:
+                if not isinstance(source_id, str) or source_id not in known_source_ids:
+                    raise ValueError(
+                        f"Referensi field_sources {source_id!r} pada {collection_name} ({row['id']}.{attr}) tidak ditemukan di sources."
+                    )
+
+
+def validate_knowledge(kb):
+    """Validasi skema, konsistensi referensi ID, tipe data, dan rentang waktu KB."""
+    if not isinstance(kb, dict):
+        raise ValueError("KB harus berupa objek.")
     if kb.get("schema_version") != "0.1":
         raise ValueError("schema_version yang didukung starter adalah 0.1.")
+
+    id_sets = {}
     for name in COLLECTIONS:
         rows = kb.get(name)
         if not isinstance(rows, list):
             raise ValueError(f"{name} harus berupa daftar.")
         ids = []
         for row in rows:
-            if not isinstance(row, dict) or not isinstance(row.get("id"), str):
-                raise ValueError(f"Setiap rekaman {name} harus memiliki ID string.")
+            if not isinstance(row, dict) or not isinstance(row.get("id"), str) or not row["id"].strip():
+                raise ValueError(f"Setiap rekaman {name} harus memiliki ID string yang tidak kosong.")
             ids.append(row["id"])
         if len(ids) != len(set(ids)):
             raise ValueError(f"ID ganda ditemukan pada {name}.")
+        id_sets[name] = set(ids)
+
+    known_sources = id_sets["sources"]
+    known_locations = id_sets["locations"]
+    known_destinations = id_sets["destinations"]
+
+    for src in kb["sources"]:
+        kind = src.get("kind")
+        if kind is not None and kind not in VALID_SOURCE_KINDS:
+            raise ValueError(f"Sumber {src['id']} memiliki kind tidak sah: {kind!r}.")
+
+    for loc in kb["locations"]:
+        if not isinstance(loc.get("name"), str) or not loc["name"].strip():
+            raise ValueError(f"Lokasi {loc['id']} harus memiliki name berupa string.")
+        lat = loc.get("latitude")
+        lon = loc.get("longitude")
+        if lat is not None and (not _is_number(lat) or not (-90.0 <= float(lat) <= 90.0)):
+            raise ValueError(f"Lokasi {loc['id']} memiliki latitude tidak sah: {lat!r}.")
+        if lon is not None and (not _is_number(lon) or not (-180.0 <= float(lon) <= 180.0)):
+            raise ValueError(f"Lokasi {loc['id']} memiliki longitude tidak sah: {lon!r}.")
+        _validate_source_references(loc, "locations", known_sources)
+
+    for dest in kb["destinations"]:
+        if not isinstance(dest.get("name"), str) or not dest["name"].strip():
+            raise ValueError(f"Destinasi {dest['id']} harus memiliki name berupa string.")
+        loc_id = dest.get("location_id")
+        if not isinstance(loc_id, str) or loc_id not in known_locations:
+            raise ValueError(
+                f"Destinasi {dest['id']} merujuk location_id yang tidak dikenal: {loc_id!r}."
+            )
+        categories = dest.get("categories", [])
+        if not isinstance(categories, list) or not all(isinstance(c, str) for c in categories):
+            raise ValueError(f"categories pada destinasi {dest['id']} harus berupa daftar string.")
+        setting = dest.get("setting")
+        if setting not in VALID_SETTINGS:
+            raise ValueError(f"setting pada destinasi {dest['id']} tidak sah: {setting!r}.")
+        facilities = dest.get("facilities", {})
+        if not isinstance(facilities, dict):
+            raise ValueError(f"facilities pada destinasi {dest['id']} harus berupa objek.")
+        for fac_name, fac_state in facilities.items():
+            if not isinstance(fac_name, str) or (fac_state is not None and not isinstance(fac_state, bool)):
+                raise ValueError(
+                    f"Fasilitas {fac_name!r} pada destinasi {dest['id']} harus bernilai true, false, atau null."
+                )
+        payment_methods = dest.get("payment_methods", [])
+        if not isinstance(payment_methods, list) or not all(isinstance(m, str) for m in payment_methods):
+            raise ValueError(f"payment_methods pada destinasi {dest['id']} harus berupa daftar string.")
+        pm_complete = dest.get("payment_methods_complete")
+        if pm_complete is not None and not isinstance(pm_complete, bool):
+            raise ValueError(
+                f"payment_methods_complete pada destinasi {dest['id']} harus berupa boolean atau null."
+            )
+        _validate_source_references(dest, "destinations", known_sources)
+
+    for sch in kb["schedules"]:
+        dest_id = sch.get("destination_id")
+        if not isinstance(dest_id, str) or dest_id not in known_destinations:
+            raise ValueError(
+                f"Jadwal {sch['id']} merujuk destination_id yang tidak dikenal: {dest_id!r}."
+            )
+        for date_field in ("date", "valid_from", "valid_until"):
+            val = sch.get(date_field)
+            if val is not None:
+                _validate_iso_date(val, f"schedules[{sch['id']}].{date_field}")
+        if sch.get("valid_from") and sch.get("valid_until"):
+            if sch["valid_from"] > sch["valid_until"]:
+                raise ValueError(f"Jadwal {sch['id']} memiliki valid_from setelah valid_until.")
+        dow = sch.get("day_of_week")
+        if dow is not None and (not isinstance(dow, str) or dow.lower() not in VALID_DAYS_OF_WEEK):
+            raise ValueError(f"Jadwal {sch['id']} memiliki day_of_week tidak sah: {dow!r}.")
+        status = sch.get("status")
+        if status not in VALID_SCHEDULE_STATUSES:
+            raise ValueError(f"Jadwal {sch['id']} memiliki status tidak sah: {status!r}.")
+        complete = sch.get("complete")
+        if complete is not None and not isinstance(complete, bool):
+            raise ValueError(f"complete pada jadwal {sch['id']} harus berupa boolean atau null.")
+        windows = sch.get("windows", [])
+        if not isinstance(windows, list):
+            raise ValueError(f"windows pada jadwal {sch['id']} harus berupa daftar.")
+        for idx, win in enumerate(windows):
+            if not isinstance(win, dict):
+                raise ValueError(f"Sesi ke-{idx} pada jadwal {sch['id']} harus berupa objek.")
+            open_min = win.get("open_min")
+            close_min = win.get("close_min")
+            _validate_minute_of_day(open_min, f"schedules[{sch['id']}].windows[{idx}].open_min")
+            _validate_minute_of_day(close_min, f"schedules[{sch['id']}].windows[{idx}].close_min")
+            if close_min < open_min:
+                raise ValueError(
+                    f"Sesi ke-{idx} pada jadwal {sch['id']} memiliki close_min ({close_min}) < open_min ({open_min})."
+                )
+        _validate_source_references(sch, "schedules", known_sources)
+
+    for tar in kb["tariffs"]:
+        dest_id = tar.get("destination_id")
+        if not isinstance(dest_id, str) or dest_id not in known_destinations:
+            raise ValueError(
+                f"Tarif {tar['id']} merujuk destination_id yang tidak dikenal: {dest_id!r}."
+            )
+        if not isinstance(tar.get("visitor_category"), str) or not tar["visitor_category"].strip():
+            raise ValueError(f"Tarif {tar['id']} harus memiliki visitor_category berupa string.")
+        for date_field in ("date", "valid_from", "valid_until"):
+            val = tar.get(date_field)
+            if val is not None:
+                _validate_iso_date(val, f"tariffs[{tar['id']}].{date_field}")
+        amount = tar.get("amount_rp")
+        if amount is not None and (not _is_int(amount) or amount < 0):
+            raise ValueError(
+                f"Tarif {tar['id']} memiliki amount_rp tidak sah: {amount!r} (harus integer >= 0 atau null)."
+            )
+        conditions = tar.get("conditions", [])
+        if not isinstance(conditions, list):
+            raise ValueError(f"conditions pada tarif {tar['id']} harus berupa daftar.")
+        _validate_source_references(tar, "tariffs", known_sources)
+
+    for tt in kb["travel_times"]:
+        orig_id = tt.get("origin_id")
+        dest_id = tt.get("destination_id")
+        if not isinstance(orig_id, str) or orig_id not in known_locations:
+            raise ValueError(
+                f"travel_time {tt['id']} merujuk origin_id yang tidak dikenal: {orig_id!r}."
+            )
+        if not isinstance(dest_id, str) or dest_id not in known_locations:
+            raise ValueError(
+                f"travel_time {tt['id']} merujuk destination_id yang tidak dikenal: {dest_id!r}."
+            )
+        if not isinstance(tt.get("mode"), str) or not tt["mode"].strip():
+            raise ValueError(f"travel_time {tt['id']} harus memiliki mode berupa string.")
+        status = tt.get("status")
+        if status not in VALID_TRAVEL_STATUSES:
+            raise ValueError(f"travel_time {tt['id']} memiliki status tidak sah: {status!r}.")
+        duration = tt.get("duration_min")
+        if duration is not None and (not _is_int(duration) or duration < 0):
+            raise ValueError(
+                f"travel_time {tt['id']} memiliki duration_min tidak sah: {duration!r} (harus integer >= 0 atau null)."
+            )
+        if status == "estimated" and duration is None:
+            raise ValueError(
+                f"travel_time {tt['id']} berstatus estimated tetapi duration_min bernilai null."
+            )
+        _validate_source_references(tt, "travel_times", known_sources)
+
     return kb
+
+
+def summarize_knowledge_completeness(kb):
+    """Hasilkan laporan ringkas kelengkapan KB tanpa mengubah fakta domain."""
+    unknown_tariffs = [t["id"] for t in kb.get("tariffs", []) if t.get("amount_rp") is None]
+    unknown_travel = [
+        t["id"]
+        for t in kb.get("travel_times", [])
+        if t.get("status") == "unknown" or t.get("duration_min") is None
+    ]
+    unknown_facilities = []
+    for dest in kb.get("destinations", []):
+        for fac, state in dest.get("facilities", {}).items():
+            if state is None:
+                unknown_facilities.append(f"{dest['id']}.facilities.{fac}")
+    missing_coordinates = [
+        loc["id"]
+        for loc in kb.get("locations", [])
+        if loc.get("latitude") is None or loc.get("longitude") is None
+    ]
+    return {
+        "dataset_kind": kb.get("metadata", {}).get("dataset_kind"),
+        "counts": {name: len(kb.get(name, [])) for name in COLLECTIONS},
+        "unknown_tariff_ids": unknown_tariffs,
+        "unknown_travel_time_ids": unknown_travel,
+        "unknown_facilities": unknown_facilities,
+        "unverified_coordinate_location_ids": missing_coordinates,
+    }
+
+
+def load_knowledge(path):
+    """Validasi struktur dasar dan referensi ID; bukan evaluasi aturan kelayakan R01–R12."""
+    kb = load_json_object(path)
+    return validate_knowledge(kb)
+
+
+def validate_request(request, kb=None):
+    """Validasi struktur dan batasan input permintaan wisatawan sesuai kontrak-modul.md.
+
+    Masukan tidak valid dilaporkan sebagai kesalahan input (ValueError), terpisah dari
+    status kelayakan paket.
+    """
+    if not isinstance(request, dict):
+        raise ValueError("Permintaan harus berupa objek JSON.")
+    if request.get("schema_version") != "0.1":
+        raise ValueError("schema_version permintaan yang didukung adalah 0.1.")
+    if not isinstance(request.get("request_id"), str) or not request["request_id"].strip():
+        raise ValueError("request_id harus berupa string yang tidak kosong.")
+
+    _validate_iso_date(request.get("date"), "request.date")
+
+    start_loc = request.get("start_location_id")
+    end_loc = request.get("end_location_id")
+    if not isinstance(start_loc, str) or not start_loc.strip():
+        raise ValueError("start_location_id harus berupa string yang tidak kosong.")
+    if not isinstance(end_loc, str) or not end_loc.strip():
+        raise ValueError("end_location_id harus berupa string yang tidak kosong.")
+
+    departure_min = request.get("departure_min")
+    deadline_min = request.get("deadline_min")
+    _validate_minute_of_day(departure_min, "request.departure_min")
+    _validate_minute_of_day(deadline_min, "request.deadline_min")
+    if deadline_min < departure_min:
+        raise ValueError(
+            f"deadline_min ({deadline_min}) tidak boleh sebelum departure_min ({departure_min})."
+        )
+
+    destination_count = request.get("destination_count")
+    if not _is_int(destination_count) or destination_count not in (2, 3):
+        raise ValueError("destination_count harus bernilai 2 atau 3.")
+
+    mode = request.get("mode")
+    if not isinstance(mode, str) or not mode.strip():
+        raise ValueError("mode harus berupa string yang tidak kosong.")
+
+    visitor_counts = request.get("visitor_counts")
+    if not isinstance(visitor_counts, list) or not visitor_counts:
+        raise ValueError("visitor_counts harus berupa daftar yang tidak kosong.")
+    total_visitors = 0
+    seen_categories = set()
+    for idx, entry in enumerate(visitor_counts):
+        if not isinstance(entry, dict):
+            raise ValueError(f"visitor_counts[{idx}] harus berupa objek.")
+        cat = entry.get("visitor_category")
+        cnt = entry.get("count")
+        if not isinstance(cat, str) or not cat.strip():
+            raise ValueError(f"visitor_counts[{idx}].visitor_category harus berupa string.")
+        if cat in seen_categories:
+            raise ValueError(f"Kategori wisatawan ganda pada visitor_counts: {cat!r}.")
+        seen_categories.add(cat)
+        if not _is_int(cnt) or cnt < 0:
+            raise ValueError(f"visitor_counts[{idx}].count harus berupa bilangan bulat >= 0.")
+        total_visitors += cnt
+    if total_visitors < 1:
+        raise ValueError("Total jumlah wisatawan pada visitor_counts minimal 1.")
+
+    budget = request.get("budget_total_tickets_rp")
+    if not _is_int(budget) or budget < 0:
+        raise ValueError("budget_total_tickets_rp harus berupa bilangan bulat >= 0.")
+
+    for list_field in (
+        "available_payment_methods",
+        "preferred_categories",
+        "required_categories",
+        "required_facilities",
+    ):
+        val = request.get(list_field)
+        if not isinstance(val, list) or not all(isinstance(item, str) for item in val):
+            raise ValueError(f"{list_field} harus berupa daftar string.")
+
+    if not isinstance(request.get("distinct_category_assignment"), bool):
+        raise ValueError("distinct_category_assignment harus berupa boolean.")
+
+    for opt_int_field in (
+        "max_ticket_per_person_rp",
+        "max_interdestination_travel_min",
+        "max_visit_duration_min",
+    ):
+        val = request.get(opt_int_field)
+        if val is not None and (not _is_int(val) or val < 0):
+            raise ValueError(f"{opt_int_field} harus berupa bilangan bulat >= 0 atau null.")
+
+    weather = request.get("weather")
+    if weather is not None and weather not in ("cerah", "hujan", "unknown"):
+        raise ValueError(f"weather tidak sah: {weather!r} (gunakan 'cerah', 'hujan', atau null).")
+
+    if not isinstance(request.get("avoid_outdoor_when_raining"), bool):
+        raise ValueError("avoid_outdoor_when_raining harus berupa boolean.")
+
+    visit_durations = request.get("visit_durations")
+    if not isinstance(visit_durations, list):
+        raise ValueError("visit_durations harus berupa daftar.")
+    seen_dest_durations = set()
+    for idx, item in enumerate(visit_durations):
+        if not isinstance(item, dict):
+            raise ValueError(f"visit_durations[{idx}] harus berupa objek.")
+        dest_id = item.get("destination_id")
+        dur = item.get("duration_min")
+        if not isinstance(dest_id, str) or not dest_id.strip():
+            raise ValueError(f"visit_durations[{idx}].destination_id harus berupa string.")
+        if dest_id in seen_dest_durations:
+            raise ValueError(f"destination_id ganda pada visit_durations: {dest_id!r}.")
+        seen_dest_durations.add(dest_id)
+        if dur is not None and (not _is_int(dur) or dur < 0):
+            raise ValueError(f"visit_durations[{idx}].duration_min harus berupa bilangan bulat >= 0 atau null.")
+
+    if kb is not None:
+        known_locations = {loc["id"] for loc in kb.get("locations", [])}
+        known_destinations = {dest["id"] for dest in kb.get("destinations", [])}
+        if start_loc not in known_locations:
+            raise ValueError(f"start_location_id {start_loc!r} tidak dikenal pada KB.")
+        if end_loc not in known_locations:
+            raise ValueError(f"end_location_id {end_loc!r} tidak dikenal pada KB.")
+        for item in visit_durations:
+            if item["destination_id"] not in known_destinations:
+                raise ValueError(
+                    f"visit_durations merujuk destination_id yang tidak dikenal pada KB: {item['destination_id']!r}."
+                )
+
+    return request
+
+
+def load_request(path, kb=None):
+    """Muat dan validasi berkas JSON permintaan wisatawan."""
+    request = load_json_object(path)
+    return validate_request(request, kb=kb)
+
+
+def load_travel_times(kb_or_path, mode="mobil", location_ids=None):
+    """Muat fakta perjalanan berarah beserta sumbernya sesuai kontrak-modul.md.
+
+    Masukan:
+        kb_or_path: objek dict KB yang sudah dimuat, atau Path menuju berkas JSON KB / estimasi.
+        mode: moda perjalanan (default 'mobil'). Jika None, semua moda disertakan.
+        location_ids: opsional koleksi ID lokasi untuk menyaring asal/tujuan tertentu.
+
+    Keluaran:
+        dict dengan:
+        - 'records': daftar rekaman travel_times yang cocok
+        - 'by_pair': pemetaan (origin_id, destination_id, mode) -> rekaman fakta perjalanan beserta sumber
+        - 'sources': pemetaan source_id -> rekaman sumber terkait
+    """
+    if isinstance(kb_or_path, (str, Path)):
+        raw = load_json_object(kb_or_path)
+        if "destinations" in raw and "locations" in raw:
+            kb = validate_knowledge(raw)
+        else:
+            kb = raw
+    elif isinstance(kb_or_path, dict):
+        kb = kb_or_path
+    else:
+        raise ValueError("kb_or_path harus berupa dict KB atau path berkas JSON.")
+
+    sources_by_id = {src["id"]: src for src in kb.get("sources", []) if isinstance(src, dict) and "id" in src}
+    loc_filter = set(location_ids) if location_ids is not None else None
+
+    records = []
+    by_pair = {}
+    referenced_sources = {}
+
+    for row in kb.get("travel_times", []):
+        if mode is not None and row.get("mode") != mode:
+            continue
+        if loc_filter is not None and (
+            row.get("origin_id") not in loc_filter or row.get("destination_id") not in loc_filter
+        ):
+            continue
+        source_ids = list(row.get("source_ids", []))
+        resolved_sources = [sources_by_id[s] for s in source_ids if s in sources_by_id]
+        for s in source_ids:
+            if s in sources_by_id:
+                referenced_sources[s] = sources_by_id[s]
+        enriched = dict(row)
+        enriched["resolved_sources"] = resolved_sources
+        records.append(enriched)
+        key = (row["origin_id"], row["destination_id"], row["mode"])
+        by_pair[key] = enriched
+
+    return {
+        "mode": mode,
+        "records": records,
+        "by_pair": by_pair,
+        "sources": referenced_sources,
+    }
