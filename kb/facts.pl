@@ -14,10 +14,11 @@ source('SRC004', 'resmi', 'https://tiketwisata.surabaya.go.id/destination/msntp-
 source('SRC005', 'komunitas', 'https://maps.app.goo.gl/2sVZwHdG9FeAVBjV6', '2026-11-29', '').
 source('SRC006', 'komunitas', 'https://maps.app.goo.gl/8vxRxeR4LMDPnZKw5', '2026-11-29', '').
 source('SRC007', 'komunitas', 'https://maps.app.goo.gl/EG5AkwCixuqRkwiM6', '2026-11-29', '').
-source('SRC008', 'komunitas', 'https://maps.app.goo.gl/uPEsQNqmVRziH6tV7', '2026-11-29', '').
+source('SRC008', 'komunitas', 'https://maps.app.goo.gl/uPEsQNqmVRziH6tV7', '2026-11-29', 'terverifikasi').
+source('SRC009', 'resmi', 'https://maps.app.goo.gl/qvFoNaezv2uGo7Sc6', '2026-11-30', 'terverifikasi').
 
 :- dynamic location/4.
-location('LOC001', 'Titik awal dan akhir simulasi', unknown, unknown).
+location('LOC001', 'Jalan Tunjungan', -7.25918000729017, 112.73889475303784).
 location('LOC002', 'Lokasi destinasi Monumen Tugu Pahlawan', -7.246925999999999, 112.73781).
 location('LOC003', 'Lokasi destinasi Museum Surabaya Gedung Siola', -7.255783854656503, 112.73767674880982).
 location('LOC004', 'Lokasi destinasi Museum Sepuluh November', -7.246925999999999, 112.73781).
@@ -88,7 +89,7 @@ tariff_conditions('TAR_DEST003_PELAJAR_NON_SURABAYA', []).
 tariff_conditions('TAR_DEST003_WNA_UMUM', []).
 
 :- dynamic fact_source/2.
-fact_source('LOC001', '').
+fact_source('LOC001', 'SRC009').
 fact_source('LOC002', 'SRC002').
 fact_source('LOC003', 'SRC002').
 fact_source('LOC004', 'SRC002').
