@@ -11,7 +11,7 @@ Mengikuti model-data.md dan petunjuk-pengerjaan.md:
 """
 
 import argparse
-from datetime import date as dt_date
+from datetime import datetime, timezone
 import json
 import math
 from pathlib import Path
@@ -19,6 +19,7 @@ import shutil
 import subprocess
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
 
 from src.data_loader import load_json_object, validate_knowledge
 
@@ -33,7 +34,7 @@ def seconds_to_ceil_minutes(seconds):
     """Konversi detik OSRM ke integer menit dengan pembulatan ke atas secara konsisten."""
     if seconds is None or isinstance(seconds, bool) or not isinstance(seconds, (int, float)):
         raise ValueError(f"Durasi detik tidak sah: {seconds!r}")
-    if seconds < 0:
+    if not math.isfinite(seconds) or seconds < 0:
         raise ValueError(f"Durasi detik tidak boleh negatif: {seconds!r}")
     return int(math.ceil(float(seconds) / 60.0))
 
@@ -65,9 +66,12 @@ def build_osrm_table_url(locations, *, base_url=DEFAULT_OSRM_BASE_URL, mode="mob
     if mode not in MODE_TO_OSRM_PROFILE:
         raise ValueError(f"Moda {mode!r} belum didukung pada adaptor OSRM versi awal.")
     profile = MODE_TO_OSRM_PROFILE[mode]
+    parts = urlsplit(base_url)
+    if parts.scheme not in ('http', 'https') or not parts.netloc or parts.query or parts.fragment:
+        raise ValueError('Endpoint OSRM harus berupa URL HTTP(S) tanpa query/fragment.')
     coord_part = ";".join(format_osrm_coordinate(loc) for loc in locations)
     clean_base = base_url.rstrip("/")
-    return f"{clean_base}/table/v1/{profile}/{coord_part}?annotations=duration,distance"
+    return f"{clean_base}/table/v1/{profile}/{coord_part}?annotations=duration"
 
 
 def fetch_osrm_table(locations, *, base_url=DEFAULT_OSRM_BASE_URL, mode="mobil", timeout_sec=15, opener=urlopen):
@@ -99,6 +103,14 @@ def fetch_osrm_table(locations, *, base_url=DEFAULT_OSRM_BASE_URL, mode="mobil",
     durations = payload.get("durations")
     if not isinstance(durations, list) or len(durations) != len(locations):
         raise RuntimeError("Matriks durations dari OSRM tidak sesuai dengan jumlah lokasi.")
+    if payload.get('fallback_speed_cells'):
+        raise RuntimeError('Estimasi garis lurus tidak digunakan sebagai durasi rute jalan.')
+    for row in durations:
+        if not isinstance(row, list) or len(row) != len(locations):
+            raise RuntimeError('Jumlah kolom matriks OSRM tidak sesuai.')
+        for value in row:
+            if value is not None:
+                seconds_to_ceil_minutes(value)
     return url, durations
 
 
@@ -107,7 +119,7 @@ def collect_directed_travel_times(
     *,
     mode="mobil",
     base_url=DEFAULT_OSRM_BASE_URL,
-    source_id="SRC_OSRM_001",
+    source_id=None,
     retrieved_at=None,
     dry_run=False,
     opener=urlopen,
@@ -121,6 +133,9 @@ def collect_directed_travel_times(
     - Jika OSRM mengembalikan null pada sel matriks (rute tidak ditemukan), rekaman dicatat
       dengan status='unreachable' dan duration_min=None.
     """
+    validate_knowledge(kb)
+    if mode not in MODE_TO_OSRM_PROFILE:
+        raise ValueError(f'Moda {mode} belum didukung OSRM.')
     locations = kb.get("locations", [])
     valid_locs = [loc for loc in locations if has_valid_coordinates(loc)]
     valid_index = {loc["id"]: idx for idx, loc in enumerate(valid_locs)}
@@ -134,20 +149,22 @@ def collect_directed_travel_times(
             osrm_url, durations_matrix = fetch_osrm_table(
                 valid_locs, base_url=base_url, mode=mode, opener=opener
             )
-        except (HTTPError, URLError, TimeoutError, OSError, RuntimeError) as exc:
+        except (HTTPError, URLError, TimeoutError, OSError, RuntimeError, ValueError) as exc:
             durations_matrix = None
             network_note = f"OSRM belum dapat dihubungi ({exc}); status perjalanan dicatat sebagai unknown."
     elif dry_run:
         network_note = "Mode dry-run (tanpa pemanggilan jaringan OSRM); waktu tempuh dicatat sebagai unknown."
 
-    today_str = retrieved_at or dt_date.today().isoformat()
+    instant = datetime.now(timezone.utc)
+    source_id = source_id or 'SRC_OSRM_' + instant.strftime('%Y%m%dT%H%M%S%f')
+    today_str = retrieved_at or instant.isoformat()
     source_record = {
         "id": source_id,
         "kind": "estimasi",
         "url": osrm_url,
         "retrieved_at": today_str,
-        "verification_status": "terverifikasi" if durations_matrix is not None else "belum_diambil",
-        "notes": network_note,
+        "verification_status": "estimasi_osrm" if durations_matrix is not None else "belum_diambil",
+        "notes": network_note + ' Moda mobil; tanpa kemacetan langsung. Titik akses perlu diverifikasi.',
     }
 
     travel_records = []
@@ -157,7 +174,7 @@ def collect_directed_travel_times(
             dest_id = dest["id"]
             if orig_id == dest_id:
                 continue
-            rec_id = f"TT_{orig_id}_{dest_id}"
+            rec_id = f"TT_OSRM_{mode}_{orig_id}_{dest_id}"
             if orig_id in valid_index and dest_id in valid_index and durations_matrix is not None:
                 raw_sec = durations_matrix[valid_index[orig_id]][valid_index[dest_id]]
                 if raw_sec is None:
@@ -190,14 +207,26 @@ def update_kb_with_travel_times(kb, source_record, travel_records):
     import copy
 
     updated = copy.deepcopy(kb)
-    sources = [s for s in updated.get("sources", []) if s.get("id") != source_record["id"]]
-    # Bersihkan source_ids kosong ("") jika ada di data mentah sebelum validasi penuh
-    for loc in updated.get("locations", []):
-        if "source_ids" in loc and isinstance(loc["source_ids"], list):
-            loc["source_ids"] = [s for s in loc["source_ids"] if isinstance(s, str) and s.strip()]
-    sources.append(source_record)
-    updated["sources"] = sources
-    updated["travel_times"] = travel_records
+    validate_knowledge(kb)
+    same_source = [s for s in updated['sources'] if s['id'] == source_record['id']]
+    if same_source and same_source != [source_record]:
+        raise ValueError('ID sumber OSRM sudah dipakai dengan metadata berbeda; gunakan ID baru.')
+    rows = updated['travel_times']
+    incoming = set()
+    for record in travel_records:
+        pair = (record['origin_id'], record['destination_id'], record['mode'])
+        if pair in incoming:
+            raise ValueError('Hasil OSRM memuat pasangan rute ganda.')
+        incoming.add(pair)
+        previous = [r for r in rows if (r['origin_id'],r['destination_id'],r['mode']) == pair]
+        if record['status'] == 'unknown' and any(r['status'] != 'unknown' for r in previous):
+            continue
+        rows = [r for r in rows if (r['origin_id'],r['destination_id'],r['mode']) != pair]
+        rows.append(dict(record))
+    updated['travel_times'] = rows
+    if not same_source and any(source_record['id'] in r['source_ids'] for r in rows):
+        updated['sources'].append(source_record)
+    validate_knowledge(updated)
     return updated
 
 
@@ -217,7 +246,8 @@ def main(argv=None):
     )
     parser.add_argument("--mode", default="mobil", help="Moda transportasi (default: mobil)")
     parser.add_argument("--base-url", default=DEFAULT_OSRM_BASE_URL, help="Endpoint dasar OSRM")
-    parser.add_argument("--source-id", default="SRC_OSRM_001", help="ID sumber untuk rekaman estimasi OSRM")
+    parser.add_argument("--source-id", default=None, help="ID sumber unik; default memakai waktu pengambilan")
+    parser.add_argument("--travel-output", type=Path, help="Simpan bundle sources dan travel_times untuk Faqih")
     parser.add_argument("--retrieved-at", default=None, help="Tanggal pengambilan YYYY-MM-DD")
     parser.add_argument(
         "--dry-run",
@@ -236,13 +266,14 @@ def main(argv=None):
         dry_run=args.dry_run,
     )
 
+    if args.write_kb and args.output:
+        parser.error('Pilih --write-kb atau --output.')
+    updated_kb = update_kb_with_travel_times(kb, source_record, travel_records)
     if args.write_kb or args.output:
-        updated_kb = update_kb_with_travel_times(kb, source_record, travel_records)
-        validate_knowledge(updated_kb)
         target_path = args.output if args.output is not None else args.kb
         target_path.parent.mkdir(parents=True, exist_ok=True)
         target_path.write_text(json.dumps(updated_kb, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"Matriks perjalanan ({len(travel_records)} rute berarah) disimpan ke {target_path}")
+        print(f"KB dengan {len(updated_kb['travel_times'])} rekaman perjalanan disimpan ke {target_path}")
     else:
         preview = {
             "source": source_record,
@@ -250,6 +281,15 @@ def main(argv=None):
             "travel_times": travel_records,
         }
         print(json.dumps(preview, ensure_ascii=False, indent=2))
+    if args.travel_output:
+        records = [r for r in updated_kb['travel_times'] if r['mode'] == args.mode]
+        used = {sid for r in records for sid in r['source_ids']}
+        bundle = {'sources': [s for s in updated_kb['sources'] if s['id'] in used], 'travel_times': records}
+        args.travel_output.parent.mkdir(parents=True, exist_ok=True)
+        args.travel_output.write_text(json.dumps(bundle, ensure_ascii=False, indent=2, allow_nan=False) + '\n',encoding='utf-8')
+        print(f'Bundle perjalanan disimpan ke {args.travel_output}')
+    if source_record['verification_status'] == 'belum_diambil':
+        print(source_record['notes'])
     return 0
 
 

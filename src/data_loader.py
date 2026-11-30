@@ -6,6 +6,7 @@ Membedakan struktur data tidak sah (ValueError) dari ketidaklengkapan pengetahua
 
 from datetime import date as dt_date
 import json
+import math
 from pathlib import Path
 
 
@@ -48,7 +49,7 @@ def _is_int(value):
 
 def _is_number(value):
     """Periksa apakah value adalah int atau float (bukan boolean)."""
-    return isinstance(value, (int, float)) and not isinstance(value, bool)
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
 def _validate_iso_date(value, field_name):
@@ -58,6 +59,21 @@ def _validate_iso_date(value, field_name):
         dt_date.fromisoformat(value)
     except ValueError as exc:
         raise ValueError(f"{field_name} bukan tanggal YYYY-MM-DD yang sah: {value!r}.") from exc
+    if dt_date.fromisoformat(value).isoformat() != value:
+        raise ValueError(f"{field_name} harus memakai bentuk YYYY-MM-DD.")
+
+
+def _validate_period(row, collection):
+    for key in ("date", "valid_from", "valid_until"):
+        if row.get(key) is not None:
+            _validate_iso_date(row[key], f"{collection}[{row['id']}].{key}")
+    start, end = row.get("valid_from"), row.get("valid_until")
+    if start and end and start > end:
+        raise ValueError(f"Masa berlaku {row['id']} terbalik.")
+    day = row.get("day_of_week")
+    if day is not None and not ((_is_int(day) and 1 <= day <= 7) or
+            (isinstance(day, str) and day.lower() in VALID_DAYS_OF_WEEK)):
+        raise ValueError(f"Hari pada {row['id']} tidak sah.")
 
 
 def _validate_minute_of_day(value, field_name):
@@ -120,6 +136,9 @@ def validate_knowledge(kb):
         if len(ids) != len(set(ids)):
             raise ValueError(f"ID ganda ditemukan pada {name}.")
         id_sets[name] = set(ids)
+    all_ids = [row["id"] for name in COLLECTIONS for row in kb[name]]
+    if len(all_ids) != len(set(all_ids)):
+        raise ValueError("ID harus unik antarkoleksi agar sumber dapat ditelusuri.")
 
     known_sources = id_sets["sources"]
     known_locations = id_sets["locations"]
@@ -174,6 +193,7 @@ def validate_knowledge(kb):
         _validate_source_references(dest, "destinations", known_sources)
 
     for sch in kb["schedules"]:
+        _validate_period(sch, "schedules")
         dest_id = sch.get("destination_id")
         if not isinstance(dest_id, str) or dest_id not in known_destinations:
             raise ValueError(
@@ -186,9 +206,6 @@ def validate_knowledge(kb):
         if sch.get("valid_from") and sch.get("valid_until"):
             if sch["valid_from"] > sch["valid_until"]:
                 raise ValueError(f"Jadwal {sch['id']} memiliki valid_from setelah valid_until.")
-        dow = sch.get("day_of_week")
-        if dow is not None and (not isinstance(dow, str) or dow.lower() not in VALID_DAYS_OF_WEEK):
-            raise ValueError(f"Jadwal {sch['id']} memiliki day_of_week tidak sah: {dow!r}.")
         status = sch.get("status")
         if status not in VALID_SCHEDULE_STATUSES:
             raise ValueError(f"Jadwal {sch['id']} memiliki status tidak sah: {status!r}.")
@@ -198,6 +215,8 @@ def validate_knowledge(kb):
         windows = sch.get("windows", [])
         if not isinstance(windows, list):
             raise ValueError(f"windows pada jadwal {sch['id']} harus berupa daftar.")
+        if status == "closed" and windows:
+            raise ValueError(f"Jadwal tutup {sch['id']} tidak boleh memiliki sesi buka.")
         for idx, win in enumerate(windows):
             if not isinstance(win, dict):
                 raise ValueError(f"Sesi ke-{idx} pada jadwal {sch['id']} harus berupa objek.")
@@ -205,13 +224,14 @@ def validate_knowledge(kb):
             close_min = win.get("close_min")
             _validate_minute_of_day(open_min, f"schedules[{sch['id']}].windows[{idx}].open_min")
             _validate_minute_of_day(close_min, f"schedules[{sch['id']}].windows[{idx}].close_min")
-            if close_min < open_min:
+            if close_min <= open_min:
                 raise ValueError(
                     f"Sesi ke-{idx} pada jadwal {sch['id']} memiliki close_min ({close_min}) < open_min ({open_min})."
                 )
         _validate_source_references(sch, "schedules", known_sources)
 
     for tar in kb["tariffs"]:
+        _validate_period(tar, "tariffs")
         dest_id = tar.get("destination_id")
         if not isinstance(dest_id, str) or dest_id not in known_destinations:
             raise ValueError(
@@ -229,8 +249,11 @@ def validate_knowledge(kb):
                 f"Tarif {tar['id']} memiliki amount_rp tidak sah: {amount!r} (harus integer >= 0 atau null)."
             )
         conditions = tar.get("conditions", [])
-        if not isinstance(conditions, list):
-            raise ValueError(f"conditions pada tarif {tar['id']} harus berupa daftar.")
+        if not isinstance(conditions, list) or not all(isinstance(c, str) and c.strip() for c in conditions):
+            raise ValueError(f"conditions pada tarif {tar['id']} harus berupa daftar string tidak kosong.")
+        notes = tar.get("registration_notes", [])
+        if not isinstance(notes, list) or not all(isinstance(n, str) and n.strip() for n in notes):
+            raise ValueError(f"registration_notes pada tarif {tar['id']} harus berupa daftar teks tidak kosong.")
         _validate_source_references(tar, "tariffs", known_sources)
 
     for tt in kb["travel_times"]:
@@ -258,6 +281,8 @@ def validate_knowledge(kb):
             raise ValueError(
                 f"travel_time {tt['id']} berstatus estimated tetapi duration_min bernilai null."
             )
+        if status != "estimated" and duration is not None:
+            raise ValueError(f"Perjalanan {tt['id']} berstatus {status} harus memakai durasi null.")
         _validate_source_references(tt, "travel_times", known_sources)
 
     return kb
@@ -288,7 +313,37 @@ def summarize_knowledge_completeness(kb):
         "unknown_travel_time_ids": unknown_travel,
         "unknown_facilities": unknown_facilities,
         "unverified_coordinate_location_ids": missing_coordinates,
+        "unverified_access_point_location_ids": [loc['id'] for loc in kb.get('locations', [])
+                                                 if loc.get('access_point_verified') is False],
+        "coordinate_collisions": coordinate_collisions(kb),
     }
+
+
+def coordinate_collisions(kb):
+    """Tandai koordinat sama tanpa mengubah estimasi atau mengarang titik akses."""
+    collisions = []
+    locations = kb.get("locations", [])
+    for index, origin in enumerate(locations):
+        coords = (origin.get("latitude"), origin.get("longitude"))
+        if None in coords:
+            continue
+        for dest in locations[index + 1:]:
+            if coords == (dest.get("latitude"), dest.get("longitude")):
+                collisions.append([origin["id"], dest["id"]])
+    return collisions
+
+
+def knowledge_warnings(kb):
+    warnings = []
+    for pair in coordinate_collisions(kb):
+        warnings.append({"code": "identical_coordinates", "references": pair,
+            "message": f"Koordinat {' dan '.join(pair)} identik. Periksa titik akses; estimasi nol belum membuktikan perpindahan antartempat tanpa waktu."})
+    pending_access = [row['id'] for row in kb.get('locations', [])
+                      if row.get('access_point_verified') is False]
+    if pending_access:
+        warnings.append({"code": "unverified_access_points", "references": pending_access,
+            "message": f"Titik akses {', '.join(pending_access)} belum diverifikasi. Estimasi perjalanan mengikuti koordinat POI yang tersimpan, bukan bukti lokasi pintu masuk."})
+    return warnings
 
 
 def load_knowledge(path):
@@ -354,6 +409,16 @@ def validate_request(request, kb=None):
         if not _is_int(cnt) or cnt < 0:
             raise ValueError(f"visitor_counts[{idx}].count harus berupa bilangan bulat >= 0.")
         total_visitors += cnt
+        mapping = entry.get("tariff_categories", {})
+        if not isinstance(mapping, dict) or not all(isinstance(d, str) and isinstance(c, str) and c.strip()
+                for d, c in mapping.items()):
+            raise ValueError("tariff_categories harus memetakan ID destinasi ke kategori tarif.")
+        if kb is not None and any(d not in {row['id'] for row in kb['destinations']} for d in mapping):
+            raise ValueError("tariff_categories memuat destinasi yang tidak dikenal.")
+        evidence = entry.get("condition_evidence", {})
+        if not isinstance(evidence, dict) or not all(isinstance(c, str) and c.strip()
+                and (value is None or isinstance(value, bool)) for c, value in evidence.items()):
+            raise ValueError("condition_evidence harus memetakan nama syarat ke true, false, atau null.")
     if total_visitors < 1:
         raise ValueError("Total jumlah wisatawan pada visitor_counts minimal 1.")
 

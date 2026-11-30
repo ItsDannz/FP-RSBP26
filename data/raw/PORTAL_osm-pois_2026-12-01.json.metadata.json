@@ -1,0 +1,8 @@
+{
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3Bnwr%5B%22name%22~%22Kenjeran%7CTjokro%7CCokro%7CSoetomo%7CSutomo%7CPendidikan%7CSoepratman%7CSupratman%7COlahraga%7COlah+Raga%7CBung+Karno%7CBungkarno%7CJamboree%7CBalai+Pemuda%7CTaman+Prestasi%22%2Ci%5D%28-7.4%2C112.5%2C-7.15%2C112.9%29%3Bout+center+tags%3B",
+  "retrieved_at": "2026-12-01T01:26:25.438269+07:00",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "51784f4c41b507ba29687d6c85920e5927a6c4638804916761e188be069bbc36",
+  "size_bytes": 116547
+}

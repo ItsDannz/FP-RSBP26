@@ -1,6 +1,6 @@
 # Aturan dan Penalaran Bagian Hazza
 
-Implementasi Prolog dapat dijalankan tanpa menunggu data wisata nyata. Gunakan fakta simulasi pada `kb/facts_simulate.pl` dan permintaan pada `tests/fixtures/permintaan_simulasi.json`. `kb/facts.pl` dikosongkan untuk pekerjaan Faqih.
+Implementasi Prolog dapat dijalankan tanpa menunggu data wisata nyata. Gunakan fakta simulasi pada `kb/facts_simulate.pl` dan permintaan pada `tests/fixtures/permintaan_simulasi.json`. `kb/facts.pl` berisi fakta aplikasi hasil konversi JSON milik Faqih; pengujian memakai fakta simulasi tersendiri.
 
 ## Mulai dari aturan utama
 
@@ -76,4 +76,6 @@ swipl -s kb/muat_kb.pl
 
 ## Batasan implementasi saat ini
 
-Tarif bersyarat nonkosong tetap belum pasti sampai bukti syaratnya disepakati. Kategori tidak kosong dianggap daftar kurasi lengkap. KB harus lolos validasi struktur tim. Estimasi perjalanan tetap, tanpa kemacetan langsung atau perjalanan lintas hari. Pengujian masih menggunakan simulasi; seluruh CQ dan alur aplikasi tetap perlu diuji bersama setelah bridge tersedia.
+Tarif bersyarat diperiksa melalui `condition_evidence` pada kelompok wisatawan: true berarti bukti sudah diperiksa untuk semua anggotanya, false membuktikan syarat gagal, dan null/tidak diisi tetap belum pasti. Pemetaan nama kategori tarif per destinasi memakai `tariff_categories`; pemetaan tidak menggantikan bukti kelayakan.
+
+Kategori tidak kosong dianggap daftar kurasi lengkap. KB harus lolos validasi struktur tim. Estimasi perjalanan tetap, tanpa kemacetan langsung atau perjalanan lintas hari. Integrasi Python–Prolog sudah diuji bersama; 8 skenario CQ memakai simulasi dan kesiapan data nyata dilaporkan terpisah. Lihat [panduan integrasi](mulai-integrasi.md) untuk kebutuhan fakta yang belum lengkap.

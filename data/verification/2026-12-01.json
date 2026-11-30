@@ -1,0 +1,478 @@
+{
+  "verified_at": "2026-12-01",
+  "period": {
+    "from": "2026-12-01",
+    "until": "2026-12-07"
+  },
+  "csv_origin": {
+    "source_id": "SRC002",
+    "sha256_local": "f7be2257d5f7007cd93c4ebe11f4f0182bf0782d87a0380e3a93f744a8348b7c",
+    "sha256_download_member": "f7be2257d5f7007cd93c4ebe11f4f0182bf0782d87a0380e3a93f744a8348b7c",
+    "byte_identical": true,
+    "dataset_url": "https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination",
+    "dataset_version": 1,
+    "dataset_updated_at": "2021-07-21T13:02:11.837Z"
+  },
+  "coordinate_corrections": [
+    {
+      "location_id": "LOC002",
+      "previous": {
+        "latitude": -7.246925999999999,
+        "longitude": 112.73781
+      },
+      "verified_dataset_point": {
+        "latitude": -7.246926,
+        "longitude": 112.73781
+      },
+      "dataset_place_name": "Monumen Tugu Pahlawan"
+    },
+    {
+      "location_id": "LOC003",
+      "previous": {
+        "latitude": -7.255783854656503,
+        "longitude": 112.73767674880982
+      },
+      "verified_dataset_point": {
+        "latitude": -7.2562972,
+        "longitude": 112.7379955
+      },
+      "dataset_place_name": "Surabaya Museum (Gedung Siola)"
+    },
+    {
+      "location_id": "LOC004",
+      "previous": {
+        "latitude": -7.246925999999999,
+        "longitude": 112.73781
+      },
+      "verified_dataset_point": {
+        "latitude": -7.2454369,
+        "longitude": 112.7378985
+      },
+      "dataset_place_name": "Museum Sepuluh Nopember Kota Surabaya"
+    }
+  ],
+  "coordinates_are_entrances": false,
+  "facility_claims_requiring_verification": [
+    {
+      "reference": "DEST001.facilities.akses_kursi_roda",
+      "previous": true,
+      "value": null,
+      "reason": "Klaim belum mempunyai bukti atribut yang diperiksa pada sumber tersimpan; perlu verifikasi pengumpul."
+    },
+    {
+      "reference": "DEST001.facilities.tempat_ibadah",
+      "previous": true,
+      "value": null,
+      "reason": "Klaim belum mempunyai bukti atribut yang diperiksa pada sumber tersimpan; perlu verifikasi pengumpul."
+    },
+    {
+      "reference": "DEST002.facilities.akses_kursi_roda",
+      "previous": true,
+      "value": null,
+      "reason": "Klaim belum mempunyai bukti atribut yang diperiksa pada sumber tersimpan; perlu verifikasi pengumpul."
+    },
+    {
+      "reference": "DEST002.facilities.tempat_ibadah",
+      "previous": true,
+      "value": null,
+      "reason": "Klaim belum mempunyai bukti atribut yang diperiksa pada sumber tersimpan; perlu verifikasi pengumpul."
+    },
+    {
+      "reference": "DEST003.facilities.tempat_ibadah",
+      "previous": true,
+      "value": null,
+      "reason": "Klaim belum mempunyai bukti atribut yang diperiksa pada sumber tersimpan; perlu verifikasi pengumpul."
+    }
+  ],
+  "price_list_extracted": {
+    "DEST001": {
+      "Senin": {
+        "wni": {
+          "Umum": 500
+        },
+        "wna": {
+          "Umum": 500
+        }
+      },
+      "Selasa": {
+        "wni": {
+          "Umum": 5000
+        },
+        "wna": {
+          "Umum": 5000
+        }
+      },
+      "Rabu": {
+        "wni": {
+          "Umum": 5000
+        },
+        "wna": {
+          "Umum": 5000
+        }
+      },
+      "Kamis": {
+        "wni": {
+          "Umum": 5000
+        },
+        "wna": {
+          "Umum": 5000
+        }
+      },
+      "Jumat": {
+        "wni": {
+          "Umum": 5000
+        },
+        "wna": {
+          "Umum": 5000
+        }
+      },
+      "Sabtu": {
+        "wni": {
+          "Umum": 5000
+        },
+        "wna": {
+          "Umum": 5000
+        }
+      },
+      "Minggu": {
+        "wni": {
+          "Umum": 5000
+        },
+        "wna": {
+          "Umum": 5000
+        }
+      }
+    },
+    "DEST002": {
+      "Senin": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      },
+      "Selasa": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      },
+      "Rabu": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      },
+      "Kamis": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      },
+      "Jumat": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      },
+      "Sabtu": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      },
+      "Minggu": {
+        "wni": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        },
+        "wna": {
+          "Umum": 8000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3000
+        }
+      }
+    },
+    "DEST003": {
+      "Senin": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      },
+      "Selasa": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      },
+      "Rabu": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      },
+      "Kamis": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      },
+      "Jumat": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      },
+      "Sabtu": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      },
+      "Minggu": {
+        "wni": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        },
+        "wna": {
+          "Umum": 7000,
+          "Pelajar Surabaya": 0,
+          "Pelajar Non Surabaya": 3500
+        }
+      }
+    }
+  },
+  "source_precedence": [
+    {
+      "field": "DEST003.wna_umum.amount_rp",
+      "general_price_list": 7000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "API khusus tanggal 1–6 Desember lebih spesifik; perbedaan tetap dicatat."
+    }
+  ],
+  "old_snapshot": "raw/kb-sebelum-verifikasi-2026-12-01.json",
+  "historical_verification": "Permintaan ulang sesi 30 November ditolak HTTP 400 oleh portal pada 1 Desember; jadwal aktif dibatasi tanggal yang berhasil diverifikasi.",
+  "notes": [
+    "Tidak menyimpulkan buka dari label status/jam umum pada halaman detail.",
+    "Tidak menyimpulkan penutupan permanen dari status tutup per tanggal.",
+    "Masa harga umum dibatasi periode proyek; konfirmasikan kembali sebelum kunjungan.",
+    "Estimasi perjalanan harus diambil ulang setelah koreksi koordinat."
+  ],
+  "travel_refresh": {
+    "source_id": "SRC_OSRM_20261130T180538110558",
+    "count": 12,
+    "coordinates_from_current_kb": true,
+    "access_points_verified": false,
+    "snapshot_file": "raw/OSRM_2026-12-01_travel_times.json",
+    "snapshot_format": "normalized_travel_bundle",
+    "travel_times": [
+      {
+        "id": "TT_OSRM_mobil_LOC001_LOC002",
+        "origin_id": "LOC001",
+        "destination_id": "LOC002",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 4,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC001_LOC003",
+        "origin_id": "LOC001",
+        "destination_id": "LOC003",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 3,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC001_LOC004",
+        "origin_id": "LOC001",
+        "destination_id": "LOC004",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 3,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC002_LOC001",
+        "origin_id": "LOC002",
+        "destination_id": "LOC001",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 2,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC002_LOC003",
+        "origin_id": "LOC002",
+        "destination_id": "LOC003",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 3,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC002_LOC004",
+        "origin_id": "LOC002",
+        "destination_id": "LOC004",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 2,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC003_LOC001",
+        "origin_id": "LOC003",
+        "destination_id": "LOC001",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 1,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC003_LOC002",
+        "origin_id": "LOC003",
+        "destination_id": "LOC002",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 3,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC003_LOC004",
+        "origin_id": "LOC003",
+        "destination_id": "LOC004",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 3,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC004_LOC001",
+        "origin_id": "LOC004",
+        "destination_id": "LOC001",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 2,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC004_LOC002",
+        "origin_id": "LOC004",
+        "destination_id": "LOC002",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 1,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC004_LOC003",
+        "origin_id": "LOC004",
+        "destination_id": "LOC003",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 2,
+        "source_ids": [
+          "SRC_OSRM_20261130T180538110558"
+        ]
+      }
+    ]
+  }
+}

@@ -58,6 +58,8 @@ def convert(kb):
         add("tariff", r["id"], r["destination_id"], r["visitor_category"], r.get("date"),
             r.get("day_of_week"), r.get("valid_from"), r.get("valid_until"), r.get("amount_rp"))
         add("tariff_conditions", r["id"], r.get("conditions", []))
+        for note in r.get("registration_notes", []):
+            add("tariff_registration_note", r["id"], note)
     for r in kb["travel_times"]:
         add("travel_time", r["id"], r["origin_id"], r["destination_id"],
             r["mode"], r.get("status"), r.get("duration_min"))

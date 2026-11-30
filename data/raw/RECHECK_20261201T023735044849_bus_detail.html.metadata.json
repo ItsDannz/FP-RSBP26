@@ -1,0 +1,8 @@
+{
+  "name": "bus_detail",
+  "url": "https://tiketwisata.surabaya.go.id/destination/bssct-bus-ssct",
+  "retrieved_at": "2026-12-01T02:37:35.273382+07:00",
+  "status": 200,
+  "local_file": "raw/RECHECK_20261201T023735044849_bus_detail.html",
+  "sha256": "106c2986ea3b70e3d0c5a34ec0394accdec39a3f7594f01a5014263e38df73b3"
+}

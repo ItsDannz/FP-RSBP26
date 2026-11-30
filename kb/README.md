@@ -1,42 +1,33 @@
-# Fakta dan Aturan Prolog
+# Fakta dan aturan Prolog
 
-Faqih mengelola data aplikasi pada `facts.pl` melalui konversi JSON. Hazza mengelola aturan dan perhitungannya. Fakta simulasi untuk pengujian tersimpan terpisah di `kb/facts_simulate.pl`.
+Faqih mengelola JSON sumber dan fakta aplikasi. Hazza mengelola penalaran; Azhar memakai bridge untuk integrasi.
 
 | File | Fungsi |
 |---|---|
-| `facts.pl` | Kosong untuk pekerjaan Faqih; nantinya berisi fakta aplikasi |
-| `facts_simulate.pl` | Fakta simulasi khusus pengujian dan contoh query |
-| `rules.pl` | Enam kelompok syarat kelayakan serta tiga status keputusan |
-| `perhitungan.pl` | Tarif, biaya, jadwal, perjalanan, fasilitas, pembayaran, dan cuaca |
-| `mesin.pl` | Menyiapkan paket, menyusun hasil, pemeringkatan, dan ringkasan pencarian |
-| `muat_kb.pl` | Memuat `facts.pl` bersama aturan untuk penggunaan aplikasi |
+| `facts.pl` | Fakta aplikasi yang dihasilkan dari `data/kb-nyata.json` |
+| `facts_simulate.pl` | Fakta simulasi untuk tes dan contoh query, terpisah dari aplikasi |
+| `rules.pl` | Enam kelompok syarat kelayakan dan tiga status keputusan |
+| `perhitungan.pl` | Tarif, bukti syarat, biaya, jadwal, perjalanan, dan kebutuhan |
+| `mesin.pl` | Penyiapan hasil, peringkat R10, ringkasan pencarian, dan usulan R12 |
+| `bridge_cli.pl` | Pertukaran JSON dengan Python dan evaluasi kandidat secara batch |
+| `query_destinasi.pl` | Penyaringan destinasi tunggal CQ1/CQ2 memakai pemeriksaan tarif, jadwal, fasilitas, dan cuaca yang sama |
+| `muat_kb.pl` | Memuat fakta aplikasi beserta aturan untuk query interaktif |
 
-Dari folder utama, jalankan dengan SWI-Prolog:
+Dari folder utama:
 
 ```bash
 swipl -s kb/muat_kb.pl
 ```
 
-Contoh query fakta aplikasi:
-
-```prolog
-destination(Id, Nama, Lokasi, Setting).
-```
-
-`rules.pl` tidak memilih dataset secara otomatis. Untuk integrasi Azhar, muat `muat_kb.pl` atau muat fakta yang dipilih sebelum `rules.pl`, kemudian panggil `evaluate_candidate/3`. Alias Indonesia adalah `nilai_kandidat/3`.
-
-Untuk belajar tanpa menunggu data nyata:
+Contoh query fakta: `destination(Id, Nama, Lokasi, Setting).` `rules.pl` tidak memilih dataset otomatis. Bridge membuat fakta sementara dari JSON yang dipilih tanpa mengubah facts.pl.
 
 ```bash
 swipl -q -s contoh-query.pl
-```
-
-Di prompt, jalankan `contoh_hasil(Status, Biaya, Selesai).` Hasil simulasi adalah `layak`, `60000`, dan `695` (pukul 11.35).
-
-Pengujian memakai fixture sendiri:
-
-```bash
 swipl -q -s tests/test_rules.pl -g run_tests -t halt
 ```
 
-Panduan aturan berada di [docs/mulai-aturan.md](../docs/mulai-aturan.md).
+Pada prompt contoh, `contoh_hasil(Status, Biaya, Selesai).` menghasilkan layak, 60000, dan menit 695 (11.35).
+
+Tarif mengikuti tanggal, hari, dan rentang berlaku. Nama hari menerima huruf besar maupun kecil. Syarat tarif dinilai dari `visitor_counts[].condition_evidence`: true berarti sudah diperiksa untuk seluruh wisatawan dalam kelompok tersebut; false menggugurkan penggunaan tarif; bukti kosong/null tetap belum pasti. Pemetaan kategori per destinasi memakai `tariff_categories`. Rincian ada di [model data](../model-data.md).
+
+Skor preferensi yang belum diketahui tetap null. R10 hanya membandingkan paket layak dengan skor diketahui; sisanya ditampilkan tanpa peringkat. R12 membedakan destinasi tutup dengan sesi yang tidak cukup dan tidak mengubah batasan otomatis.

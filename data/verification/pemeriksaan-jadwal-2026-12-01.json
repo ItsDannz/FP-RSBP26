@@ -1,0 +1,171 @@
+{
+  "checked_at": "2026-12-01T02:37:35.457478+07:00",
+  "requested_date": "2026-12-07",
+  "captures": [
+    {
+      "name": "bus_api",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T02:37:35.045229+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_bus_api.json",
+      "sha256": "b84138434c32ac7c5566c081ab97247b8cc88e52b17ce11e1f5b303bb9f704e6",
+      "api_rc": "ERR_BAD_REQUEST",
+      "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+      "data_available": false,
+      "session_status": null
+    },
+    {
+      "name": "boat_api",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T02:37:35.046202+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_boat_api.json",
+      "sha256": "6d5d14cd30d3eaa9bec7c1999f187e55923ed5232d66e3cf6badc5001fec1418",
+      "api_rc": "ERR_BAD_REQUEST",
+      "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+      "data_available": false,
+      "session_status": null
+    },
+    {
+      "name": "jamboree_adult_api",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T02:37:35.046773+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_jamboree_adult_api.json",
+      "sha256": "3d6f5d71488c75a57ec1479f0dee00f8c0ffcee6824dc37777ff5a6b4854a8e0",
+      "api_rc": "ERR_BAD_REQUEST",
+      "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+      "data_available": false,
+      "session_status": null
+    },
+    {
+      "name": "jamboree_child_api",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T02:37:35.047403+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_jamboree_child_api.json",
+      "sha256": "767f651d7893de07ffe419c97c4d2a5a92cfb6f3505b6b719602b8df6a482e75",
+      "api_rc": "ERR_BAD_REQUEST",
+      "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+      "data_available": false,
+      "session_status": null
+    },
+    {
+      "name": "bus_detail",
+      "url": "https://tiketwisata.surabaya.go.id/destination/bssct-bus-ssct",
+      "retrieved_at": "2026-12-01T02:37:35.273382+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_bus_detail.html",
+      "sha256": "106c2986ea3b70e3d0c5a34ec0394accdec39a3f7594f01a5014263e38df73b3"
+    },
+    {
+      "name": "boat_detail",
+      "url": "https://tiketwisata.surabaya.go.id/destination/tpmon-wisata-perahu-kalimas",
+      "retrieved_at": "2026-12-01T02:37:35.275309+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_boat_detail.html",
+      "sha256": "3626c4a0171b41de603699bf7c2bd6fa169596fe64ec639c897e1233847bb1de"
+    },
+    {
+      "name": "jamboree_adult_detail",
+      "url": "https://tiketwisata.surabaya.go.id/destination/jpd-jamboree-playland",
+      "retrieved_at": "2026-12-01T02:37:35.277987+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_jamboree_adult_detail.html",
+      "sha256": "ffb11e4eae1e1461396905996b79ae2af16c855696f3830b07b34dec68b94d8e"
+    },
+    {
+      "name": "jamboree_child_detail",
+      "url": "https://tiketwisata.surabaya.go.id/destination/jpa-jamboree-playland",
+      "retrieved_at": "2026-12-01T02:37:35.279375+07:00",
+      "status": 200,
+      "local_file": "raw/RECHECK_20261201T023735044849_jamboree_child_detail.html",
+      "sha256": "711e09d740d9b2f68f724513de625ccf048a5d16d97e423bfa4b9ae52c54c9f6"
+    }
+  ],
+  "conclusion": "Keempat API tetap ERR_BAD_REQUEST tanpa data sesi untuk 7 Desember. Status belum diketahui dipertahankan; tidak diubah menjadi buka atau tutup.",
+  "detail_comparison": {
+    "bus_detail": "visible_text_unchanged",
+    "boat_detail": "visible_text_unchanged",
+    "jamboree_adult_detail": "visible_text_unchanged",
+    "jamboree_child_detail": "visible_text_unchanged"
+  },
+  "data_changes": {
+    "opening_status_changed": false,
+    "visit_durations_changed": false,
+    "vehicle_access_points_verified": false,
+    "notes_consolidated_for": [
+      "DEST010",
+      "DEST011"
+    ]
+  },
+  "follow_up": [
+    {
+      "destination_id": "DEST010",
+      "needed": [
+        "sesi keberangkatan Desember",
+        "durasi tur hingga kembali",
+        "HTM tambahan pada rute"
+      ],
+      "recheck_from_local": "2026-12-06T09:00:00+07:00",
+      "basis": "Kebijakan penjualan H-1 pukul 09.00; waktu ini bukan jaminan sesi tersedia."
+    },
+    {
+      "destination_id": "DEST011",
+      "needed": [
+        "sesi yang benar-benar tersedia",
+        "durasi satu putaran",
+        "konfirmasi air dan cuaca"
+      ],
+      "recheck_from_local": "2026-12-07T07:50:00+07:00",
+      "basis": "Informasi penjualan hari H untuk layanan pagi; keberadaan sesi tetap harus diperiksa."
+    },
+    {
+      "destination_id": "DEST013",
+      "needed": [
+        "sesi untuk tanggal kunjungan pada kedua varian tiket"
+      ],
+      "recheck_from_local": null,
+      "basis": "Waktu publikasi belum terbukti dari halaman aktif yang diperiksa."
+    },
+    {
+      "location_ids": [
+        "LOC002",
+        "LOC003",
+        "LOC004",
+        "LOC005",
+        "LOC006",
+        "LOC007",
+        "LOC008",
+        "LOC009",
+        "LOC010",
+        "LOC011",
+        "LOC012",
+        "LOC013",
+        "LOC014"
+      ],
+      "needed": [
+        "koordinat pintu masuk/parkir kendaraan",
+        "bukti jalur akses dan moda",
+        "tanggal serta sumber verifikasi"
+      ],
+      "basis": "Pin POI/pusat bangunan belum memverifikasi akses kendaraan."
+    }
+  ],
+  "validation": {
+    "python_tests": 92,
+    "prolog_tests": 50,
+    "cq_simulation_passed": 8,
+    "cq_simulation_total": 8,
+    "all_passed": true,
+    "decisions_unchanged": true,
+    "request_files_unchanged": true
+  },
+  "portal_example_result": {
+    "date": "2026-12-07",
+    "evaluated_count": 156,
+    "feasible_count": 2,
+    "uncertain_count": 18,
+    "infeasible_count": 136
+  }
+}

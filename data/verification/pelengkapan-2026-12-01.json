@@ -1,0 +1,79 @@
+{
+  "recorded_at": "2026-12-01T02:28:04.808084+07:00",
+  "source_scope": "melengkapi_dari_snapshot_sumber_yang_sudah_tersimpan",
+  "tariffs_added": [
+    "TAR_DEST003_WNI_UMUM_20261207",
+    "TAR_DEST003_PELAJAR_SURABAYA_20261207",
+    "TAR_DEST003_PELAJAR_NON_SURABAYA_20261207",
+    "TAR_DEST003_WNA_UMUM_20261207"
+  ],
+  "tariff_source_id": "SRC_PORTAL_PRICE_20261201",
+  "facility_completed": {
+    "destination_id": "DEST009",
+    "field": "facilities.akses_kursi_roda",
+    "value": true,
+    "source_id": "SRC_PORTAL_OSM_20261201",
+    "element": "way/450529576",
+    "tag": "wheelchair=yes"
+  },
+  "booking_policies_added": [
+    "DEST010",
+    "DEST011"
+  ],
+  "profile": {
+    "request_file": "permintaan-portal.json",
+    "wni_dewasa": 1,
+    "wni_anak": 1,
+    "basis": "konfirmasi_pengguna"
+  },
+  "still_unknown": {
+    "schedules_on_2026_12_07": [
+      "DEST010",
+      "DEST011",
+      "DEST013"
+    ],
+    "activity_duration": [
+      "DEST010",
+      "DEST011"
+    ],
+    "monday_tariffs": [
+      "DEST006"
+    ],
+    "vehicle_access_points": [
+      "LOC002",
+      "LOC003",
+      "LOC004",
+      "LOC005",
+      "LOC006",
+      "LOC007",
+      "LOC008",
+      "LOC009",
+      "LOC010",
+      "LOC011",
+      "LOC012",
+      "LOC013",
+      "LOC014"
+    ]
+  },
+  "limits": [
+    "Tidak memperluas jadwal/harga ke luar cakupan kurasi 1–7 Desember.",
+    "Kategori anak tidak membuktikan status pelajar atau tiket gratis.",
+    "Kebijakan penjualan bukan bukti bahwa destinasi beroperasi pada tanggal yang dipilih.",
+    "Sumber komunitas fasilitas tidak membuktikan hasil inspeksi akses di lapangan."
+  ],
+  "validation": {
+    "python_tests": 87,
+    "prolog_tests": 50,
+    "cq_simulation_passed": 8,
+    "cq_simulation_total": 8,
+    "all_passed": true
+  },
+  "portal_example_result": {
+    "date": "2026-12-07",
+    "candidate_count": 156,
+    "feasible_count": 2,
+    "uncertain_count": 18,
+    "infeasible_count": 136,
+    "jamboree_adult_child_subtotal_rp": 25000
+  }
+}

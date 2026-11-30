@@ -47,12 +47,14 @@ Konversi mengganti isi facts.pl dengan dataset masukan. Untuk tes Hazza, gunakan
 
 | File | Cara mengerjakan | Penanggung jawab |
 |---|---|---|
-| kb/facts.pl | Saat ini kosong untuk Faqih. Periksa hasil konversi dari JSON. Perbaiki fakta melalui JSON sumber, lalu konversikan ulang | Faqih; Hazza memeriksa kebutuhan predikat |
+| kb/facts.pl | Berisi fakta aplikasi hasil konversi. Periksa hasil konversi dari JSON. Perbaiki fakta melalui JSON sumber, lalu konversikan ulang | Faqih; Hazza memeriksa kebutuhan predikat |
 | kb/facts_simulate.pl | Fakta simulasi khusus tes dan contoh query, terpisah dari facts.pl | Hazza |
 | kb/rules.pl | Enam kelompok syarat kelayakan dan tiga status keputusan | Hazza |
 | kb/perhitungan.pl | Perhitungan serta bukti tarif, jadwal, perjalanan, dan kebutuhan | Hazza |
 | kb/mesin.pl | Penyiapan paket, hasil, pemeringkatan, dan ringkasan pencarian | Hazza |
-| kb/muat_kb.pl | Pintu masuk yang memuat fakta aplikasi bersama aturan | Hazza; Azhar memakai untuk integrasi |
+| kb/muat_kb.pl | Pintu masuk query interaktif yang memuat fakta aplikasi bersama aturan | Hazza |
+| kb/bridge_cli.pl | Antarmuka JSON, evaluasi batch, peringkat, dan ringkasan melalui satu mesin Prolog | Hazza dan Azhar |
+| kb/query_destinasi.pl | Penyaringan destinasi tunggal CQ1/CQ2 | Hazza; Azhar mengintegrasikan CLI |
 
 Untuk Hazza, urutan yang disarankan adalah R02–R03 untuk biaya, R04–R06 untuk jadwal, kemudian R07–R09 untuk kebutuhan wajib dan status. Lengkapi R01, R10–R12 untuk struktur paket, preferensi, penjelasan, dan alternatif. R09 harus membedakan pelanggaran terbukti dari kebutuhan verifikasi.
 
@@ -62,7 +64,8 @@ Uji setiap aturan dengan masukan yang memenuhi syarat, melanggar syarat, dan mem
 
 | File | Isi yang perlu dikerjakan | Tanda siap |
 |---|---|---|
-| src/main.py | Input permintaan, pemanggilan modul, dan tampilan hasil serta kesalahan | Pengguna dapat menjalankan satu alur dengan hasil inferensi sebenarnya |
+| src/main.py | Input permintaan, pemanggilan modul, dan pemilihan mode | Pengguna dapat menjalankan satu alur dengan hasil inferensi sebenarnya |
+| src/presentation.py | Ringkasan hasil, rincian --verbose, sumber, dan kebutuhan verifikasi | Informasi dapat dibaca tanpa mengubah keputusan Prolog |
 | src/data_loader.py | Pemuatan format KB; lengkapi pemeriksaan referensi, tipe data, dan kesalahan masukan sesuai kontrak | Fakta yang tidak lengkap tetap dibedakan dari struktur data tidak sah |
 | src/planner.py | Pembentukan kombinasi dan urutan, kemudian orkestrasi penilaian dan pemilihan paket | Kandidat dipanggil ke satu mesin penalaran, dengan status kelengkapan pencarian yang jelas |
 | src/prolog_bridge.py | Hubungkan Python ke evaluate_candidate/3, normalkan JSON/Prolog, dan kembalikan hasil sesuai kontrak | Hasil Prolog sampai ke Python tanpa perubahan arti null, false, dan 0 |
@@ -75,10 +78,11 @@ Azhar mengelola integrasi src. Faqih menjaga kebutuhan model pada data_loader, d
 | File | Pekerjaan |
 |---|---|
 | scripts/convert_facts.py | Pertahankan pemetaan fakta dan sumber dari JSON ke Prolog; sesuaikan bersama Faqih dan Hazza jika skema berubah |
-| scripts/collect_travel_times.py | Azhar mengisi pengambilan OSRM, koordinat pintu masuk, estimasi berarah, sumber, dan tanggal pengambilan |
+| scripts/collect_travel_times.py | Pengambilan OSRM, penggabungan estimasi berarah, dan ekspor bundle untuk Faqih; Azhar meninjau koordinat serta hasilnya |
+| scripts/evaluate_cq.py | Menjalankan 8 skenario CQ simulasi dan melaporkan kesiapan KB nyata |
 | scripts/__init__.py | Penanda paket agar skrip dapat dijalankan dengan python -m scripts.nama_modul |
 
-Pengambilan OSRM masih berupa kerangka. Jangan mengisi waktu tempuh 0 sebagai pengganti permintaan rute yang gagal atau data yang belum tersedia.
+Pengambilan OSRM sudah tersedia. Refresh gagal mempertahankan estimasi yang sudah diketahui; hasil baru yang belum tersedia tetap unknown. Jangan mengisi waktu tempuh 0 sebagai pengganti permintaan rute yang gagal. Petunjuk ekspor `travel_times.json` ada di [scripts/README.md](../scripts/README.md).
 
 ## Folder examples
 
@@ -98,7 +102,9 @@ Jika contoh diubah, hitung ulang hasil yang diharapkan secara independen dan tin
 |---|---|---|
 | tests/test_rules.pl | Pengujian penalaran serta perbandingan dengan jawaban acuan | Hazza |
 | tests/fixtures/ | Permintaan simulasi khusus tes; faktanya berada di kb/facts_simulate.pl | Hazza |
-| tests/test_project.py | Perluas pemeriksaan konversi dan pembentukan kandidat bila implementasinya berubah; tambahkan pengujian integrasi setelah bridge tersedia | Pemilik modul yang berubah; Azhar mengintegrasikan |
+| tests/test_project.py | Pemeriksaan konversi dan pembentukan kandidat | Pemilik modul |
+| tests/test_integration.py | Bridge aktual, pencarian, peringkat, usulan, tarif bersyarat, CQ, dan konsistensi fakta | Hazza dan Azhar |
+| tests/test_travel_times.py | Pembaruan OSRM, kegagalan, sumber, dan pelestarian estimasi | Azhar |
 
 Jalankan pemeriksaan Python yang sudah tersedia:
 
@@ -106,7 +112,7 @@ Jalankan pemeriksaan Python yang sudah tersedia:
 python -m unittest discover -s tests -v
 ```
 
-test_rules.pl sudah berisi 37 tes dan memakai fixture khusus. Dengan SWI-Prolog tersedia, jalankan pada proses tersendiri:
+Suite Python berisi 81 metode tes. test_rules.pl berisi 47 tes dan memakai fixture khusus. Dengan SWI-Prolog tersedia, jalankan pada proses tersendiri:
 
 ```bash
 swipl -q -s tests/test_rules.pl -g run_tests -t halt
@@ -116,9 +122,9 @@ Catat hasil aktual, hasil yang diharapkan, dan alasan perbedaannya. Jumlah pengu
 
 ## Folder output dan konfigurasi
 
-- output/ menyimpan hasil menjalankan program, seperti paket rekomendasi atau rekap evaluasi. Buat penulisan hasil melalui program ketika fitur tersebut diimplementasikan; starter belum menyimpan hasil otomatis.
+- output/ menyimpan hasil menjalankan program, seperti paket rekomendasi atau rekap evaluasi. Gunakan `--output output/hasil.json` untuk menyimpan rekomendasi atau evaluasi.
 - output/README.md adalah panduan yang ikut Git; berkas hasil lainnya diabaikan oleh .gitignore. Pilih hasil evaluasi yang perlu dilaporkan untuk disertakan secara sengaja.
-- .vscode/extensions.json berisi rekomendasi ekstensi Python, sedangkan .vscode/launch.json menyediakan debug demo acuan. Keduanya diperbarui Azhar jika cara menjalankan berubah.
+- .vscode/extensions.json berisi rekomendasi ekstensi Python, sedangkan .vscode/launch.json menyediakan debug evaluasi serta rekomendasi simulasi/nyata. Keduanya diperbarui Azhar jika cara menjalankan berubah.
 - docs/ menyimpan petunjuk penggunaan dan pengerjaan. Perbarui panduan yang terkait saat mengubah alur atau kontrak.
 - .gitkeep mempertahankan folder kosong dalam Git. Berkas itu tidak berisi data atau kode domain.
 
@@ -129,3 +135,5 @@ Catat hasil aktual, hasil yang diharapkan, dan alasan perbedaannya. Jumlah pengu
 3. Azhar menghubungkan hasil tersebut ke terminal; Faqih memasukkan kumpulan fakta nyata pertama.
 4. Uji satu paket layak, satu pelanggaran, dan satu kasus belum pasti.
 5. Periksa seluruh delapan CQ, dokumentasikan bagian yang belum diimplementasikan, lalu perluas evaluasi.
+
+Perluasan fakta seluruh portal dicatat pada [katalog-portal.md](katalog-portal.md). Faqih meninjau fakta dan sumber baru; Azhar meninjau lokasi, matriks dan contoh permintaan; Hazza memeriksa keputusan serta kategori tarif. `data/permintaan-portal.json` adalah contoh tambahan, bukan pengganti input wisatawan.

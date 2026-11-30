@@ -1,30 +1,30 @@
-# Pengujian Aturan dan Komponen
+# Pengujian aturan dan integrasi
 
-Hazza mengelola `test_rules.pl` dan data simulasi penalaran. Pengujian ini memuat `../kb/facts_simulate.pl` dan `fixtures/permintaan_simulasi.json`, kemudian aturan dari `kb/rules.pl`. Pengujian tidak memuat atau mengubah `kb/facts.pl`.
-
-Pada Fedora, pasang SWI-Prolog jika perintah `swipl` belum tersedia:
-
-```bash
-sudo dnf install swi-prolog
-swipl --version
-```
-
-Paket tersedia pada [Fedora Packages](https://packages.fedoraproject.org/pkgs/pl/swi-prolog/). Instalasi dilakukan sekali melalui terminal pengguna.
-
-Jalankan tes pada proses Prolog tersendiri dari folder utama:
-
-```bash
-swipl -q -s tests/test_rules.pl -g run_tests -t halt
-```
-
-Tersedia 37 tes: 16 kasus acuan tim, pemeringkatan, pencarian, usulan perubahan, jadwal khusus dan mingguan, konflik serta data belum diketahui, enam kelompok aturan sederhana, dan pemisahan fixture dari fakta aplikasi. Perubahan fakta sementara pada kasus uji dipulihkan setelah kasus selesai.
-
-Fixture disimpan tetap supaya perubahan data wisata nyata tidak mengubah jawaban acuan. Bila mengubah fixture, tinjau kembali hitungan manual dan hasil yang diharapkan. Jangan mengganti `kb/facts.pl` untuk menjalankan tes.
-
-Pemeriksaan komponen Python tetap dijalankan terpisah:
+Jalankan dari folder utama dengan Python 3.10+ dan SWI-Prolog.
 
 ```bash
 python -B -m unittest discover -s tests -v
+swipl -q -s tests/test_rules.pl -g run_tests -t halt
+python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Pengujian ini belum mencakup seluruh delapan CQ, data wisata nyata, pencarian lengkap melalui aplikasi, atau integrasi Python–Prolog. Azhar menambahkan pengujian alur penuh setelah bridge tersedia.
+Tersedia 92 metode tes Python dan 50 tes Prolog:
+
+| Bagian | Cakupan |
+|---|---|
+| `test_project.py` | Konversi fakta, kandidat, dan contoh dasar |
+| `test_integration.py` | 16 kasus acuan melalui bridge aktual, pencarian, peringkat null, alternatif tarif yang gagal/pending/konflik, catatan pendaftaran, query destinasi tunggal, CLI ringkas/rinci, saran yang diuji ulang, validasi, sinkronisasi JSON–fakta, dan pemilihan permintaan nyata |
+| `test_portal_catalog.py` | 23 tes cakupan 14 kartu, penggabungan Jamboree, sesi/unknown, harga hari dan kewarganegaraan, identitas pin Jamboree dan koordinat pada tautan tempat, matriks lengkap tanpa unknown, profil satu dewasa/satu anak dan subtotalnya, harga Senin Siola, sumber akses kursi roda, catatan penjualan, pelaporan durasi bersama jadwal unknown, pemeriksaan ulang API, pelestarian ketentuan saat catatan diringkas, pemisahan prioritas data menurut status, serta pencarian 156 kandidat melalui Prolog |
+| `test_real_sources.py` | 11 tes snapshot sumber, SHA-256 CSV Kaggle, jadwal API bertanggal, konflik tarif, koreksi koordinat, fasilitas unknown, estimasi baru, dan keputusan nyata melalui Prolog |
+| `test_travel_times.py` | Matriks berarah, pembulatan, nol/null, kegagalan refresh, pelestarian data dan moda, respons rusak, serta ID sumber |
+| `test_rules.pl` | Perhitungan, tiga status, 16 kasus acuan, rentang tanggal beserta prioritas/batasnya, penjelasan, peringkat, ringkasan pencarian, pelaporan jadwal/durasi yang sama-sama kosong, dan prioritas penutupan yang sudah terbukti |
+
+Tes integrasi menjalankan SWI-Prolog; jika runtime tidak tersedia, unittest menandainya sebagai skip. Tes OSRM memakai respons tiruan dan tidak membutuhkan jaringan. Tes Prolog memuat `kb/facts_simulate.pl` dan `fixtures/permintaan_simulasi.json`, tanpa mengganti `kb/facts.pl`. Pengujian integrasi juga memeriksa bahwa sumber KB tidak ditimpa.
+
+Skrip evaluasi menghasilkan 8 skenario kemampuan CQ pada simulasi serta ringkasan kesiapan data nyata. CQ1/CQ2 menyaring destinasi tunggal. Skenario hujan memeriksa alternatif indoor, skenario malam memastikan jadwal yang sudah tutup ditolak, dan usulan anggaran diterapkan pada salinan permintaan lalu dievaluasi ulang. Hasil lulus tersebut bukan klaim bahwa seluruh pertanyaan proposal telah dijawab pada data nyata, semua kemungkinan cuaca telah diuji, atau usulan otomatis menjadi paket layak.
+
+Pertahankan fixture dan hitungan manual sebagai pembanding. Setelah mengubah aturan atau format, jalankan tes yang relevan dan seluruh suite sebelum integrasi.
+
+Tes sumber memakai salinan yang diperoleh 1 Desember 2026 dalam `data/raw/`, tanpa menghubungi jaringan. Data nyata adalah snapshot dengan masa cakupan tertentu; perbarui bukti, laporan verifikasi, dan ekspektasi tes bersama jika pengelola mengubah jadwal atau harga.
+
+Regresi tiga destinasi awal tetap diperiksa sebagai subset. Tes matriks respons tiruan 4×4 menggunakan arsip `data/raw/kb-sebelum-perluasan-portal-2026-12-01.json`, agar jumlah destinasi aktif tidak mengubah makna fixture. Tes katalog menguji dataset aktif 13 destinasi.

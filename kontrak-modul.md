@@ -1,6 +1,6 @@
 # Masukan dan Keluaran Modul
 
-Format ini menjadi pegangan integrasi. Nama fungsi adalah rancangan antarmuka yang dapat diwujudkan sebagai predikat Prolog, fungsi Python, atau penghubung keduanya setelah teknologi disepakati.
+Format ini menjadi pegangan integrasi yang digunakan implementasi Python dan SWI-Prolog. Bridge menilai seluruh kandidat dalam satu proses Prolog dengan fakta sementara dari JSON terpilih.
 
 ## Alur program
 
@@ -24,7 +24,7 @@ muat dan validasi data serta permintaan
 | rank_feasible | Hazza mendefinisikan R10; Azhar mengintegrasikan | Hasil berstatus layak | Daftar menurut skor, biaya, waktu akhir, dan urutan ID |
 | present_results | Azhar | Hasil penilaian serta status pencarian | Keluaran terminal yang dapat dibaca dan ditelusuri |
 
-Perhitungan dan keputusan kelayakan hanya dimiliki evaluate_candidate. Program tampilan boleh memformat 695 menjadi 11.35, tetapi tidak boleh memakai aturan jadwal atau biaya yang berbeda.
+Perhitungan dan keputusan kelayakan hanya dimiliki evaluate_candidate. Kebijakan peringkat R10 dan usulan R12 juga berada di Prolog; Python memanggil dan memformat hasilnya. Program tampilan boleh memformat 695 menjadi 11.35, tetapi tidak boleh memakai aturan jadwal atau biaya yang berbeda.
 
 ## Validasi masukan
 
@@ -63,7 +63,7 @@ Gunakan data examples/kb-simulasi.json, permintaan examples/permintaan.json, dan
 | Tiket | 2 × Rp20.000 + 2 × Rp10.000 = Rp60.000 |
 | Keputusan | Layak: total ≤ Rp100.000 dan tiba akhir ≤ 13.00; pembayaran dan batas perjalanan juga terpenuhi |
 
-Hasil lengkap acuannya berada di examples/hasil-diharapkan.json. Data itu merupakan hasil hitungan contoh, bukan keluaran program yang sudah selesai dibuat.
+Hasil lengkap acuannya berada di examples/hasil-diharapkan.json. Data itu merupakan hitungan pembanding yang disimpan; --evaluate menghitung ulang melalui mesin Prolog.
 
 ## Kasus acuan
 
@@ -71,5 +71,25 @@ examples/kasus-uji.json berisi perubahan terhadap KB dan permintaan dasar, satu 
 
 Pengujian membandingkan expected_fields dengan hasil penilaian dan memeriksa rule_id serta kebutuhan verifikasi yang diwajibkan kasus. Pesan bahasa alami dapat berbeda, tetapi nilai, status, dan bukti aturannya harus konsisten.
 
-Kasus ini menguji penilaian kandidat. Pengujian pencarian lengkap perlu ditambahkan: dua atau tiga destinasi, pembandingan paket, query delapan CQ, alternatif setelah permintaan diubah, dan kelengkapan pencarian. Jumlah kasus saja tidak membuktikan semua CQ sudah terjawab.
+Kasus ini menguji penilaian kandidat. Pengujian integrasi sekarang mencakup pencarian, pembandingan paket, skor belum diketahui, usulan kandidat, tarif bersyarat, serta 8 skenario CQ simulasi. CQ1/CQ2 diuji sebagai destinasi tunggal, dengan cakupan tanpa perjalanan. Jumlah kasus tidak membuktikan seluruh CQ terjawab pada data nyata.
 
+
+## Hasil pencarian Python
+
+`plan_packages` mengembalikan identitas dataset/permintaan, `total_candidates`, `evaluated_count`, `search_complete`, dan `search_status`. Kelompok hasilnya:
+
+- `ranked_feasible`: paket layak dengan skor diketahui, diurutkan oleh R10 Prolog.
+- `unranked_feasible`: paket layak tetapi skor preferensinya null; tidak dibuatkan skor pengganti.
+- `uncertain` dan `infeasible`: kandidat belum pasti dan gagal beserta bukti.
+- `ranking_complete`: false jika ada paket layak yang belum dapat diperingkat; periksa juga `search_complete` untuk kelengkapan ruang pencarian.
+- `conflict_summary`: pelanggaran yang dikelompokkan dan usulan R12 dari Prolog ketika belum ada paket layak.
+
+Usulan menyertakan aturan, rute, tindakan/pesan, nilai bila relevan, cakupan kandidat, dan status usulan_belum_dievaluasi. Destinasi tutup menghasilkan saran meninjau tanggal/destinasi; kunjungan yang tidak muat sesi menghasilkan saran meninjau jam/durasi. Saran untuk satu rute tidak membuktikan solusi optimal atau berlaku pada semua kandidat.
+
+## Query dan keluaran tambahan
+
+`filter_destinations(kb, request, categories=None)` memeriksa destinasi satu per satu tanpa perjalanan. `categories` memakai OR; `required_categories`/`distinct_category_assignment` dan jumlah destinasi tetap merupakan aturan paket. Hasilnya memuat `matched`, `uncertain`, `infeasible`, `scope`, kategori filter, dan permintaan yang dipakai. Status layak pada hasil ini hanya berlaku untuk kunjungan tunggal dalam jendela waktu.
+
+Laporan paket juga memuat `request`, `failure_summary`, `data_warnings`, dan `ranking_explanations`. Alasan perbandingan berasal dari R10 Prolog dan memuat rute pembanding, kriteria penentu, selisih, serta cakupan. Ringkasan kegagalan mencakup semua kandidat gagal walaupun paket layak ditemukan.
+
+`registration_notes` pada hasil merupakan catatan pendaftaran yang berlaku untuk tarif/tanggal terkait beserta sumbernya, dengan status tidak_dievaluasi_otomatis. Catatan tersebut tidak dipakai sebagai bukti kelayakan tarif atau konfirmasi pemesanan.

@@ -48,17 +48,48 @@ susun_hasil(Paket, Status, Hasil) :-
     nilai_json(Paket.total_tiket, TotalJSON),
     nilai_json(Paket.selesai, SelesaiJSON),
     nilai_json(Skor, SkorJSON),
+    catatan_pendaftaran(Permintaan,Paket.rute,Catatan),
     Hasil = result{request_id:Permintaan.request_id, route:Paket.rute,
         status:Status, ticket_total_rp:TotalJSON, finish_min:SelesaiJSON,
         preference_score:SkorJSON, visits:Paket.kunjungan, legs:Paket.perjalanan,
-        violations:Pelanggaran, missing_information:DataKurang, checks:SemuaBukti}.
+        violations:Pelanggaran, missing_information:DataKurang, checks:SemuaBukti,
+        registration_notes:Catatan}.
+
+% Ketentuan pemesanan dicatat, tanpa dianggap bukti kelayakan tarif.
+catatan_pendaftaran(R,Route,Notes) :-
+    findall(note{destination_id:D,tariff_id:Id,note:Text,source_ids:Sources,
+                 status:tidak_dievaluasi_otomatis},
+        (member(D,Route),member(V,R.visitor_counts),V.count>0,kategori_tarif(V,D,Cat),
+         pilih_tarif(D,Cat,R.date,Ts),member(t(Id,_),Ts),tariff_registration_note(Id,Text),
+         findall(S,sumber_referensi(Id,S),S0),sort(S0,Sources)),N0),sort(N0,Notes).
+
+% Alasan urutan memakai prioritas yang sama dengan kunci R10.
+jelaskan_peringkat([],[]).
+jelaskan_peringkat([_],[]).
+jelaskan_peringkat([A,B|Rest],[Why|Whys]) :-
+    alasan_perbandingan(A,B,Criterion,Difference,Message),
+    Why=ranking_reason{rule_id:'R10',route:A.route,compared_to:B.route,
+        criterion:Criterion,difference:Difference,message:Message,
+        scope:di_antara_paket_diperingkat},
+    jelaskan_peringkat([B|Rest],Whys).
+alasan_perbandingan(A,B,preference_score,N,Message) :-
+    A.preference_score>B.preference_score,!,N is A.preference_score-B.preference_score,
+    buat_pesan('Mencakup ~w minat lebih banyak.',[N],Message).
+alasan_perbandingan(A,B,ticket_total_rp,N,Message) :-
+    A.ticket_total_rp<B.ticket_total_rp,!,N is B.ticket_total_rp-A.ticket_total_rp,
+    buat_pesan('Skor sama; total tiket ~w rupiah lebih murah.',[N],Message).
+alasan_perbandingan(A,B,finish_min,N,Message) :-
+    A.finish_min<B.finish_min,!,N is B.finish_min-A.finish_min,
+    buat_pesan('Skor dan biaya sama; selesai ~w menit lebih awal.',[N],Message).
+alasan_perbandingan(_,_,route,0,'Skor, biaya, dan waktu sama; urutan ID menjadi pemecah seri.').
 
 % R10: hanya paket layak dengan skor diketahui yang diperingkat.
 urutkan_paket_layak(DaftarHasil, Terurut) :-
-    include(hasil_layak, DaftarHasil, PaketLayak),
+    include(layak_dengan_skor, DaftarHasil, PaketLayak),
     maplist(kunci_peringkat, PaketLayak, Pasangan),
     keysort(Pasangan, PasanganTerurut),
     ambil_hasil_berurutan(PasanganTerurut, Terurut).
+layak_dengan_skor(Hasil) :- hasil_layak(Hasil),integer(Hasil.preference_score).
 
 % R12: kelengkapan pencarian ditentukan pembangkit kandidat milik Azhar.
 ringkas_pencarian(PermintaanAwal, DaftarHasil, PencarianLengkap, Ringkasan) :-
@@ -74,17 +105,20 @@ status_pencarian(Permintaan, DaftarHasil, Lengkap, PaketLayak, Status, Usulan) :
     ( PaketLayak \= [] ->
         Status = ditemukan_paket_layak, Usulan = []
     ; Lengkap == false ->
-        Status = pencarian_belum_lengkap, Usulan = []
+        Status = pencarian_belum_lengkap, kumpulkan_usulan(Permintaan,DaftarHasil,Usulan)
     ; member(Hasil, DaftarHasil), Hasil.status == belum_dapat_dipastikan ->
         Status = belum_dapat_dipastikan,
+        kumpulkan_usulan(Permintaan,DaftarHasil,Lain),
         Usulan = [suggestion{action:verifikasi_data, status:usulan,
-            message:'Lengkapi missing_information sebelum menyimpulkan tidak ada paket.'}]
+            message:'Lengkapi missing_information sebelum menyimpulkan tidak ada paket.'}|Lain]
     ; Status = tidak_ada_paket_layak,
+      kumpulkan_usulan(Permintaan,DaftarHasil,Usulan)
+    ).
+kumpulkan_usulan(Permintaan,DaftarHasil,Usulan) :-
       findall(Saran,
         (member(Hasil, DaftarHasil), usulan_perubahan(Permintaan, Hasil, Saran)),
         UsulanAwal),
-      sort(UsulanAwal, Usulan)
-    ).
+      sort(UsulanAwal, Usulan).
 
 % Alias agar bagian Azhar tetap dapat memakai kontrak antarmuka semula.
 evaluate_candidate(Permintaan, Rute, Hasil) :-

@@ -14,6 +14,8 @@ review_base(R) :-
 review_eval(Patch,Route,E) :- review_base(B),R=B.put(Patch),evaluate_candidate(R,Route,E).
 review_rule(E,Rule,State) :- member(C,E.checks),C.rule_id==Rule,C.outcome==State,!.
 review_missing(E,Ref) :- member(M,E.missing_information),M.reference==Ref,!.
+review_missing_field(E,Ref,Field) :-
+    member(M,E.missing_information),M.reference==Ref,M.field==Field,!.
 review_with_facts(Pattern,Replacement,Goal) :-
     findall(Pattern,call(Pattern),Old),
     setup_call_cleanup(
@@ -180,6 +182,99 @@ test(weekly_schedule_applies) :-
         [schedule('SCH_A','SIM_A',unknown,senin,unknown,unknown,open,true)],(
         review_eval(_{},['SIM_A','SIM_B'],E),assertion(E.status==layak))).
 
+test(jadwal_rentang_terbuka_memungkinkan_paket_layak) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A',unknown,unknown,'2026-12-06','2026-12-08',open,true)],(
+        review_eval(_{},['SIM_A','SIM_B'],E),
+        assertion(E.status==layak),assertion(E.finish_min=:=695),
+        assertion(review_rule(E,'R04',pass)))).
+
+test(jadwal_rentang_tutup_menggugurkan_paket) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A',unknown,unknown,'2026-12-06','2026-12-08',closed,true)],(
+        review_eval(_{},['SIM_A','SIM_B'],E),
+        assertion(E.status==tidak_layak),assertion(review_rule(E,'R04',fail)))).
+
+test(tarif_rentang_digunakan_untuk_menghitung_biaya) :-
+    review_with_facts(tariff('TAR_A_UMUM',_,_,_,_,_,_,_),
+        [tariff('TAR_A_UMUM','SIM_A',umum,unknown,unknown,'2026-12-06','2026-12-08',25000)],(
+        review_eval(_{},['SIM_A','SIM_B'],E),
+        assertion(E.status==layak),assertion(E.ticket_total_rp=:=70000))).
+
+test(jadwal_rentang_mencakup_batas_dan_menolak_tanggal_di_luarnya) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A',unknown,unknown,'2026-12-06','2026-12-08',open,true)],
+        forall(member(Tanggal-Hasil,[
+            '2026-12-05'-[],
+            '2026-12-06'-[s('SCH_A',open,true)],
+            '2026-12-08'-[s('SCH_A',open,true)],
+            '2026-12-09'-[]]),
+            (pilih_jadwal('SIM_A',Tanggal,Jadwal),assertion(Jadwal==Hasil)))).
+
+test(tarif_rentang_mencakup_batas_dan_menolak_tanggal_di_luarnya) :-
+    review_with_facts(tariff('TAR_A_UMUM',_,_,_,_,_,_,_),
+        [tariff('TAR_A_UMUM','SIM_A',umum,unknown,unknown,'2026-12-06','2026-12-08',25000)],
+        forall(member(Tanggal-Hasil,[
+            '2026-12-05'-[],
+            '2026-12-06'-[t('TAR_A_UMUM',25000)],
+            '2026-12-08'-[t('TAR_A_UMUM',25000)],
+            '2026-12-09'-[]]),
+            (pilih_tarif('SIM_A',umum,Tanggal,Tarif),assertion(Tarif==Hasil)))).
+
+test(tanggal_khusus_menggantikan_jadwal_rentang) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A','2026-12-07',unknown,unknown,unknown,closed,true)],
+      review_with_facts(schedule('SCH_A_RANGE',_,_,_,_,_,_,_),
+        [schedule('SCH_A_RANGE','SIM_A',unknown,unknown,'2026-12-06','2026-12-08',open,true)],
+        review_with_facts(visit_window('SCH_A_RANGE',_,_),[visit_window('SCH_A_RANGE',540,660)],(
+          pilih_jadwal('SIM_A','2026-12-07',Jadwal),
+          assertion(Jadwal==[s('SCH_A',closed,true)]),
+          review_eval(_{},['SIM_A','SIM_B'],E),assertion(E.status==tidak_layak))))).
+
+test(tanggal_khusus_menggantikan_tarif_rentang) :-
+    review_with_facts(tariff('TAR_A_RANGE',_,_,_,_,_,_,_),
+        [tariff('TAR_A_RANGE','SIM_A',umum,unknown,unknown,'2026-12-06','2026-12-08',25000)],(
+        pilih_tarif('SIM_A',umum,'2026-12-07',Tarif),
+        assertion(Tarif==[t('TAR_A_UMUM',20000)]),
+        review_eval(_{},['SIM_A','SIM_B'],E),assertion(E.ticket_total_rp=:=60000))).
+
+test(pola_mingguan_tetap_memeriksa_hari_dan_masa_berlaku) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A',unknown,senin,'2026-12-07','2026-12-14',open,true)],
+      review_with_facts(tariff('TAR_A_UMUM',_,_,_,_,_,_,_),
+        [tariff('TAR_A_UMUM','SIM_A',umum,unknown,senin,'2026-12-07','2026-12-14',20000)],
+        forall(member(Tanggal-HasilJadwal-HasilTarif,[
+            '2026-11-30'-[]-[],
+            '2026-12-07'-[s('SCH_A',open,true)]-[t('TAR_A_UMUM',20000)],
+            '2026-12-08'-[]-[],
+            '2026-12-14'-[s('SCH_A',open,true)]-[t('TAR_A_UMUM',20000)],
+            '2026-12-21'-[]-[]]),(
+            pilih_jadwal('SIM_A',Tanggal,Jadwal),assertion(Jadwal==HasilJadwal),
+            pilih_tarif('SIM_A',umum,Tanggal,Tarif),assertion(Tarif==HasilTarif))))).
+
+test(rentang_dengan_satu_batas_tanggal_didukung) :-
+    forall(member(Dari-Sampai-Tanggal-Jumlah,[
+        '2026-12-07'-unknown-'2026-12-08'-1,
+        '2026-12-07'-unknown-'2026-12-06'-0,
+        unknown-'2026-12-07'-'2026-12-06'-1,
+        unknown-'2026-12-07'-'2026-12-08'-0]),
+      review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A',unknown,unknown,Dari,Sampai,open,true)],
+        review_with_facts(tariff('TAR_A_UMUM',_,_,_,_,_,_,_),
+          [tariff('TAR_A_UMUM','SIM_A',umum,unknown,unknown,Dari,Sampai,20000)],(
+          pilih_jadwal('SIM_A',Tanggal,Jadwal),length(Jadwal,Jumlah),
+          pilih_tarif('SIM_A',umum,Tanggal,Tarif),length(Tarif,Jumlah))))).
+
+test(semua_aturan_tanggal_kosong_tetap_belum_diketahui) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A',unknown,unknown,unknown,unknown,open,true)],
+      review_with_facts(tariff('TAR_A_UMUM',_,_,_,_,_,_,_),
+        [tariff('TAR_A_UMUM','SIM_A',umum,unknown,unknown,unknown,unknown,20000)],(
+        review_eval(_{},['SIM_A','SIM_B'],E),
+        assertion(E.status==belum_dapat_dipastikan),
+        assertion(E.ticket_total_rp==null),assertion(E.finish_min==null),
+        assertion(review_rule(E,'R02',unknown)),assertion(review_rule(E,'R04',unknown))))).
+
 test(earliest_session_that_fits_is_selected) :-
     review_with_facts(visit_window('SCH_A',_,_),
         [visit_window('SCH_A',540,570),visit_window('SCH_A',600,660)],(
@@ -225,6 +320,28 @@ test(pelanggaran_didahulukan_meski_status_query_sudah_diisi) :-
 
 test(daftar_bukti_kosong_tidak_dianggap_terpenuhi) :-
     assertion(\+ struktur_sesuai(paket{pemeriksaan:[]})).
+
+test(jadwal_tidak_ada_dan_durasi_kosong_dilaporkan_bersama) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),[],(
+        review_eval(_{visit_durations:[]},['SIM_A','SIM_B'],E),
+        assertion(E.status==belum_dapat_dipastikan),
+        assertion(review_missing(E,'SIM_A.schedule')),
+        assertion(review_missing_field(E,'SIM_A',visit_duration_min)))).
+
+test(status_jadwal_unknown_tidak_menutupi_durasi_kosong) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A','2026-12-07',unknown,unknown,unknown,unknown,false)],(
+        review_eval(_{visit_durations:[]},['SIM_A','SIM_B'],E),
+        assertion(E.status==belum_dapat_dipastikan),
+        assertion(review_missing(E,'SCH_A')),
+        assertion(review_missing_field(E,'SIM_A',visit_duration_min)))).
+
+test(jadwal_tutup_tetap_gagal_meski_durasi_kosong) :-
+    review_with_facts(schedule('SCH_A',_,_,_,_,_,_,_),
+        [schedule('SCH_A','SIM_A','2026-12-07',unknown,unknown,unknown,closed,true)],(
+        review_eval(_{visit_durations:[]},['SIM_A','SIM_B'],E),
+        assertion(E.status==tidak_layak),assertion(review_rule(E,'R04',fail)),
+        assertion(\+ review_missing_field(E,'SIM_A',visit_duration_min)))).
 
 test(fakta_aplikasi_tidak_dimuat_oleh_pengujian) :-
     assertion(\+ (source_file(Berkas), sub_atom(Berkas,_,_,0,'/kb/facts.pl'))).

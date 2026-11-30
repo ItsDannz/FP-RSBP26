@@ -1,0 +1,1362 @@
+{
+  "schema_version": "0.1",
+  "metadata": {
+    "dataset_kind": "nyata",
+    "description": "KB Surabaya dengan tarif resmi dan jadwal API per tanggal yang diperiksa 1 Desember 2026. Status kunjungan mengikuti portal reservasi; koordinat POI dataset belum dibuktikan sebagai pintu masuk.",
+    "reference_date": "2026-12-01",
+    "timezone": "Asia/Jakarta",
+    "verified_period": {
+      "from": "2026-12-01",
+      "until": "2026-12-07"
+    },
+    "verification_report": "verification/2026-12-01.json"
+  },
+  "sources": [
+    {
+      "id": "SRC001",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/montp-monumen-tugu-pahlawan",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "rujukan_lama_dilengkapi_snapshot_baru",
+      "notes": "detail tempat wisata tugu pahlawan; pemeriksaan ulang 1 Desember disimpan sebagai sumber baru, tanpa mengubah tanggal pengambilan lama."
+    },
+    {
+      "id": "SRC002",
+      "kind": "komunitas",
+      "url": "https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "asal_csv_terverifikasi_sha256",
+      "notes": "CSV identik byte demi byte dengan tourism_with_id.csv dari arsip Kaggle versi 1. Dataset diperbarui 21 Juli 2021; digunakan untuk titik POI, bukan tarif terkini atau bukti pintu masuk.",
+      "local_file": "raw/SRC002_2026-11-29_Destinasi.csv",
+      "sha256": "f7be2257d5f7007cd93c4ebe11f4f0182bf0782d87a0380e3a93f744a8348b7c",
+      "verified_at": "2026-12-01",
+      "verification_evidence": {
+        "archive_file": "raw/kaggle-indonesia-tourism.zip",
+        "member": "tourism_with_id.csv",
+        "metadata_file": "raw/kaggle-dataset-metadata.json",
+        "dataset_version": 1,
+        "dataset_updated_at": "2021-07-21T13:02:11.837Z"
+      }
+    },
+    {
+      "id": "SRC003",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msura-museum-surabaya",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "rujukan_lama_dilengkapi_snapshot_baru",
+      "notes": "detail tempat wisata museum surabaya; pemeriksaan ulang 1 Desember disimpan sebagai sumber baru, tanpa mengubah tanggal pengambilan lama."
+    },
+    {
+      "id": "SRC004",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msntp-museum-sepuluh-nopember",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "rujukan_lama_dilengkapi_snapshot_baru",
+      "notes": "detail tempat wisata museum sepuluh november; pemeriksaan ulang 1 Desember disimpan sebagai sumber baru, tanpa mengubah tanggal pengambilan lama."
+    },
+    {
+      "id": "SRC005",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/2sVZwHdG9FeAVBjV6",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "belum_diverifikasi_ulang",
+      "notes": "klaim akses kursi roda di museum surabaya; tautan dari pengumpul, klaim fasilitas belum dibuktikan ulang pada audit 1 Desember."
+    },
+    {
+      "id": "SRC006",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/8vxRxeR4LMDPnZKw5",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "belum_diverifikasi_ulang",
+      "notes": "klaim ramah anak di museum surabaya; tautan dari pengumpul, klaim fasilitas belum dibuktikan ulang pada audit 1 Desember."
+    },
+    {
+      "id": "SRC007",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/EG5AkwCixuqRkwiM6",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "belum_diverifikasi_ulang",
+      "notes": "klaim akses kursi roda di tugu pahlawan dan museum sepuluh november; tautan dari pengumpul, klaim fasilitas belum dibuktikan ulang pada audit 1 Desember."
+    },
+    {
+      "id": "SRC008",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/uPEsQNqmVRziH6tV7",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "terverifikasi_oleh_pengumpul",
+      "notes": "klaim ramah anak di tugu pahlawan dan museum sepuluh november; status verifikasi diwarisi dari pengumpul, belum diperiksa ulang secara fisik."
+    },
+    {
+      "id": "SRC009",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/qvFoNaezv2uGo7Sc6",
+      "retrieved_at": "2026-11-30",
+      "verification_status": "terverifikasi_oleh_pengumpul",
+      "notes": "Sumber lokasi Jalan Tunjungan untuk titik awal/akhir LOC001; koordinat mengikuti data yang dicatat tim.; status verifikasi diwarisi dari pengumpul, belum diperiksa ulang secara fisik."
+    },
+    {
+      "id": "SRC_OSRM_20261130T142528484874",
+      "kind": "estimasi",
+      "url": "https://router.project-osrm.org/table/v1/driving/112.73889475303784,-7.25918000729017;112.73781,-7.246925999999999;112.73767674880982,-7.255783854656503;112.73781,-7.246925999999999?annotations=duration&skip_waypoints=true",
+      "retrieved_at": "2026-11-30T14:25:28.484874+00:00",
+      "verification_status": "estimasi_osrm",
+      "notes": "OSRM driving; detik dibulatkan ke atas ke menit; tanpa kemacetan langsung. Koordinat dari KB, pintu masuk tetap perlu diverifikasi."
+    },
+    {
+      "id": "SRC010",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/info/price-list",
+      "retrieved_at": "2026-12-01T00:58:46.684979+07:00",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Daftar tarif per hari dan kategori. Snapshot harga umum; tidak membuktikan destinasi buka. API bertanggal didahulukan bila nominalnya berbeda.",
+      "local_file": "raw/SRC010_2026-12-01_harga-tiket.html",
+      "sha256": "6368c83002edb82a27fb13bfeb69b338b133b470d17a12fa01b806628946fc68",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC011",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/montp-monumen-tugu-pahlawan",
+      "retrieved_at": "2026-12-01T00:58:46.605781+07:00",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Identitas, alamat, pembayaran, dan ketentuan pendaftaran. Label jam/status umum tidak diekstrapolasi menjadi jadwal harian.",
+      "local_file": "raw/SRC011_2026-12-01_tugu-pahlawan.html",
+      "sha256": "a38e3e5bfab5178d8aed8b98d487a367788a0597f751e32f46ad487f2398572b",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC012",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msntp-museum-sepuluh-nopember",
+      "retrieved_at": "2026-12-01T00:58:46.605649+07:00",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Identitas, pembayaran, dan ketentuan pelajar. Jadwal mengikuti API per tanggal.",
+      "local_file": "raw/SRC012_2026-12-01_museum-sepuluh-nopember.html",
+      "sha256": "370488f31bd3b5f26c8730cb46ea1c284440e85bc0002002caf1264b5a9b86dd",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC013",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msura-museum-surabaya",
+      "retrieved_at": "2026-12-01T00:58:46.606300+07:00",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Identitas dan pembayaran QRIS. Teks syarat gratis menyebut Museum Sepuluh Nopember; kelayakan pelajar Siola perlu konfirmasi redaksi pengelola.",
+      "local_file": "raw/SRC013_2026-12-01_museum-surabaya.html",
+      "sha256": "01d45ae1df53f1638494b3fbf1ce9490c630d37e4114f75541cee46df9f9c0cc",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261201",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261201",
+      "retrieved_at": "2026-12-01T00:59:55.369366+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-01; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261201_sessions.json",
+      "sha256": "0296ec30e68bce2db3e2d6dfe2a3bc4af4c429a16cd4c2eb0060fe90a3c08219",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261202",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261202",
+      "retrieved_at": "2026-12-01T00:59:55.373291+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-02; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261202_sessions.json",
+      "sha256": "fdabf9d0b2ca8bf959c9dda77fa8fc7eae60cc3d62f87ff85016fc2cd48937a1",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261203",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261203",
+      "retrieved_at": "2026-12-01T00:59:55.367536+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-03; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261203_sessions.json",
+      "sha256": "9eb4c519e437dc82d5366c9d8f36a4b6e3cc424bee04e0a73f5187ab4dd64abb",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261204",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261204",
+      "retrieved_at": "2026-12-01T00:59:55.430272+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-04; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261204_sessions.json",
+      "sha256": "fa061eac60a14722a55f85bf3fd3e6be8599ecb738b884b2e386b733f58683f7",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261205",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261205",
+      "retrieved_at": "2026-12-01T00:59:55.446772+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-05; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261205_sessions.json",
+      "sha256": "c47440f5c467a82749effad034e0cb035d709954d6b092cf379d46ea48e87725",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261206",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261206",
+      "retrieved_at": "2026-12-01T00:59:55.434700+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-06; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261206_sessions.json",
+      "sha256": "0c61643af910236e44d0a86c3dc7c205682ccfcc74f0f8c0467d9328271c64ca",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC014_20261207",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T00:59:55.494568+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST001 pada 2026-12-07; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC014_2026-12-01_DEST001_20261207_sessions.json",
+      "sha256": "b332444fc007604c28fe807b8f45dc8ed291a03af4785d78560056f485b7dcf6",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261201",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261201",
+      "retrieved_at": "2026-12-01T00:59:55.505206+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-01; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261201_sessions.json",
+      "sha256": "e3d467a04a2513e38c29b8c97e717d715704a865324e1a0bb0e7c78f373439f0",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261202",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261202",
+      "retrieved_at": "2026-12-01T00:59:55.516878+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-02; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261202_sessions.json",
+      "sha256": "28b0eb63b0f7a566ef5e3c88d1e77c558793f733e8550deb8cf80b90b368a1eb",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261203",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261203",
+      "retrieved_at": "2026-12-01T00:59:55.556154+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-03; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261203_sessions.json",
+      "sha256": "c1707588005c5c52b1928eda1b64dd3534ff64a2d1bb29f2d8a9b5e051634029",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261204",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261204",
+      "retrieved_at": "2026-12-01T00:59:55.563212+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-04; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261204_sessions.json",
+      "sha256": "06872304dabf159c30a7ced5c30417c4532561db63adddee6f0c470d67d9d047",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261205",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261205",
+      "retrieved_at": "2026-12-01T00:59:55.572806+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-05; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261205_sessions.json",
+      "sha256": "e12a1bf740b5b2b74f240ed5c209249fdd8d082d9079d529c64f7afb2a074c9b",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261206",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261206",
+      "retrieved_at": "2026-12-01T00:59:55.614529+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-06; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261206_sessions.json",
+      "sha256": "54298aeeea7523caac55ea253873d1374ee16ed8b5a2c7027fe1061593f61134",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC015_20261207",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T00:59:55.618031+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST002 pada 2026-12-07; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC015_2026-12-01_DEST002_20261207_sessions.json",
+      "sha256": "ffa995f5f96bd2248cb21ac20b1668d96d8609d0aed956f25b8eeabe5b4b674a",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261201",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261201",
+      "retrieved_at": "2026-12-01T00:59:55.638264+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-01; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261201_sessions.json",
+      "sha256": "65215b85db72f94122ade74b500f8f19209ccb5c8bfab650f631ee389c946abf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261202",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261202",
+      "retrieved_at": "2026-12-01T00:59:55.681268+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-02; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261202_sessions.json",
+      "sha256": "cc51aeb281b6dfffe2abd7d0b72c0bcc7b6a8c6089981cd3643794fe66a5526f",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261203",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261203",
+      "retrieved_at": "2026-12-01T00:59:55.679361+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-03; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261203_sessions.json",
+      "sha256": "a0177ab633c88fbe372fa8bbab60039e3f1bb6b57fdd75133b197ae91e52f58b",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261204",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261204",
+      "retrieved_at": "2026-12-01T00:59:55.698800+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-04; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261204_sessions.json",
+      "sha256": "4c782fdfab126f900d81ce3a7bebcf293dfbaf839898692f9bbfadda4c724877",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261205",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261205",
+      "retrieved_at": "2026-12-01T00:59:55.771918+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-05; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261205_sessions.json",
+      "sha256": "e389894505f06193346e5a815eb65307a731a28ccfcd37a65077109e38efd8f5",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261206",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261206",
+      "retrieved_at": "2026-12-01T00:59:55.772898+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-06; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261206_sessions.json",
+      "sha256": "5512277aebce6d8c902a5a52dd6bbaf1847a2d838b3e5659ea871d7ce387aaee",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC016_20261207",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261207",
+      "retrieved_at": "2026-12-01T00:59:55.802181+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Status dan sesi kunjungan DEST003 pada 2026-12-07; status mengikuti portal reservasi, bukan asumsi akses fisik seluruh kawasan.",
+      "local_file": "raw/SRC016_2026-12-01_DEST003_20261207_sessions.json",
+      "sha256": "bebdb3a3c5a020326dd32496afd20936ea615a1a20944a61c84358abdc44c493",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC_OSRM_20261130T180538110558",
+      "kind": "estimasi",
+      "url": "https://router.project-osrm.org/table/v1/driving/112.738895,-7.259180;112.737810,-7.246926;112.737995,-7.256297;112.737899,-7.245437?annotations=duration",
+      "retrieved_at": "2026-11-30T18:05:38.110558+00:00",
+      "verification_status": "estimasi_osrm",
+      "notes": "Estimasi waktu tempuh berarah dari OSRM Table API (pembulatan detik ke menit ke atas). Moda mobil; tanpa kemacetan langsung. Titik akses perlu diverifikasi.",
+      "local_file": "raw/OSRM_2026-12-01_travel_times.json",
+      "sha256": "8efc75b95cf36a40e05f4e0dd27ef5db976b5bda2b9a4895f36a95cc5acf8905",
+      "snapshot_format": "normalized_travel_bundle",
+      "verified_at": "2026-12-01"
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC001",
+      "name": "Jalan Tunjungan",
+      "latitude": -7.25918000729017,
+      "longitude": 112.73889475303784,
+      "source_ids": [
+        "SRC009"
+      ]
+    },
+    {
+      "id": "LOC002",
+      "name": "Lokasi destinasi Monumen Tugu Pahlawan",
+      "latitude": -7.246926,
+      "longitude": 112.73781,
+      "source_ids": [
+        "SRC002"
+      ],
+      "coordinate_type": "poi_dataset",
+      "access_point_verified": false,
+      "coordinate_notes": "Titik POI dicocokkan dengan nama objek pada SRC002; belum diverifikasi sebagai pintu masuk kendaraan."
+    },
+    {
+      "id": "LOC003",
+      "name": "Lokasi destinasi Museum Surabaya Gedung Siola",
+      "latitude": -7.2562972,
+      "longitude": 112.7379955,
+      "source_ids": [
+        "SRC002"
+      ],
+      "coordinate_type": "poi_dataset",
+      "access_point_verified": false,
+      "coordinate_notes": "Titik POI dicocokkan dengan nama objek pada SRC002; belum diverifikasi sebagai pintu masuk kendaraan."
+    },
+    {
+      "id": "LOC004",
+      "name": "Lokasi destinasi Museum Sepuluh November",
+      "latitude": -7.2454369,
+      "longitude": 112.7378985,
+      "source_ids": [
+        "SRC002"
+      ],
+      "coordinate_type": "poi_dataset",
+      "access_point_verified": false,
+      "coordinate_notes": "Titik POI dicocokkan dengan nama objek pada SRC002; belum diverifikasi sebagai pintu masuk kendaraan."
+    }
+  ],
+  "destinations": [
+    {
+      "id": "DEST001",
+      "name": "Monumen Tugu Pahlawan",
+      "location_id": "LOC002",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "outdoor",
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": null,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC001",
+        "SRC007",
+        "SRC008",
+        "SRC011"
+      ],
+      "field_sources": {
+        "name": [
+          "SRC011"
+        ],
+        "payment_methods": [
+          "SRC011"
+        ],
+        "payment_methods_complete": [
+          "SRC011"
+        ],
+        "facilities.akses_kursi_roda": [
+          "SRC007"
+        ],
+        "facilities.ramah_anak": [
+          "SRC008"
+        ]
+      }
+    },
+    {
+      "id": "DEST002",
+      "name": "Museum Sepuluh November",
+      "location_id": "LOC004",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": null,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC004",
+        "SRC007",
+        "SRC008",
+        "SRC012"
+      ],
+      "field_sources": {
+        "name": [
+          "SRC012"
+        ],
+        "payment_methods": [
+          "SRC012"
+        ],
+        "payment_methods_complete": [
+          "SRC012"
+        ],
+        "facilities.akses_kursi_roda": [
+          "SRC007"
+        ],
+        "facilities.ramah_anak": [
+          "SRC008"
+        ]
+      }
+    },
+    {
+      "id": "DEST003",
+      "name": "Museum Surabaya Gedung Siola",
+      "location_id": "LOC003",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": null,
+        "ramah_anak": null
+      },
+      "payment_methods": [
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC003",
+        "SRC013"
+      ],
+      "field_sources": {
+        "name": [
+          "SRC013"
+        ],
+        "payment_methods": [
+          "SRC013"
+        ],
+        "payment_methods_complete": [
+          "SRC013"
+        ],
+        "facilities.akses_kursi_roda": [
+          "SRC005"
+        ],
+        "facilities.ramah_anak": [
+          "SRC006"
+        ]
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH_DEST001_20261201",
+      "destination_id": "DEST001",
+      "date": "2026-12-01",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261201"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST001_20261202",
+      "destination_id": "DEST001",
+      "date": "2026-12-02",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261202"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST001_20261203",
+      "destination_id": "DEST001",
+      "date": "2026-12-03",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261203"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST001_20261204",
+      "destination_id": "DEST001",
+      "date": "2026-12-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261204"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST001_20261205",
+      "destination_id": "DEST001",
+      "date": "2026-12-05",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261205"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST001_20261206",
+      "destination_id": "DEST001",
+      "date": "2026-12-06",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261206"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST001_20261207",
+      "destination_id": "DEST001",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC014_20261207"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261201",
+      "destination_id": "DEST002",
+      "date": "2026-12-01",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261201"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261202",
+      "destination_id": "DEST002",
+      "date": "2026-12-02",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261202"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261203",
+      "destination_id": "DEST002",
+      "date": "2026-12-03",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261203"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261204",
+      "destination_id": "DEST002",
+      "date": "2026-12-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261204"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261205",
+      "destination_id": "DEST002",
+      "date": "2026-12-05",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261205"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261206",
+      "destination_id": "DEST002",
+      "date": "2026-12-06",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261206"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST002_20261207",
+      "destination_id": "DEST002",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC015_20261207"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261201",
+      "destination_id": "DEST003",
+      "date": "2026-12-01",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261201"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261202",
+      "destination_id": "DEST003",
+      "date": "2026-12-02",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261202"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261203",
+      "destination_id": "DEST003",
+      "date": "2026-12-03",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261203"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261204",
+      "destination_id": "DEST003",
+      "date": "2026-12-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261204"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261205",
+      "destination_id": "DEST003",
+      "date": "2026-12-05",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261205"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261206",
+      "destination_id": "DEST003",
+      "date": "2026-12-06",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261206"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    },
+    {
+      "id": "SCH_DEST003_20261207",
+      "destination_id": "DEST003",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC016_20261207"
+      ],
+      "status_basis": "portal_reservasi_bertanggal"
+    }
+  ],
+  "tariffs": [
+    {
+      "id": "TAR_DEST001_UMUM",
+      "destination_id": "DEST001",
+      "visitor_category": "umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 5000,
+      "conditions": [],
+      "source_ids": [
+        "SRC010",
+        "SRC011"
+      ],
+      "registration_notes": [
+        "Anak di atas 2 tahun wajib didaftarkan sendiri."
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC010"
+        ],
+        "registration_notes": [
+          "SRC011"
+        ]
+      },
+      "validity_notes": "Daftar harga Selasa–Minggu pada snapshot 1 Desember; cakupan KB dibatasi 1–6 Desember, bukan jaminan tidak ada perubahan harga."
+    },
+    {
+      "id": "TAR_DEST002_UMUM",
+      "destination_id": "DEST002",
+      "visitor_category": "umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-07",
+      "amount_rp": 8000,
+      "conditions": [],
+      "source_ids": [
+        "SRC010",
+        "SRC012"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC010"
+        ],
+        "conditions": [
+          "SRC012"
+        ]
+      }
+    },
+    {
+      "id": "TAR_DEST002_PELAJAR_SURABAYA",
+      "destination_id": "DEST002",
+      "visitor_category": "pelajar_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-07",
+      "amount_rp": 0,
+      "conditions": [
+        "pelajar_asal_surabaya_atau_bersekolah_di_surabaya",
+        "verifikasi_petugas_loket"
+      ],
+      "source_ids": [
+        "SRC010",
+        "SRC012"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC010"
+        ],
+        "conditions": [
+          "SRC012"
+        ]
+      }
+    },
+    {
+      "id": "TAR_DEST003_WNI_UMUM",
+      "destination_id": "DEST003",
+      "visitor_category": "wni_umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 7000,
+      "conditions": [],
+      "source_ids": [
+        "SRC016_20261201",
+        "SRC016_20261202",
+        "SRC016_20261203",
+        "SRC016_20261204",
+        "SRC016_20261205",
+        "SRC016_20261206",
+        "SRC013"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC016_20261201",
+          "SRC016_20261202",
+          "SRC016_20261203",
+          "SRC016_20261204",
+          "SRC016_20261205",
+          "SRC016_20261206"
+        ],
+        "conditions": [
+          "SRC013"
+        ]
+      }
+    },
+    {
+      "id": "TAR_DEST003_PELAJAR_SURABAYA",
+      "destination_id": "DEST003",
+      "visitor_category": "pelajar_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 0,
+      "conditions": [
+        "pelajar_asal_surabaya_atau_bersekolah_di_surabaya",
+        "verifikasi_petugas_loket"
+      ],
+      "source_ids": [
+        "SRC016_20261201",
+        "SRC016_20261202",
+        "SRC016_20261203",
+        "SRC016_20261204",
+        "SRC016_20261205",
+        "SRC016_20261206",
+        "SRC013"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC016_20261201",
+          "SRC016_20261202",
+          "SRC016_20261203",
+          "SRC016_20261204",
+          "SRC016_20261205",
+          "SRC016_20261206"
+        ],
+        "conditions": [
+          "SRC013"
+        ]
+      },
+      "verification_notes": "Nominal gratis terbukti pada API; syarat kelayakan tetap perlu bukti. Redaksi halaman detail menyebut museum lain, sehingga perlu konfirmasi pengelola."
+    },
+    {
+      "id": "TAR_DEST003_PELAJAR_NON_SURABAYA",
+      "destination_id": "DEST003",
+      "visitor_category": "pelajar_non_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 3500,
+      "conditions": [],
+      "source_ids": [
+        "SRC016_20261201",
+        "SRC016_20261202",
+        "SRC016_20261203",
+        "SRC016_20261204",
+        "SRC016_20261205",
+        "SRC016_20261206",
+        "SRC013"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC016_20261201",
+          "SRC016_20261202",
+          "SRC016_20261203",
+          "SRC016_20261204",
+          "SRC016_20261205",
+          "SRC016_20261206"
+        ],
+        "conditions": [
+          "SRC013"
+        ]
+      }
+    },
+    {
+      "id": "TAR_DEST003_WNA_UMUM",
+      "destination_id": "DEST003",
+      "visitor_category": "wna_umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 15000,
+      "conditions": [],
+      "source_ids": [
+        "SRC016_20261201",
+        "SRC016_20261202",
+        "SRC016_20261203",
+        "SRC016_20261204",
+        "SRC016_20261205",
+        "SRC016_20261206",
+        "SRC013"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC016_20261201",
+          "SRC016_20261202",
+          "SRC016_20261203",
+          "SRC016_20261204",
+          "SRC016_20261205",
+          "SRC016_20261206"
+        ],
+        "conditions": [
+          "SRC013"
+        ]
+      },
+      "verification_notes": "API bertanggal 1–6 Desember menyatakan 15000; daftar harga umum menampilkan 7000. Nominal API dipakai karena khusus tanggal yang direncanakan."
+    },
+    {
+      "id": "TAR_DEST001_UMUM_20261207",
+      "destination_id": "DEST001",
+      "visitor_category": "umum",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "amount_rp": 500,
+      "conditions": [],
+      "source_ids": [
+        "SRC010",
+        "SRC011"
+      ],
+      "registration_notes": [
+        "Anak di atas 2 tahun wajib didaftarkan sendiri."
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC010"
+        ],
+        "registration_notes": [
+          "SRC011"
+        ]
+      },
+      "validity_notes": "Harga Senin pada daftar harga; destinasi tetap tutup menurut API tanggal 7 Desember."
+    },
+    {
+      "id": "TAR_DEST002_PELAJAR_NON_SURABAYA",
+      "destination_id": "DEST002",
+      "visitor_category": "pelajar_non_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-07",
+      "amount_rp": 3000,
+      "conditions": [],
+      "source_ids": [
+        "SRC010",
+        "SRC012"
+      ],
+      "field_sources": {
+        "amount_rp": [
+          "SRC010"
+        ],
+        "conditions": [
+          "SRC012"
+        ]
+      }
+    }
+  ],
+  "travel_times": [
+    {
+      "id": "TT_OSRM_mobil_LOC001_LOC002",
+      "origin_id": "LOC001",
+      "destination_id": "LOC002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 4,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC001_LOC003",
+      "origin_id": "LOC001",
+      "destination_id": "LOC003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 3,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC001_LOC004",
+      "origin_id": "LOC001",
+      "destination_id": "LOC004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 3,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC002_LOC001",
+      "origin_id": "LOC002",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC002_LOC003",
+      "origin_id": "LOC002",
+      "destination_id": "LOC003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 3,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC002_LOC004",
+      "origin_id": "LOC002",
+      "destination_id": "LOC004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC003_LOC001",
+      "origin_id": "LOC003",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 1,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC003_LOC002",
+      "origin_id": "LOC003",
+      "destination_id": "LOC002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 3,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC003_LOC004",
+      "origin_id": "LOC003",
+      "destination_id": "LOC004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 3,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC004_LOC001",
+      "origin_id": "LOC004",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC004_LOC002",
+      "origin_id": "LOC004",
+      "destination_id": "LOC002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 1,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    },
+    {
+      "id": "TT_OSRM_mobil_LOC004_LOC003",
+      "origin_id": "LOC004",
+      "destination_id": "LOC003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T180538110558"
+      ]
+    }
+  ]
+}

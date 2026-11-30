@@ -1,0 +1,347 @@
+{
+  "verified_at": "2026-12-01",
+  "location_id": "LOC014",
+  "destination_id": "DEST013",
+  "previous_location": {
+    "id": "LOC014",
+    "name": "Lokasi Jamboree Playland",
+    "address": "Ketintang Madya VII No.4",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_type": "belum_diketahui",
+    "access_point_verified": false,
+    "coordinate_notes": "Koordinat Jamboree belum diperoleh dari sumber yang dapat dicocokkan. Jangan diisi perkiraan.",
+    "source_ids": [
+      "SRC_PORTAL_DETAIL_pXvWxNEm"
+    ]
+  },
+  "current_location": {
+    "id": "LOC014",
+    "name": "Lokasi Jamboree Playland",
+    "address": "Ketintang Madya VII No.4",
+    "latitude": -7.3198122,
+    "longitude": 112.7187174,
+    "coordinate_type": "poi_google_maps",
+    "access_point_verified": false,
+    "coordinate_notes": "Pin POI Jamboree Playland kategori kolam renang. Nama, wilayah dan situs resmi dicocokkan. Koordinat dari tautan tempat Google Maps; pintu masuk kendaraan/parkir belum diverifikasi.",
+    "source_ids": [
+      "SRC_MAPS_JAMBOREE_20261201",
+      "SRC_PORTAL_DETAIL_pXvWxNEm",
+      "SRC_PORTAL_DETAIL_q240eO15"
+    ],
+    "coordinate_source_id": "SRC_MAPS_JAMBOREE_20261201"
+  },
+  "coordinate_source_id": "SRC_MAPS_JAMBOREE_20261201",
+  "source_file": "raw/MAPS_JAMBOREE_2026-12-01.json",
+  "access_point_verified": false,
+  "notes": [
+    "Semua harga, jadwal dan kategori usia tetap mengikuti fakta yang sudah tersimpan.",
+    "Kedua berkas permintaan pengguna/contoh tidak diubah.",
+    "Waktu perjalanan terkait harus diambil ulang; angka menit tidak diisi secara manual."
+  ],
+  "travel_refresh": {
+    "source_id": "SRC_OSRM_20261130T191426347171",
+    "snapshot_file": "raw/OSRM_JAMBOREE_2026-12-01_travel_times.json",
+    "previous_unknown_count": 26,
+    "estimated_count": 182,
+    "unknown_count": 0,
+    "unreachable_count": 0,
+    "total": 182,
+    "jamboree_pairs": [
+      {
+        "id": "TT_OSRM_mobil_LOC001_LOC014",
+        "origin_id": "LOC001",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 12,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC002_LOC014",
+        "origin_id": "LOC002",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 14,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC003_LOC014",
+        "origin_id": "LOC003",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 12,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC004_LOC014",
+        "origin_id": "LOC004",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC005_LOC014",
+        "origin_id": "LOC005",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 20,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC006_LOC014",
+        "origin_id": "LOC006",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 14,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC007_LOC014",
+        "origin_id": "LOC007",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC008_LOC014",
+        "origin_id": "LOC008",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC009_LOC014",
+        "origin_id": "LOC009",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC010_LOC014",
+        "origin_id": "LOC010",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 8,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC011_LOC014",
+        "origin_id": "LOC011",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 11,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC012_LOC014",
+        "origin_id": "LOC012",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 12,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC013_LOC014",
+        "origin_id": "LOC013",
+        "destination_id": "LOC014",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC001",
+        "origin_id": "LOC014",
+        "destination_id": "LOC001",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 11,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC002",
+        "origin_id": "LOC014",
+        "destination_id": "LOC002",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 12,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC003",
+        "origin_id": "LOC014",
+        "destination_id": "LOC003",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 11,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC004",
+        "origin_id": "LOC014",
+        "destination_id": "LOC004",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 12,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC005",
+        "origin_id": "LOC014",
+        "destination_id": "LOC005",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 19,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC006",
+        "origin_id": "LOC014",
+        "destination_id": "LOC006",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 11,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC007",
+        "origin_id": "LOC014",
+        "destination_id": "LOC007",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 11,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC008",
+        "origin_id": "LOC014",
+        "destination_id": "LOC008",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC009",
+        "origin_id": "LOC014",
+        "destination_id": "LOC009",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 13,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC010",
+        "origin_id": "LOC014",
+        "destination_id": "LOC010",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 8,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC011",
+        "origin_id": "LOC014",
+        "destination_id": "LOC011",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 10,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC012",
+        "origin_id": "LOC014",
+        "destination_id": "LOC012",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 11,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC014_LOC013",
+        "origin_id": "LOC014",
+        "destination_id": "LOC013",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 12,
+        "source_ids": [
+          "SRC_OSRM_20261130T191426347171"
+        ]
+      }
+    ]
+  },
+  "counts": {
+    "sources": 184,
+    "locations": 14,
+    "destinations": 13,
+    "schedules": 91,
+    "tariffs": 325,
+    "travel_times": 182
+  }
+}

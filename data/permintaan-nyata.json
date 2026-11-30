@@ -1,0 +1,57 @@
+{
+  "schema_version": "0.1",
+  "request_id": "REQ_NYATA_CONTOH",
+  "date": "2026-12-07",
+  "start_location_id": "LOC001",
+  "end_location_id": "LOC001",
+  "departure_min": 510,
+  "deadline_min": 780,
+  "destination_count": 2,
+  "mode": "mobil",
+  "visitor_counts": [
+    {
+      "visitor_category": "wni_umum",
+      "count": 2,
+      "tariff_categories": {
+        "DEST001": "umum",
+        "DEST002": "umum",
+        "DEST003": "wni_umum"
+      },
+      "condition_evidence": {}
+    }
+  ],
+  "available_payment_methods": [
+    "tunai",
+    "qris"
+  ],
+  "budget_total_tickets_rp": 100000,
+  "preferred_categories": [
+    "budaya",
+    "edukasi"
+  ],
+  "required_categories": [],
+  "distinct_category_assignment": false,
+  "required_facilities": [],
+  "max_ticket_per_person_rp": null,
+  "max_interdestination_travel_min": 20,
+  "max_visit_duration_min": null,
+  "weather": "cerah",
+  "avoid_outdoor_when_raining": false,
+  "visit_durations": [
+    {
+      "destination_id": "DEST001",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST002",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST003",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    }
+  ]
+}

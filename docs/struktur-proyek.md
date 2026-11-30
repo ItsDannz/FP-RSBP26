@@ -15,11 +15,19 @@ FP-RSBP26/
 │   ├── README.md
 │   ├── struktur-proyek.md
 │   ├── petunjuk-pengerjaan.md
-│   └── mulai-aturan.md
+│   ├── mulai-aturan.md
+│   ├── mulai-integrasi.md
+│   ├── verifikasi-data.md
+│   └── katalog-portal.md
 ├── data/
 │   ├── raw/
+│   ├── verification/
+│   │   └── 2026-12-01.json
+│   ├── katalog-portal.json
+│   ├── permintaan-portal.json
 │   ├── kb-nyata.json
-│   └── kb-nyata.template.json
+│   ├── kb-nyata.template.json
+│   └── permintaan-nyata.json
 ├── examples/
 │   ├── kb-simulasi.json
 │   ├── contoh-satu-destinasi.json
@@ -32,17 +40,25 @@ FP-RSBP26/
 │   ├── rules.pl
 │   ├── perhitungan.pl
 │   ├── mesin.pl
-│   └── muat_kb.pl
+│   ├── muat_kb.pl
+│   ├── bridge_cli.pl
+│   └── query_destinasi.pl
 ├── src/
 │   ├── main.py
+│   ├── presentation.py
 │   ├── data_loader.py
 │   ├── planner.py
 │   └── prolog_bridge.py
 ├── scripts/
 │   ├── convert_facts.py
-│   └── collect_travel_times.py
+│   ├── collect_travel_times.py
+│   └── evaluate_cq.py
 ├── tests/
 │   ├── test_project.py
+│   ├── test_integration.py
+│   ├── test_travel_times.py
+│   ├── test_real_sources.py
+│   ├── test_portal_catalog.py
 │   ├── test_rules.pl
 │   └── fixtures/
 │       └── permintaan_simulasi.json
@@ -61,8 +77,8 @@ Setiap folder kerja memiliki README yang menjelaskan cara mengisinya. Panduan le
 | Faqih | data/kb-nyata.json, sumber, model, serta pemeriksaan konversi fakta |
 | Azhar | src/, pengambilan matriks perjalanan, dan integrasi terminal |
 
-data/kb-nyata.json menjadi sumber pengumpulan data nyata. kb/facts.pl dihasilkan dari JSON menggunakan konversi; jangan mengubah dua salinan fakta secara manual. facts.pl saat ini kosong untuk pekerjaan Faqih. Fakta simulasi Hazza tersimpan terpisah di kb/facts_simulate.pl dan digunakan tes serta contoh query.
+data/kb-nyata.json menjadi sumber pengumpulan data nyata. kb/facts.pl dihasilkan dari JSON menggunakan konversi; jangan mengubah dua salinan fakta secara manual. facts.pl sudah berisi fakta aplikasi hasil konversi. Fakta simulasi Hazza tersimpan terpisah di kb/facts_simulate.pl dan digunakan tes serta contoh query.
 
 ## Status implementasi
 
-Starter sudah dapat membaca format dasar, membentuk kandidat urutan, menampilkan contoh hasil, dan mengonversi fakta. Mesin penalaran Prolog tersedia dengan pengujian menggunakan kb/facts_simulate.pl dan permintaan pada tests/fixtures. Bridge Python–Prolog dan pengambilan OSRM masih berupa kerangka. kb/muat_kb.pl memuat dataset aplikasi, sedangkan contoh-query.pl memakai fixture simulasi. Menampilkan hasil-diharapkan.json bukan demonstrasi inferensi.
+Program memvalidasi masukan, membentuk kandidat, menilai dan memeringkat paket melalui Prolog, menampilkan penjelasan, serta menyimpan JSON. Bridge menilai kumpulan kandidat dalam satu proses; pengambilan OSRM dan ekspor bundle perjalanan sudah tersedia. kb/muat_kb.pl memuat dataset aplikasi, sedangkan contoh-query.pl memakai fixture simulasi. Menampilkan hasil-diharapkan.json hanya hitungan acuan; inferensi dijalankan melalui --evaluate atau --recommend. Keterbatasan data nyata dicatat dalam [panduan integrasi](mulai-integrasi.md).

@@ -1,46 +1,41 @@
-# Pengerjaan Program dan Integrasi
+# Program dan integrasi
 
-Azhar menghubungkan permintaan wisatawan, pembentukan kandidat, penalaran Hazza, dan tampilan hasil. Faqih menjaga kesesuaian data dengan model yang dibaca program.
-
-| File | Yang dilanjutkan |
-|---|---|
-| main.py | Input, pemanggilan modul, tampilan hasil dan kesalahan |
-| data_loader.py | Pemeriksaan skema, tipe, dan referensi ID sesuai kontrak; saat ini baru validasi dasar |
-| planner.py | Orkestrasi penilaian kandidat, kelengkapan pencarian, dan pemilihan paket |
-| prolog_bridge.py | Pemanggilan evaluate_candidate/3 serta konversi JSON/Prolog |
-| __init__.py | Penanda paket Python |
-
-Jalankan dari folder utama:
+Azhar menangani alur permintaan → kandidat → Prolog → keluaran. Semua perintah dijalankan dari folder utama.
 
 ```bash
-python -m src.main --demo
-python -m src.main --list-candidates
-```
-
---demo menampilkan hitungan acuan. --list-candidates baru menampilkan urutan yang belum dinilai. --evaluate masih melaporkan bridge yang belum tersedia. Aturan Prolog Hazza sudah dapat dipanggil melalui evaluate_candidate/3 setelah kb/muat_kb.pl dimuat.
-
-Sepakati bentuk Request, string/atom, null/unknown, serta format hasil bersama Hazza sebelum menulis bridge. Gunakan satu implementasi aturan penilaian, lalu tampilkan hasilnya dari main.py.
-
-# Pengerjaan Program dan Integrasi
-
-Menghubungkan permintaan wisatawan, pembentukan kandidat, penalaran Hazza, dan tampilan hasil. Faqih menjaga kesesuaian data dengan model yang dibaca program.
-
-| File | Yang dilanjutkan |
-|---|---|
-| main.py | Input CLI (`--demo`, `--list-candidates`, `--evaluate`, `--plan`), pemanggilan modul, tampilan hasil JSON/teks (`--format text`), dan penyimpanan berkas (`--output`) |
-| data_loader.py | Pemeriksaan skema, tipe data, rentang waktu, referensi ID (`validate_knowledge`, `validate_request`), serta pemuatan fakta perjalanan (`load_travel_times`) |
-| planner.py | Pembentukan kandidat (`generate_candidates`), orkestrasi evaluasi (`plan_packages`), perankingan paket layak (`rank_feasible`), status kelengkapan pencarian, dan ringkasan konflik/usulan |
-| prolog_bridge.py | Pemanggilan `evaluate_candidate/3` melalui SWI-Prolog (`swipl`) serta konversi JSON/Prolog dengan mempertahankan perbedaan `null` (`unknown`), `false`, dan `0` |
-| __init__.py | Penanda paket Python |
-
-Jalankan dari folder utama:
-
-```bash
-python -m src.main --demo
-python -m src.main --demo --format text
 python -m src.main --list-candidates
 python -m src.main --evaluate --route SIM_A SIM_B --format text
-python -m src.main --plan --format text --output output/hasil-rekomendasi.json
+python -m src.main --recommend --format text --output output/hasil-simulasi.json
+python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-nyata.json --format text
 ```
 
-`--demo` menampilkan hitungan acuan simulasi (ditandai secara eksplisit sebagai contoh). `--list-candidates` menampilkan urutan kandidat beserta informasi kelengkapan daftar. `--evaluate` dan `--plan` memanggil mesin penalaran Prolog (`kb/rules.pl`) melalui `src/prolog_bridge.py`.
+| File | Fungsi |
+|---|---|
+| `main.py` | Memilih berkas masukan dan mode, serta menyimpan JSON lewat `--output` |
+| `presentation.py` | Ringkasan, tampilan rinci, sumber, dan pengelompokan informasi yang berulang |
+| `data_loader.py` | Memuat serta memvalidasi tipe, tanggal, periode, ID, sumber, kategori tarif, dan bukti syarat |
+| `planner.py` | Membentuk urutan tanpa pengulangan dan mengelompokkan hasil; tidak menghitung ulang kebijakan R10/R12 |
+| `prolog_bridge.py` | Membuat fakta sementara, menjalankan SWI-Prolog, dan mempertahankan null/false/0 |
+| `../kb/bridge_cli.pl` | Antarmuka JSON; menilai seluruh kandidat dalam satu proses Prolog dan merangkum hasil |
+
+`plan_packages(kb, request, max_candidates=None)` mengembalikan `ranked_feasible`, `unranked_feasible`, `uncertain`, `infeasible`, `search_complete`, `ranking_complete`, serta ringkasan konflik. `max_candidates` membatasi kandidat yang benar-benar dievaluasi. Peringkat dan saran berasal dari Prolog; skor null tidak diganti dengan skor buatan.
+
+`--request` dipilih otomatis menurut jenis KB jika tidak diberikan. Saat `--evaluate` memakai KB nyata, berikan `--route DEST001 DEST003`; rute bawaan SIM_A SIM_B hanya untuk simulasi. `--demo` tetap berupa hitungan acuan tersimpan dan diberi label tersebut.
+
+Kesalahan struktur masukan atau kegagalan runtime dilaporkan sebagai kesalahan program dengan exit code 2. Fakta domain yang belum diketahui menghasilkan status belum pasti, bukan error runtime.
+
+## Tampilan dan query destinasi
+
+```bash
+python -m src.main --recommend --format text --top 3
+python -m src.main --recommend --format text --verbose
+python -m src.main --filter-destinations --categories alam budaya --format text
+```
+
+`--top` membatasi tampilan paket, sedangkan `--max-candidates` membatasi evaluasi. JSON dan `--output` menyimpan semua hasil yang dievaluasi. `--verbose` membuka seluruh kandidat, sumber beserta URL/tanggal, dan jejak aturan. Ringkasan kandidat gagal tetap ditampilkan ketika paket layak tersedia; kebutuhan verifikasi dan saran berulang digabungkan.
+
+Kekurangan informasi dikelompokkan menurut status: kandidat belum pasti, informasi tambahan paket layak bila ada, dan kandidat yang sudah gugur. Tampilan biasa hanya menambahkan kekurangan pada kandidat gugur yang belum disebutkan; `--verbose` memuat semua kelompok secara lengkap. Hitungan per kekurangan hanya menghitung kandidat pada kelompok status itu. JSON dan keputusan Prolog tetap utuh.
+
+Catatan kunjungan/pemesanan pada tampilan biasa digabungkan menurut destinasi dan teks yang sama, sehingga catatan identik dari beberapa kategori tarif tidak diulang. Tampilan rinci mempertahankan ID tarif dan sumber. Satu kandidat dapat melanggar beberapa aturan; hitungan per alasan pada ringkasan kegagalan dapat tumpang tindih.
+
+`filter_destinations(kb, request, categories=[...])` memanggil Prolog dan menghasilkan `matched`, `uncertain`, serta `infeasible`. Filter kategori bermakna OR. Budget kelompok, batas tarif individu, fasilitas, pembayaran, cuaca, durasi, dan jendela kunjungan diperiksa; titik awal/akhir, jumlah destinasi, kategori wajib paket, dan perjalanan tidak dihitung. Hasil cocok pada query ini belum membuktikan suatu itinerary layak.

@@ -10,10 +10,12 @@ Mengikuti kontrak-modul.md dan aturan-dan-cq.md:
   ketika tidak ada paket layak.
 """
 
-from itertools import permutations
+from itertools import islice, permutations
+from math import perm
 
-from .data_loader import validate_knowledge, validate_request
-from .prolog_bridge import evaluate_candidate
+from .data_loader import knowledge_warnings, validate_knowledge, validate_request
+from .prolog_bridge import (evaluate_candidate, evaluate_candidates, rank_candidate_results,
+                            summarize_candidate_results)
 
 
 def generate_candidates(destination_ids, destination_count):
@@ -28,148 +30,25 @@ def generate_candidates(destination_ids, destination_count):
     return permutations(ids, destination_count)
 
 
-def _compute_fallback_preference_score(result, kb_by_dest_id, preferred_categories):
-    """Hitung skor preferensi R10 jika mesin penalaran mengembalikan null pada paket layak."""
-    if not preferred_categories or not kb_by_dest_id:
-        return 0
-    covered = set()
-    preferred_set = set(preferred_categories)
-    for dest_id in result.get("route", []):
-        dest = kb_by_dest_id.get(dest_id, {})
-        for cat in dest.get("categories", []):
-            if cat in preferred_set:
-                covered.add(cat)
-    return len(covered)
-
-
 def rank_feasible(results, kb=None, request=None):
-    """Urutkan paket berstatus 'layak' menurut kebijakan R10 pada aturan-dan-cq.md.
+    """Panggil aturan R10 Prolog. Skor null tetap null dan tidak diberi peringkat."""
+    return rank_candidate_results(results)
 
-    Urutan pembandingan:
-    1. preference_score lebih tinggi
-    2. ticket_total_rp lebih rendah
-    3. finish_min lebih awal
-    4. route (urutan ID) secara leksikografis
-    """
-    kb_by_dest_id = {d["id"]: d for d in kb.get("destinations", [])} if isinstance(kb, dict) else {}
-    preferred_categories = request.get("preferred_categories", []) if isinstance(request, dict) else []
 
-    feasible = [dict(item) for item in results if isinstance(item, dict) and item.get("status") == "layak"]
-    for item in feasible:
-        if item.get("preference_score") is None:
-            item["preference_score"] = _compute_fallback_preference_score(
-                item, kb_by_dest_id, preferred_categories
-            )
-
-    def sort_key(item):
-        score = item.get("preference_score")
-        score_val = score if isinstance(score, (int, float)) else 0
-        cost = item.get("ticket_total_rp")
-        cost_val = cost if isinstance(cost, (int, float)) else float("inf")
-        finish = item.get("finish_min")
-        finish_val = finish if isinstance(finish, (int, float)) else float("inf")
-        route_key = tuple(str(r) for r in item.get("route", []))
-        return (-score_val, cost_val, finish_val, route_key)
-
-    return sorted(feasible, key=sort_key)
+def _group_violations(results):
+    groups = {}
+    for result in results:
+        for check in result.get("violations", []):
+            groups.setdefault(check["rule_id"], []).append({
+                "route": result["route"], "message": check.get("calculation"),
+                "references": check.get("references", []),
+                "source_ids": check.get("source_ids", []), "reason_code": check.get("reason_code")})
+    return groups
 
 
 def summarize_conflicts_and_proposals(infeasible_results, uncertain_results, request):
-    """Susun ringkasan penyebab kegagalan terbukti dan usulan perubahan tanpa mengubah batasan otomatis (R12)."""
-    violated_rules = {}
-    for res in infeasible_results:
-        for viol in res.get("violations", []):
-            rule_id = viol.get("rule_id", "UNKNOWN")
-            violated_rules.setdefault(rule_id, []).append(
-                {
-                    "route": list(res.get("route", [])),
-                    "message": (
-                        viol.get("message")
-                        or viol.get("reason")
-                        or viol.get("calculation")
-                        or "Pelanggaran batasan terbukti."
-                    ),
-                    "references": list(viol.get("references", [])),
-                }
-            )
-        if not res.get("violations"):
-            for chk in res.get("checks", []):
-                if chk.get("outcome") == "fail":
-                    rule_id = chk.get("rule_id", "UNKNOWN")
-                    violated_rules.setdefault(rule_id, []).append(
-                        {
-                            "route": list(res.get("route", [])),
-                            "message": chk.get("calculation") or "Gagal pemeriksaan aturan.",
-                            "references": list(chk.get("references", [])),
-                        }
-                    )
-
-    proposals = []
-    if "R03" in violated_rules:
-        proposals.append(
-            {
-                "status": "usulan",
-                "related_rule": "R03",
-                "attribute": "budget_total_tickets_rp",
-                "suggestion": (
-                    f"Pertimbangkan menaikkan budget_total_tickets_rp (saat ini Rp{request.get('budget_total_tickets_rp')}) "
-                    "atau memilih kombinasi destinasi dengan tarif lebih rendah."
-                ),
-            }
-        )
-    if "R04" in violated_rules or "R06" in violated_rules:
-        proposals.append(
-            {
-                "status": "usulan",
-                "related_rule": "R04/R06",
-                "attribute": "departure_min / deadline_min / visit_durations",
-                "suggestion": (
-                    "Pertimbangkan menyesuaikan jam berangkat/deadline, mengurangi durasi kunjungan, "
-                    "atau melonggarkan max_interdestination_travel_min."
-                ),
-            }
-        )
-    if "R07" in violated_rules:
-        proposals.append(
-            {
-                "status": "usulan",
-                "related_rule": "R07",
-                "attribute": "required_facilities / available_payment_methods",
-                "suggestion": (
-                    "Pertimbangkan menambah metode pembayaran yang tersedia (mis. tunai/qris) "
-                    "atau meninjau ulang daftar required_facilities."
-                ),
-            }
-        )
-    if "R08" in violated_rules:
-        proposals.append(
-            {
-                "status": "usulan",
-                "related_rule": "R08",
-                "attribute": "weather / avoid_outdoor_when_raining",
-                "suggestion": (
-                    "Pada kondisi hujan dengan avoid_outdoor_when_raining=true, pilih jadwal di hari cerah "
-                    "atau fokus pada destinasi ber-setting indoor."
-                ),
-            }
-        )
-    if uncertain_results:
-        proposals.append(
-            {
-                "status": "verifikasi",
-                "related_rule": "R09/R11",
-                "attribute": "missing_information",
-                "suggestion": (
-                    "Lengkapi/verifikasi fakta yang belum diketahui (tarif, waktu tempuh, jadwal, atau fasilitas) "
-                    "pada kandidat yang berstatus belum_dapat_dipastikan."
-                ),
-            }
-        )
-
-    return {
-        "violated_rules": violated_rules,
-        "proposals": proposals,
-    }
+    report = summarize_candidate_results(request, infeasible_results + uncertain_results, True)
+    return {"violated_rules": _group_violations(infeasible_results), "proposals": report["suggestions"]}
 
 
 def plan_packages(kb, request, *, evaluator=None, max_candidates=None):
@@ -192,57 +71,33 @@ def plan_packages(kb, request, *, evaluator=None, max_candidates=None):
     if max_candidates is not None and (isinstance(max_candidates, bool) or not isinstance(max_candidates, int) or max_candidates < 1):
         raise ValueError("max_candidates harus berupa bilangan bulat >= 1 atau None.")
 
-    eval_fn = evaluator or evaluate_candidate
-    destination_ids = [row["id"] for row in kb.get("destinations", [])]
-    all_routes = [list(route) for route in generate_candidates(destination_ids, request["destination_count"])]
-    total_candidates = len(all_routes)
-
-    if max_candidates is not None and max_candidates < total_candidates:
-        routes_to_evaluate = all_routes[:max_candidates]
-        search_complete = False
+    ids = [row["id"] for row in kb["destinations"]]
+    total = perm(len(ids), request["destination_count"]) if len(ids) >= request["destination_count"] else 0
+    routes = generate_candidates(ids, request["destination_count"])
+    routes = [list(route) for route in (routes if max_candidates is None else islice(routes, max_candidates))]
+    complete = len(routes) == total
+    if evaluator is None:
+        result = evaluate_candidates(kb, request, routes, search_complete=complete)
     else:
-        routes_to_evaluate = all_routes
-        search_complete = True
-
-    evaluated = []
-    for route in routes_to_evaluate:
-        res = eval_fn(kb, request, route)
-        evaluated.append(res)
-
-    ranked_feasible = rank_feasible(evaluated, kb=kb, request=request)
-    uncertain = [res for res in evaluated if res.get("status") == "belum_dapat_dipastikan"]
-    infeasible = [res for res in evaluated if res.get("status") == "tidak_layak"]
-
-    if not search_complete:
-        if ranked_feasible:
-            search_status = "layak_ditemukan_pencarian_belum_lengkap"
-        else:
-            search_status = "pencarian_belum_lengkap"
-    else:
-        if ranked_feasible:
-            search_status = "layak_ditemukan"
-        elif uncertain:
-            search_status = "belum_dapat_dipastikan"
-        else:
-            search_status = "tidak_ada_paket_layak"
-
-    conflict_summary = None
-    if not ranked_feasible:
-        conflict_summary = summarize_conflicts_and_proposals(infeasible, uncertain, request)
-
-    return {
-        "schema_version": "0.1",
-        "request_id": request["request_id"],
+        evaluated = [evaluator(kb, request, route) for route in routes]
+        result = summarize_candidate_results(request, evaluated, complete)
+    status = result["status"]
+    if status == "ditemukan_paket_layak":
+        status = "layak_ditemukan" if complete else "layak_ditemukan_pencarian_belum_lengkap"
+    conflict = None
+    if not (result["ranked_feasible"] or result["unranked_feasible"]):
+        conflict = {"violated_rules": _group_violations(result["infeasible"]),
+                    "proposals": result["suggestions"]}
+    return {"schema_version": "0.1", "request_id": request["request_id"],
+        "request": request,
         "dataset_kind": kb.get("metadata", {}).get("dataset_kind"),
-        "total_candidates": total_candidates,
-        "evaluated_count": len(evaluated),
-        "search_complete": search_complete,
-        "search_status": search_status,
-        "ranked_feasible": ranked_feasible,
-        "uncertain": uncertain,
-        "infeasible": infeasible,
-        "conflict_summary": conflict_summary,
-    }
+        "total_candidates": total, "evaluated_count": result["evaluated_count"],
+        "search_complete": complete, "search_status": status,
+        "ranking_complete": result["ranking_complete"],
+        "ranked_feasible": result["ranked_feasible"], "unranked_feasible": result["unranked_feasible"],
+        "uncertain": result["uncertain"], "infeasible": result["infeasible"], "conflict_summary": conflict,
+        "failure_summary": _group_violations(result["infeasible"]),
+        "ranking_explanations": result["ranking_explanations"], "data_warnings": knowledge_warnings(kb)}
 
 
 def apply_test_case_overrides(base_kb, base_request, case):

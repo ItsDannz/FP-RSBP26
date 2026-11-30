@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-12-01T02:14:21.278769+07:00",
+  "observation_method": "browser_visible_place_card_and_result_link",
+  "url": "https://www.google.com/maps/place/Jamboree+Playland/data=!4m7!3m6!1s0x2dd7fb0490ad93cb:0xa8afdc482d85f157!8m2!3d-7.3198122!4d112.7187174!16s%2Fg%2F11j91p6fqh!19sChIJy5OtkAT71y0RV_GFLUjcr6g",
+  "place_name": "Jamboree Playland",
+  "category": "Kolam Renang",
+  "displayed_address": "Karah, Kec. Jambangan, Surabaya, Jawa Timur 60232",
+  "official_website": "https://tiketwisata.surabaya.go.id/",
+  "plus_code": "MPJ9+3F Karah, Surabaya, Jawa Timur",
+  "coordinates": {
+    "latitude": -7.3198122,
+    "longitude": 112.7187174
+  },
+  "coordinate_extraction": "Parameter !3d dan !4d pada tautan hasil tempat, bukan pusat kamera @lat,lon.",
+  "matched_portal_address": "Ketintang Madya VII No.4",
+  "matched_portal_sources": [
+    "SRC_PORTAL_DETAIL_pXvWxNEm",
+    "SRC_PORTAL_DETAIL_q240eO15"
+  ],
+  "identity_reason": "Nama tempat dan jenis kolam renang cocok dengan portal; wilayah Karah/Jambangan serta situs web resmi cocok. Hasil Kuliner Gaul dan tempat tanpa ulasan di Gunungsari tidak dipakai.",
+  "access_point_verified": false,
+  "access_note": "Pin POI tempat. Belum diverifikasi sebagai pintu masuk kendaraan atau titik parkir; tidak menyimpulkan akses fisik dari ikon peta."
+}

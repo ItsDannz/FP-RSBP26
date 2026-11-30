@@ -7,7 +7,7 @@
 % Fakta dimuat terpisah: muat_kb.pl untuk aplikasi, fixture untuk tes.
 :- dynamic kb_dataset_kind/1, source/5, location/4, destination/4, category/2.
 :- dynamic facility/3, payment_method/2, payment_list_complete/2.
-:- dynamic schedule/8, visit_window/3, tariff/8, tariff_conditions/2.
+:- dynamic schedule/8, visit_window/3, tariff/8, tariff_conditions/2, tariff_registration_note/2.
 :- dynamic travel_time/6, fact_source/2, field_source/3.
 
 % Fungsi pendukung untuk membaca data, menghitung nilai, dan mencatat bukti.
@@ -77,8 +77,8 @@ hari_tanggal(A, Day) :-
     -> day_of_the_week(date(Y,M,D),Day)
     ; domain_error(iso_date,A) ).
 nomor_hari(N, N) :- integer(N), between(1,7,N), !.
-nomor_hari(A, N) :- nth1(N,[senin,selasa,rabu,kamis,jumat,sabtu,minggu],A).
-nomor_hari(A, N) :- nth1(N,[monday,tuesday,wednesday,thursday,friday,saturday,sunday],A).
+nomor_hari(A, N) :- atom(A),downcase_atom(A,L),nth1(N,[senin,selasa,rabu,kamis,jumat,sabtu,minggu],L).
+nomor_hari(A, N) :- atom(A),downcase_atom(A,L),nth1(N,[monday,tuesday,wednesday,thursday,friday,saturday,sunday],L).
 % Tanpa tanggal khusus: hari mingguan atau setiap hari dalam masa berlaku.
 % Jika hari kosong, sedikitnya satu batas tanggal harus diketahui.
 berlaku_periode(Date, On, Day, From, Until) :-
@@ -138,29 +138,73 @@ pilih_tarif(D, Cat, Date, Ts) :-
     ; findall(t(Id,P),(tariff(Id,D,Cat,On,Day,F,U,P),
                       berlaku_periode(Date,On,Day,F,U)),Ts) ).
 harga_tiket(R,D,Cat,Price,Refs,Missing) :-
+    harga_tiket_bersyarat(R,D,Cat,visitor{},Price,Refs,Missing,_).
+harga_tiket_bersyarat(R,D,Cat,V,Price,Refs,Missing,State) :-
     pilih_tarif(D,Cat,R.date,Ts), findall(Id,member(t(Id,_),Ts),Ids),
-    ( Ids=[] -> atomic_list_concat([D,tariff,Cat],'.',Ref), Refs=[Ref]
-    ; Refs=Ids ),
-    findall(P,member(t(_,P),Ts),Ps), sort(Ps,Unique),
-    ( Ts \= [], Unique=[Only], angka_diketahui(Only),
-      forall(member(t(Id,_),Ts),tarif_tanpa_syarat(Id))
-    -> Price=Only, Missing=[]
+    ( Ids=[] -> atomic_list_concat([D,tariff,Cat],'.',Ref), BaseRefs=[Ref]
+    ; BaseRefs=Ids ),
+    findall(option(Id,P,S,Rs,Ms),(member(t(Id,P),Ts),
+        periksa_syarat_tarif(Id,V,S,Rs,Ms)),Options),
+    findall(Ref,(member(option(_,_,_,Rs,_),Options),member(Ref,Rs)),ConditionRefs),
+    append(BaseRefs,ConditionRefs,AllRefs),sort(AllRefs,Refs),
+    % Tarif bersyarat yang gagal bukan alasan menolak tarif lain yang berlaku.
+    exclude(opsi_tarif_gagal,Options,Possible),
+    findall(M,(member(option(_,_,unknown,_,Ms),Possible),member(M,Ms)),ConditionMissing),
+    findall(P,member(option(_,P,_,_,_),Possible),Ps),sort(Ps,Unique),
+    ( Options\=[], Possible=[] -> Price=unknown,State=fail,Missing=[]
+    ; member(option(_,_,pass,_,_),Possible), Unique=[Only], angka_diketahui(Only)
+    -> Price=Only, State=pass,Missing=[]
     ; Price=unknown,
-      findall(M,(member(Ref,Refs),catat_data_kurang(Ref,tariff,
-          'Tarif/tanggal/syarat belum terbukti atau terdapat konflik harga.',M)),Missing) ).
+      State=unknown,
+      informasi_harga_kurang(Possible,BaseRefs,PriceMissing),
+      append(ConditionMissing,PriceMissing,Missing) ).
+opsi_tarif_gagal(option(_,_,fail,_,_)).
+informasi_harga_kurang([],Refs,Missing) :- !,
+    findall(M,(member(Ref,Refs),catat_data_kurang(Ref,tariff,
+        'Tarif untuk kategori dan tanggal ini belum tersedia.',M)),Missing).
+informasi_harga_kurang(Options,_,Missing) :-
+    findall(M,(member(option(Id,P,_,_,_),Options),\+ angka_diketahui(P),
+        catat_data_kurang(Id,amount_rp,'Nominal tarif belum diketahui.',M)),UnknownPrices),
+    findall(P,(member(option(_,P,_,_,_),Options),angka_diketahui(P)),Ps),sort(Ps,Unique),
+    (Unique=[_,_|_] ->
+        findall(M,(member(option(Id,_,_,_,_),Options),catat_data_kurang(Id,tariff_selection,
+            'Beberapa harga masih mungkin berlaku; perlu verifikasi atau aturan pemilihan tarif.',M)),Conflicts)
+    ; Conflicts=[]),
+    append(UnknownPrices,Conflicts,Missing).
 tarif_tanpa_syarat(Id) :-
     findall(Cs,tariff_conditions(Id,Cs),All),sort(All,[[]]).
+periksa_syarat_tarif(Id,V,State,Refs,Missing) :-
+    findall(Cs,tariff_conditions(Id,Cs),Lists),sort(Lists,Unique),
+    ( Unique=[Conditions],is_list(Conditions) ->
+        findall(S-Ref-Ms,(member(Condition,Conditions),
+            periksa_bukti_syarat(V,Condition,S,Ref,Ms)),Results),
+        findall(Ref,member(_-Ref-_,Results),Refs),
+        findall(M,(member(_-_-Ms,Results),member(M,Ms)),Missing),
+        (member(fail-_-_,Results) -> State=fail
+        ; member(unknown-_-_,Results) -> State=unknown ; State=pass)
+    ; State=unknown,Refs=[Id],catat_data_kurang(Id,conditions,'Daftar syarat belum pasti.',M),Missing=[M] ).
+periksa_bukti_syarat(V,Condition,State,Ref,Missing) :-
+    ambil_atribut(V,visitor_category,wisatawan,Category),
+    atomic_list_concat([request,visitor_counts,Category,condition_evidence,Condition],'.',Ref),
+    ambil_atribut(V,condition_evidence,evidence{},Evidence),
+    ambil_atribut(Evidence,Condition,unknown,Value),
+    ( Value==true -> State=pass,Missing=[]
+    ; Value==false -> State=fail,Missing=[]
+    ; State=unknown,catat_data_kurang(Ref,Condition,'Syarat ini belum diverifikasi untuk seluruh wisatawan dalam kelompok tarif.',M),Missing=[M] ).
+kategori_tarif(V,D,Category) :-
+    ambil_atribut(V,tariff_categories,categories{},Mapping),
+    ambil_atribut(Mapping,D,V.visitor_category,Category).
 biaya_destinasi(R,D,price(D,Total,Lines),Checks) :-
     include(jumlah_positif,R.visitor_counts,Visitors),
     maplist(biaya_kategori(R,D),Visitors,Lines,Checks),
     findall(Sub,member(cost(_,_,_,Sub,_),Lines),Subs), jumlahkan(Subs,Total).
 jumlah_positif(V) :- V.count > 0.
 biaya_kategori(R,D,V,cost(D,Category,P,Sub,Refs),C) :-
-    Category=V.visitor_category,
-    harga_tiket(R,D,Category,P,Refs,Missing),
-    (angka_diketahui(P) -> Sub is V.count*P, State=pass ; Sub=unknown, State=unknown),
-    buat_pesan('Destinasi ~w, kategori ~w: jumlah ~w × tarif ~w = ~w.',
-        [D,V.visitor_category,V.count,P,Sub],Msg),
+    kategori_tarif(V,D,Category),
+    harga_tiket_bersyarat(R,D,Category,V,P,Refs,Missing,State),
+    (angka_diketahui(P) -> Sub is V.count*P ; Sub=unknown),
+    buat_pesan('Destinasi ~w, kategori tarif ~w: jumlah ~w × tarif ~w = ~w; kelayakan tarif ~w.',
+        [D,Category,V.count,P,Sub,State],Msg),
     buat_pemeriksaan('R02',State,Refs,Msg,Missing,C).
 periksa_anggaran(R,Prices,Total,[BudgetCheck|Caps]) :-
     findall(S,(member(price(_,_,Ls),Prices),member(cost(_,_,_,S,_),Ls),angka_diketahui(S)),Known),
@@ -216,31 +260,41 @@ hitung_kunjungan(R,D,Arrival,Start,End,Wait,ScheduleId,Checks) :-
     findall(S,member(s(_,S,_),Ss),Statuses0),sort(Statuses0,Statuses),
     findall(w(O,C,Id),(member(s(Id,open,_),Ss),visit_window(Id,O,C)),Windows),
     (Ss\=[],forall(member(s(_,_,C),Ss),C==true) -> Complete=true ; Complete=false),
-    ( Ss\=[], Statuses=[closed], Complete==true -> State=fail,Missing=[],Why='Destinasi tutup.'
+    ( Ss\=[], Statuses=[closed], Complete==true -> State=fail,ScheduleMissing=[],Why='Destinasi tutup.'
     ; Ss == [] -> State=unknown,
-      findall(M,(member(Id,Ids),catat_data_kurang(Id,schedule,'Jadwal untuk tanggal ini belum tersedia.',M)),Missing),
+      findall(M,(member(Id,Ids),catat_data_kurang(Id,schedule,'Jadwal untuk tanggal ini belum tersedia.',M)),ScheduleMissing),
       Why='Jadwal belum diketahui.'
     ; Statuses\=[open] -> State=unknown,
-      findall(M,(member(Id,Ids),catat_data_kurang(Id,schedule,'Status jadwal tidak pasti atau bertentangan.',M)),Missing),
+      findall(M,(member(Id,Ids),catat_data_kurang(Id,schedule,'Status jadwal tidak pasti atau bertentangan.',M)),ScheduleMissing),
       Why='Status jadwal belum pasti.'
     ; Duration==unknown -> State=unknown,
-      catat_data_kurang(D,visit_duration_min,'Durasi kunjungan belum diketahui atau bertentangan.',M),Missing=[M],
+      ScheduleMissing=[],
       Why='Durasi kunjungan belum pasti.'
     ; angka_diketahui(Arrival),
       findall(S-E-Id,(member(w(O,C,Id),Windows),S is max(Arrival,O),E is S+Duration,E=<C),Fits),
       Fits\=[] -> sort(Fits,[Start-End-ScheduleId|_]),Wait is Start-Arrival,
-      State=pass,Missing=[],Why='Seluruh kunjungan berada dalam satu sesi.'
+      State=pass,ScheduleMissing=[],Why='Seluruh kunjungan berada dalam satu sesi.'
     ; Complete==true, angka_diketahui(Duration),
       ( angka_diketahui(Arrival)
       ; forall(member(w(O,C,_),Windows),Duration>C-O) )
-      -> State=fail,Missing=[],Why='Tidak ada sesi lengkap yang dapat menampung kunjungan.'
+      -> State=fail,ScheduleMissing=[],Why='Tidak ada sesi lengkap yang dapat menampung kunjungan.'
     ; State=unknown, Why='Waktu kunjungan belum dapat dipastikan.',
       (Complete==false ->
-        findall(M,(member(Id,Ids),catat_data_kurang(Id,schedule,'Daftar sesi belum lengkap.',M)),Missing)
-      ; Missing=[]) ),
+        findall(M,(member(Id,Ids),catat_data_kurang(Id,schedule,'Daftar sesi belum lengkap.',M)),ScheduleMissing)
+      ; ScheduleMissing=[]) ),
+    % Durasi kosong tetap dilaporkan ketika jadwal juga unknown. Penutupan
+    % yang sudah terbukti tetap gagal tanpa meminta durasi untuk tempat itu.
+    (State==unknown,Duration==unknown ->
+      catat_data_kurang(D,visit_duration_min,'Durasi kunjungan belum diketahui atau bertentangan.',DurationMissing),
+      Missing=[DurationMissing|ScheduleMissing]
+    ; Missing=ScheduleMissing),
     (State==pass -> true ; Start=unknown,End=unknown,Wait=unknown,ScheduleId=unknown),
     buat_pesan('~w: tiba ~w, mulai ~w, selesai ~w. ~w',[D,Arrival,Start,End,Why],Msg),
-    buat_pemeriksaan('R04',State,Ids,Msg,Missing,C1),
+    buat_pemeriksaan('R04',State,Ids,Msg,Missing,RawCheck),
+    (Ss\=[],Statuses=[closed],Complete==true -> Cause=destination_closed
+    ; State==fail -> Cause=no_fitting_session
+    ; State==pass -> Cause=visit_fits ; Cause=schedule_or_time_unknown),
+    C1=RawCheck.put(reason_code,Cause),
     ambil_atribut(R,max_visit_duration_min,unknown,Cap),
     (Cap\==unknown -> bilangan_nonnegatif(Cap),periksa_batas(Duration,Cap,S2),
       buat_pemeriksaan('R06',S2,[D,'request.max_visit_duration_min'],
@@ -305,12 +359,13 @@ periksa_cuaca(R,D,C) :-
 hitung_preferensi(R,Route,Status,Score,Checks) :-
     ( Status\==layak -> Score=unknown,Checks=[]
     ; ambil_atribut(R,preferred_categories,[],Wanted),maplist(kategori_destinasi,Route,Sets),
-      (Wanted==[] -> Score=0,State=pass
-      ; memberchk([],Sets) -> Score=unknown,State=unknown ;
+      (Wanted==[] -> Score=0,State=pass,Matches=[]
+      ; memberchk([],Sets) -> Score=unknown,State=unknown,Matches=[] ;
         append(Sets,All),sort(All,Unique),
         include(termasuk_dalam(Unique),Wanted,Matches0),sort(Matches0,Matches),
         length(Matches,Score),State=pass),
-      buat_pemeriksaan('R10',State,Route,'Skor adalah jumlah minat berbeda yang tercakup.',[],C),Checks=[C] ).
+      buat_pemeriksaan('R10',State,Route,'Skor adalah jumlah minat berbeda yang tercakup.',[],Raw),
+      C=Raw.put(matched_categories,Matches),Checks=[C] ).
 termasuk_dalam(Set,X) :- memberchk(X,Set).
 kunci_peringkat(E, Key-E) :-
     (integer(E.preference_score) -> Neg is -E.preference_score
@@ -321,14 +376,27 @@ ambil_hasil_berurutan([_-V|Xs],[V|Vs]) :- ambil_hasil_berurutan(Xs,Vs).
 usulan_perubahan(_,E,S) :-
     member(C,E.violations),C.rule_id=='R03',
     memberchk('request.budget_total_tickets_rp',C.references),integer(E.ticket_total_rp),
-    S=suggestion{action:tinjau_anggaran,value:E.ticket_total_rp,
+    S=suggestion{action:tinjau_anggaran,value:E.ticket_total_rp,rule_id:'R03',route:E.route,
+                 message:'Tinjau anggaran berdasarkan total tiket kandidat ini.',
                  status:usulan_belum_dievaluasi,scope:kandidat_ini}.
 usulan_perubahan(_,E,S) :-
     member(C,E.violations),C.rule_id=='R06',
     memberchk('request.deadline_min',C.references),integer(E.finish_min),
-    S=suggestion{action:tinjau_deadline,value:E.finish_min,
+    S=suggestion{action:tinjau_deadline,value:E.finish_min,rule_id:'R06',route:E.route,
+                 message:'Tinjau batas selesai berdasarkan waktu tiba akhir kandidat ini.',
                  status:usulan_belum_dievaluasi,scope:kandidat_ini}.
 usulan_perubahan(_,E,S) :-
-    member(C,E.violations),memberchk(C.rule_id,['R01','R04','R05','R06','R07','R08']),
-    S=suggestion{action:coba_destinasi_atau_urutan_lain,rule_id:C.rule_id,
+    member(C,E.violations),C.rule_id=='R04',get_dict(reason_code,C,destination_closed),
+    S=suggestion{action:pilih_tanggal_atau_destinasi_lain,rule_id:'R04',route:E.route,
+                 message:'Destinasi tutup. Pilih tanggal dengan jadwal buka terverifikasi atau ganti destinasi.',
+                 status:usulan_belum_dievaluasi,scope:kandidat_ini}.
+usulan_perubahan(_,E,S) :-
+    member(C,E.violations),C.rule_id=='R04',get_dict(reason_code,C,no_fitting_session),
+    S=suggestion{action:tinjau_jam_atau_durasi_kunjungan,rule_id:'R04',route:E.route,
+                 message:'Kunjungan tidak muat dalam sesi. Tinjau waktu tiba, durasi, atau destinasi.',
+                 status:usulan_belum_dievaluasi,scope:kandidat_ini}.
+usulan_perubahan(_,E,S) :-
+    member(C,E.violations),memberchk(C.rule_id,['R01','R02','R05','R06','R07','R08']),
+    S=suggestion{action:coba_destinasi_atau_urutan_lain,rule_id:C.rule_id,route:E.route,
+                 message:'Tinjau destinasi, urutan, atau persyaratan sesuai pelanggaran yang tercatat.',
                  status:usulan_belum_dievaluasi,scope:kandidat_ini}.

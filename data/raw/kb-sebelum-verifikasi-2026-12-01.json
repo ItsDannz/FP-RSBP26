@@ -1,0 +1,517 @@
+{
+  "schema_version": "0.1",
+  "metadata": {
+    "dataset_kind": "nyata",
+    "description": "Data kerja destinasi Surabaya dengan sumber dan estimasi OSRM tersimpan. Informasi tarif, jadwal, atau fasilitas yang belum terverifikasi tetap null atau belum tersedia.",
+    "reference_date": null,
+    "timezone": "Asia/Jakarta"
+  },
+  "sources": [
+    {
+      "id": "SRC001",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/montp-monumen-tugu-pahlawan",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail tempat wisata tugu pahlawan"
+    },
+    {
+      "id": "SRC002",
+      "kind": "komunitas",
+      "url": "raw/SRC002_2026-11-29_Destinasi.csv",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail koordinat tempat-tempat wisata"
+    },
+    {
+      "id": "SRC003",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msura-museum-surabaya",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail tempat wisata museum surabaya"
+    },
+    {
+      "id": "SRC004",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/destination/msntp-museum-sepuluh-nopember",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "detail tempat wisata museum sepuluh november"
+    },
+    {
+      "id": "SRC005",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/2sVZwHdG9FeAVBjV6",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim akses kursi roda di museum surabaya"
+    },
+    {
+      "id": "SRC006",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/8vxRxeR4LMDPnZKw5",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim ramah anak di museum surabaya"
+    },
+    {
+      "id": "SRC007",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/EG5AkwCixuqRkwiM6",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "",
+      "notes": "klaim akses kursi roda di tugu pahlawan dan museum sepuluh november"
+    },
+    {
+      "id": "SRC008",
+      "kind": "komunitas",
+      "url": "https://maps.app.goo.gl/uPEsQNqmVRziH6tV7",
+      "retrieved_at": "2026-11-29",
+      "verification_status": "terverifikasi",
+      "notes": "klaim ramah anak di tugu pahlawan dan museum sepuluh november"
+    },
+    {
+      "id": "SRC009",
+      "kind": "resmi",
+      "url": "https://maps.app.goo.gl/qvFoNaezv2uGo7Sc6",
+      "retrieved_at": "2026-11-30",
+      "verification_status": "terverifikasi",
+      "notes": "Sumber lokasi Jalan Tunjungan untuk titik awal/akhir LOC001; koordinat mengikuti data yang dicatat tim."
+    },
+    {
+      "id": "SRC_OSRM_20261130T142528484874",
+      "kind": "estimasi",
+      "url": "https://router.project-osrm.org/table/v1/driving/112.73889475303784,-7.25918000729017;112.73781,-7.246925999999999;112.73767674880982,-7.255783854656503;112.73781,-7.246925999999999?annotations=duration&skip_waypoints=true",
+      "retrieved_at": "2026-11-30T14:25:28.484874+00:00",
+      "verification_status": "estimasi_osrm",
+      "notes": "OSRM driving; detik dibulatkan ke atas ke menit; tanpa kemacetan langsung. Koordinat dari KB, pintu masuk tetap perlu diverifikasi."
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC001",
+      "name": "Jalan Tunjungan",
+      "latitude": -7.25918000729017,
+      "longitude": 112.73889475303784,
+      "source_ids": [
+        "SRC009"
+      ]
+    },
+    {
+      "id": "LOC002",
+      "name": "Lokasi destinasi Monumen Tugu Pahlawan",
+      "latitude": -7.246925999999999,
+      "longitude": 112.73781,
+      "source_ids": [
+        "SRC002"
+      ]
+    },
+    {
+      "id": "LOC003",
+      "name": "Lokasi destinasi Museum Surabaya Gedung Siola",
+      "latitude": -7.255783854656503,
+      "longitude": 112.73767674880982,
+      "source_ids": [
+        "SRC002"
+      ]
+    },
+    {
+      "id": "LOC004",
+      "name": "Lokasi destinasi Museum Sepuluh November",
+      "latitude": -7.246925999999999,
+      "longitude": 112.73781,
+      "source_ids": [
+        "SRC002"
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "DEST001",
+      "name": "Monumen Tugu Pahlawan",
+      "location_id": "LOC002",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "outdoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC001",
+        "SRC007",
+        "SRC008"
+      ]
+    },
+    {
+      "id": "DEST002",
+      "name": "Museum Sepuluh November",
+      "location_id": "LOC004",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true
+      },
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC004",
+        "SRC007",
+        "SRC008"
+      ]
+    },
+    {
+      "id": "DEST003",
+      "name": "Museum Surabaya Gedung Siola",
+      "location_id": "LOC003",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "setting": "indoor",
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": null
+      },
+      "payment_methods": [
+        "qris"
+      ],
+      "payment_methods_complete": true,
+      "source_ids": [
+        "SRC003"
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH001",
+      "destination_id": "DEST001",
+      "date": "2026-12-07",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC001"
+      ]
+    },
+    {
+      "id": "SCH002",
+      "destination_id": "DEST002",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-06",
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC004"
+      ]
+    },
+    {
+      "id": "SCH003",
+      "destination_id": "DEST003",
+      "date": "2026-11-30",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": "closed",
+      "windows": [],
+      "complete": true,
+      "source_ids": [
+        "SRC003"
+      ]
+    },
+    {
+      "id": "SCH004",
+      "destination_id": "DEST003",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
+      "source_ids": [
+        "SRC003"
+      ]
+    }
+  ],
+  "tariffs": [
+    {
+      "id": "TAR_DEST001_UMUM",
+      "destination_id": "DEST001",
+      "visitor_category": "umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-06",
+      "amount_rp": null,
+      "conditions": [],
+      "source_ids": [
+        "SRC001"
+      ],
+      "registration_notes": [
+        "Anak di atas 2 tahun wajib didaftarkan sendiri."
+      ]
+    },
+    {
+      "id": "TAR_DEST002_UMUM",
+      "destination_id": "DEST002",
+      "visitor_category": "umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-06",
+      "amount_rp": null,
+      "conditions": [],
+      "source_ids": [
+        "SRC004"
+      ]
+    },
+    {
+      "id": "TAR_DEST002_PELAJAR_SURABAYA",
+      "destination_id": "DEST002",
+      "visitor_category": "pelajar_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-11-30",
+      "valid_until": "2026-12-06",
+      "amount_rp": 0,
+      "conditions": [
+        "pelajar_asal_surabaya_atau_bersekolah_di_surabaya",
+        "verifikasi_petugas_loket"
+      ],
+      "source_ids": [
+        "SRC004"
+      ]
+    },
+    {
+      "id": "TAR_DEST003_WNI_UMUM",
+      "destination_id": "DEST003",
+      "visitor_category": "wni_umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 7000,
+      "conditions": [],
+      "source_ids": [
+        "SRC003"
+      ]
+    },
+    {
+      "id": "TAR_DEST003_PELAJAR_SURABAYA",
+      "destination_id": "DEST003",
+      "visitor_category": "pelajar_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 0,
+      "conditions": [
+        "pelajar_asal_surabaya_atau_bersekolah_di_surabaya",
+        "verifikasi_petugas_loket"
+      ],
+      "source_ids": [
+        "SRC003"
+      ]
+    },
+    {
+      "id": "TAR_DEST003_PELAJAR_NON_SURABAYA",
+      "destination_id": "DEST003",
+      "visitor_category": "pelajar_non_surabaya",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 3500,
+      "conditions": [],
+      "source_ids": [
+        "SRC003"
+      ]
+    },
+    {
+      "id": "TAR_DEST003_WNA_UMUM",
+      "destination_id": "DEST003",
+      "visitor_category": "wna_umum",
+      "date": null,
+      "day_of_week": null,
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-06",
+      "amount_rp": 15000,
+      "conditions": [],
+      "source_ids": [
+        "SRC003"
+      ]
+    }
+  ],
+  "travel_times": [
+    {
+      "id": "TT_OSRM_a2ff50435433d39d",
+      "origin_id": "LOC001",
+      "destination_id": "LOC002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 4,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_c977dd6d0abcf963",
+      "origin_id": "LOC001",
+      "destination_id": "LOC003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_d78771a5c5e1069a",
+      "origin_id": "LOC001",
+      "destination_id": "LOC004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 4,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_262325248b475d3e",
+      "origin_id": "LOC002",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_aac5f05c47388e30",
+      "origin_id": "LOC002",
+      "destination_id": "LOC003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_a56ffba4425ca94c",
+      "origin_id": "LOC002",
+      "destination_id": "LOC004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 0,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_5b7e76f0f44d777e",
+      "origin_id": "LOC003",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_1d66716773cab9c1",
+      "origin_id": "LOC003",
+      "destination_id": "LOC002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 4,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_1ee9ee799197f0e4",
+      "origin_id": "LOC003",
+      "destination_id": "LOC004",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 4,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_a46e78197e184d43",
+      "origin_id": "LOC004",
+      "destination_id": "LOC001",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_dec5065fa71f577e",
+      "origin_id": "LOC004",
+      "destination_id": "LOC002",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 0,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    },
+    {
+      "id": "TT_OSRM_af37325dab0b3204",
+      "origin_id": "LOC004",
+      "destination_id": "LOC003",
+      "mode": "mobil",
+      "status": "estimated",
+      "duration_min": 2,
+      "source_ids": [
+        "SRC_OSRM_20261130T142528484874"
+      ]
+    }
+  ]
+}

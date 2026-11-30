@@ -1,20 +1,33 @@
-# Pengerjaan Data KB
+# Pengelolaan data KB
 
-Faqih mengumpulkan dan memeriksa fakta destinasi. Azhar menyiapkan rekaman perjalanan; Hazza meninjau apakah kondisi domain dapat dipakai oleh aturan.
+Faqih mengumpulkan dan memeriksa fakta destinasi. Azhar menyiapkan estimasi perjalanan; Hazza meninjau makna fakta bagi aturan.
 
-1. Simpan bahan asli di raw dan catat URL serta tanggal pengambilan.
-2. Tambahkan sumber pada sources di kb-nyata.json, lalu gunakan ID tersebut pada source_ids fakta.
-3. Isi locations dan destinations menggunakan ID yang stabil.
-4. Tambahkan schedules dan tariffs dengan kategori pengunjung serta kondisi berlakunya.
-5. Gabungkan travel_times berarah yang disiapkan Azhar.
-6. Periksa model-data.md sebelum menambah atau mengubah atribut.
-
-Gunakan null untuk informasi belum diketahui, false untuk bukti negatif, dan 0 untuk nilai nol yang diketahui. kb-nyata.template.json tetap kosong sebagai contoh struktur. Jangan menimpa data yang sudah dikumpulkan dengan templat.
-
-Dari folder utama, konversikan data yang siap:
+1. Simpan bahan asli dalam `raw/`, beserta URL dan tanggal pengambilan.
+2. Tambahkan sumber di `kb-nyata.json`, lalu kaitkan melalui `source_ids` atau `field_sources`.
+3. Isi lokasi dan destinasi dengan ID stabil. Periksa titik akses untuk koordinat perjalanan.
+4. Isi jadwal dan tarif beserta tanggal/hari/rentang berlaku dan kondisi khusus.
+5. Gabungkan estimasi perjalanan berarah beserta sumbernya.
+6. Validasi, konversikan, dan uji permintaan yang tanggalnya tercakup data.
 
 ```bash
 python -m scripts.convert_facts --input data/kb-nyata.json --output kb/facts.pl
+python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-nyata.json --format text
 ```
 
-Periksa apakah ID, kondisi tarif, jadwal, serta sumber tercermin dalam fakta hasil konversi. Pemuatan JSON saat ini baru memeriksa struktur dasar dan keunikan ID; pemeriksaan sumber serta referensi tetap perlu dilakukan.
+`kb-nyata.template.json` tetap kosong sebagai templat. `kb-nyata.json` sudah berisi data nyata; jangan menimpanya dengan templat. `permintaan-nyata.json` adalah contoh input dengan ID nyata, bukan fakta rencana perjalanan atau bukti kelayakan tarif khusus.
+
+Gunakan null untuk informasi belum diketahui, false untuk bukti negatif, dan 0 untuk angka nol yang diketahui. Jadwal closed memiliki windows kosong; rekaman yang tidak ada tidak otomatis berarti tutup. Tarif null tidak boleh diganti 0 tanpa bukti.
+
+Validator memeriksa tipe, ID unik lintas koleksi, referensi sumber/lokasi/destinasi, tanggal ISO, urutan rentang tanggal, sesi jadwal, dan konsistensi status/durasi perjalanan. Lolos validasi struktur belum membuktikan data benar secara faktual; sumber, syarat tarif, dan titik akses tetap ditinjau tim. Rincian kebutuhan data tersisa ada di [panduan integrasi](../docs/mulai-integrasi.md).
+
+## Snapshot terverifikasi 1 Desember 2026
+
+Jadwal aktif mencakup 1–7 Desember melalui 21 respons API resmi per tanggal. Tarif umum Tugu Pahlawan dan Museum Sepuluh Nopember sudah diisi; estimasi perjalanan diperbarui setelah koordinat dicocokkan ke CSV Kaggle. Bukti tersimpan di `raw/`, perubahan dan konflik sumber di `verification/2026-12-01.json`. Baca [catatan verifikasi](../docs/verifikasi-data.md) sebelum mengubah masa berlaku. Jadwal ini menggambarkan akses kunjungan portal reservasi; koordinat POI belum membuktikan pintu masuk kendaraan. Lima klaim fasilitas lama menjadi null karena bukti atributnya masih perlu diperiksa.
+
+## Seluruh pilihan portal
+
+`katalog-portal.json` memetakan seluruh 14 pilihan tiket yang terlihat di beranda ke 13 ID destinasi aktif; Jamboree dewasa/anak satu tempat. Laporan tambahan berada di `verification/portal-2026-12-01.json`. `permintaan-portal.json` adalah contoh lengkap untuk mencoba seluruh pilihan tanpa mengganti `permintaan-nyata.json`. Baca [panduan katalog](../docs/katalog-portal.md) untuk kategori tarif, status tanggal yang belum tersedia, dan batasan aktivitas bus/perahu.
+
+Koordinat Jamboree telah diperbarui pada LOC014 dan seluruh 182 pasangan perjalanan kini memiliki estimasi. Jejak penemuan pin, sumber peta, dan pengambilan ulang OSRM berada di `verification/jamboree-2026-12-01.json`. Pin POI tetap dibedakan dari pintu masuk kendaraan yang terverifikasi.
+
+Pemeriksaan ulang empat API untuk 7 Desember dicatat pada `verification/pemeriksaan-jadwal-2026-12-01.json`. Tanggal itu masih belum tersedia untuk bus, perahu, dan kedua tiket Jamboree. Respons terbaru dan metadata berada pada `raw/RECHECK_*`; status tidak diubah menjadi buka/tutup. Urutan verifikasi dan cara memasukkan hasil tersedia pada [data yang masih perlu dilengkapi](../docs/data-belum-lengkap.md).

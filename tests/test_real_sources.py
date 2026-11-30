@@ -1,0 +1,169 @@
+"""Cocokkan KB nyata dengan snapshot sumber, tanpa meminta jaringan saat tes."""
+import csv
+import hashlib
+import json
+import shutil
+import unittest
+import zipfile
+from pathlib import Path
+
+from src.data_loader import knowledge_warnings, load_knowledge, load_request, summarize_knowledge_completeness
+from src.planner import plan_packages
+from src.prolog_bridge import filter_destinations
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class VerifiedSources(unittest.TestCase):
+    def setUp(self):
+        self.kb = load_knowledge(ROOT / 'data/kb-nyata.json')
+        self.sources = {s['id']: s for s in self.kb['sources']}
+        self.audit = json.loads((ROOT / 'data/verification/2026-12-01.json').read_text())
+
+    def test_local_source_snapshots_keep_original_hashes(self):
+        snapshots = [s for s in self.kb['sources'] if s.get('local_file')]
+        self.assertGreaterEqual(len(snapshots), 26)
+        for source in snapshots:
+            with self.subTest(source=source['id']):
+                path = ROOT / 'data' / source['local_file']
+                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), source['sha256'])
+                metadata = path.with_name(path.name + '.metadata.json')
+                if metadata.exists():
+                    capture = json.loads(metadata.read_text())
+                    self.assertEqual(capture['status'], 200)
+                    self.assertEqual(capture['sha256'], source['sha256'])
+                    self.assertEqual(capture['url'], source['url'])
+
+    def test_csv_origin_is_byte_identical_to_downloaded_kaggle_member(self):
+        source = self.sources['SRC002']
+        evidence = source['verification_evidence']
+        with zipfile.ZipFile(ROOT / 'data' / evidence['archive_file']) as archive:
+            downloaded = archive.read(evidence['member'])
+        self.assertEqual(downloaded, (ROOT / 'data' / source['local_file']).read_bytes())
+        self.assertEqual(hashlib.sha256(downloaded).hexdigest(), source['sha256'])
+
+    def test_coordinates_match_named_csv_rows_and_remain_unverified_entrances(self):
+        with (ROOT / 'data' / self.sources['SRC002']['local_file']).open(newline='') as file:
+            rows = {row['Place_Name']: row for row in csv.DictReader(file)}
+        locations = {loc['id']: loc for loc in self.kb['locations']}
+        for correction in self.audit['coordinate_corrections']:
+            location = locations[correction['location_id']]
+            row = rows[correction['dataset_place_name']]
+            self.assertEqual((location['latitude'], location['longitude']),
+                             (float(row['Lat']), float(row['Long'])))
+            self.assertIs(location['access_point_verified'], False)
+        warnings = knowledge_warnings(self.kb)
+        self.assertFalse(any(w['code'] == 'identical_coordinates' for w in warnings))
+        pending = next(w for w in warnings if w['code'] == 'unverified_access_points')
+        self.assertTrue({'LOC002', 'LOC003', 'LOC004'} <= set(pending['references']))
+        self.assertEqual(summarize_knowledge_completeness(self.kb)['unverified_access_point_location_ids'],
+                         pending['references'])
+
+    def test_all_dated_schedules_match_captured_portal_status_and_windows(self):
+        original_schedules = [s for s in self.kb['schedules']
+                              if s['destination_id'] in {'DEST001', 'DEST002', 'DEST003'}]
+        self.assertEqual(len(original_schedules), 21)
+        for schedule in original_schedules:
+            with self.subTest(schedule=schedule['id']):
+                source = self.sources[schedule['source_ids'][0]]
+                captured = json.loads((ROOT / 'data' / source['local_file']).read_text())
+                self.assertEqual(captured['rc'], 'SUCCESS')
+                data = captured['data']
+                self.assertTrue(source['url'].endswith(schedule['date'].replace('-', '')))
+                self.assertEqual(schedule['status'], 'open' if data['status']['is_open'] else 'closed')
+                windows = []
+                for shift in data.get('shifts', []):
+                    if shift['status']['is_open']:
+                        start, end = shift['time'].split(' - ')
+                        minutes = lambda value: int(value[:2]) * 60 + int(value[3:])
+                        windows.append({'open_min': minutes(start), 'close_min': minutes(end)})
+                self.assertEqual(schedule['windows'], windows)
+                self.assertEqual(schedule['status_basis'], 'portal_reservasi_bertanggal')
+
+    def test_general_prices_are_filled_with_weekday_difference_preserved(self):
+        tariffs = {t['id']: t for t in self.kb['tariffs']}
+        self.assertEqual(tariffs['TAR_DEST001_UMUM']['amount_rp'], 5000)
+        self.assertEqual(tariffs['TAR_DEST001_UMUM_20261207']['amount_rp'], 500)
+        self.assertEqual(tariffs['TAR_DEST002_UMUM']['amount_rp'], 8000)
+        self.assertEqual(tariffs['TAR_DEST002_PELAJAR_NON_SURABAYA']['amount_rp'], 3000)
+        for key in ('TAR_DEST001_UMUM', 'TAR_DEST002_UMUM'):
+            self.assertEqual(tariffs[key]['field_sources']['amount_rp'], ['SRC010'])
+        self.assertEqual(self.audit['price_list_extracted']['DEST001']['Senin']['wni']['Umum'], 500)
+
+    def test_siola_price_conflict_keeps_specific_api_price_and_audit(self):
+        tariff = next(t for t in self.kb['tariffs'] if t['id'] == 'TAR_DEST003_WNA_UMUM')
+        self.assertEqual(tariff['amount_rp'], 15000)
+        for source_id in tariff['field_sources']['amount_rp']:
+            source = self.sources[source_id]
+            data = json.loads((ROOT / 'data' / source['local_file']).read_text())['data']
+            self.assertEqual(next(p['amount'] for p in data['nationality']['wna']['prices']
+                                  if p['label'] == 'Umum'), tariff['amount_rp'])
+        decision = self.audit['source_precedence'][0]
+        self.assertEqual((decision['general_price_list'], decision['selected']), (7000, 15000))
+
+    def test_unverified_facility_claims_are_unknown_with_previous_snapshot(self):
+        old = json.loads((ROOT / 'data' / self.audit['old_snapshot']).read_text())
+        previous = {d['id']: d for d in old['destinations']}
+        current = {d['id']: d for d in self.kb['destinations']}
+        self.assertEqual(len(self.audit['facility_claims_requiring_verification']), 5)
+        for claim in self.audit['facility_claims_requiring_verification']:
+            dest, _, facility = claim['reference'].split('.')
+            self.assertIs(previous[dest]['facilities'][facility], True)
+            self.assertIsNone(current[dest]['facilities'][facility])
+
+    def test_original_travel_snapshot_keeps_coordinate_order_and_distinct_pairs(self):
+        refresh = self.audit['travel_refresh']
+        source = self.sources[refresh['source_id']]
+        snapshot = json.loads((ROOT/'data'/refresh['snapshot_file']).read_text())
+        coordinates = ';'.join(f"{loc['longitude']:.6f},{loc['latitude']:.6f}"
+                               for loc in self.kb['locations'] if loc['id'] in {'LOC001','LOC002','LOC003','LOC004'})
+        self.assertIn('/driving/' + coordinates + '?', source['url'])
+        pairs = {(t['origin_id'], t['destination_id']) for t in snapshot['travel_times']}
+        self.assertEqual(len(pairs), 12)
+        for travel in snapshot['travel_times']:
+            self.assertEqual(travel['source_ids'], [source['id']])
+            self.assertEqual(travel['status'], 'estimated')
+            self.assertGreater(travel['duration_min'], 0)
+
+
+@unittest.skipUnless(shutil.which('swipl'), 'Memerlukan SWI-Prolog')
+class VerifiedRealDecisions(unittest.TestCase):
+    def setUp(self):
+        self.kb = load_knowledge(ROOT / 'data/kb-nyata.json')
+        self.request = load_request(ROOT / 'data/permintaan-nyata.json', self.kb)
+        self.request['date'] = '2026-12-01'
+        # These regression cases cover the original three-destination dataset;
+        # the expanded portal catalog has its own decision tests.
+        self.kb['destinations'] = [d for d in self.kb['destinations']
+                                   if d['id'] in {'DEST001','DEST002','DEST003'}]
+        for collection in ('schedules', 'tariffs'):
+            self.kb[collection] = [row for row in self.kb[collection]
+                                   if row['destination_id'] in {'DEST001','DEST002','DEST003'}]
+
+    def test_current_pairs_fail_on_verified_closure_with_known_prices(self):
+        report = plan_packages(self.kb, self.request)
+        self.assertEqual(report['search_status'], 'tidak_ada_paket_layak')
+        self.assertEqual(len(report['infeasible']), 6)
+        self.assertEqual(report['uncertain'], [])
+        totals = {frozenset(('DEST001', 'DEST002')): 26000,
+                  frozenset(('DEST001', 'DEST003')): 24000,
+                  frozenset(('DEST002', 'DEST003')): 30000}
+        for result in report['infeasible']:
+            self.assertEqual(result['ticket_total_rp'], totals[frozenset(result['route'])])
+            self.assertEqual(result['missing_information'], [])
+            self.assertTrue(any(c['rule_id'] == 'R04' for c in result['violations']))
+
+    def test_single_destination_query_can_select_siola_without_claiming_package(self):
+        report = filter_destinations(self.kb, self.request, categories=['budaya', 'edukasi'])
+        self.assertEqual([d['destination_id'] for d in report['matched']], ['DEST003'])
+        self.assertEqual(report['uncertain'], [])
+        self.assertEqual({d['destination_id'] for d in report['infeasible']}, {'DEST001', 'DEST002'})
+
+    def test_outside_snapshot_period_does_not_inherit_open_or_closed_status(self):
+        self.request['date'] = '2026-12-08'
+        report = filter_destinations(self.kb, self.request, categories=['budaya'])
+        self.assertEqual(report['matched'], [])
+        self.assertEqual(report['infeasible'], [])
+        self.assertEqual(len(report['uncertain']), 3)
+        self.assertTrue(all(any(m['field'] == 'schedule' for m in result['missing_information'])
+                            for result in report['uncertain']))

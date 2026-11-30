@@ -1,0 +1,12 @@
+{
+  "name": "boat_api",
+  "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261207",
+  "retrieved_at": "2026-12-01T02:37:35.046202+07:00",
+  "status": 200,
+  "local_file": "raw/RECHECK_20261201T023735044849_boat_api.json",
+  "sha256": "6d5d14cd30d3eaa9bec7c1999f187e55923ed5232d66e3cf6badc5001fec1418",
+  "api_rc": "ERR_BAD_REQUEST",
+  "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+  "data_available": false,
+  "session_status": null
+}

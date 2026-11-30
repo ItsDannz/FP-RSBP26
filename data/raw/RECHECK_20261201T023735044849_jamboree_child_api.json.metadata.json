@@ -1,0 +1,12 @@
+{
+  "name": "jamboree_child_api",
+  "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261207",
+  "retrieved_at": "2026-12-01T02:37:35.047403+07:00",
+  "status": 200,
+  "local_file": "raw/RECHECK_20261201T023735044849_jamboree_child_api.json",
+  "sha256": "767f651d7893de07ffe419c97c4d2a5a92cfb6f3505b6b719602b8df6a482e75",
+  "api_rc": "ERR_BAD_REQUEST",
+  "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+  "data_available": false,
+  "session_status": null
+}

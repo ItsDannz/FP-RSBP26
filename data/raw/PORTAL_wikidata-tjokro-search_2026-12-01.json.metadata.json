@@ -1,0 +1,8 @@
+{
+  "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tjokroaminoto&language=id&format=json&limit=30",
+  "retrieved_at": "2026-12-01T01:28:00.863433+07:00",
+  "status": 200,
+  "sha256": "e2e84e4c3bbf0542f59214f181ef9d6cef3a8e4a3da3a4e69688227414989e20",
+  "size_bytes": 588,
+  "content_type": "application/json; charset=utf-8"
+}

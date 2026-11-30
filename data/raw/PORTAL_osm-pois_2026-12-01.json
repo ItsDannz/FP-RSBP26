@@ -1,0 +1,5832 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-30T18:24:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3170633205,
+  "lat": -7.2638433,
+  "lon": 112.7752373,
+  "tags": {
+    "name": "12 Sukolilo-Kenjeran",
+    "operator": "PT Perusahaan Listrik Negara",
+    "power": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 4191135689,
+  "lat": -7.2242512,
+  "lon": 112.7391726,
+  "tags": {
+    "addr:city": "Ujung, Semampir, Kota Surabaya, Jawa Timur",
+    "addr:housenumber": "20",
+    "addr:postcode": "60155",
+    "addr:street": "Jalan Benteng",
+    "name": "Lembaga Pendidikan Ar Rayyan",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 4240178719,
+  "lat": -7.2623101,
+  "lon": 112.7436009,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Taman Prestasi",
+    "operator": "Pemerintah Kota Surabaya",
+    "public_transport": "stop_position",
+    "website": "https://tiketwisata.surabaya.go.id"
+  }
+},
+{
+  "type": "node",
+  "id": 4464478093,
+  "lat": -7.2699721,
+  "lon": 112.7567898,
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:full": "RSUD Dr. Soetomo",
+    "addr:housenumber": "1-9",
+    "addr:postcode": "60286",
+    "addr:street": "Jalan Airlangga",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Dr. Soetomo",
+    "drive_through": "no",
+    "name": "Bank Jatim RSUD Dr. Soetomo",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "PT. Bank Jatim",
+    "phone": "+62 114044"
+  }
+},
+{
+  "type": "node",
+  "id": 4472344341,
+  "lat": -7.2328096,
+  "lon": 112.7943268,
+  "tags": {
+    "elevation": "2",
+    "floodgate:unit": "2",
+    "name": "Pintu Air Kenjeran",
+    "operator": "Mas Cahyo",
+    "waterway": "floodgate"
+  }
+},
+{
+  "type": "node",
+  "id": 4481177414,
+  "lat": -7.2774634,
+  "lon": 112.7365239,
+  "tags": {
+    "addr:full": "Rusun Grudo - Jl. Grudo V No. 2",
+    "admin_level": "7",
+    "name": "Kantor Kelurahan Dr. Soetomo",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4785469044,
+  "lat": -7.2570538,
+  "lon": 112.7427865,
+  "tags": {
+    "communication:mobile": "no",
+    "communication:mobile_phone": "yes",
+    "communication:radio": "yes",
+    "communication:television": "no",
+    "man_made": "mast",
+    "name": "Radio Pendidikan",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5565104854,
+  "lat": -7.2811554,
+  "lon": 112.7352328,
+  "tags": {
+    "name": "Dr. Sutomo",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5565108035,
+  "lat": -7.2202300,
+  "lon": 112.7716110,
+  "tags": {
+    "name": "Kenjeran",
+    "place": "municipality"
+  }
+},
+{
+  "type": "node",
+  "id": 5565108575,
+  "lat": -7.2349032,
+  "lon": 112.7924978,
+  "tags": {
+    "admin_level": "7",
+    "name": "Kenjeran",
+    "place": "village",
+    "ref": "35.78.29.1003",
+    "wikidata": "Q13541986"
+  }
+},
+{
+  "type": "node",
+  "id": 5772242754,
+  "lat": -7.2509058,
+  "lon": 112.7353452,
+  "tags": {
+    "name": "Museum Dr. Soetomo",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 7857802885,
+  "lat": -7.2327499,
+  "lon": 112.7940210,
+  "tags": {
+    "addr:street": "Jalan Pantai Kenjeran Lama",
+    "name": "Pasar Ikan Asap Kenjeran",
+    "opening_hours": "Mo-Su 05:00-10:00",
+    "shop": "seafood"
+  }
+},
+{
+  "type": "node",
+  "id": 8508188462,
+  "lat": -7.3059591,
+  "lon": 112.7569137,
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Jagir Sidoresmo V",
+    "admin_level": "4",
+    "backup_generator": "no",
+    "capacity": "250-500",
+    "name": "Dinas Pendidikan Provinsi Jawa Timur",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 8508188463,
+  "lat": -7.3062628,
+  "lon": 112.7582957,
+  "tags": {
+    "addr:city": "Baratajaya, Gubeng, Surabaya, East Java",
+    "addr:full": "Jl. Jagir Wonokromo No.356, Sidosermo, Wonocolo, Kota SBY, Jawa Timur 60244",
+    "addr:housenumber": "356",
+    "addr:postcode": "60244",
+    "addr:street": "Jl. Jagir Wonokromo",
+    "admin_level": "5",
+    "building": "government_office",
+    "contact:phone": "+62 31 8499515",
+    "contact:website": "dispendik.surabaya.go.id",
+    "government": "register_office",
+    "name": "Dinas Pendidikan Provinsi Jawa Timur",
+    "office": "government",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-15:00; Sa 09:00-13:00"
+  }
+},
+{
+  "type": "node",
+  "id": 9832332994,
+  "lat": -7.3524145,
+  "lon": 112.7576767,
+  "tags": {
+    "amenity": "school",
+    "name": "Lembaga Pendidikan Islam Zainuddin Waru"
+  }
+},
+{
+  "type": "node",
+  "id": 10790927439,
+  "lat": -7.2799045,
+  "lon": 112.7344024,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "WR Supratman B",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10790950242,
+  "lat": -7.2797517,
+  "lon": 112.7344228,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "WR Supratman A",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10792481254,
+  "lat": -7.2521104,
+  "lon": 112.7931757,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Kenjeran 1"
+  }
+},
+{
+  "type": "node",
+  "id": 10792481255,
+  "lat": -7.2521315,
+  "lon": 112.7919688,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Superindo Kenjeran"
+  }
+},
+{
+  "type": "node",
+  "id": 10792517540,
+  "lat": -7.2525321,
+  "lon": 112.7959248,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Kenjeran Park"
+  }
+},
+{
+  "type": "node",
+  "id": 10792594235,
+  "lat": -7.2692346,
+  "lon": 112.7565799,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "RSUD Dr. Soetomo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11039183501,
+  "lat": -7.2623504,
+  "lon": 112.7443364,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Taman Prestasi"
+  }
+},
+{
+  "type": "node",
+  "id": 11039257325,
+  "lat": -7.2572695,
+  "lon": 112.7434691,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Kantor Dinas Pendidikan"
+  }
+},
+{
+  "type": "node",
+  "id": 11039331784,
+  "lat": -7.2507717,
+  "lon": 112.7355716,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Museum Dr. Soetomo",
+    "network": "Bus Suroboyo",
+    "operator": "Dinas Perhubungan Kota Surabaya"
+  }
+},
+{
+  "type": "node",
+  "id": 11043075793,
+  "lat": -7.2405569,
+  "lon": 112.7945659,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Terminal Kenjeran"
+  }
+},
+{
+  "type": "node",
+  "id": 11540171049,
+  "lat": -7.2505404,
+  "lon": 112.7914427,
+  "tags": {
+    "name": "Andry Palace Kenjeran",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11733317981,
+  "lat": -7.2265109,
+  "lon": 112.7338366,
+  "tags": {
+    "addr:housenumber": "45",
+    "addr:street": "Jalan Kebalen Kulon III",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Islam Al-Ikhlas"
+  }
+},
+{
+  "type": "node",
+  "id": 12291166399,
+  "lat": -7.2658960,
+  "lon": 112.7577762,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "RSUD Dr. Soetomo 2",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12291215549,
+  "lat": -7.2432241,
+  "lon": 112.7608178,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Kenjeran 2"
+  }
+},
+{
+  "type": "node",
+  "id": 12291215550,
+  "lat": -7.2425845,
+  "lon": 112.7594011,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Kenjeran 1"
+  }
+},
+{
+  "type": "node",
+  "id": 12321761079,
+  "lat": -7.2347167,
+  "lon": 112.7946810,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "THP Kenjeran Utara A",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12321761080,
+  "lat": -7.2275023,
+  "lon": 112.7914382,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Pantai Batu-Batu Kenjeran B"
+  }
+},
+{
+  "type": "node",
+  "id": 12321761081,
+  "lat": -7.2345606,
+  "lon": 112.7947373,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "THP Kenjeran Utara B",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12321761083,
+  "lat": -7.2274566,
+  "lon": 112.7912409,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Pantai Batu-Batu Kenjeran A"
+  }
+},
+{
+  "type": "node",
+  "id": 12321761085,
+  "lat": -7.2381387,
+  "lon": 112.7953813,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "THP Kenjeran"
+  }
+},
+{
+  "type": "node",
+  "id": 13335603630,
+  "lat": -7.3561037,
+  "lon": 112.6038772,
+  "tags": {
+    "leisure": "park",
+    "name": "Lapangan Olahraga Sentra Bhumi",
+    "operator": "Sentra Bhumi",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 13436634895,
+  "lat": -7.2624359,
+  "lon": 112.7444758,
+  "tags": {
+    "amenity": "food_court",
+    "name": "Food Court Taman Prestasi"
+  }
+},
+{
+  "type": "node",
+  "id": 13436661746,
+  "lat": -7.2603956,
+  "lon": 112.7427255,
+  "tags": {
+    "amenity": "parking",
+    "name": "Parkir Taman Prestasi"
+  }
+},
+{
+  "type": "node",
+  "id": 13436674180,
+  "lat": -7.2605405,
+  "lon": 112.7426806,
+  "tags": {
+    "leisure": "park",
+    "name": "Taman Prestasi"
+  }
+},
+{
+  "type": "node",
+  "id": 13436674214,
+  "lat": -7.2609607,
+  "lon": 112.7427319,
+  "tags": {
+    "leisure": "playground",
+    "name": "Playground Taman Prestasi"
+  }
+},
+{
+  "type": "node",
+  "id": 14002711003,
+  "lat": -7.2992343,
+  "lon": 112.7654302,
+  "tags": {
+    "addr:street": "Jalan Nginden Semolo",
+    "amenity": "university",
+    "check_date": "2026-07-10",
+    "check_date:opening_hours": "2026-07-10",
+    "education": "university",
+    "name": "Universitas Dr. Soetomo (Unitomo)",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14363969876,
+  "lat": -7.2507871,
+  "lon": 112.7355484,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Patung Dr. Soetomo",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 24501598,
+  "center": {
+    "lat": -7.2419936,
+    "lon": 112.7572577
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 24501612,
+  "center": {
+    "lat": -7.2524486,
+    "lon": 112.7933102
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 24884640,
+  "center": {
+    "lat": -7.2517456,
+    "lon": 112.8029564
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 36054622,
+  "center": {
+    "lat": -7.2850270,
+    "lon": 112.7320539
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 70220613,
+  "center": {
+    "lat": -7.2496779,
+    "lon": 112.8012893
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "name": "Kenjeran Park"
+  }
+},
+{
+  "type": "way",
+  "id": 156261299,
+  "center": {
+    "lat": -7.2802846,
+    "lon": 112.7327558
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Wage Rudolf Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 156261356,
+  "center": {
+    "lat": -7.2782245,
+    "lon": 112.7389898
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Cokroaminoto",
+    "name:etymology:wikidata": "Q2603591",
+    "name:etymology:wikipedia": "id:Oemar Said Tjokroaminoto",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 156520050,
+  "center": {
+    "lat": -7.2396695,
+    "lon": 112.7558624
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran IV",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 156569014,
+  "center": {
+    "lat": -7.1541369,
+    "lon": 112.6561870
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Jalan Haji Oemar Said Cokroaminoto",
+    "name:etymology:wikidata": "Q2603591",
+    "name:etymology:wikipedia": "id:Oemar Said Tjokroaminoto",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 156569033,
+  "center": {
+    "lat": -7.1642646,
+    "lon": 112.6417490
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Jalan Dokter Sutomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "ref": "1",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 159852044,
+  "center": {
+    "lat": -7.3070400,
+    "lon": 112.7581746
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kantor Dinas Pendidikan",
+    "oneway": "no",
+    "service": "parking_aisle",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 159999192,
+  "center": {
+    "lat": -7.3580837,
+    "lon": 112.7564939
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Doktor Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo"
+  }
+},
+{
+  "type": "way",
+  "id": 160145074,
+  "center": {
+    "lat": -7.2339692,
+    "lon": 112.7935547
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Kenjeran Tengah XI",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145079,
+  "center": {
+    "lat": -7.2367391,
+    "lon": 112.7901280
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat VII",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145083,
+  "center": {
+    "lat": -7.2366629,
+    "lon": 112.7925821
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Barat"
+  }
+},
+{
+  "type": "way",
+  "id": 160145095,
+  "center": {
+    "lat": -7.2367844,
+    "lon": 112.7905377
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat VI",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145099,
+  "center": {
+    "lat": -7.2384902,
+    "lon": 112.7944429
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Timur"
+  }
+},
+{
+  "type": "way",
+  "id": 160145130,
+  "center": {
+    "lat": -7.2365658,
+    "lon": 112.7918717
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat IV",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145144,
+  "center": {
+    "lat": -7.2380093,
+    "lon": 112.7946113
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur VII",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145184,
+  "center": {
+    "lat": -7.2348267,
+    "lon": 112.7941187
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Tengah XIII"
+  }
+},
+{
+  "type": "way",
+  "id": 160145199,
+  "center": {
+    "lat": -7.2365063,
+    "lon": 112.7903872
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat VII",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145201,
+  "center": {
+    "lat": -7.2369532,
+    "lon": 112.7942719
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur V",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145240,
+  "center": {
+    "lat": -7.2362065,
+    "lon": 112.7942493
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Timur IV"
+  }
+},
+{
+  "type": "way",
+  "id": 160145242,
+  "center": {
+    "lat": -7.2339853,
+    "lon": 112.7848776
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Bulak Kenjeran Gang II",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 160145244,
+  "center": {
+    "lat": -7.2322337,
+    "lon": 112.7874434
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Bulak Kenjeran Gang I Lebar",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 160145255,
+  "center": {
+    "lat": -7.2368161,
+    "lon": 112.7917726
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat III",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 160145259,
+  "center": {
+    "lat": -7.2341698,
+    "lon": 112.7921798
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Kenjeran Tengah II",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 160145293,
+  "center": {
+    "lat": -7.2374222,
+    "lon": 112.7914203
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat V",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 266280760,
+  "center": {
+    "lat": -7.1617635,
+    "lon": 112.6453630
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Jalan Dokter Sutomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "ref": "1",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 285027167,
+  "center": {
+    "lat": -7.2844092,
+    "lon": 112.7333344
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 285027168,
+  "center": {
+    "lat": -7.2851844,
+    "lon": 112.7321507
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 285027169,
+  "center": {
+    "lat": -7.2852424,
+    "lon": 112.7308242
+  },
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "50",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "traffic": "heavy"
+  }
+},
+{
+  "type": "way",
+  "id": 286011720,
+  "center": {
+    "lat": -7.2826318,
+    "lon": 112.7377628
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 290339912,
+  "center": {
+    "lat": -7.2442244,
+    "lon": 112.7650474
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 290340197,
+  "center": {
+    "lat": -7.2429180,
+    "lon": 112.7599029
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 290340420,
+  "center": {
+    "lat": -7.2407119,
+    "lon": 112.7530114
+  },
+  "tags": {
+    "highway": "trunk",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 299711903,
+  "center": {
+    "lat": -7.2367957,
+    "lon": 112.7920236
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat IV",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 307262168,
+  "center": {
+    "lat": -7.2856399,
+    "lon": 112.7351001
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:full": "Jalan Trunojoyo No. 84",
+    "amenity": "school",
+    "name": "SD Negeri Dr. Soetomo V-VIII",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "operator:type": "government",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 307347599,
+  "center": {
+    "lat": -7.2662260,
+    "lon": 112.7589502
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "RSUD Dr Soetomo",
+    "backup_generator": "yes",
+    "building": "hospital",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:material": "brick",
+    "building:structure": "confined_masonry",
+    "capacity:persons": "250-500",
+    "healthcare": "clinic",
+    "healthcare:speciality": "oncology",
+    "name": "Poli Onkologi Satu Atap RSUD Dr. Soetomo",
+    "operator:type": "government",
+    "roof:material": "roof_tiles"
+  }
+},
+{
+  "type": "way",
+  "id": 307347611,
+  "center": {
+    "lat": -7.2665267,
+    "lon": 112.7593735
+  },
+  "tags": {
+    "access:roof": "no",
+    "backup_generator": "no",
+    "building": "hospital",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Kantin RSUD Soetomo",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 307349680,
+  "center": {
+    "lat": -7.2704593,
+    "lon": 112.7596735
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "name": "Parkir Staf RSUD Dr. Soetomo",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 308834091,
+  "center": {
+    "lat": -7.2916470,
+    "lon": 112.7846445
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Klampis Asri Utara 2",
+    "backup_generator": "no",
+    "building": "sports_centre",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:use": "multipurpose",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "leisure": "sports_centre",
+    "nama": "gor galaxy",
+    "name": "Gedung Olah Raga Araya"
+  }
+},
+{
+  "type": "way",
+  "id": 311268583,
+  "center": {
+    "lat": -7.2818041,
+    "lon": 112.7804971
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "Jalan Insinyur Soekarno",
+    "admin_level": "4",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "reinforced_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Kantor Komite Olahraga Nasional",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 311268602,
+  "center": {
+    "lat": -7.2810298,
+    "lon": 112.7803426
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kertajaya Indah No IV / 5 Surabaya",
+    "admin_level": "4",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "100-250",
+    "name": "Kantor Komite Olahraga Nasional Indonesia Cabang Surabaya",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 311432987,
+  "center": {
+    "lat": -7.2549265,
+    "lon": 112.7713769
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "location": "outdoor",
+    "name": "Gardu Induk Kenjeran",
+    "operator": "PT Perusahaan Listrik Negara",
+    "power": "substation",
+    "source": "HOT_InAWARESurvey_2016",
+    "substation": "transmission",
+    "voltage": "150000"
+  }
+},
+{
+  "type": "way",
+  "id": 311610081,
+  "center": {
+    "lat": -7.3127346,
+    "lon": 112.7747240
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kedung Baruk II",
+    "building": "yes",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Taman Pendidikan Alquran Kedung Baruk",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 314525361,
+  "center": {
+    "lat": -7.2720579,
+    "lon": 112.7573913
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Unair Kampus B",
+    "backup_generator": "no",
+    "building": "university",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "250-500",
+    "name": "Lab Pendidikan Hukum Klinik",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 319955885,
+  "center": {
+    "lat": -7.2651008,
+    "lon": 112.6593558
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Lapangan Olahraga Bougenville",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 320141880,
+  "center": {
+    "lat": -7.2264032,
+    "lon": 112.6217118
+  },
+  "tags": {
+    "building": "sports_hall",
+    "building:levels": "4",
+    "name": "Gedung Olahraga Bung Tomo",
+    "name:etymology:wikidata": "Q3181117",
+    "name:etymology:wikipedia": "id:Sutomo"
+  }
+},
+{
+  "type": "way",
+  "id": 326480147,
+  "center": {
+    "lat": -7.2798091,
+    "lon": 112.7342377
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Wage Rudolf Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 327728882,
+  "center": {
+    "lat": -7.2827541,
+    "lon": 112.7370669
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 327728883,
+  "center": {
+    "lat": -7.2845449,
+    "lon": 112.7333978
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 350820460,
+  "center": {
+    "lat": -7.2998295,
+    "lon": 112.6688453
+  },
+  "tags": {
+    "building": "university",
+    "building:levels": "3",
+    "name": "Fakultas Ilmu Keolahragaan",
+    "operator": "Universitas Negeri Surabaya"
+  }
+},
+{
+  "type": "way",
+  "id": 350820462,
+  "center": {
+    "lat": -7.3016383,
+    "lon": 112.6709871
+  },
+  "tags": {
+    "alt_name": "O1",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Fakultas Ilmu Pendidikan",
+    "operator": "Universitas Negeri Surabaya"
+  }
+},
+{
+  "type": "way",
+  "id": 350820493,
+  "center": {
+    "lat": -7.2991085,
+    "lon": 112.6703053
+  },
+  "tags": {
+    "building": "university",
+    "building:levels": "3",
+    "name": "Gedung Olahraga Basket",
+    "operator": "Universitas Negeri Surabaya"
+  }
+},
+{
+  "type": "way",
+  "id": 353154171,
+  "center": {
+    "lat": -7.2801344,
+    "lon": 112.7362635
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Wage Rudolf Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 353154174,
+  "center": {
+    "lat": -7.2806199,
+    "lon": 112.7390885
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Wage Rudolf Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 360643416,
+  "center": {
+    "lat": -7.2407861,
+    "lon": 112.7529768
+  },
+  "tags": {
+    "highway": "trunk",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 360950136,
+  "center": {
+    "lat": -7.2454608,
+    "lon": 112.7690621
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 360950143,
+  "center": {
+    "lat": -7.2474967,
+    "lon": 112.7766878
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 369661668,
+  "center": {
+    "lat": -7.2443454,
+    "lon": 112.7650306
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 369661672,
+  "center": {
+    "lat": -7.2452791,
+    "lon": 112.7688696
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 369661674,
+  "center": {
+    "lat": -7.2498395,
+    "lon": 112.7840657
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 369661675,
+  "center": {
+    "lat": -7.2498978,
+    "lon": 112.7842716
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 379899401,
+  "center": {
+    "lat": -7.2421215,
+    "lon": 112.7572296
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 421620638,
+  "center": {
+    "lat": -7.2379251,
+    "lon": 112.7944942
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur VII",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 421620641,
+  "center": {
+    "lat": -7.2354765,
+    "lon": 112.7931476
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Kenjeran Tengah I",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 421620642,
+  "center": {
+    "lat": -7.2351497,
+    "lon": 112.7930236
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Kenjeran Tengah I",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 421620644,
+  "center": {
+    "lat": -7.2362659,
+    "lon": 112.7929965
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 421621074,
+  "center": {
+    "lat": -7.2322598,
+    "lon": 112.7904051
+  },
+  "tags": {
+    "access": "private",
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Utara V",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 421621076,
+  "center": {
+    "lat": -7.2312444,
+    "lon": 112.7914978
+  },
+  "tags": {
+    "access": "private",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Mentari Kenjeran Utara VIII",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 424619782,
+  "center": {
+    "lat": -7.2639334,
+    "lon": 112.7452851
+  },
+  "tags": {
+    "addr:city": "Embong Kaliasin, Genteng,Surabaya",
+    "addr:postcode": "60271",
+    "addr:street": "Jl. Simpang Dukuh,",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "name": "Balai Pemuda"
+  }
+},
+{
+  "type": "way",
+  "id": 428419179,
+  "center": {
+    "lat": -7.2236920,
+    "lon": 112.6213521
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Komplek Olahraga Bung Tomo",
+    "name:etymology:wikidata": "Q3181117",
+    "name:etymology:wikipedia": "id:Sutomo"
+  }
+},
+{
+  "type": "way",
+  "id": 447609467,
+  "center": {
+    "lat": -7.2507365,
+    "lon": 112.7889380
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Dealer Honda Royal Kenjeran",
+    "shop": "car"
+  }
+},
+{
+  "type": "way",
+  "id": 448068692,
+  "center": {
+    "lat": -7.2330722,
+    "lon": 112.7941651
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Pantai Kenjeran Lama",
+    "backup_generator": "yes",
+    "building": "pumping_station",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "concrete",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:pump": "1,5 kubik/s",
+    "man_made": "pumping_station",
+    "name": "Rumah Pompa Kelurahan Kenjeran",
+    "operator": "Mas Cahyo",
+    "pump:unit": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 448077911,
+  "center": {
+    "lat": -7.2371046,
+    "lon": 112.7946863
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 448077912,
+  "center": {
+    "lat": -7.2282747,
+    "lon": 112.7902364
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 448077913,
+  "center": {
+    "lat": -7.2283082,
+    "lon": 112.7902933
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 448118810,
+  "center": {
+    "lat": -7.2509773,
+    "lon": 112.7935484
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kolonel Sukardi Komplek TNI AU Kenjeran",
+    "amenity": "place_of_worship",
+    "backup_generator": "no",
+    "building": "mosque",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Masjid Al Mi'raj Komplek TNI AU Kenjeran",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "way",
+  "id": 448176203,
+  "center": {
+    "lat": -7.2480709,
+    "lon": 112.7926299
+  },
+  "tags": {
+    "amenity": "post_office",
+    "building": "yes",
+    "name": "Kantor Pos Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 448177866,
+  "center": {
+    "lat": -7.2433170,
+    "lon": 112.7927553
+  },
+  "tags": {
+    "building": "yes",
+    "name": "PLN Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 448233288,
+  "center": {
+    "lat": -7.2663542,
+    "lon": 112.7360198
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Tegalsari 56",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "average",
+    "building:floor": "tekhel",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "TKLB SDLB Yayasan Pendidikan Anak Buta",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 448239904,
+  "center": {
+    "lat": -7.2524394,
+    "lon": 112.7916580
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Super Indo Supermarket Kenjeran",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 448243366,
+  "center": {
+    "lat": -7.2506178,
+    "lon": 112.7537970
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:postcode": "60136",
+    "addr:street": "Jalan Mangga",
+    "building": "yes",
+    "name": "Museum WR Soepratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "opening_hours": "Tu-Su 08:00-15:00",
+    "phone": "+62 31-5013518",
+    "tourism": "museum",
+    "website": "https://bappeko.surabaya.go.id/ecobis/wisata/kategori-detail/161",
+    "wikidata": "Q115860850"
+  }
+},
+{
+  "type": "way",
+  "id": 448262875,
+  "center": {
+    "lat": -7.2527928,
+    "lon": 112.7953676
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 448274040,
+  "center": {
+    "lat": -7.2438717,
+    "lon": 112.7983662
+  },
+  "tags": {
+    "access": "no",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 448274041,
+  "center": {
+    "lat": -7.2438531,
+    "lon": 112.7984856
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 448274042,
+  "center": {
+    "lat": -7.2441918,
+    "lon": 112.7989349
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 448274043,
+  "center": {
+    "lat": -7.2442778,
+    "lon": 112.7990555
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 448290888,
+  "center": {
+    "lat": -7.2396490,
+    "lon": 112.7933675
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Selatan III"
+  }
+},
+{
+  "type": "way",
+  "id": 448294353,
+  "center": {
+    "lat": -7.2411108,
+    "lon": 112.7952791
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Tambak Deres",
+    "amenity": "clinic",
+    "backup_generator": "yes",
+    "building": "clinic",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Puskesmas Kenjeran",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 448294409,
+  "center": {
+    "lat": -7.2405314,
+    "lon": 112.7955857
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Pantai Kenjeran Lama No. 1",
+    "backup_generator": "yes",
+    "building": "school",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": ">500",
+    "name": "SD Negeri Kenjeran 248",
+    "operator:type": "government",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 448294416,
+  "center": {
+    "lat": -7.2388413,
+    "lon": 112.7937210
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Selatan",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 448333174,
+  "center": {
+    "lat": -7.2377906,
+    "lon": 112.7955383
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Pantai Kenjeran",
+    "admin_level": "5",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "UPTD Taman Hiburan Pantai Kenjeran",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 448337874,
+  "center": {
+    "lat": -7.2473801,
+    "lon": 112.7931490
+  },
+  "tags": {
+    "addr:full": "Jalan Wiratno No. 2",
+    "amenity": "school",
+    "name": "SD Negeri Komplek Kenjeran II",
+    "operator:type": "government",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 448343718,
+  "center": {
+    "lat": -7.2505480,
+    "lon": 112.7914375
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:housenumber": "27",
+    "addr:postcode": "60113",
+    "addr:street": "Jalan Gading Pantai I",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Andry Palace Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 448426828,
+  "center": {
+    "lat": -7.2389270,
+    "lon": 112.7947170
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Timur VIII"
+  }
+},
+{
+  "type": "way",
+  "id": 448444538,
+  "center": {
+    "lat": -7.2519783,
+    "lon": 112.7735281
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Karang Empat Besar",
+    "backup_generator": "no",
+    "building": "sports_centre",
+    "building:condition": "average",
+    "building:floor": "tekhel",
+    "building:levels": "1",
+    "building:roof": "tin",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "leisure": "sports_centre",
+    "name": "Gedung Olah Raga Karang Empat"
+  }
+},
+{
+  "type": "way",
+  "id": 448456759,
+  "center": {
+    "lat": -7.2407183,
+    "lon": 112.7975165
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan",
+    "backup_generator": "yes",
+    "building": "pumping_station",
+    "building:condition": "average",
+    "building:floor": "cement",
+    "building:levels": "1",
+    "building:roof": "tin",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:pump": "150 kubik / menit",
+    "man_made": "pumping_station",
+    "name": "Rumah Pompa Kenjeran",
+    "operator": "Pak Kardin",
+    "pump:unit": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 448471863,
+  "center": {
+    "lat": -7.2310560,
+    "lon": 112.7915389
+  },
+  "tags": {
+    "access": "private",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Mentari Kenjeran Utara IX",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 448476029,
+  "center": {
+    "lat": -7.2704976,
+    "lon": 112.7455638
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kayoon",
+    "admin_level": "4",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Dinas Pemuda dan Olah Raga Provinsi Jawa Timur",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 448770100,
+  "center": {
+    "lat": -7.2874083,
+    "lon": 112.7845220
+  },
+  "tags": {
+    "addr:full": "Jalan Gebang Putih No.5",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Anak-Anak Buta",
+    "operator:type": "private",
+    "school:type_idn": "smp"
+  }
+},
+{
+  "type": "way",
+  "id": 448773016,
+  "center": {
+    "lat": -7.2724612,
+    "lon": 112.7642118
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Jojoran I",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Yayasan Pendidikan 45 Surabaya",
+    "operator:type": "private",
+    "school:type_idn": "sma"
+  }
+},
+{
+  "type": "way",
+  "id": 449075121,
+  "center": {
+    "lat": -7.2255837,
+    "lon": 112.7875169
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Pantai Kenjeran Lama"
+  }
+},
+{
+  "type": "way",
+  "id": 449077700,
+  "center": {
+    "lat": -7.2341418,
+    "lon": 112.7851431
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Bulak Kenjeran Gang III",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 449149278,
+  "center": {
+    "lat": -7.2562170,
+    "lon": 112.7429642
+  },
+  "tags": {
+    "building": "yes",
+    "historic_name": "Villa Rivierzicht",
+    "name": "Museum Pendidikan",
+    "opening_hours": "Tu-Su 08:00-21:00",
+    "operator": "Pemerintah Kota Surabaya",
+    "operator:type": "public",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 449152114,
+  "center": {
+    "lat": -7.2407240,
+    "lon": 112.7954594
+  },
+  "tags": {
+    "addr:full": "Jalan Tambak Deres",
+    "admin_level": "7",
+    "name": "Kantor Kelurahan Kenjeran",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 449480718,
+  "center": {
+    "lat": -7.2798918,
+    "lon": 112.7347673
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Wage Rudolf Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 449480719,
+  "center": {
+    "lat": -7.2798653,
+    "lon": 112.7345866
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Jalan Wage Rudolf Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman"
+  }
+},
+{
+  "type": "way",
+  "id": 449622321,
+  "center": {
+    "lat": -7.2143062,
+    "lon": 112.7787508
+  },
+  "tags": {
+    "access:roof": "no",
+    "backup_generator": "yes",
+    "building": "sports_centre",
+    "building:condition": "average",
+    "building:floor": "cement",
+    "building:levels": "1",
+    "building:roof": "tin",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "leisure": "sports_centre",
+    "name": "Fasilitas Olahraga BPWS",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 449624567,
+  "center": {
+    "lat": -7.2330884,
+    "lon": 112.7851078
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Bulak Kenjeran",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 449628426,
+  "center": {
+    "lat": -7.2217964,
+    "lon": 112.7781074
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Nambangan No. 7",
+    "amenity": "police",
+    "backup_generator": "yes",
+    "building": "police",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Polsek Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 449629335,
+  "center": {
+    "lat": -7.2508586,
+    "lon": 112.7406507
+  },
+  "tags": {
+    "building": "yes",
+    "description": "Free registration via https://tiketwisata.surabaya.go.id/ required.",
+    "fee": "no",
+    "name": "Rumah Kelahiran Bung Karno",
+    "name:en": "Birth house of Soekarno",
+    "tourism": "museum",
+    "website": "https://tiketwisata.surabaya.go.id/"
+  }
+},
+{
+  "type": "way",
+  "id": 449629491,
+  "center": {
+    "lat": -7.2520229,
+    "lon": 112.7401617
+  },
+  "tags": {
+    "addr:full": "makam peneleh 70-76",
+    "amenity": "school",
+    "building": "school",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Lembaga Pendidikan Ma'Arif NU",
+    "operator:type": "private",
+    "school:type_idn": "sma"
+  }
+},
+{
+  "type": "way",
+  "id": 449652746,
+  "center": {
+    "lat": -7.2229404,
+    "lon": 112.7761249
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kantor Samsat Kenjeran",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 449665949,
+  "center": {
+    "lat": -7.2573465,
+    "lon": 112.7430200
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:full": "Jalan Genteng Kali",
+    "addr:housenumber": "33",
+    "addr:postcode": "60275",
+    "addr:street": "Jalan Genteng Kali",
+    "admin_level": "4",
+    "name": "Dinas Pendidikan Provinsi Jawa Timur",
+    "office": "government",
+    "opening_hours": "Senin - Jum'at 07.00 - 15.30 | Sabtu 07.00 - 12.30 | Minggu Tutup",
+    "phone": "+62 31 5342706",
+    "website": "https://dindik.jatimprov.go.id/"
+  }
+},
+{
+  "type": "way",
+  "id": 449819776,
+  "center": {
+    "lat": -7.2266761,
+    "lon": 112.7755906
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan KH M.Nur",
+    "admin_level": "6",
+    "backup_generator": "no",
+    "building": "subdistrict_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "250-500",
+    "name": "Kantor Kecamatan Kenjeran",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 449826287,
+  "center": {
+    "lat": -7.2510600,
+    "lon": 112.7871404
+  },
+  "tags": {
+    "brand": "Toyota",
+    "brand:wikidata": "Q53268",
+    "building": "yes",
+    "name": "Toyota Auto 2000 Kenjeran",
+    "shop": "car"
+  }
+},
+{
+  "type": "way",
+  "id": 449835815,
+  "center": {
+    "lat": -7.2765646,
+    "lon": 112.7332256
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kupang Segunting III No 12A",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "SD Negeri Dr. Soetomo I",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "operator:type": "government",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 450294988,
+  "center": {
+    "lat": -7.2386688,
+    "lon": 112.7526496
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Simolawang Baru Selatan",
+    "addr:street": "Jalan Simolawang Baru V",
+    "backup_generator": "no",
+    "building": "sports_centre",
+    "building:condition": "average",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": ">500",
+    "leisure": "sports_centre",
+    "name": "GOR Olahraga China",
+    "name:en": "GOR Sahabat",
+    "sport": "athletics"
+  }
+},
+{
+  "type": "way",
+  "id": 450298083,
+  "center": {
+    "lat": -7.2848350,
+    "lon": 112.7327452
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 450298084,
+  "center": {
+    "lat": -7.2836795,
+    "lon": 112.7349695
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 450298085,
+  "center": {
+    "lat": -7.2838345,
+    "lon": 112.7350525
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 450298086,
+  "center": {
+    "lat": -7.2847052,
+    "lon": 112.7330378
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 450298087,
+  "center": {
+    "lat": -7.2847116,
+    "lon": 112.7326849
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 450298088,
+  "center": {
+    "lat": -7.2840285,
+    "lon": 112.7341854
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 450298089,
+  "center": {
+    "lat": -7.2845759,
+    "lon": 112.7329755
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 450298090,
+  "center": {
+    "lat": -7.2841767,
+    "lon": 112.7342515
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 450318401,
+  "center": {
+    "lat": -7.3011688,
+    "lon": 112.8059778
+  },
+  "tags": {
+    "addr:full": "Jalan Keputih Tegal Timur Baru",
+    "leisure": "pitch",
+    "name": "Lapangan Olahraga Futsal, Bulutangkis, Voli",
+    "sport": "badminton"
+  }
+},
+{
+  "type": "way",
+  "id": 450329827,
+  "center": {
+    "lat": -7.2506908,
+    "lon": 112.7878432
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 450329828,
+  "center": {
+    "lat": -7.2465780,
+    "lon": 112.7730540
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 450529576,
+  "center": {
+    "lat": -7.2867273,
+    "lon": 112.7310688
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:street": "Pakis Gelora III",
+    "building": "yes",
+    "museum": "local",
+    "name": "Museum Olahraga Surabaya",
+    "name:en": "Surabaya Sports Museum",
+    "operator": "Pemerintah Kota Surabaya",
+    "operator:type": "government",
+    "tactile_paving": "yes",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q115864210",
+    "wikipedia": "id:Museum Olahraga Surabaya"
+  }
+},
+{
+  "type": "way",
+  "id": 450547098,
+  "center": {
+    "lat": -7.3021319,
+    "lon": 112.7683302
+  },
+  "tags": {
+    "addr:full": "Jalan Nginden 6",
+    "leisure": "pitch",
+    "name": "Lapangan Olahraga RW 5",
+    "sport": "volleyball"
+  }
+},
+{
+  "type": "way",
+  "id": 450692623,
+  "center": {
+    "lat": -7.2508454,
+    "lon": 112.7434814
+  },
+  "tags": {
+    "addr:full": "jalan undaan kulon 57-59",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Trisila",
+    "operator:type": "private",
+    "school:type_idn": "sd,smp,sma"
+  }
+},
+{
+  "type": "way",
+  "id": 450771989,
+  "center": {
+    "lat": -7.2517274,
+    "lon": 112.7862651
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran 516",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 450771990,
+  "center": {
+    "lat": -7.2515830,
+    "lon": 112.7858792
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran Permai",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 450988738,
+  "center": {
+    "lat": -7.3069541,
+    "lon": 112.7388942
+  },
+  "tags": {
+    "addr:full": "Jalan Gadung 3 nomor 7",
+    "amenity": "school",
+    "name": "Komplek Pendidikan Muhammadiyah Gadung",
+    "operator:type": "private",
+    "school:type_idn": "sma"
+  }
+},
+{
+  "type": "way",
+  "id": 451275555,
+  "center": {
+    "lat": -7.2152741,
+    "lon": 112.7592973
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Bulak Rukem I",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Yayasan Pendidikan Islam Al Masyitoh",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 451283935,
+  "center": {
+    "lat": -7.2313881,
+    "lon": 112.7740096
+  },
+  "tags": {
+    "addr:full": "Jalan Kedung Cowek",
+    "amenity": "school",
+    "name": "Yayasan pendidikan KB-TK-SD-SMP Taman Belajar",
+    "operator:type": "private",
+    "school:type_idn": "sd,smp"
+  }
+},
+{
+  "type": "way",
+  "id": 451286550,
+  "center": {
+    "lat": -7.2781761,
+    "lon": 112.7364464
+  },
+  "tags": {
+    "addr:full": "Jalan Grudo V / 10 B",
+    "amenity": "school",
+    "backup_generator": "no",
+    "capacity": "100-250",
+    "name": "SDN DR SUTOMO IX",
+    "operator:type": "government",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 451286577,
+  "center": {
+    "lat": -7.2778405,
+    "lon": 112.7362789
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Grudo",
+    "admin_level": "6",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "cement",
+    "building:levels": "2",
+    "building:roof": "tin",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "<50",
+    "name": "PMK Dr Soetomo",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 451286578,
+  "center": {
+    "lat": -7.2773515,
+    "lon": 112.7341031
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kupang Segunting II No. 22",
+    "amenity": "clinic",
+    "backup_generator": "yes",
+    "building": "clinic",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Puskesmas Dr. Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 451292277,
+  "center": {
+    "lat": -7.3282039,
+    "lon": 112.7117344
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Kebonsari Tengah",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Lembaga Pendidikan Ma'arif",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 451296655,
+  "center": {
+    "lat": -7.2199644,
+    "lon": 112.7525190
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Wonokusumo Tengah No. 53",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "<50",
+    "name": "Kantor Kelompok Kerja MI dan Pengawas Pendidikan Agama Islam Kec. Semampir",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 451664202,
+  "center": {
+    "lat": -7.2632515,
+    "lon": 112.6731104
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Bumi Indah",
+    "admin_level": "4",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Dinas Pendidikan, UPT PPPK",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 451670987,
+  "center": {
+    "lat": -7.3426837,
+    "lon": 112.7967365
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Taman Gunung Anyar Timur 1 Nomer 2, 4, 6",
+    "amenity": "kindergarten",
+    "backup_generator": "no",
+    "building": "kindergarten",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Lembaga Pendidikan Shafira",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 451672394,
+  "center": {
+    "lat": -7.2242448,
+    "lon": 112.7269731
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Tanjung Sadari No. 57",
+    "amenity": "clinic",
+    "backup_generator": "no",
+    "building": "clinic",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "250-500",
+    "name": "Poli Umum Dr. Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 451674214,
+  "center": {
+    "lat": -7.3361850,
+    "lon": 112.7702159
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "jalan rungkut menanggal tengah nomer 135",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "250-500",
+    "name": "Yayasan Pendidikan Etika Dharma",
+    "operator:type": "private",
+    "school:type_idn": "smp"
+  }
+},
+{
+  "type": "way",
+  "id": 451857612,
+  "center": {
+    "lat": -7.3008320,
+    "lon": 112.7259164
+  },
+  "tags": {
+    "building": "sports_centre",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "1",
+    "building:roof": "asbestos",
+    "building:structure": "steel_frame",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Gedung Olahraga Kodam V/ Brawijaya"
+  }
+},
+{
+  "type": "way",
+  "id": 452033015,
+  "center": {
+    "lat": -7.2291376,
+    "lon": 112.7426965
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "SD-MI Cokroaminoto",
+    "name:etymology:wikidata": "Q2603591",
+    "name:etymology:wikipedia": "id:Oemar Said Tjokroaminoto",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 452343149,
+  "center": {
+    "lat": -7.2404645,
+    "lon": 112.7560477
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran Gang VI",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 452343150,
+  "center": {
+    "lat": -7.2409212,
+    "lon": 112.7558961
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran Gang V",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 452343151,
+  "center": {
+    "lat": -7.2409394,
+    "lon": 112.7565537
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran V A",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 452343152,
+  "center": {
+    "lat": -7.2407467,
+    "lon": 112.7565577
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran VI A",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 452343153,
+  "center": {
+    "lat": -7.2405029,
+    "lon": 112.7565498
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran VI B",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 452343154,
+  "center": {
+    "lat": -7.2400006,
+    "lon": 112.7561520
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran VIII",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 452343155,
+  "center": {
+    "lat": -7.2401824,
+    "lon": 112.7561181
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran VII",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 453631140,
+  "center": {
+    "lat": -7.3096458,
+    "lon": 112.6527133
+  },
+  "tags": {
+    "addr:full": "Jalan Wisma Lidah Kulon B 114",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "<50",
+    "name": "Yayasan Pendidikan Al-Hikmah",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 453646406,
+  "center": {
+    "lat": -7.3013739,
+    "lon": 112.7355688
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Pulo Wonokromo Nomor 87",
+    "building": "yes",
+    "building:condition": "poor",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Yayasan Pendidikan Islam Yapisthon",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 453651424,
+  "center": {
+    "lat": -7.3163037,
+    "lon": 112.7244127
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Ketintang Wiyata No. XV",
+    "admin_level": "4",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "50-100",
+    "name": "Lembaga Penjamin Mutu Pendidikan Provinsi Jawa Timur",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 453651473,
+  "center": {
+    "lat": -7.3130168,
+    "lon": 112.7291236
+  },
+  "tags": {
+    "building": "university",
+    "name": "Program Studi S1 Pendidikan IPS, Universitas Negeri Surabaya"
+  }
+},
+{
+  "type": "way",
+  "id": 453651987,
+  "center": {
+    "lat": -7.3165800,
+    "lon": 112.7259488
+  },
+  "tags": {
+    "building": "university",
+    "name": "Gedung A3 Pendidikan Kesejahteraan Keluarga UNESA"
+  }
+},
+{
+  "type": "way",
+  "id": 453652128,
+  "center": {
+    "lat": -7.3149657,
+    "lon": 112.7258633
+  },
+  "tags": {
+    "building": "university",
+    "name": "Gedung C12 Prodi S1 Pendidikan IPA FMIPA Unesa"
+  }
+},
+{
+  "type": "way",
+  "id": 455468260,
+  "center": {
+    "lat": -7.3296436,
+    "lon": 112.7246832
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:city": "Surabaya",
+    "addr:full": "Jalan Gayung Kebonsari No.48",
+    "addr:housenumber": "50",
+    "addr:postcode": "60235",
+    "addr:street": "Jl. Gayung Kebonsari Raya No.50, Gayungan",
+    "admin_level": "5",
+    "backup_generator": "no",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "description": "Koordinat: -7.330044, 112.725310",
+    "government": "yes",
+    "name": "Kementerian PUPR Balai Pendidikan Dan Pelatihan Wilayah VI",
+    "office": "government",
+    "opening_hours": "Mo-Th 08:00-16:30; Fr 08:00-17:00",
+    "phone": "+62 31 8292336",
+    "website": "https://pu.go.id/"
+  }
+},
+{
+  "type": "way",
+  "id": 455598871,
+  "center": {
+    "lat": -7.3234598,
+    "lon": 112.6594348
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Bangkingan 16",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Yayasan Pendidikan Nurul Huda (RA MI SMP)",
+    "operator:type": "private",
+    "school:type_idn": "sd,smp"
+  }
+},
+{
+  "type": "way",
+  "id": 455686394,
+  "center": {
+    "lat": -7.2756939,
+    "lon": 112.7204376
+  },
+  "tags": {
+    "addr:full": "Jalan Putat Jaya Sekolahan 70-13",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Islam Bahrul Ulum",
+    "operator:type": "private",
+    "religion": "muslim",
+    "school:type_idn": "sd,sma"
+  }
+},
+{
+  "type": "way",
+  "id": 456282380,
+  "center": {
+    "lat": -7.3234347,
+    "lon": 112.6606764
+  },
+  "tags": {
+    "addr:full": "Jalan Raya Bangkingan No. 6",
+    "amenity": "school",
+    "name": "Lembaga Pendidikan Islam At Taqwa",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 456485229,
+  "center": {
+    "lat": -7.3203580,
+    "lon": 112.7412819
+  },
+  "tags": {
+    "addr:full": "Jalan Jemursari II NO. 33",
+    "admin_level": "5",
+    "building": "government_office",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Dinas Pendidikan UPTD Bina Pengelolaan Sekolah"
+  }
+},
+{
+  "type": "way",
+  "id": 457831758,
+  "center": {
+    "lat": -7.3314851,
+    "lon": 112.7464874
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "Jalan Kutisari 9 No 30",
+    "backup_generator": "no",
+    "building": "sports_centre",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "250-500",
+    "leisure": "sports_centre",
+    "name": "Gedung Olahraga Sasana Krida"
+  }
+},
+{
+  "type": "way",
+  "id": 457832020,
+  "center": {
+    "lat": -7.3316414,
+    "lon": 112.7462505
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "Jalan Kutisari 9 No 30",
+    "backup_generator": "no",
+    "building": "sports_centre",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "100-250",
+    "leisure": "sports_centre",
+    "name": "Gedung Olahraga Sasana Krida"
+  }
+},
+{
+  "type": "way",
+  "id": 458009013,
+  "center": {
+    "lat": -7.2766118,
+    "lon": 112.7227631
+  },
+  "tags": {
+    "addr:full": "Jalan Girilaya VIII No. 48",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Setya Budhi",
+    "operator:type": "private",
+    "school:type_idn": "smp"
+  }
+},
+{
+  "type": "way",
+  "id": 458610095,
+  "center": {
+    "lat": -7.3265720,
+    "lon": 112.7494957
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "Jalan Kendangsari 41",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:levels": "3",
+    "building:roof": "concrete",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "100-250",
+    "name": "Yayasan Pendidikan Islam (SD Maarif NU Iskandar Said)",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 458610242,
+  "center": {
+    "lat": -7.3266705,
+    "lon": 112.7481885
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "Jalan Kendangsari Gang II",
+    "amenity": "kindergarten",
+    "backup_generator": "no",
+    "building": "kindergarten",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "concrete",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "50-100",
+    "name": "Lembaga Pendidikan Al Quran dan Diniyah",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 459917155,
+  "center": {
+    "lat": -7.3181765,
+    "lon": 112.7588621
+  },
+  "tags": {
+    "addr:full": "Jalan Tenggilis Kauman 28",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Kyai Hasyim ( KB TK SD SMP )",
+    "operator:type": "private",
+    "school:type_idn": "sd,smp"
+  }
+},
+{
+  "type": "way",
+  "id": 459976941,
+  "center": {
+    "lat": -7.2855833,
+    "lon": 112.7137151
+  },
+  "tags": {
+    "addr:full": "Jalan Dukuh Kupang Barat",
+    "leisure": "pitch",
+    "name": "Lapangan Olah Raga RW 3 Dukuh Kupang",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 460487799,
+  "center": {
+    "lat": -7.3236333,
+    "lon": 112.7526381
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "Jalan Kendangsari 146",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "50-100",
+    "name": "Yayasan Pendidikan Islam Al Mufidah",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 460655132,
+  "center": {
+    "lat": -7.3337560,
+    "lon": 112.7661562
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Rungkut Tengah I B",
+    "amenity": "kindergarten",
+    "backup_generator": "no",
+    "building": "kindergarten",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "<50",
+    "name": "Yayasan Pendidikan Putra Indonesia",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 461332683,
+  "center": {
+    "lat": -7.3399622,
+    "lon": 112.7245206
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Menanggal IV No.31",
+    "amenity": "school",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "50-100",
+    "name": "Yayasan Pendidikan Ittaqu (MTs Ittaqu)",
+    "operator:type": "private",
+    "school:type_idn": "smp"
+  }
+},
+{
+  "type": "way",
+  "id": 461332774,
+  "center": {
+    "lat": -7.3399181,
+    "lon": 112.7240039
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Menanggal IV No.31",
+    "amenity": "school",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "concrete",
+    "capacity:persons": "50-100",
+    "name": "Yayasan Pendidikan Ittaqu (MA Ittaqu)",
+    "operator:type": "private",
+    "school:type_idn": "sma"
+  }
+},
+{
+  "type": "way",
+  "id": 462285607,
+  "center": {
+    "lat": -7.2347012,
+    "lon": 112.6306079
+  },
+  "tags": {
+    "addr:full": "Jalan Pondok Benowo Indah",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Iman Syafi'i",
+    "operator:type": "private",
+    "school:type_idn": "smp,sma"
+  }
+},
+{
+  "type": "way",
+  "id": 462456020,
+  "center": {
+    "lat": -7.3222159,
+    "lon": 112.7752481
+  },
+  "tags": {
+    "addr:full": "Jalan Kedungasem Nomor 47-49",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Islam Jiwa Nala",
+    "operator:type": "swasta",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 462460478,
+  "center": {
+    "lat": -7.3275616,
+    "lon": 112.7750188
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Lapangan Olah raga SMA Negeri 17",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 462498476,
+  "center": {
+    "lat": -7.2431126,
+    "lon": 112.7610361
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 462498480,
+  "center": {
+    "lat": -7.2431433,
+    "lon": 112.7607476
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 462498482,
+  "center": {
+    "lat": -7.2430416,
+    "lon": 112.7607814
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 462498519,
+  "center": {
+    "lat": -7.2432090,
+    "lon": 112.7609987
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 464566820,
+  "center": {
+    "lat": -7.2682181,
+    "lon": 112.7583031
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:full": "Jalan Mayjen Prof. Dr. Moestopo No.6-8, Airlangga, Kec. Gubeng, Kota SBY, Jawa Timur 60286",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "RSUD Dr. Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "official_name": "Rumah Sakit Umum Daerah Dr. Soetomo",
+    "operator:type": "government",
+    "website": "https://rsudrsoetomo.jatimprov.go.id/"
+  }
+},
+{
+  "type": "way",
+  "id": 464650900,
+  "center": {
+    "lat": -7.3005833,
+    "lon": 112.7248088
+  },
+  "tags": {
+    "addr:full": "Jalan Hayam Wuruk",
+    "leisure": "sports_centre",
+    "name": "Sarana Olahraga Kodam V/ Brawijaya"
+  }
+},
+{
+  "type": "way",
+  "id": 465113132,
+  "center": {
+    "lat": -7.3053611,
+    "lon": 112.7634398
+  },
+  "tags": {
+    "addr:full": "Jalan Jangkungan I No 20",
+    "amenity": "school",
+    "name": "Yayasan Pendidikan Baitul Mukmin",
+    "operator:type": "private",
+    "school:type_idn": "sd"
+  }
+},
+{
+  "type": "way",
+  "id": 465335042,
+  "center": {
+    "lat": -7.2675033,
+    "lon": 112.6773688
+  },
+  "tags": {
+    "admin_level": "4",
+    "name": "Balai Pendidikan dan Pelatihan Provinsi Jawa Timur",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 465356453,
+  "center": {
+    "lat": -7.2672832,
+    "lon": 112.7602372
+  },
+  "tags": {
+    "addr:full": "Jalan Karang Menjangan Nomor 12",
+    "amenity": "college",
+    "name": "Sekolah Tinggi Kesehatan Yayasan RSUD Dr Soetomo",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 465356460,
+  "center": {
+    "lat": -7.2672161,
+    "lon": 112.7603343
+  },
+  "tags": {
+    "access:roof": "yes",
+    "amenity": "university",
+    "building": "yes",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "2",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "Kebidanan Sutomo Poltekkes Kemenkes Surabaya",
+    "name:etymology:wikidata": "Q3181117",
+    "name:etymology:wikipedia": "id:Sutomo"
+  }
+},
+{
+  "type": "way",
+  "id": 465363886,
+  "center": {
+    "lat": -7.2612557,
+    "lon": 112.6872199
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Lapangan Olahraga SD Tandes",
+    "sport": "volleyball"
+  }
+},
+{
+  "type": "way",
+  "id": 466326007,
+  "center": {
+    "lat": -7.2504093,
+    "lon": 112.7860890
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 466326277,
+  "center": {
+    "lat": -7.2486230,
+    "lon": 112.7800816
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 466326278,
+  "center": {
+    "lat": -7.2492314,
+    "lon": 112.7820551
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 467065103,
+  "center": {
+    "lat": -7.2364519,
+    "lon": 112.7910011
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 467065104,
+  "center": {
+    "lat": -7.2364545,
+    "lon": 112.7910878
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 467069629,
+  "center": {
+    "lat": -7.2378302,
+    "lon": 112.7949755
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur VIII",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 467069630,
+  "center": {
+    "lat": -7.2373506,
+    "lon": 112.7943168
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur VI",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 467093618,
+  "center": {
+    "lat": -7.2344069,
+    "lon": 112.7916090
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Tengah",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 467108541,
+  "center": {
+    "lat": -7.2326407,
+    "lon": 112.7904024
+  },
+  "tags": {
+    "access": "private",
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Utara III",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 467116174,
+  "center": {
+    "lat": -7.2326478,
+    "lon": 112.7852669
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcar": "yes",
+    "motorcycle": "yes",
+    "name": "Jalan Bulak Kenjeran Gang I",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 467117568,
+  "center": {
+    "lat": -7.3192599,
+    "lon": 112.7691237
+  },
+  "tags": {
+    "access:roof": "yes",
+    "addr:full": "jalan Mejoyo 1/2",
+    "amenity": "school",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "50-100",
+    "name": "Yayasan Pendidikan Islam TARUNA",
+    "operator:type": "private",
+    "school:type_idn": "sma"
+  }
+},
+{
+  "type": "way",
+  "id": 468216769,
+  "center": {
+    "lat": -7.3077988,
+    "lon": 112.7554880
+  },
+  "tags": {
+    "addr:full": "Jalan Sidosermo Gang Puskesmas",
+    "leisure": "pitch",
+    "name": "Lapangan Olahraga Resmi YPPAY ADINDA dan PORPI",
+    "sport": "athletics"
+  }
+},
+{
+  "type": "way",
+  "id": 468232000,
+  "center": {
+    "lat": -7.2251262,
+    "lon": 112.7873425
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 469305821,
+  "center": {
+    "lat": -7.3347823,
+    "lon": 112.7329698
+  },
+  "tags": {
+    "addr:full": "Jalan Siwalankerto Utara 56",
+    "amenity": "school",
+    "name": "Lembaga Pendidikan Unggulan PP Amanatul Ummah",
+    "operator:type": "private",
+    "school:type_idn": "smp"
+  }
+},
+{
+  "type": "way",
+  "id": 470936375,
+  "center": {
+    "lat": -7.2733702,
+    "lon": 112.7632029
+  },
+  "tags": {
+    "addr:full": "Jalan Jojoran IV",
+    "amenity": "school",
+    "name": "SMK Dr Soetomo",
+    "operator:type": "private",
+    "school:type_idn": "sma"
+  }
+},
+{
+  "type": "way",
+  "id": 471152688,
+  "center": {
+    "lat": -7.2399204,
+    "lon": 112.7558565
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "living_street",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran VIII",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 472868251,
+  "center": {
+    "lat": -7.3864131,
+    "lon": 112.7284125
+  },
+  "tags": {
+    "building": "yes",
+    "name": "UPTD Dinas Pendidikan Gedangan",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 486891854,
+  "center": {
+    "lat": -7.2405641,
+    "lon": 112.7945524
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Terminal Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 491363268,
+  "center": {
+    "lat": -7.2889158,
+    "lon": 112.7849824
+  },
+  "tags": {
+    "admin_level": "4",
+    "name": "Balai Pengembangan Pendidikan Nonformal dan Informal",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 491503296,
+  "center": {
+    "lat": -7.2984241,
+    "lon": 112.7651922
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:housenumber": "84",
+    "addr:street": "Jl. Semolowaru",
+    "amenity": "university",
+    "name": "Universitas Dr. Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "phone": "+62 31 5924452",
+    "website": "https://www.unitomo.ac.id/"
+  }
+},
+{
+  "type": "way",
+  "id": 506730062,
+  "center": {
+    "lat": -7.1676995,
+    "lon": 112.6531811
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Dinas Pendidikan Kab Gresik"
+  }
+},
+{
+  "type": "way",
+  "id": 506730099,
+  "center": {
+    "lat": -7.1674940,
+    "lon": 112.6532285
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Dinas Pendidikan Kab Gresik"
+  }
+},
+{
+  "type": "way",
+  "id": 545174271,
+  "center": {
+    "lat": -7.2785192,
+    "lon": 112.7404877
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Cokroaminoto",
+    "name:etymology:wikidata": "Q2603591",
+    "name:etymology:wikipedia": "id:Oemar Said Tjokroaminoto",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 577947497,
+  "center": {
+    "lat": -7.2251232,
+    "lon": 112.7874173
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 580384356,
+  "center": {
+    "lat": -7.2315621,
+    "lon": 112.7913481
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Tengah",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 580687841,
+  "center": {
+    "lat": -7.2372440,
+    "lon": 112.7933456
+  },
+  "tags": {
+    "highway": "path",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur V",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 581738286,
+  "center": {
+    "lat": -7.2409446,
+    "lon": 112.7566817
+  },
+  "tags": {
+    "highway": "living_street",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran V A",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "unpaved",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 582783132,
+  "center": {
+    "lat": -7.2522532,
+    "lon": 112.7989285
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582783149,
+  "center": {
+    "lat": -7.2448081,
+    "lon": 112.7993704
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582783161,
+  "center": {
+    "lat": -7.2448270,
+    "lon": 112.7989382
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 582783185,
+  "center": {
+    "lat": -7.2447305,
+    "lon": 112.8002074
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582783186,
+  "center": {
+    "lat": -7.2457225,
+    "lon": 112.7989577
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582783200,
+  "center": {
+    "lat": -7.2438759,
+    "lon": 112.7983450
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 582831260,
+  "center": {
+    "lat": -7.2446984,
+    "lon": 112.7989433
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 582831261,
+  "center": {
+    "lat": -7.2466209,
+    "lon": 112.8003444
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582831264,
+  "center": {
+    "lat": -7.2446238,
+    "lon": 112.7988335
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 582831265,
+  "center": {
+    "lat": -7.2457175,
+    "lon": 112.7990948
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582844958,
+  "center": {
+    "lat": -7.2513920,
+    "lon": 112.7989196
+  },
+  "tags": {
+    "access": "private",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 582844961,
+  "center": {
+    "lat": -7.2499169,
+    "lon": 112.7989213
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 583066697,
+  "center": {
+    "lat": -7.2465838,
+    "lon": 112.8015549
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 583066699,
+  "center": {
+    "lat": -7.2445134,
+    "lon": 112.8010925
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 583066700,
+  "center": {
+    "lat": -7.2446099,
+    "lon": 112.8002555
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 583432896,
+  "center": {
+    "lat": -7.2854307,
+    "lon": 112.7314956
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 583891532,
+  "center": {
+    "lat": -7.2781358,
+    "lon": 112.7397419
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Taman Cokroaminoto",
+    "name:etymology:wikidata": "Q2603591",
+    "name:etymology:wikipedia": "id:Oemar Said Tjokroaminoto",
+    "oneway": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 585094830,
+  "center": {
+    "lat": -7.3967379,
+    "lon": 112.7624927
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Balai Pengembangan Media Televisi Pendidikan"
+  }
+},
+{
+  "type": "way",
+  "id": 631159486,
+  "center": {
+    "lat": -7.3502525,
+    "lon": 112.6907719
+  },
+  "tags": {
+    "addr:city": "Sidoarjo",
+    "addr:street": "Jl. Raya Ngelom",
+    "building": "school",
+    "name": "YAYASAN PENDIDIKAN MAARIF"
+  }
+},
+{
+  "type": "way",
+  "id": 638543163,
+  "center": {
+    "lat": -7.3026036,
+    "lon": 112.7082371
+  },
+  "tags": {
+    "landuse": "military",
+    "name": "Komando Pendidikan Marinir"
+  }
+},
+{
+  "type": "way",
+  "id": 642940582,
+  "center": {
+    "lat": -7.2428662,
+    "lon": 112.7918449
+  },
+  "tags": {
+    "landuse": "military",
+    "military": "barracks",
+    "name": "Rumdis TNI AL Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 669873141,
+  "center": {
+    "lat": -7.2221530,
+    "lon": 112.7153137
+  },
+  "tags": {
+    "landuse": "military",
+    "name": "Lembaga Pendidikan TNI AL",
+    "official_name": "Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI Angkatan Laut",
+    "short_name": "Kobangdikal"
+  }
+},
+{
+  "type": "way",
+  "id": 685512746,
+  "center": {
+    "lat": -7.2611270,
+    "lon": 112.7438437
+  },
+  "tags": {
+    "addr:city": "Surabaya",
+    "addr:postcode": "60272",
+    "addr:street": "Jl. Ketabang Kali No.6, Ketabang, Genteng, Kota SBY, Jawa Timur",
+    "leisure": "park",
+    "name": "Taman Prestasi"
+  }
+},
+{
+  "type": "way",
+  "id": 705669520,
+  "center": {
+    "lat": -7.2489603,
+    "lon": 112.8022525
+  },
+  "tags": {
+    "access": "private",
+    "covered": "yes",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 705669521,
+  "center": {
+    "lat": -7.2487299,
+    "lon": 112.8021876
+  },
+  "tags": {
+    "access": "no",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 718780202,
+  "center": {
+    "lat": -7.2497049,
+    "lon": 112.7843376
+  },
+  "tags": {
+    "alt_name": "Jalan Lingkar Luar Timur Tengah;Middle East Ring Road",
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "short_name": "MERR"
+  }
+},
+{
+  "type": "way",
+  "id": 718780204,
+  "center": {
+    "lat": -7.2499579,
+    "lon": 112.7844956
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 718780205,
+  "center": {
+    "lat": -7.2513481,
+    "lon": 112.7893854
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 718780206,
+  "center": {
+    "lat": -7.2522095,
+    "lon": 112.7932877
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 723250279,
+  "center": {
+    "lat": -7.2407039,
+    "lon": 112.7542509
+  },
+  "tags": {
+    "access": "private",
+    "highway": "residential",
+    "import": "yes",
+    "name": "Jalan Kenjeran Gang II",
+    "source": "digitalglobe"
+  }
+},
+{
+  "type": "way",
+  "id": 755791423,
+  "center": {
+    "lat": -7.2314520,
+    "lon": 112.7908192
+  },
+  "tags": {
+    "access": "permissive",
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Mentari Kenjeran Utara VIII",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 755814157,
+  "center": {
+    "lat": -7.2407125,
+    "lon": 112.7939509
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Selatan",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 756123896,
+  "center": {
+    "lat": -7.2488726,
+    "lon": 112.8022251
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 756123897,
+  "center": {
+    "lat": -7.2485911,
+    "lon": 112.8020783
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 771556237,
+  "center": {
+    "lat": -7.2413429,
+    "lon": 112.7551085
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 771556238,
+  "center": {
+    "lat": -7.2409890,
+    "lon": 112.7539297
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 771556239,
+  "center": {
+    "lat": -7.2410835,
+    "lon": 112.7538905
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 771556240,
+  "center": {
+    "lat": -7.2414533,
+    "lon": 112.7550666
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 771591657,
+  "center": {
+    "lat": -7.2815505,
+    "lon": 112.7398133
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Jalan Dokter Soetomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 784664351,
+  "center": {
+    "lat": -7.2513870,
+    "lon": 112.7850088
+  },
+  "tags": {
+    "addr:full": "Jalan Kenjeran Nomer 506",
+    "amenity": "hospital",
+    "name": "Rumah Sakit Mitra Keluarga Kenjeran",
+    "operator:type": "private",
+    "website": "https://mitrakeluarga.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 818392412,
+  "center": {
+    "lat": -7.2293466,
+    "lon": 112.7920832
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Tengah"
+  }
+},
+{
+  "type": "way",
+  "id": 818447713,
+  "center": {
+    "lat": -7.2327500,
+    "lon": 112.7938539
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 818447714,
+  "center": {
+    "lat": -7.2326766,
+    "lon": 112.7938730
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 818447715,
+  "center": {
+    "lat": -7.2317062,
+    "lon": 112.7933067
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 824575283,
+  "center": {
+    "lat": -7.2454314,
+    "lon": 112.7688711
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 824575284,
+  "center": {
+    "lat": -7.2454457,
+    "lon": 112.7689637
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 824575285,
+  "center": {
+    "lat": -7.2453036,
+    "lon": 112.7690791
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 824575286,
+  "center": {
+    "lat": -7.2452906,
+    "lon": 112.7689745
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 843777091,
+  "center": {
+    "lat": -7.2329287,
+    "lon": 112.7940067
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 843777092,
+  "center": {
+    "lat": -7.2331567,
+    "lon": 112.7940809
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 843777093,
+  "center": {
+    "lat": -7.2329571,
+    "lon": 112.7939205
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 843777094,
+  "center": {
+    "lat": -7.2331697,
+    "lon": 112.7940385
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 851443351,
+  "center": {
+    "lat": -7.2427938,
+    "lon": 112.7599247
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes",
+    "smoothness": "intermediate",
+    "surface": "asphalt",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 921122827,
+  "center": {
+    "lat": -7.2338412,
+    "lon": 112.7910067
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Kenjeran Tengah II",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 959667669,
+  "center": {
+    "lat": -7.2481372,
+    "lon": 112.7785019
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 984261437,
+  "center": {
+    "lat": -7.2912368,
+    "lon": 112.7840386
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Arief Rachman Hakim No.14",
+    "amenity": "university",
+    "backup_generator": "no",
+    "capacity:persons": "250-500",
+    "name": "Universitas WR Supratman",
+    "name:etymology:wikidata": "Q1144049",
+    "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1018163514,
+  "center": {
+    "lat": -7.2703584,
+    "lon": 112.7881251
+  },
+  "tags": {
+    "amenity": "veterinary",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "Rumah Sakit Hewan Pendidikan Universitas Airlangga",
+    "operator": "Universitas Airlangga"
+  }
+},
+{
+  "type": "way",
+  "id": 1043693810,
+  "center": {
+    "lat": -7.2375413,
+    "lon": 112.7932972
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Barat V",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1043804307,
+  "center": {
+    "lat": -7.2406848,
+    "lon": 112.7940419
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Selatan",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1043804308,
+  "center": {
+    "lat": -7.2403594,
+    "lon": 112.7939761
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Mentari Kenjeran Selatan",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1043804309,
+  "center": {
+    "lat": -7.2403799,
+    "lon": 112.7939202
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Mentari Kenjeran Selatan",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1044671663,
+  "center": {
+    "lat": -7.2356816,
+    "lon": 112.7935008
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Timur IV"
+  }
+},
+{
+  "type": "way",
+  "id": 1044671665,
+  "center": {
+    "lat": -7.2355377,
+    "lon": 112.7933480
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Jalan Kenjeran Tengah II",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1044671666,
+  "center": {
+    "lat": -7.2374152,
+    "lon": 112.7936328
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Timur VI",
+    "oneway": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1051778902,
+  "center": {
+    "lat": -7.2326393,
+    "lon": 112.7907848
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Utara III",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1051807713,
+  "center": {
+    "lat": -7.2321380,
+    "lon": 112.7854161
+  },
+  "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Bulak Kenjeran Gang I Lebar",
+    "oneway": "no",
+    "smoothness": "intermediate",
+    "surface": "paving_stones",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1086666334,
+  "center": {
+    "lat": -7.2663130,
+    "lon": 112.7594658
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Ruang Isolasi Khusus RSUD Dr. Soetomo"
+  }
+},
+{
+  "type": "way",
+  "id": 1116025024,
+  "center": {
+    "lat": -7.2327904,
+    "lon": 112.7939473
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Pantai Kenjeran Lama",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1116036790,
+  "center": {
+    "lat": -7.2258010,
+    "lon": 112.7878075
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Pantai Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 1116036791,
+  "center": {
+    "lat": -7.2257913,
+    "lon": 112.7877417
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Jalan Pantai Kenjeran",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1116036792,
+  "center": {
+    "lat": -7.2293611,
+    "lon": 112.7920550
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Tengah"
+  }
+},
+{
+  "type": "way",
+  "id": 1116036793,
+  "center": {
+    "lat": -7.2293934,
+    "lon": 112.7919933
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Tengah",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1116036794,
+  "center": {
+    "lat": -7.2294702,
+    "lon": 112.7916618
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Mentari Kenjeran Tengah",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1122254666,
+  "center": {
+    "lat": -7.2497347,
+    "lon": 112.8024909
+  },
+  "tags": {
+    "access": "private",
+    "covered": "yes",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 1122254667,
+  "center": {
+    "lat": -7.2495495,
+    "lon": 112.8024343
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 1122254668,
+  "center": {
+    "lat": -7.2493555,
+    "lon": 112.8023771
+  },
+  "tags": {
+    "access": "private",
+    "covered": "yes",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 1122254669,
+  "center": {
+    "lat": -7.2491559,
+    "lon": 112.8023150
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "name": "Jalan Pantai Ria Kenjeran"
+  }
+},
+{
+  "type": "way",
+  "id": 1136528325,
+  "center": {
+    "lat": -7.3024269,
+    "lon": 112.6671382
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Gedung Olahraga Tenis",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 1147595081,
+  "center": {
+    "lat": -7.2589007,
+    "lon": 112.7884997
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "The Grand Kenjeran",
+    "residential": "single_family"
+  }
+},
+{
+  "type": "way",
+  "id": 1160321552,
+  "center": {
+    "lat": -7.3277156,
+    "lon": 112.7804055
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Taman Prestasi Rungkut Kidul"
+  }
+},
+{
+  "type": "way",
+  "id": 1301440913,
+  "center": {
+    "lat": -7.1608357,
+    "lon": 112.6467254
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Jalan Dokter Sutomo",
+    "name:etymology:wikidata": "Q2249375",
+    "name:etymology:wikipedia": "id:Soetomo",
+    "ref": "1",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1348141816,
+  "center": {
+    "lat": -7.2368751,
+    "lon": 112.7949708
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Jalan Mentari Kenjeran Timur IV"
+  }
+},
+{
+  "type": "way",
+  "id": 1381406636,
+  "center": {
+    "lat": -7.1855359,
+    "lon": 112.6506202
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Gelanggang Olahraga Joko Samudro",
+    "sport": "multi"
+  }
+},
+{
+  "type": "relation",
+  "id": 7226740,
+  "center": {
+    "lat": -7.2976116,
+    "lon": 112.7645092
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Manyar Rejo I No.39",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:roof": "asbestos",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "SMP Dr. Soetomo",
+    "operator:type": "private",
+    "school:type_idn": "smp",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7229933,
+  "center": {
+    "lat": -7.2988705,
+    "lon": 112.7643164
+  },
+  "tags": {
+    "access:roof": "no",
+    "addr:full": "Jalan Manyar Rejo I",
+    "amenity": "school",
+    "backup_generator": "no",
+    "building": "school",
+    "building:condition": "good",
+    "building:floor": "ceramics",
+    "building:levels": "3",
+    "building:roof": "tile",
+    "building:structure": "confined_masonry",
+    "building:walls": "brick",
+    "capacity:persons": "100-250",
+    "name": "SMA Dr. Soetomo",
+    "operator:type": "private",
+    "school:type_idn": "sma",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8224558,
+  "center": {
+    "lat": -7.2161869,
+    "lon": 112.7716523
+  },
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Kenjeran",
+    "source": "HOT_InAWARESurvey_2016",
+    "type": "boundary",
+    "wikidata": "Q3298356"
+  }
+},
+{
+  "type": "relation",
+  "id": 8224595,
+  "center": {
+    "lat": -7.2344824,
+    "lon": 112.7902943
+  },
+  "tags": {
+    "admin_level": "7",
+    "boundary": "administrative",
+    "name": "Kenjeran",
+    "source": "HOT_InAWARESurvey_2016",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 8225471,
+  "center": {
+    "lat": -7.2818337,
+    "lon": 112.7339015
+  },
+  "tags": {
+    "admin_level": "7",
+    "alt_name": "Dr. Soetomo",
+    "boundary": "administrative",
+    "name": "Dr. Sutomo",
+    "source": "HOT_InAWARESurvey_2016",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 9969904,
+  "center": {
+    "lat": -7.2955761,
+    "lon": 112.7856216
+  },
+  "tags": {
+    "from": "Gunung Anyar",
+    "name": "BS (Gunung Anyar => Kenjeran)",
+    "network": "Bus Suroboyo",
+    "opening_hours": "06:00-22:00",
+    "operator": "Dinas Perhubungan Kota Surabaya",
+    "public_transport:version": "2",
+    "ref": "4",
+    "route": "bus",
+    "to": "Kenjeran",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 9969905,
+  "center": {
+    "lat": -7.2955761,
+    "lon": 112.7859342
+  },
+  "tags": {
+    "from": "Kenjeran",
+    "name": "BS (Kenjeran - Gunung Anyar)",
+    "network": "Bus Suroboyo",
+    "opening_hours": "06:00-22:00",
+    "operator": "Dinas Perhubungan Kota Surabaya",
+    "public_transport:version": "2",
+    "ref": "4",
+    "route": "bus",
+    "to": "Gunung Anyar",
+    "type": "route"
+  }
+}
+
+  ]
+}

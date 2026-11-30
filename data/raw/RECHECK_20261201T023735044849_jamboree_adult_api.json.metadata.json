@@ -1,0 +1,12 @@
+{
+  "name": "jamboree_adult_api",
+  "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261207",
+  "retrieved_at": "2026-12-01T02:37:35.046773+07:00",
+  "status": 200,
+  "local_file": "raw/RECHECK_20261201T023735044849_jamboree_adult_api.json",
+  "sha256": "3d6f5d71488c75a57ec1479f0dee00f8c0ffcee6824dc37777ff5a6b4854a8e0",
+  "api_rc": "ERR_BAD_REQUEST",
+  "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+  "data_available": false,
+  "session_status": null
+}

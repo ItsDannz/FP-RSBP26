@@ -1,0 +1,9 @@
+{
+  "url": "https://www.kaggle.com/api/v1/datasets/download/aprabowo/indonesia-tourism-destination",
+  "resolved_url": "https://storage.googleapis.com:443/kaggle-data-sets/1481754/2448367/bundle/archive.zip",
+  "retrieved_at": "2026-12-01T00:58:48.221656+07:00",
+  "content_type": "application/zip",
+  "status": 200,
+  "sha256": "11fa836a59ed07b6033d7a5ccf69a56943878c247025ac534150973f06853d5d",
+  "size_bytes": 162193
+}

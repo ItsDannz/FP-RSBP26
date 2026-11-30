@@ -1,0 +1,12 @@
+{
+  "name": "bus_api",
+  "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261207",
+  "retrieved_at": "2026-12-01T02:37:35.045229+07:00",
+  "status": 200,
+  "local_file": "raw/RECHECK_20261201T023735044849_bus_api.json",
+  "sha256": "b84138434c32ac7c5566c081ab97247b8cc88e52b17ce11e1f5b303bb9f704e6",
+  "api_rc": "ERR_BAD_REQUEST",
+  "api_message": "Tanggal 07-12-2026 tidak dalam jangka waktu sesi",
+  "data_available": false,
+  "session_status": null
+}

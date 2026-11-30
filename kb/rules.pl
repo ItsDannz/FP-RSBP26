@@ -79,3 +79,4 @@ status_paket(Paket, Status) :-
 
 % Penghubung antarmuka dan format keluaran berada di file terpisah.
 :- ensure_loaded('mesin.pl').
+:- ensure_loaded('query_destinasi.pl').

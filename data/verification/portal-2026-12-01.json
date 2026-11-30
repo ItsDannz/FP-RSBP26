@@ -1,0 +1,684 @@
+{
+  "verified_at": "2026-12-01",
+  "scope": "Semua pilihan tiket yang terlihat pada portal, bukan seluruh objek wisata Kota Surabaya.",
+  "portal_entries": 14,
+  "unique_destinations": 13,
+  "new_destination_count": 10,
+  "old_snapshot": "raw/kb-sebelum-perluasan-portal-2026-12-01.json",
+  "locations": [
+    {
+      "destination_id": "DEST004",
+      "location_id": "LOC005",
+      "match": {
+        "source_id": "SRC_PORTAL_SIS_KENJERAN_20261201",
+        "selector": "L.marker in profile page",
+        "profile_name": "Taman Hiburan Pantai Kenjeran"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST005",
+      "location_id": "LOC006",
+      "match": {
+        "osm_type": "node",
+        "osm_id": 5772242754,
+        "name": "Museum Dr. Soetomo",
+        "osm_url": "https://www.openstreetmap.org/node/5772242754"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST006",
+      "location_id": "LOC007",
+      "match": {
+        "osm_type": "way",
+        "osm_id": 449149278,
+        "name": "Museum Pendidikan",
+        "osm_url": "https://www.openstreetmap.org/way/449149278"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST007",
+      "location_id": "LOC008",
+      "match": {
+        "source_id": "SRC_PORTAL_SIS_HOS_20261201",
+        "selector": "L.marker in profile page",
+        "profile_name": "Museum H.O.S Tjokroaminoto"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST008",
+      "location_id": "LOC009",
+      "match": {
+        "osm_type": "way",
+        "osm_id": 448243366,
+        "name": "Museum WR Soepratman",
+        "osm_url": "https://www.openstreetmap.org/way/448243366"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST009",
+      "location_id": "LOC010",
+      "match": {
+        "osm_type": "way",
+        "osm_id": 450529576,
+        "name": "Museum Olahraga Surabaya",
+        "osm_url": "https://www.openstreetmap.org/way/450529576"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST010",
+      "location_id": "LOC011",
+      "match": {
+        "osm_type": "way",
+        "osm_id": 424619782,
+        "name": "Balai Pemuda",
+        "osm_url": "https://www.openstreetmap.org/way/424619782"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST011",
+      "location_id": "LOC012",
+      "match": {
+        "osm_type": "way",
+        "osm_id": 685512746,
+        "name": "Taman Prestasi",
+        "osm_url": "https://www.openstreetmap.org/way/685512746"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST012",
+      "location_id": "LOC013",
+      "match": {
+        "osm_type": "way",
+        "osm_id": 449629335,
+        "name": "Rumah Kelahiran Bung Karno",
+        "osm_url": "https://www.openstreetmap.org/way/449629335"
+      },
+      "access_point_verified": false
+    },
+    {
+      "destination_id": "DEST013",
+      "location_id": "LOC014",
+      "match": null,
+      "access_point_verified": false
+    }
+  ],
+  "unknown_schedules": [
+    {
+      "destination_id": "DEST004",
+      "date": "2026-12-04",
+      "reason": "Tiket online sementara tutup tetapi sesi kunjungan masih ditampilkan buka. Jam operasional fisik dan ketersediaan pemesanan tidak disamakan; perlu konfirmasi sebelum menyatakan layak/tutup."
+    },
+    {
+      "destination_id": "DEST010",
+      "date": "2026-12-01",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST010",
+      "date": "2026-12-03",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST010",
+      "date": "2026-12-04",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST010",
+      "date": "2026-12-05",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST010",
+      "date": "2026-12-06",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST010",
+      "date": "2026-12-07",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST011",
+      "date": "2026-12-02",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST011",
+      "date": "2026-12-03",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST011",
+      "date": "2026-12-04",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST011",
+      "date": "2026-12-05",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST011",
+      "date": "2026-12-06",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST011",
+      "date": "2026-12-07",
+      "reason": "Status dari API bertanggal. Respons ERR_BAD_REQUEST tidak diubah menjadi tutup."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-01",
+      "reason": "Tiket online sementara tutup tetapi sesi kunjungan masih ditampilkan buka. Jam operasional fisik dan ketersediaan pemesanan tidak disamakan; perlu konfirmasi sebelum menyatakan layak/tutup."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-02",
+      "reason": "Tiket online sementara tutup tetapi sesi kunjungan masih ditampilkan buka. Jam operasional fisik dan ketersediaan pemesanan tidak disamakan; perlu konfirmasi sebelum menyatakan layak/tutup."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-03",
+      "reason": "Tiket online sementara tutup tetapi sesi kunjungan masih ditampilkan buka. Jam operasional fisik dan ketersediaan pemesanan tidak disamakan; perlu konfirmasi sebelum menyatakan layak/tutup."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-04",
+      "reason": "Jadwal Jamboree memakai irisan sesi kedua jenis tiket; perbedaan atau tanggal yang belum tersedia tetap unknown."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-05",
+      "reason": "Jadwal Jamboree memakai irisan sesi kedua jenis tiket; perbedaan atau tanggal yang belum tersedia tetap unknown."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-06",
+      "reason": "Jadwal Jamboree memakai irisan sesi kedua jenis tiket; perbedaan atau tanggal yang belum tersedia tetap unknown."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-07",
+      "reason": "Jadwal Jamboree memakai irisan sesi kedua jenis tiket; perbedaan atau tanggal yang belum tersedia tetap unknown."
+    }
+  ],
+  "conflicts_and_messages": [
+    {
+      "destination_id": "DEST004",
+      "date": "2026-12-04",
+      "messages": [
+        "Tiket Online sedang Tutup.<br>Buka pukul 07:00 - 21:00 WIB"
+      ],
+      "note": "Status tiket online bisa tutup walaupun daftar sesi masih terisi."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-01",
+      "messages": [
+        "Tiket Online sedang Tutup.<br>Buka pukul 06:00 - 21:00 WIB",
+        "Tiket Online sedang Tutup.<br>Buka pukul 06:00 - 21:00 WIB"
+      ],
+      "note": "Status tiket online bisa tutup walaupun daftar sesi masih terisi."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-02",
+      "messages": [
+        "Tiket Online sedang Tutup.<br>Buka pukul 06:00 - 21:00 WIB",
+        "Tiket Online sedang Tutup.<br>Buka pukul 06:00 - 21:00 WIB"
+      ],
+      "note": "Status tiket online bisa tutup walaupun daftar sesi masih terisi."
+    },
+    {
+      "destination_id": "DEST013",
+      "date": "2026-12-03",
+      "messages": [
+        "Tiket Online sedang Tutup.<br>Buka pukul 06:00 - 21:00 WIB"
+      ],
+      "note": "Status tiket online bisa tutup walaupun daftar sesi masih terisi."
+    },
+    {
+      "destination_id": "DEST006",
+      "date": "2026-12-01",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST006",
+      "date": "2026-12-02",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST006",
+      "date": "2026-12-03",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST006",
+      "date": "2026-12-04",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST006",
+      "date": "2026-12-05",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST006",
+      "date": "2026-12-06",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-01",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-02",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-03",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-04",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-05",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-06",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST007",
+      "date": "2026-12-07",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-01",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-01",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-01",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 3000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-02",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-02",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-02",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 3000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-03",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-03",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-03",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 3000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-04",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-04",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-04",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 3000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-05",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-05",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-05",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 3000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-06",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-06",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST009",
+      "date": "2026-12-06",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 3000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-01",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-01",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-01",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 2500,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-02",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-02",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-02",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 2500,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-03",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-03",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-03",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 2500,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-04",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-04",
+      "category": "wna_pelajar_surabaya",
+      "general_price_list": 0,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-04",
+      "category": "wna_pelajar_non_surabaya",
+      "general_price_list": 2500,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-05",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    },
+    {
+      "destination_id": "DEST012",
+      "date": "2026-12-06",
+      "category": "wna_umum",
+      "general_price_list": 5000,
+      "dated_api": 15000,
+      "selected": 15000,
+      "reason": "Sumber khusus tanggal didahulukan; konflik tetap dicatat."
+    }
+  ],
+  "notes": [
+    "Kartu dewasa/anak Jamboree satu tempat; tidak boleh dijadikan pasangan dua destinasi.",
+    "Respons API di luar jangka sesi tidak sama dengan tutup fisik.",
+    "Bus dan perahu dimodelkan sebagai aktivitas pulang-pergi; detail durasi dan biaya tambahan belum otomatis dinilai.",
+    "Koordinat Jamboree masih null; titik POI lain belum diverifikasi sebagai pintu masuk.",
+    "Input permintaan-nyata.json dipertahankan; permintaan-portal.json adalah contoh terpisah dengan durasi kunjungan berlabel."
+  ],
+  "travel_refresh": {
+    "source_id": "SRC_OSRM_20261130T183217010227",
+    "snapshot_file": "raw/PORTAL_OSRM_2026-12-01_travel_times.json",
+    "known": 156,
+    "unknown": 26,
+    "total": 182
+  },
+  "counts": {
+    "sources": 182,
+    "locations": 14,
+    "destinations": 13,
+    "schedules": 91,
+    "tariffs": 325,
+    "travel_times": 182
+  },
+  "temporary_online_closure_not_physical_closure": [
+    "SCH_DEST004_20261204",
+    "SCH_DEST013_20261201",
+    "SCH_DEST013_20261202",
+    "SCH_DEST013_20261203"
+  ]
+}

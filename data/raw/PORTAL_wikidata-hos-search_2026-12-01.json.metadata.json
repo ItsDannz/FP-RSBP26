@@ -1,0 +1,8 @@
+{
+  "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museum+H.O.S.+Tjokroaminoto&language=id&format=json",
+  "retrieved_at": "2026-12-01T01:27:28.759824+07:00",
+  "status": 200,
+  "sha256": "8b8872f7bb4a602a1e21dd20643d3dd7309d2ebbfd50b40e05c1321856184764",
+  "size_bytes": 79,
+  "content_type": "application/json; charset=utf-8"
+}
