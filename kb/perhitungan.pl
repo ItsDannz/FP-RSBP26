@@ -79,10 +79,14 @@ hari_tanggal(A, Day) :-
 nomor_hari(N, N) :- integer(N), between(1,7,N), !.
 nomor_hari(A, N) :- nth1(N,[senin,selasa,rabu,kamis,jumat,sabtu,minggu],A).
 nomor_hari(A, N) :- nth1(N,[monday,tuesday,wednesday,thursday,friday,saturday,sunday],A).
-berlaku_mingguan(Date, On, Day, From, Until) :-
-    On == unknown, nomor_hari(Day,N), hari_tanggal(Date,N),
-    (From == unknown ; Date @>= From),
-    (Until == unknown ; Date @=< Until).
+% Tanpa tanggal khusus: hari mingguan atau setiap hari dalam masa berlaku.
+% Jika hari kosong, sedikitnya satu batas tanggal harus diketahui.
+berlaku_periode(Date, On, Day, From, Until) :-
+    On == unknown,
+    ( Day == unknown -> \+ (From == unknown, Until == unknown)
+    ; nomor_hari(Day,N), hari_tanggal(Date,N) ),
+    (From == unknown -> true ; Date @>= From),
+    (Until == unknown -> true ; Date @=< Until).
 buat_pemeriksaan(Rule, Outcome, Refs, Message, Missing, C) :-
     findall(S, (member(Ref,Refs), sumber_referensi(Ref,S)), S0),
     sort(S0,Sources),
@@ -132,7 +136,7 @@ pilih_tarif(D, Cat, Date, Ts) :-
     findall(t(Id,P),tariff(Id,D,Cat,Date,_,_,_,P),Exact),
     ( Exact \= [] -> Ts=Exact
     ; findall(t(Id,P),(tariff(Id,D,Cat,On,Day,F,U,P),
-                      berlaku_mingguan(Date,On,Day,F,U)),Ts) ).
+                      berlaku_periode(Date,On,Day,F,U)),Ts) ).
 harga_tiket(R,D,Cat,Price,Refs,Missing) :-
     pilih_tarif(D,Cat,R.date,Ts), findall(Id,member(t(Id,_),Ts),Ids),
     ( Ids=[] -> atomic_list_concat([D,tariff,Cat],'.',Ref), Refs=[Ref]
@@ -180,7 +184,7 @@ periksa_batas(Value,Cap,Status) :- (Value =< Cap -> Status=pass ; Status=fail).
 pilih_jadwal(D,Date,Ss) :-
     findall(s(Id,Status,Complete),schedule(Id,D,Date,_,_,_,Status,Complete),Exact),
     ( Exact \= [] -> Ss=Exact
-    ; findall(s(Id,S,C),(schedule(Id,D,On,Day,F,U,S,C),berlaku_mingguan(Date,On,Day,F,U)),Ss) ).
+    ; findall(s(Id,S,C),(schedule(Id,D,On,Day,F,U,S,C),berlaku_periode(Date,On,Day,F,U)),Ss) ).
 durasi_kunjungan(R,D,Dur) :-
     findall(N,(member(V,R.visit_durations),V.destination_id==D,N=V.duration_min),Ns),
     sort(Ns,Us), (Us=[N],angka_diketahui(N) -> Dur=N ; Dur=unknown).
