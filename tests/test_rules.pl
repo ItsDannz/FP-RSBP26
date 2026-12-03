@@ -63,7 +63,8 @@ test(tc06_unknown_travel) :-
 
 test(tc07_unknown_facility) :-
     review_eval(_{required_facilities:[akses_kursi_roda]},['SIM_A','SIM_C'],E),
-    assertion(E.status==belum_dapat_dipastikan),assertion(E.finish_min=:=690),
+    assertion(E.status==layak_bersyarat),assertion(E.finish_min=:=690),
+    assertion(review_rule(E,'R07',unknown)),
     assertion(review_missing(E,'SIM_C.facilities.akses_kursi_roda')).
 
 test(tc08_false_facility) :-
@@ -122,7 +123,8 @@ test(incomplete_search_does_not_claim_impossibility) :-
 
 test(unknown_search_requests_verification) :-
     review_base(R),review_eval(_{required_facilities:[akses_kursi_roda]},['SIM_A','SIM_C'],E),
-    summarize_search(R,[E],true,S),assertion(S.status==belum_dapat_dipastikan).
+    summarize_search(R,[E],true,S),assertion(S.status==layak_bersyarat),
+    assertion((member(X,S.suggestions),get_dict(action,X,verifikasi_fasilitas))).
 
 test(alternative_is_only_a_proposal) :-
     review_base(B),R=B.put(_{budget_total_tickets_rp:59999}),

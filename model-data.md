@@ -64,7 +64,9 @@ Tarif disaring berdasarkan tanggal, kategori, dan conditions. Tarif dengan syara
 | required_categories | Kategori yang wajib tercakup dalam paket |
 | distinct_category_assignment | Jika true, setiap destinasi harus dapat dipasangkan dengan kategori berbeda yang dimilikinya |
 | required_facilities | Fasilitas yang wajib ada pada setiap destinasi dalam paket |
+| preferred_facilities | Fasilitas yang diinginkan; nilai `null`/tidak ada tidak memblokir kandidat dan hanya dicatat sebagai preferensi |
 | max_ticket_per_person_rp | Batas tiket pada masing-masing destinasi untuk setiap kategori wisatawan yang digunakan; null berarti tidak diminta |
+| max_total_per_person_rp | Batas kumulatif tiket per orang untuk seluruh destinasi dalam paket; null berarti tidak diminta |
 | max_interdestination_travel_min | Batas setiap perjalanan antara dua destinasi; tidak mencakup titik awal/akhir |
 | max_visit_duration_min | Batas durasi per destinasi; null berarti tidak diminta |
 | weather, avoid_outdoor_when_raining | Kondisi dan pilihan pengguna menghindari destinasi outdoor saat hujan |

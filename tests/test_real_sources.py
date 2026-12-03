@@ -167,3 +167,46 @@ class VerifiedRealDecisions(unittest.TestCase):
         self.assertEqual(len(report['uncertain']), 3)
         self.assertTrue(all(any(m['field'] == 'schedule' for m in result['missing_information'])
                             for result in report['uncertain']))
+
+
+@unittest.skipUnless(shutil.which('swipl'), 'Memerlukan SWI-Prolog')
+class VerifiedFacilityEvidence(unittest.TestCase):
+    def setUp(self):
+        self.kb = load_knowledge(ROOT / 'data/kb-nyata.json')
+        self.request = load_request(ROOT / 'data/permintaan-portal.json', self.kb)
+
+    def test_kenjeran_accessibility_supports_cq1(self):
+        request = dict(self.request)
+        request['required_facilities'] = ['akses_kursi_roda', 'tempat_ibadah']
+        report = filter_destinations(self.kb, request,
+                                     categories=['budaya', 'alam', 'rekreasi', 'kuliner'],
+                                     mode='schedule')
+        self.assertIn('DEST004', [row['destination_id'] for row in report['matched']])
+
+    def test_museum_olahraga_prayer_conflict_remains_unknown(self):
+        dest = next(row for row in self.kb['destinations'] if row['id'] == 'DEST009')
+        self.assertIsNone(dest['facilities']['tempat_ibadah'])
+        self.assertIn('Konflik', dest['facility_verification_notes']['tempat_ibadah'])
+        report = json.loads((ROOT / 'data/verification/facility-2026-12-03.json').read_text())
+        conflict = next(row for row in report['conflicts']
+                        if row['destination_id'] == 'DEST009' and row['field'] == 'facilities.tempat_ibadah')
+        self.assertIsNone(conflict['value'])
+
+    def test_unavailable_facility_evidence_is_not_invented(self):
+        dest = next(row for row in self.kb['destinations'] if row['id'] == 'DEST007')
+        self.assertIsNone(dest['facilities']['akses_kursi_roda'])
+        self.assertIn('Tidak ditemukan', dest['facility_verification_notes']['akses_kursi_roda'])
+        report = json.loads((ROOT / 'data/verification/facility-2026-12-03.json').read_text())
+        target = next(row for row in report['targets']
+                      if row['destination_id'] == 'DEST007' and row['field'] == 'facilities.akses_kursi_roda')
+        self.assertIsNone(target['value'])
+        self.assertEqual(target['confidence'], 'tidak_ditemukan')
+
+    def test_child_friendly_evidence_supports_cq2(self):
+        request = dict(self.request)
+        request['required_facilities'] = ['ramah_anak']
+        report = filter_destinations(self.kb, request,
+                                     categories=['budaya', 'alam', 'rekreasi', 'kuliner'],
+                                     mode='visit')
+        matched = {row['destination_id'] for row in report['matched']}
+        self.assertTrue({'DEST004', 'DEST007'}.issubset(matched))

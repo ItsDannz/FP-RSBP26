@@ -135,5 +135,6 @@
     }
   ],
   "notes": "Profil dikonfirmasi pengguna: 1 dewasa dan 1 anak (total 2 WNI). Jamboree memakai tarif usia masing-masing; destinasi lain memakai tarif umum yang dipetakan eksplisit. Anak tidak otomatis pelajar atau gratis, dan batas usia tiket perlu konfirmasi pengelola. Durasi contoh tempat biasa 60 menit untuk ditinjau wisatawan; bus/perahu belum diketahui.",
-  "visitor_profile_basis": "konfirmasi_pengguna_1_dewasa_1_anak"
+  "visitor_profile_basis": "konfirmasi_pengguna_1_dewasa_1_anak",
+  "profile_evidence": "belum_ada_artefak_wawancara_atau_kuesioner_tersimpan"
 }

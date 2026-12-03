@@ -70,4 +70,4 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tes sumber memeriksa snapshot secara offline, sedangkan tes integrasi menjalankan SWI-Prolog. Hasil verifikasi saat perubahan: 67 tes Python, 47 tes Prolog, dan 8 skenario CQ simulasi. Kelulusan simulasi tidak membuktikan semua CQ telah terpenuhi pada tiga destinasi nyata.
+Tes sumber memeriksa snapshot secara offline, sedangkan tes integrasi menjalankan SWI-Prolog. Hasil verifikasi saat perubahan (historis): 67 tes Python, 47 tes Prolog, dan 8 skenario CQ simulasi; suite aktif kini 107 tes Python dan 50 tes Prolog. Kelulusan simulasi tidak membuktikan semua CQ telah terpenuhi pada tiga destinasi nyata.

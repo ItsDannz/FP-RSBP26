@@ -47,9 +47,9 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-portal.json --format text --verbose
 ```
 
-Pada contoh **7 Desember 2026**, **1 dewasa dan 1 anak WNI** sesuai konfirmasi pengguna, waktu 08.30–13.00, anggaran tiket Rp100.000, dan batas antardestinasi 20 menit, pencarian memeriksa seluruh 156 urutan: **2 layak, 18 belum pasti, 136 tidak layak**. Pasangan layak adalah Kenjeran dan Museum H.O.S. Tjokroaminoto, total tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI yang tersimpan. Hasil tersebut berlaku dalam model dan snapshot, dengan peringatan verifikasi akses tetap ditampilkan.
+Pada contoh **7 Desember 2026**, **1 dewasa dan 1 anak WNI** pada profil contoh berbasis konfirmasi pengguna (artefak wawancara belum diarsipkan), waktu 08.30–13.00, anggaran tiket Rp100.000, dan batas antardestinasi 20 menit, pencarian memeriksa seluruh 156 urutan: **2 layak, 18 belum pasti, 136 tidak layak**. Pasangan layak adalah Kenjeran dan Museum H.O.S. Tjokroaminoto, total tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI yang tersimpan. Hasil tersebut berlaku dalam model dan snapshot, dengan peringatan verifikasi akses tetap ditampilkan.
 
-Contoh terpisah diperlukan karena input pengguna lama belum berisi durasi untuk sepuluh destinasi tambahan. Menjalankan input lama tetap sah, tetapi informasi rencana yang belum diisi dapat membuat kandidat baru belum pasti.
+Contoh terpisah diperlukan karena input pengguna lama belum berisi durasi untuk sepuluh destinasi tambahan. CLI kini memilih contoh portal secara otomatis bila input pengguna belum mencakup seluruh destinasi; `--request` tetap memaksa pilihan. Menjalankan input lama tetap sah, tetapi informasi rencana yang belum diisi dapat membuat kandidat baru belum pasti dan ditandai `request_warnings`.
 
 ## Tarif Jamboree dan aktivitas transportasi
 
@@ -72,7 +72,7 @@ Bus dan perahu telah masuk KB, tetapi belum boleh dinyatakan layak hanya berdasa
 | `kb/facts.pl` | Konversi JSON untuk aplikasi; Hazza meninjau hasil inferensi |
 | `tests/test_portal_catalog.py` | Cakupan kartu, sumber, kategori tarif, tanggal unknown, matriks, dan keputusan Prolog |
 
-Validasi perubahan: 92 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
+Validasi perubahan: 107 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
 
 ## Pembaruan koordinat Jamboree
 
@@ -88,6 +88,8 @@ Laporan `data/verification/pelengkapan-2026-12-01.json` mencatat tambahan beriku
 
 - **Siola pada Senin 7 Desember:** empat kategori tarif diambil dari bagian Senin pada daftar harga resmi: umum WNI/WNA Rp7.000, pelajar Surabaya Rp0 dengan bukti persyaratan, dan pelajar non-Surabaya Rp3.500. Jadwal tetap tutup. Nilai WNA Rp15.000 dari API 1–6 Desember dipertahankan pada periode itu; tidak diperluas ke tanggal 7. Museum Pendidikan tidak memiliki harga Senin pada daftar tersebut, sehingga tetap belum diketahui.
 - **Museum Olahraga:** `facilities.akses_kursi_roda=true` mengacu pada `wheelchair=yes` di OSM way/450529576 yang namanya cocok. Sumber komunitas dan elemen persisnya dicatat. Ini belum merupakan pemeriksaan lapangan atau verifikasi titik masuk kendaraan.
+- **Fasilitas tambahan dari snapshot:** `DEST004.facilities.anjungan=true` dari deskripsi portal (“gazebo, anjungan dan musholla”); `DEST013.facilities.taman_sensorik=true` dari deskripsi Jamboree; `DEST009.facilities.tactile_paving=true` dari `tactile_paving=yes` pada OSM way/450529576. Semuanya memakai `field_sources` dan dicatat pada laporan pelengkapan.
+- **Aksesibilitas dari sumber resmi/akademik:** `DEST004.facilities.akses_kursi_roda=true` dari jalur landai pintu masuk (artikel Socius) dan toilet disabilitas Sisparnas; `DEST004.toilet_disabilitas`, `DEST007.toilet_disabilitas`, dan `DEST009.toilet_disabilitas` dari Sisparnas. `DEST009.tempat_ibadah` tetap `null` karena dua profil Sisparnas saling bertentangan; `DEST007.akses_kursi_roda` juga tetap `null` karena tidak ditemukan di dataset, web, maupun CRSM. Rincian ada di [facility-2026-12-03.json](../data/verification/facility-2026-12-03.json). `ramah_anak=true` untuk DEST004, DEST007, dan DEST009 memakai bukti media (wahana anak/kunjungan TK/sekolah); ini bukan audit fasilitas, sehingga CQ2 kini punya kandidat DEST004 dan DEST007.
 - **Bus:** `booking_policy` menyimpan pembukaan penjualan H-1 pukul 09.00 dan registrasi 30 menit sebelum berangkat, menurut halaman resmi. Durasi tur November tidak dipakai untuk Desember.
 - **Perahu:** kebijakan penjualan menyebut pukul 07.50, 12.50, dan 17.50 pada hari kunjungan untuk layanan pagi, siang, dan malam. Rentang layanan bukan durasi satu putaran perahu atau bukti sesi pada tanggal tertentu. Jam umum pada header halaman berbeda dengan rincian layanan, sehingga keduanya tidak diubah menjadi jadwal pasti.
 

@@ -191,6 +191,14 @@ source('SRC_PORTAL_API_q240eO15_20261209', 'resmi', 'https://tiketwisata.surabay
 source('SRC_OSRM_20261130T183217010227', 'estimasi', 'https://router.project-osrm.org/table/v1/driving/112.738895,-7.259180;112.737810,-7.246926;112.737995,-7.256297;112.737899,-7.245437;112.795538,-7.237800;112.735345,-7.250906;112.742964,-7.256217;112.737887,-7.252557;112.753797,-7.250618;112.731069,-7.286727;112.745285,-7.263933;112.743844,-7.261127;112.740651,-7.250859?annotations=duration', '2026-11-30T18:32:17.010227+00:00', 'estimasi_osrm').
 source('SRC_MAPS_JAMBOREE_20261201', 'komunitas', 'https://www.google.com/maps/place/Jamboree+Playland/data=!4m7!3m6!1s0x2dd7fb0490ad93cb:0xa8afdc482d85f157!8m2!3d-7.3198122!4d112.7187174!16s%2Fg%2F11j91p6fqh!19sChIJy5OtkAT71y0RV_GFLUjcr6g', '2026-12-01T02:14:21.278769+07:00', 'identitas_poi_dicocokkan_belum_verifikasi_akses').
 source('SRC_OSRM_20261130T191426347171', 'estimasi', 'https://router.project-osrm.org/table/v1/driving/112.738895,-7.259180;112.737810,-7.246926;112.737995,-7.256297;112.737899,-7.245437;112.795538,-7.237800;112.735345,-7.250906;112.742964,-7.256217;112.737887,-7.252557;112.753797,-7.250618;112.731069,-7.286727;112.745285,-7.263933;112.743844,-7.261127;112.740651,-7.250859;112.718717,-7.319812?annotations=duration', '2026-11-30T19:14:26.347171+00:00', 'estimasi_osrm').
+source('SRC_SISPARNAS_KENJERAN_20261203', 'resmi', 'https://sisparnas.kemenpar.go.id/p/85810', '2026-12-03', 'terverifikasi_halaman_resmi').
+source('SRC_SISPARNAS_HOS_20261203', 'resmi', 'https://sisparnas.kemenpar.go.id/p/92202', '2026-12-03', 'terverifikasi_halaman_resmi').
+source('SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203', 'resmi', 'https://sisparnas.kemenpar.go.id/p/92203', '2026-12-03', 'terverifikasi_halaman_resmi').
+source('SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203', 'resmi', 'https://sisparnas.kemenpar.go.id/p/62919', '2026-12-03', 'terverifikasi_halaman_resmi').
+source('SRC_JURNAL_KENJERAN_20261203', 'komunitas', 'https://ojs.daarulhuda.or.id/index.php/Socius/article/download/2121/2272', '2026-12-03', 'bukti_artikel_akademik').
+source('SRC_DETIK_KENJERAN_ANAK_20261203', 'komunitas', 'https://www.detik.com/jatim/wisata/d-7855036/warga-masih-sesaki-thp-kenjeran-di-momen-libur-lebaran', '2026-12-03', 'bukti_media').
+source('SRC_DELIKJATIM_HOS_ANAK_20261203', 'komunitas', 'https://delikjatim.com/2025/11/guru-bangsa-dalam-kenangan-tk-aisyiyah-01-surabaya-teladani-hos-tjokroaminoto-lewat-kunjungan-museum/', '2026-12-03', 'bukti_media').
+source('SRC_BERITAJATIM_OLAHRAGA_ANAK_20261203', 'komunitas', 'https://beritajatim.com/melihat-lebih-dekat-museum-olahraga-surabaya-tempat-bersejarah-prestasi-indonesia', '2026-12-03', 'bukti_media').
 
 :- dynamic location/4.
 location('LOC001', 'Jalan Tunjungan', -7.25918000729017, 112.73889475303784).
@@ -263,10 +271,13 @@ facility('DEST002', 'ramah_anak', true).
 facility('DEST003', 'akses_kursi_roda', unknown).
 facility('DEST003', 'tempat_ibadah', unknown).
 facility('DEST003', 'ramah_anak', unknown).
-facility('DEST004', 'akses_kursi_roda', unknown).
+facility('DEST004', 'akses_kursi_roda', true).
 facility('DEST004', 'tempat_ibadah', true).
-facility('DEST004', 'ramah_anak', unknown).
+facility('DEST004', 'ramah_anak', true).
 facility('DEST004', 'gazebo', true).
+facility('DEST004', 'anjungan', true).
+facility('DEST004', 'toilet_disabilitas', true).
+facility('DEST004', 'jalur_landai_disabilitas', true).
 facility('DEST005', 'akses_kursi_roda', unknown).
 facility('DEST005', 'tempat_ibadah', unknown).
 facility('DEST005', 'ramah_anak', unknown).
@@ -275,13 +286,16 @@ facility('DEST006', 'tempat_ibadah', unknown).
 facility('DEST006', 'ramah_anak', unknown).
 facility('DEST007', 'akses_kursi_roda', unknown).
 facility('DEST007', 'tempat_ibadah', true).
-facility('DEST007', 'ramah_anak', unknown).
+facility('DEST007', 'ramah_anak', true).
+facility('DEST007', 'toilet_disabilitas', true).
 facility('DEST008', 'akses_kursi_roda', unknown).
 facility('DEST008', 'tempat_ibadah', unknown).
 facility('DEST008', 'ramah_anak', unknown).
 facility('DEST009', 'akses_kursi_roda', true).
 facility('DEST009', 'tempat_ibadah', unknown).
-facility('DEST009', 'ramah_anak', unknown).
+facility('DEST009', 'ramah_anak', true).
+facility('DEST009', 'tactile_paving', true).
+facility('DEST009', 'toilet_disabilitas', true).
 facility('DEST010', 'akses_kursi_roda', unknown).
 facility('DEST010', 'tempat_ibadah', unknown).
 facility('DEST010', 'ramah_anak', unknown).
@@ -298,6 +312,7 @@ facility('DEST013', 'kolam_renang', true).
 facility('DEST013', 'toilet', true).
 facility('DEST013', 'ruang_ganti', true).
 facility('DEST013', 'toilet_disabilitas', true).
+facility('DEST013', 'taman_sensorik', true).
 
 :- dynamic payment_method/2.
 payment_method('DEST001', 'tunai').
@@ -2443,6 +2458,12 @@ field_source('DEST004', 'payment_methods', 'SRC_PORTAL_DETAIL_0L4ZJ4lM').
 field_source('DEST004', 'payment_methods_complete', 'SRC_PORTAL_DETAIL_0L4ZJ4lM').
 field_source('DEST004', 'facilities.tempat_ibadah', 'SRC_PORTAL_DETAIL_0L4ZJ4lM').
 field_source('DEST004', 'facilities.gazebo', 'SRC_PORTAL_DETAIL_0L4ZJ4lM').
+field_source('DEST004', 'facilities.anjungan', 'SRC_PORTAL_DETAIL_0L4ZJ4lM').
+field_source('DEST004', 'facilities.akses_kursi_roda', 'SRC_JURNAL_KENJERAN_20261203').
+field_source('DEST004', 'facilities.akses_kursi_roda', 'SRC_SISPARNAS_KENJERAN_20261203').
+field_source('DEST004', 'facilities.toilet_disabilitas', 'SRC_SISPARNAS_KENJERAN_20261203').
+field_source('DEST004', 'facilities.jalur_landai_disabilitas', 'SRC_JURNAL_KENJERAN_20261203').
+field_source('DEST004', 'facilities.ramah_anak', 'SRC_DETIK_KENJERAN_ANAK_20261203').
 field_source('DEST005', 'name', 'SRC_PORTAL_DETAIL_k0NoQOQB').
 field_source('DEST005', 'payment_methods', 'SRC_PORTAL_DETAIL_k0NoQOQB').
 field_source('DEST005', 'payment_methods_complete', 'SRC_PORTAL_DETAIL_k0NoQOQB').
@@ -2453,6 +2474,8 @@ field_source('DEST007', 'name', 'SRC_PORTAL_DETAIL_Ykv7dNZ6').
 field_source('DEST007', 'payment_methods', 'SRC_PORTAL_DETAIL_Ykv7dNZ6').
 field_source('DEST007', 'payment_methods_complete', 'SRC_PORTAL_DETAIL_Ykv7dNZ6').
 field_source('DEST007', 'facilities.tempat_ibadah', 'SRC_PORTAL_SIS_HOS_20261201').
+field_source('DEST007', 'facilities.toilet_disabilitas', 'SRC_SISPARNAS_HOS_20261203').
+field_source('DEST007', 'facilities.ramah_anak', 'SRC_DELIKJATIM_HOS_ANAK_20261203').
 field_source('DEST008', 'name', 'SRC_PORTAL_DETAIL_zV4xJv8y').
 field_source('DEST008', 'payment_methods', 'SRC_PORTAL_DETAIL_zV4xJv8y').
 field_source('DEST008', 'payment_methods_complete', 'SRC_PORTAL_DETAIL_zV4xJv8y').
@@ -2460,6 +2483,10 @@ field_source('DEST009', 'name', 'SRC_PORTAL_DETAIL_rn4dGN87').
 field_source('DEST009', 'payment_methods', 'SRC_PORTAL_DETAIL_rn4dGN87').
 field_source('DEST009', 'payment_methods_complete', 'SRC_PORTAL_DETAIL_rn4dGN87').
 field_source('DEST009', 'facilities.akses_kursi_roda', 'SRC_PORTAL_OSM_20261201').
+field_source('DEST009', 'facilities.tactile_paving', 'SRC_PORTAL_OSM_20261201').
+field_source('DEST009', 'facilities.toilet_disabilitas', 'SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203').
+field_source('DEST009', 'facilities.toilet_disabilitas', 'SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203').
+field_source('DEST009', 'facilities.ramah_anak', 'SRC_BERITAJATIM_OLAHRAGA_ANAK_20261203').
 field_source('DEST010', 'name', 'SRC_PORTAL_DETAIL_yZNJ2Nal').
 field_source('DEST010', 'payment_methods', 'SRC_PORTAL_DETAIL_yZNJ2Nal').
 field_source('DEST010', 'payment_methods_complete', 'SRC_PORTAL_DETAIL_yZNJ2Nal').
@@ -2489,6 +2516,8 @@ field_source('DEST013', 'facilities.ruang_ganti', 'SRC_PORTAL_DETAIL_pXvWxNEm').
 field_source('DEST013', 'facilities.ruang_ganti', 'SRC_PORTAL_DETAIL_q240eO15').
 field_source('DEST013', 'facilities.toilet_disabilitas', 'SRC_PORTAL_DETAIL_pXvWxNEm').
 field_source('DEST013', 'facilities.toilet_disabilitas', 'SRC_PORTAL_DETAIL_q240eO15').
+field_source('DEST013', 'facilities.taman_sensorik', 'SRC_PORTAL_DETAIL_pXvWxNEm').
+field_source('DEST013', 'facilities.taman_sensorik', 'SRC_PORTAL_DETAIL_q240eO15').
 field_source('TAR_DEST001_UMUM', 'amount_rp', 'SRC010').
 field_source('TAR_DEST001_UMUM', 'registration_notes', 'SRC011').
 field_source('TAR_DEST002_UMUM', 'amount_rp', 'SRC010').

@@ -1,0 +1,113 @@
+{
+  "recorded_at": "2026-12-03T19:36:00+07:00",
+  "method": "pemeriksaan ulang sumber terbuka dan halaman resmi; bukan inspeksi lapangan",
+  "targets": [
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.akses_kursi_roda",
+      "value": true,
+      "confidence": "cukup untuk pintu masuk",
+      "evidence": [
+        "SRC_JURNAL_KENJERAN_20261203 menyebut jalur landai di pintu masuk untuk penyandang disabilitas",
+        "SRC_SISPARNAS_KENJERAN_20261203 menyebut toilet khusus disabilitas/lansia Ada"
+      ],
+      "caveat": "Belum audit seluruh area dan belum verifikasi pintu masuk kendaraan."
+    },
+    {
+      "destination_id": "DEST007",
+      "field": "facilities.toilet_disabilitas",
+      "value": true,
+      "confidence": "resmi",
+      "evidence": [
+        "SRC_SISPARNAS_HOS_20261203: toilet khusus disabilitas dan lansia Ada",
+        "SRC_SISPARNAS_HOS_20261203: tempat ibadah Ada"
+      ],
+      "caveat": "Akses kursi roda tetap null; toilet disabilitas bukan bukti akses kursi roda."
+    },
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.tempat_ibadah",
+      "value": null,
+      "confidence": "konflik_dan_tidak_ditemukan",
+      "evidence": [
+        "SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203: Ada",
+        "SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203: Tidak Ada",
+        "Tidak ditemukan bukti tambahan pada dataset, web, maupun CRSM (pemeriksaan 2026-12-03)."
+      ],
+      "caveat": "Nilai tetap null. Perlu konfirmasi PIC Warda 0313571100 atau kunjungan lapangan."
+    },
+    {
+      "destination_id": "DEST007",
+      "field": "facilities.akses_kursi_roda",
+      "value": null,
+      "confidence": "tidak_ditemukan",
+      "evidence": [
+        "Tidak ditemukan pada dataset, web, maupun CRSM (pemeriksaan 2026-12-03)"
+      ],
+      "caveat": "Nilai tetap null. Toilet disabilitas bukan bukti akses kursi roda."
+    },
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.tempat_ibadah",
+      "value": true,
+      "confidence": "deskripsi portal",
+      "evidence": [
+        "Kata kunci 'musholla' pada deskripsi SRC_PORTAL_DETAIL_0L4ZJ4lM (arsip portal 2026-12-01)."
+      ],
+      "caveat": "Nilai sudah true; kata kunci memperkuat bukti, bukan menambah jenis fasilitas baru."
+    },
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.ramah_anak",
+      "value": true,
+      "confidence": "bukti_media",
+      "evidence": [
+        "SRC_DETIK_KENJERAN_ANAK_20261203"
+      ],
+      "caveat": "Berita menyebut rainbow slide dan becak dinosaurus dapat dimainkan anak-anak. Ini bukan audit fasilitas atau jaminan setiap aktivitas ramah anak."
+    },
+    {
+      "destination_id": "DEST007",
+      "field": "facilities.ramah_anak",
+      "value": true,
+      "confidence": "bukti_media",
+      "evidence": [
+        "SRC_DELIKJATIM_HOS_ANAK_20261203"
+      ],
+      "caveat": "Berita menyebut kunjungan edukatif TK Aisyiyah 01 ke Museum HOS. Ini bukan audit fasilitas atau jaminan setiap aktivitas ramah anak."
+    },
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.ramah_anak",
+      "value": true,
+      "confidence": "bukti_media",
+      "evidence": [
+        "SRC_BERITAJATIM_OLAHRAGA_ANAK_20261203"
+      ],
+      "caveat": "Berita menyebut Museum Olahraga tempat tepat membawa anak-anak belajar. Ini bukan audit fasilitas atau jaminan setiap aktivitas ramah anak."
+    }
+  ],
+  "conflicts": [
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.tempat_ibadah",
+      "value": null,
+      "sources": [
+        "SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203",
+        "SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203"
+      ],
+      "note": "Dua profil Sisparnas untuk Museum Olahraga saling bertentangan."
+    }
+  ],
+  "next_actions": [
+    "DEST007 akses kursi roda dan DEST009 tempat ibadah tidak dapat dipastikan dari dataset, web, atau CRSM; jangan mengisi true tanpa bukti baru.",
+    "Jika memungkinkan, konfirmasi ke pengelola Museum Olahraga/HOS atau lakukan kunjungan lapangan.",
+    "Pertahankan nilai null dan status layak_bersyarat sampai bukti baru tersedia.",
+    "Setelah bukti diperbarui, isi field_sources dan regenerasi kb/facts.pl."
+  ],
+  "search_scope": [
+    "dataset KB",
+    "halaman web resmi/akademik",
+    "CRSM"
+  ]
+}

@@ -4,7 +4,7 @@ import json
 import argparse
 from pathlib import Path
 
-from src.data_loader import load_knowledge, load_request, summarize_knowledge_completeness
+from src.data_loader import load_knowledge, load_request, request_warnings, summarize_knowledge_completeness
 from src.planner import plan_packages
 from src.prolog_bridge import evaluate_candidate, filter_destinations, summarize_candidate_results
 
@@ -22,21 +22,26 @@ def evaluate_cq():
 
     r = copy.deepcopy(request)
     r.update(required_facilities=['akses_kursi_roda', 'tempat_ibadah'], max_ticket_per_person_rp=49999)
-    e = filter_destinations(kb, r, categories=['budaya', 'alam'])
+    e = filter_destinations(kb, r, categories=['budaya', 'alam'], mode='schedule')
     record(1, 'Destinasi alam atau budaya mana yang memenuhi batas tiket, jadwal Senin, dan fasilitas?', e,
            {d['destination_id'] for d in e['matched']} == {'SIM_A', 'SIM_B'}
-           and {d['destination_id'] for d in e['uncertain']} == {'SIM_C'}, 'destinasi tunggal; tanpa perjalanan')
+           and {d['destination_id'] for d in e['conditional']} == {'SIM_C'}
+           and e['uncertain'] == [], 'destinasi tunggal; jadwal buka tanpa durasi')
     r.update(required_facilities=['ramah_anak'], max_visit_duration_min=120)
-    e = filter_destinations(kb, r, categories=['edukasi', 'kuliner'])
+    e = filter_destinations(kb, r, categories=['edukasi', 'kuliner'], mode='visit')
     record(2, 'Destinasi edukasi atau kuliner mana yang memenuhi kebutuhan keluarga dan durasi?', e,
            {d['destination_id'] for d in e['matched']} == {'SIM_A', 'SIM_B', 'SIM_C'}
-           and {d['destination_id'] for d in e['uncertain']} == {'SIM_D'}, 'destinasi tunggal; tanpa perjalanan')
+           and {d['destination_id'] for d in e['uncertain']} == {'SIM_D'}, 'destinasi tunggal; kunjungan dengan durasi')
     r = copy.deepcopy(request)
-    r.update(destination_count=3, deadline_min=900, required_categories=['budaya', 'alam', 'edukasi'],
+    r.update(destination_count=3, deadline_min=900, budget_total_tickets_rp=150000,
+             max_total_per_person_rp=150000,
+             visitor_counts=[{'visitor_category': 'umum', 'count': 1}],
+             required_categories=['budaya', 'alam', 'edukasi'],
              distinct_category_assignment=True)
     e = evaluate_candidate(kb, r, ['SIM_A', 'SIM_B', 'SIM_C'])
-    record(3, 'Apakah kombinasi tiga destinasi dapat memenuhi kategori, biaya, dan waktu?', e,
-           e['status'] == 'layak' and e['ticket_total_rp'] == 90000)
+    record(3, 'Apakah kombinasi tiga destinasi memenuhi kategori, total tiket Rp150.000 per orang, dan waktu?', e,
+           e['status'] == 'layak' and e['ticket_total_rp'] == 45000,
+           'satu wisatawan; batas kumulatif Rp150.000 per orang')
     r = copy.deepcopy(request)
     r.update(weather='hujan', avoid_outdoor_when_raining=True)
     e = evaluate_candidate(kb, r, ['SIM_A', 'SIM_B'])
@@ -91,13 +96,57 @@ def evaluate_cq():
            'simulasi: usulan anggaran membuktikan satu paket layak; kandidat lain bisa belum pasti. Saran tanggal memerlukan jadwal baru terverifikasi')
 
     real = load_knowledge(ROOT / 'data/kb-nyata.json')
-    real_request = load_request(ROOT / 'data/permintaan-nyata.json', real)
+    real_request = load_request(ROOT / 'data/permintaan-portal.json', real)
     real_plan = plan_packages(real, real_request)
+    user_request = load_request(ROOT / 'data/permintaan-nyata.json', real)
+    user_plan = plan_packages(real, user_request)
+    real_rain = copy.deepcopy(real_request)
+    real_rain.update(date='2026-12-01', weather='hujan', avoid_outdoor_when_raining=True)
+    real_rain_plan = plan_packages(real, real_rain)
+    real_night = copy.deepcopy(real_request)
+    real_night.update(date='2026-12-01', departure_min=1140, deadline_min=1320)
+    real_night_plan = plan_packages(real, real_night)
+    settings = {row['id']: row.get('setting') for row in real['destinations']}
+    rain_indoor = all(settings[dest] == 'indoor'
+                      for package in real_rain_plan['ranked_feasible']
+                      for dest in package['route'])
+    cq4_real = {
+        'rain': {'date': '2026-12-01', 'weather': 'hujan',
+                 'search_status': real_rain_plan['search_status'],
+                 'ranked_feasible': len(real_rain_plan['ranked_feasible']),
+                 'conditional_feasible': len(real_rain_plan['conditional_feasible']),
+                 'uncertain': len(real_rain_plan['uncertain']),
+                 'infeasible': len(real_rain_plan['infeasible']),
+                 'all_ranked_indoor': rain_indoor},
+        'night': {'date': '2026-12-01', 'departure_min': 1140, 'deadline_min': 1320,
+                  'search_status': real_night_plan['search_status'],
+                  'ranked_feasible': len(real_night_plan['ranked_feasible']),
+                  'conditional_feasible': len(real_night_plan['conditional_feasible']),
+                  'uncertain': len(real_night_plan['uncertain']),
+                  'infeasible': len(real_night_plan['infeasible'])},
+    }
+    cq4_real_passed = (bool(real_rain_plan['ranked_feasible']) and rain_indoor
+                       and real_night_plan['search_status'] in ('tidak_ada_paket_layak',
+                                                               'belum_dapat_dipastikan'))
     completeness = summarize_knowledge_completeness(real)
-    return {'scope': 'Delapan skenario CQ pada simulasi: CQ1/CQ2 destinasi tunggal, alternatif hujan/malam, alasan peringkat, dan evaluasi ulang usulan anggaran. Hasil ini bukan bukti semua CQ terjawab pada data nyata.',
+    return {'scope': ('Delapan skenario CQ pada simulasi: CQ1/CQ2 destinasi tunggal, alternatif hujan/malam, '
+                      'alasan peringkat, dan evaluasi ulang usulan anggaran. Data nyata memakai contoh '
+                      'permintaan seluruh portal; input pengguna dilaporkan terpisah. Hasil ini bukan bukti '
+                      'semua CQ terjawab pada data nyata.'),
             'scenarios': scenarios, 'passed': sum(s['passed'] for s in scenarios),
             'real_data': {'completeness': completeness,
-                          'coordinate_collisions': completeness['coordinate_collisions'], 'request': real_request, 'plan': real_plan}}
+                          'coordinate_collisions': completeness['coordinate_collisions'],
+                          'request_file': 'data/permintaan-portal.json',
+                          'request_warnings': request_warnings(real_request, real),
+                          'request': real_request, 'plan': real_plan,
+                          'cq4_real': cq4_real, 'cq4_real_passed': cq4_real_passed,
+                          'user_request': {'request_file': 'data/permintaan-nyata.json',
+                                           'request_warnings': request_warnings(user_request, real),
+                                           'search_status': user_plan['search_status'],
+                                           'ranked_feasible': len(user_plan['ranked_feasible']),
+                                           'unranked_feasible': len(user_plan['unranked_feasible']),
+                                           'uncertain': len(user_plan['uncertain']),
+                                           'infeasible': len(user_plan['infeasible'])}}}
 
 
 def main():

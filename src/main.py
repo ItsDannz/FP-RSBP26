@@ -17,7 +17,7 @@ from .data_loader import (
     load_json_object,
     load_knowledge,
     load_request,
-    load_travel_times,
+    request_warnings,
 )
 from .planner import generate_candidates, plan_packages
 from .prolog_bridge import evaluate_candidate, filter_destinations
@@ -26,6 +26,40 @@ from .presentation import (format_minutes, format_rupiah, format_candidate_expla
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def default_request_path(kb):
+    """Pilih contoh permintaan yang mencakup KB tanpa mengubah input pengguna.
+
+    Untuk KB nyata, permintaan pengguna (permintaan-nyata.json) tetap dipertahankan
+    bila sudah mencakup seluruh destinasi. Jika belum, contoh portal yang lengkap
+    dipakai agar demo tidak berakhir "0 layak" hanya karena durasi/pemetaan tarif
+    belum diisi. Berkas pengguna tetap dapat dipilih eksplisit melalui --request.
+    """
+    if kb.get("metadata", {}).get("dataset_kind") != "nyata":
+        return ROOT / "examples/permintaan.json"
+    user_path = ROOT / "data/permintaan-nyata.json"
+    portal_path = ROOT / "data/permintaan-portal.json"
+    if not portal_path.is_file():
+        return user_path
+    if not user_path.is_file():
+        return portal_path
+    try:
+        user_data = load_json_object(user_path)
+        if not request_warnings(user_data, kb):
+            return user_path
+        portal_data = load_json_object(portal_path)
+        # Jangan diam-diam mengganti tanggal rencana pengguna. Contoh portal hanya
+        # dipakai bila tanggalnya sama; kasus lain mempertahankan input pengguna
+        # beserta request_warnings-nya.
+        if user_data.get("date") != portal_data.get("date"):
+            return user_path
+        if not request_warnings(portal_data, kb):
+            load_request(portal_path, kb=kb)
+            return portal_path
+    except (OSError, ValueError):
+        pass
+    return user_path
 
 
 def save_output_artifact(payload, output_path, *, kb=None, request=None):
@@ -60,7 +94,15 @@ def main(argv=None):
     )
     parser.add_argument("--kb", type=Path, default=ROOT / "examples/kb-simulasi.json")
     parser.add_argument("--request", type=Path, default=None)
-    parser.add_argument("--route", nargs="+", default=["SIM_A", "SIM_B"])
+    parser.add_argument("--route", nargs="+", default=None,
+                        help="Urutan destinasi untuk --evaluate, mis. SIM_A SIM_B atau DEST004 DEST007")
+    parser.add_argument(
+        "--filter-mode",
+        choices=("auto", "schedule", "visit"),
+        default="auto",
+        help=("Mode --filter-destinations: schedule = cek jadwal buka saja (CQ1); "
+              "visit = cek kunjungan dengan durasi (CQ2); auto = pilih menurut ketersediaan durasi."),
+    )
     parser.add_argument(
         "--max-candidates",
         type=int,
@@ -81,7 +123,7 @@ def main(argv=None):
     )
     args = parser.parse_args(argv)
     try:
-        if args.top < 1:
+        if args.plan and args.top < 1:
             raise ValueError("--top harus minimal 1.")
         if args.categories and not args.filter_destinations:
             raise ValueError("--categories digunakan bersama --filter-destinations; kategori wajib paket diatur pada request.")
@@ -102,11 +144,10 @@ def main(argv=None):
             return 0
 
         kb = load_knowledge(args.kb)
-        request_path = args.request or (ROOT / "data/permintaan-nyata.json"
-            if kb.get("metadata", {}).get("dataset_kind") == "nyata" else ROOT / "examples/permintaan.json")
+        request_path = args.request or default_request_path(kb)
         request = load_request(request_path, kb=kb)
         if args.filter_destinations:
-            report = filter_destinations(kb, request, categories=args.categories)
+            report = filter_destinations(kb, request, categories=args.categories, mode=args.filter_mode)
             if args.output:
                 save_output_artifact(report, args.output, kb=kb, request=request)
             if args.format == "text":
@@ -114,7 +155,6 @@ def main(argv=None):
             else:
                 print(json.dumps(report, ensure_ascii=False, indent=2))
             return 0
-        load_travel_times(kb, mode=request.get("mode"))
 
         if args.list_candidates:
             ids = [row["id"] for row in kb["destinations"]]
@@ -125,6 +165,16 @@ def main(argv=None):
             if limit is not None and limit < 0:
                 raise ValueError("--max-candidates tidak boleh bernilai negatif.")
             shown = all_candidates if limit is None else all_candidates[:limit]
+            payload = {"schema_version": "0.1", "request_id": request["request_id"],
+                       "dataset_kind": kb.get("metadata", {}).get("dataset_kind"),
+                       "total_candidates": total, "shown_count": len(shown),
+                       "limited": len(shown) < total,
+                       "routes": [list(route) for route in shown]}
+            if args.output:
+                save_output_artifact(payload, args.output, kb=kb, request=request)
+            if args.format == "json":
+                print(json.dumps(payload, ensure_ascii=False, indent=2))
+                return 0
             print(
                 f"Kandidat urutan — kelayakan belum diperiksa (menampilkan {len(shown)} dari {total} kandidat):"
             )
@@ -137,6 +187,10 @@ def main(argv=None):
             return 0
 
         if args.evaluate:
+            if not args.route:
+                raise ValueError("--evaluate memerlukan --route, mis. --route SIM_A SIM_B atau --route DEST004 DEST007.")
+            for warning in request_warnings(request, kb):
+                print(f"Peringatan permintaan: {warning['message']}", file=sys.stderr)
             result = evaluate_candidate(kb, request, args.route)
             if args.output:
                 save_output_artifact(result, args.output, kb=kb, request=request)

@@ -105,6 +105,7 @@ sumber_referensi(Ref,S) :-
 catat_data_kurang(Ref, Field, Why, M) :- M=missing{reference:Ref,field:Field,reason:Why}.
 pemeriksaan_gagal(C) :- C.outcome == fail.
 hasil_layak(E) :- E.status == layak.
+hasil_bersyarat(E) :- E.status == layak_bersyarat.
 buat_pesan(Format, Args, Text) :- format(string(Text), Format, Args).
 
 % R01: jumlah destinasi dan kategori.
@@ -206,7 +207,7 @@ biaya_kategori(R,D,V,cost(D,Category,P,Sub,Refs),C) :-
     buat_pesan('Destinasi ~w, kategori tarif ~w: jumlah ~w × tarif ~w = ~w; kelayakan tarif ~w.',
         [D,Category,V.count,P,Sub,State],Msg),
     buat_pemeriksaan('R02',State,Refs,Msg,Missing,C).
-periksa_anggaran(R,Prices,Total,[BudgetCheck|Caps]) :-
+periksa_anggaran(R,Prices,Total,[BudgetCheck|Checks]) :-
     findall(S,(member(price(_,_,Ls),Prices),member(cost(_,_,_,S,_),Ls),angka_diketahui(S)),Known),
     sum_list(Known,Lower),
     (Lower > R.budget_total_tickets_rp -> State=fail
@@ -216,11 +217,34 @@ periksa_anggaran(R,Prices,Total,[BudgetCheck|Caps]) :-
         [Total,Lower,R.budget_total_tickets_rp],Msg),
     buat_pemeriksaan('R03',State,['request.budget_total_tickets_rp'],Msg,[],BudgetCheck),
     ambil_atribut(R,max_ticket_per_person_rp,unknown,Cap),
-    (Cap == unknown -> Caps=[]
+    (Cap == unknown -> CapChecks=[]
     ; bilangan_nonnegatif(Cap),
       findall(C,(member(price(_,_,Ls),Prices),member(cost(D,Cat,P,_,Refs),Ls),
         periksa_batas(P,Cap,S), buat_pesan('Tarif ~w/~w = ~w; batas per orang per destinasi ~w.',[D,Cat,P,Cap],M),
-        buat_pemeriksaan('R03',S,Refs,M,[],C)),Caps)).
+        buat_pemeriksaan('R03',S,['request.max_ticket_per_person_rp'|Refs],M,[],C)),CapChecks)),
+    periksa_total_per_orang(R,Prices,TotalChecks),
+    append(CapChecks,TotalChecks,Checks).
+
+% R03: batas kumulatif per orang untuk seluruh destinasi dalam paket.
+periksa_total_per_orang(R,Prices,Checks) :-
+    ambil_atribut(R,max_total_per_person_rp,unknown,Cap),
+    ( Cap == unknown -> Checks=[]
+    ; bilangan_nonnegatif(Cap),
+      findall(C,(member(V,R.visitor_counts),V.count>0,
+        total_harga_per_orang(V,Prices,Sum,Refs),
+        periksa_batas(Sum,Cap,S),
+        buat_pesan('Total tiket per orang kategori ~w = ~w; batas kumulatif ~w.',
+            [V.visitor_category,Sum,Cap],M),
+        buat_pemeriksaan('R03',S,['request.max_total_per_person_rp'|Refs],M,[],C)),Checks)).
+
+total_harga_per_orang(V,Prices,Sum,Refs) :-
+    findall(P-Rs,
+        (member(price(D,_,Lines),Prices),kategori_tarif(V,D,Cat),
+         member(cost(D,Cat,P,_,Rs),Lines)),Pairs),
+    length(Prices,Expected),length(Pairs,Actual),
+    findall(R,(member(_-Rs,Pairs),member(R,Rs)),Refs0),sort(Refs0,Refs),
+    ( Actual =:= Expected -> findall(P,member(P-_,Pairs),Ps),jumlahkan(Ps,Sum)
+    ; Sum = unknown ).
 periksa_batas(unknown,_,unknown) :- !.
 periksa_batas(Value,Cap,Status) :- (Value =< Cap -> Status=pass ; Status=fail).
 
@@ -330,11 +354,13 @@ periksa_kebutuhan(R,D,Checks) :-
 periksa_fasilitas(D,F,C) :-
     findall(V,facility(D,F,V),Vs),sort(Vs,Unique),
     atomic_list_concat([D,facilities,F],'.',Ref),
-    (Unique=[true] -> State=pass,Missing=[]
-    ; Unique=[false] -> State=fail,Missing=[]
-    ; State=unknown,catat_data_kurang(Ref,F,'Fasilitas belum terverifikasi atau bertentangan.',M),Missing=[M]),
+    (Unique=[true] -> State=pass,Missing=[],Cause=fasilitas_tersedia
+    ; Unique=[false] -> State=fail,Missing=[],Cause=fasilitas_tidak_tersedia
+    ; State=unknown,catat_data_kurang(Ref,F,'Fasilitas belum terverifikasi atau bertentangan.',M),Missing=[M],
+      Cause=fasilitas_belum_diketahui),
     buat_pesan('Fasilitas wajib ~w pada ~w: ~w.',[F,D,State],Msg),
-    buat_pemeriksaan('R07',State,[Ref],Msg,Missing,C).
+    buat_pemeriksaan('R07',State,[Ref],Msg,Missing,C0),
+    C=C0.put(reason_code,Cause).
 periksa_pembayaran(R,D,C) :-
     ambil_atribut(R,available_payment_methods,[],UserMethods),
     findall(P,payment_method(D,P),Methods),
@@ -357,7 +383,7 @@ periksa_cuaca(R,D,C) :-
 
 % R10-R12: preferensi, penjelasan, dan usulan perubahan.
 hitung_preferensi(R,Route,Status,Score,Checks) :-
-    ( Status\==layak -> Score=unknown,Checks=[]
+    ( Status\==layak, Status\==layak_bersyarat -> Score=unknown,Checks=[]
     ; ambil_atribut(R,preferred_categories,[],Wanted),maplist(kategori_destinasi,Route,Sets),
       (Wanted==[] -> Score=0,State=pass,Matches=[]
       ; memberchk([],Sets) -> Score=unknown,State=unknown,Matches=[] ;
@@ -367,17 +393,36 @@ hitung_preferensi(R,Route,Status,Score,Checks) :-
       buat_pemeriksaan('R10',State,Route,'Skor adalah jumlah minat berbeda yang tercakup.',[],Raw),
       C=Raw.put(matched_categories,Matches),Checks=[C] ).
 termasuk_dalam(Set,X) :- memberchk(X,Set).
+
+% Preferensi fasilitas dihitung terpisah dari skor kategori. Fasilitas yang
+% belum diketahui atau false tidak dihitung sebagai terpenuhi.
+hitung_preferensi_fasilitas(R,Route,Status,Score) :-
+    ( Status\==layak, Status\==layak_bersyarat -> Score=unknown
+    ; ambil_atribut(R,preferred_facilities,[],Wanted),
+      findall(F,(member(D,Route),member(F,Wanted),
+          findall(V,facility(D,F,V),Vs),sort(Vs,[true])),Matches0),
+      sort(Matches0,Matches),length(Matches,Score) ).
+
 kunci_peringkat(E, Key-E) :-
     (integer(E.preference_score) -> Neg is -E.preference_score
     ; throw(error(domain_error(known_preference_score,E),rank_feasible/2))),
-    Key=key(Neg,E.ticket_total_rp,E.finish_min,E.route).
+    ( integer(E.preferred_facility_score) -> NegF is -E.preferred_facility_score
+    ; NegF = 0 ),
+    Key=key(Neg,NegF,E.ticket_total_rp,E.finish_min,E.route).
 ambil_hasil_berurutan([],[]).
 ambil_hasil_berurutan([_-V|Xs],[V|Vs]) :- ambil_hasil_berurutan(Xs,Vs).
 usulan_perubahan(_,E,S) :-
     member(C,E.violations),C.rule_id=='R03',
-    memberchk('request.budget_total_tickets_rp',C.references),integer(E.ticket_total_rp),
-    S=suggestion{action:tinjau_anggaran,value:E.ticket_total_rp,rule_id:'R03',route:E.route,
-                 message:'Tinjau anggaran berdasarkan total tiket kandidat ini.',
+    memberchk('request.budget_total_tickets_rp',C.references),
+    ( integer(E.ticket_total_rp) -> Value=E.ticket_total_rp ; Value=unknown ),
+    S=suggestion{action:tinjau_anggaran,value:Value,rule_id:'R03',route:E.route,
+                 message:'Tinjau anggaran berdasarkan total tiket atau batas bawah biaya kandidat ini.',
+                 status:usulan_belum_dievaluasi,scope:kandidat_ini}.
+usulan_perubahan(_,E,S) :-
+    member(C,E.violations),C.rule_id=='R03',
+    memberchk('request.max_ticket_per_person_rp',C.references),
+    S=suggestion{action:tinjau_batas_tiket,rule_id:'R03',route:E.route,
+                 message:'Tinjau batas tiket per orang atau pilih destinasi dengan tarif lebih rendah.',
                  status:usulan_belum_dievaluasi,scope:kandidat_ini}.
 usulan_perubahan(_,E,S) :-
     member(C,E.violations),C.rule_id=='R06',

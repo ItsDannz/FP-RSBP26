@@ -8,12 +8,12 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 92 metode tes Python dan 50 tes Prolog:
+Tersedia 107 metode tes Python dan 50 tes Prolog:
 
 | Bagian | Cakupan |
 |---|---|
 | `test_project.py` | Konversi fakta, kandidat, dan contoh dasar |
-| `test_integration.py` | 16 kasus acuan melalui bridge aktual, pencarian, peringkat null, alternatif tarif yang gagal/pending/konflik, catatan pendaftaran, query destinasi tunggal, CLI ringkas/rinci, saran yang diuji ulang, validasi, sinkronisasi JSON–fakta, dan pemilihan permintaan nyata |
+| `test_integration.py` | 16 kasus acuan melalui bridge aktual, pencarian, peringkat null, status `layak_bersyarat`, skor/tie-break fasilitas diinginkan, batas kumulatif per orang, CQ4 hujan/malam data nyata, alternatif tarif yang gagal/pending/konflik, catatan pendaftaran, query destinasi tunggal mode jadwal/kunjungan/auto, peringatan permintaan (termasuk tanggal di luar snapshot), batas tarif per orang, prefilter pencarian terbatas, CLI ringkas/rinci, saran yang diuji ulang, validasi, sinkronisasi JSON–fakta, dan pemilihan permintaan nyata |
 | `test_portal_catalog.py` | 23 tes cakupan 14 kartu, penggabungan Jamboree, sesi/unknown, harga hari dan kewarganegaraan, identitas pin Jamboree dan koordinat pada tautan tempat, matriks lengkap tanpa unknown, profil satu dewasa/satu anak dan subtotalnya, harga Senin Siola, sumber akses kursi roda, catatan penjualan, pelaporan durasi bersama jadwal unknown, pemeriksaan ulang API, pelestarian ketentuan saat catatan diringkas, pemisahan prioritas data menurut status, serta pencarian 156 kandidat melalui Prolog |
 | `test_real_sources.py` | 11 tes snapshot sumber, SHA-256 CSV Kaggle, jadwal API bertanggal, konflik tarif, koreksi koordinat, fasilitas unknown, estimasi baru, dan keputusan nyata melalui Prolog |
 | `test_travel_times.py` | Matriks berarah, pembulatan, nol/null, kegagalan refresh, pelestarian data dan moda, respons rusak, serta ID sumber |

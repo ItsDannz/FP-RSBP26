@@ -24,7 +24,11 @@ bridge_process(I, Result) :-
     ; I.operation == filter_destinations ->
         validasi_permintaan(I.request,[]),
         maplist(must_be(atom),I.categories),
-        findall(E,(destination(D,_,_,_),nilai_destinasi(I.request,D,I.categories,E)),Results),
+        ( get_dict(mode,I,Mode0) ->
+            ( memberchk(Mode0,[auto,schedule,visit]) -> Mode=Mode0
+            ; domain_error(filter_mode,Mode0) )
+        ; Mode=auto ),
+        findall(E,(destination(D,_,_,_),nilai_destinasi(I.request,D,I.categories,Mode,E)),Results),
         Result=_{results:Results,scope:destinasi_tunggal_tanpa_perjalanan}
     ; domain_error(bridge_operation,I.operation) ).
 
@@ -35,11 +39,19 @@ bridge_report(Request,Results,Complete,Report) :-
     jelaskan_peringkat(Ranked,RankingReasons),
     include(bridge_status(tidak_layak),Results,Infeasible),
     include(bridge_status(belum_dapat_dipastikan),Results,Uncertain),
+    include(bridge_status(layak_bersyarat),Results,ConditionalAll),
+    partition(bridge_known_score,ConditionalAll,ConditionalKnown,ConditionalUnranked),
+    rank_conditional(ConditionalKnown,ConditionalRanked),
+    append(ConditionalRanked,ConditionalUnranked,Conditional),
+    jelaskan_peringkat(ConditionalRanked,ConditionalReasons),
     length(Results,Count), (Unranked==[] -> RankingComplete=true ; RankingComplete=false),
+    (ConditionalUnranked==[] -> ConditionalRankingComplete=true ; ConditionalRankingComplete=false),
     Report=report{status:Summary.status,search_complete:Complete,evaluated_count:Count,
         ranked_feasible:Ranked,unranked_feasible:Unranked,ranking_complete:RankingComplete,
-        infeasible:Infeasible,uncertain:Uncertain,suggestions:Summary.suggestions,
-        ranking_explanations:RankingReasons}.
+        infeasible:Infeasible,uncertain:Uncertain,conditional_feasible:Conditional,
+        conditional_ranking_complete:ConditionalRankingComplete,
+        suggestions:Summary.suggestions,ranking_explanations:RankingReasons,
+        conditional_ranking_explanations:ConditionalReasons}.
 bridge_status(Status,Result) :- Result.status == Status.
 bridge_known_score(Result) :- integer(Result.preference_score).
 

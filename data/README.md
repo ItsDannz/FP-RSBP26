@@ -22,7 +22,7 @@ Validator memeriksa tipe, ID unik lintas koleksi, referensi sumber/lokasi/destin
 
 ## Snapshot terverifikasi 1 Desember 2026
 
-Jadwal aktif mencakup 1–7 Desember melalui 21 respons API resmi per tanggal. Tarif umum Tugu Pahlawan dan Museum Sepuluh Nopember sudah diisi; estimasi perjalanan diperbarui setelah koordinat dicocokkan ke CSV Kaggle. Bukti tersimpan di `raw/`, perubahan dan konflik sumber di `verification/2026-12-01.json`. Baca [catatan verifikasi](../docs/verifikasi-data.md) sebelum mengubah masa berlaku. Jadwal ini menggambarkan akses kunjungan portal reservasi; koordinat POI belum membuktikan pintu masuk kendaraan. Lima klaim fasilitas lama menjadi null karena bukti atributnya masih perlu diperiksa.
+Jadwal aktif mencakup 1–7 Desember untuk 13 destinasi (91 rekaman dari respons API resmi). `raw/` menyimpan 126 snapshot sesi (14 ID × 9 tanggal); respons 8/9 Desember berstatus tidak tersedia sehingga tidak dijadikan jadwal. Tarif umum Tugu Pahlawan dan Museum Sepuluh Nopember sudah diisi; estimasi perjalanan diperbarui setelah koordinat dicocokkan ke CSV Kaggle. Bukti tersimpan di `raw/`, perubahan dan konflik sumber di `verification/2026-12-01.json`. Baca [catatan verifikasi](../docs/verifikasi-data.md) sebelum mengubah masa berlaku. Jadwal ini menggambarkan akses kunjungan portal reservasi; koordinat POI belum membuktikan pintu masuk kendaraan. Fasilitas yang tidak mempunyai bukti atribut (termasuk lima klaim lama) tetap null.
 
 ## Seluruh pilihan portal
 

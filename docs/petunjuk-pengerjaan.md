@@ -112,7 +112,7 @@ Jalankan pemeriksaan Python yang sudah tersedia:
 python -m unittest discover -s tests -v
 ```
 
-Suite Python berisi 81 metode tes. test_rules.pl berisi 47 tes dan memakai fixture khusus. Dengan SWI-Prolog tersedia, jalankan pada proses tersendiri:
+Suite Python berisi 107 metode tes. test_rules.pl berisi 50 tes dan memakai fixture khusus. Dengan SWI-Prolog tersedia, jalankan pada proses tersendiri:
 
 ```bash
 swipl -q -s tests/test_rules.pl -g run_tests -t halt

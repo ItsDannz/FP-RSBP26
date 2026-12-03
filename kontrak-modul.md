@@ -19,7 +19,7 @@ muat dan validasi data serta permintaan
 |---|---|---|---|
 | load_knowledge | Faqih, diintegrasikan Azhar | Berkas fakta dan sumber | KB dengan ID konsisten serta laporan kelengkapan |
 | generate_candidates | Azhar | Permintaan dan daftar destinasi | Urutan ID tanpa pengulangan, sesuai jumlah yang diminta |
-| load_travel_times | Azhar | Lokasi, moda, berkas estimasi | Fakta perjalanan berarah dengan sumber |
+| travel_times (fakta KB) | Azhar | Lokasi, moda, berkas estimasi | Fakta perjalanan berarah dengan sumber; pengambilan melalui `scripts/collect_travel_times.py` |
 | evaluate_candidate | Hazza | KB, permintaan, satu urutan ID | Hasil penilaian sesuai struktur di bawah |
 | rank_feasible | Hazza mendefinisikan R10; Azhar mengintegrasikan | Hasil berstatus layak | Daftar menurut skor, biaya, waktu akhir, dan urutan ID |
 | present_results | Azhar | Hasil penilaian serta status pencarian | Keluaran terminal yang dapat dibaca dan ditelusuri |
@@ -35,7 +35,7 @@ Periksa schema_version, konsistensi ID, jenis data, rentang waktu, dan referensi
 ## Bentuk hasil satu kandidat
 
 - request_id dan route: identitas permintaan dan urutan ID destinasi.
-- status: layak, tidak_layak, atau belum_dapat_dipastikan.
+- status: layak, layak_bersyarat, tidak_layak, atau belum_dapat_dipastikan.
 - ticket_total_rp: jumlah diketahui, atau null bila tidak dapat dihitung tepat.
 - finish_min: waktu tiba titik akhir, atau null bila tidak dapat dihitung.
 - visits: destination_id, arrival_min, wait_min, start_min, end_min, schedule_id, dan ticket_subtotal_rp.
@@ -43,7 +43,9 @@ Periksa schema_version, konsistensi ID, jenis data, rentang waktu, dan referensi
 - violations: daftar rule_id, pesan, dan references fakta/masukan yang membuktikan pelanggaran.
 - missing_information: daftar objek, atribut, dan alasan perlunya verifikasi.
 - checks: jejak rule_id, outcome (pass/fail/unknown), references, serta calculation yang diperlukan.
-- preference_score: skor kategori untuk paket yang layak; null bila tidak dinilai.
+- preference_score: skor kategori untuk paket layak/layak_bersyarat; null bila tidak dinilai.
+- preferred_facility_score: jumlah fasilitas diinginkan yang terbukti true; null bila tidak dinilai.
+- preferred_facility_notes: catatan fasilitas diinginkan (true/false/unknown) tanpa mengubah status.
 
 Nilai yang tidak dapat dihitung tidak boleh diisi angka rekaan untuk melengkapi tampilan. Sebagian hasil tetap dapat diketahui: biaya dapat dihitung ketika rute belum diketahui, atau pelanggaran jadwal dapat terbukti ketika tarif belum tersedia.
 
@@ -80,16 +82,20 @@ Kasus ini menguji penilaian kandidat. Pengujian integrasi sekarang mencakup penc
 
 - `ranked_feasible`: paket layak dengan skor diketahui, diurutkan oleh R10 Prolog.
 - `unranked_feasible`: paket layak tetapi skor preferensinya null; tidak dibuatkan skor pengganti.
+- `conditional_feasible`: paket `layak_bersyarat`—seluruh syarat lain terpenuhi, tetapi fasilitas wajib masih `null`; diperingkat terpisah dengan R10 dan tidak mengalahkan paket layak.
 - `uncertain` dan `infeasible`: kandidat belum pasti dan gagal beserta bukti.
 - `ranking_complete`: false jika ada paket layak yang belum dapat diperingkat; periksa juga `search_complete` untuk kelengkapan ruang pencarian.
-- `conflict_summary`: pelanggaran yang dikelompokkan dan usulan R12 dari Prolog ketika belum ada paket layak.
+- `conflict_summary`: pelanggaran yang dikelompokkan dan usulan R12 dari Prolog ketika belum ada paket layak maupun bersyarat.
+- `suggestions`: usulan R12, termasuk `verifikasi_fasilitas` ketika hanya ada paket bersyarat.
+- `conditional_ranking_complete` dan `conditional_ranking_explanations`: status/alasan peringkat kelompok `layak_bersyarat`.
+- `selection_strategy` dan `prefiltered_destinations`: saat `max_candidates` membatasi evaluasi, destinasi yang sudah terbukti gagal dilewati dan kandidat dipilih secara round-robin per destinasi pertama; pencarian tetap dinyatakan belum lengkap.
 
-Usulan menyertakan aturan, rute, tindakan/pesan, nilai bila relevan, cakupan kandidat, dan status usulan_belum_dievaluasi. Destinasi tutup menghasilkan saran meninjau tanggal/destinasi; kunjungan yang tidak muat sesi menghasilkan saran meninjau jam/durasi. Saran untuk satu rute tidak membuktikan solusi optimal atau berlaku pada semua kandidat.
+Usulan menyertakan aturan, rute, tindakan/pesan, nilai bila relevan, cakupan kandidat, dan status usulan_belum_dievaluasi. Destinasi tutup menghasilkan saran meninjau tanggal/destinasi; kunjungan yang tidak muat sesi menghasilkan saran meninjau jam/durasi; pelanggaran batas tiket per orang menghasilkan saran `tinjau_batas_tiket`. Saran untuk satu rute tidak membuktikan solusi optimal atau berlaku pada semua kandidat.
 
 ## Query dan keluaran tambahan
 
-`filter_destinations(kb, request, categories=None)` memeriksa destinasi satu per satu tanpa perjalanan. `categories` memakai OR; `required_categories`/`distinct_category_assignment` dan jumlah destinasi tetap merupakan aturan paket. Hasilnya memuat `matched`, `uncertain`, `infeasible`, `scope`, kategori filter, dan permintaan yang dipakai. Status layak pada hasil ini hanya berlaku untuk kunjungan tunggal dalam jendela waktu.
+`filter_destinations(kb, request, categories=None, mode='auto')` memeriksa destinasi satu per satu tanpa perjalanan. `categories` memakai OR; `required_categories`/`distinct_category_assignment` dan jumlah destinasi tetap merupakan aturan paket. `mode='schedule'` hanya memeriksa jadwal buka pada tanggal (CQ1); `mode='visit'` memeriksa kunjungan dengan durasi (CQ2); `mode='auto'` memilih menurut ketersediaan durasi. Hasilnya memuat `matched`, `conditional`, `uncertain`, `infeasible`, `scope`, `mode`, `schedule_status`, `windows`, kategori filter, dan permintaan yang dipakai. Status `layak_bersyarat` berlaku untuk destinasi yang seluruh syarat lain terpenuhi tetapi fasilitas wajibnya belum diketahui.
 
-Laporan paket juga memuat `request`, `failure_summary`, `data_warnings`, dan `ranking_explanations`. Alasan perbandingan berasal dari R10 Prolog dan memuat rute pembanding, kriteria penentu, selisih, serta cakupan. Ringkasan kegagalan mencakup semua kandidat gagal walaupun paket layak ditemukan.
+Laporan paket juga memuat `request`, `failure_summary`, `data_warnings`, `request_warnings`, `preferred_facility_notes`, dan `ranking_explanations`. `request_warnings` menandai durasi/pemetaan tarif yang belum diisi dan tanggal di luar `metadata.verified_period`. `preferred_facility_notes` mencatat fasilitas yang diinginkan tanpa menjadikannya syarat wajib. Alasan perbandingan berasal dari R10 Prolog dan memuat rute pembanding, kriteria penentu, selisih, serta cakupan. Ringkasan kegagalan mencakup semua kandidat gagal walaupun paket layak ditemukan.
 
 `registration_notes` pada hasil merupakan catatan pendaftaran yang berlaku untuk tarif/tanggal terkait beserta sumbernya, dengan status tidak_dievaluasi_otomatis. Catatan tersebut tidak dipakai sebagai bukti kelayakan tarif atau konfirmasi pemesanan.

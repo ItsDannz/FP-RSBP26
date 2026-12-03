@@ -343,6 +343,89 @@ def knowledge_warnings(kb):
     if pending_access:
         warnings.append({"code": "unverified_access_points", "references": pending_access,
             "message": f"Titik akses {', '.join(pending_access)} belum diverifikasi. Estimasi perjalanan mengikuti koordinat POI yang tersimpan, bukan bukti lokasi pintu masuk."})
+    facility_total = 0
+    facility_unknown = []
+    for dest in kb.get('destinations', []):
+        for name, state in (dest.get('facilities') or {}).items():
+            facility_total += 1
+            if state is None:
+                facility_unknown.append(f"{dest['id']}.facilities.{name}")
+    if facility_total and facility_unknown and kb.get('metadata', {}).get('dataset_kind') == 'nyata':
+        references = sorted({item.split('.')[0] for item in facility_unknown})
+        warnings.append({"code": "unknown_facilities", "references": references,
+            "message": (f"Fasilitas: {len(facility_unknown)}/{facility_total} atribut belum diketahui. "
+                        "CQ1/CQ2 dengan fasilitas wajib dapat menghasilkan layak_bersyarat; "
+                        "verifikasi fasilitas sebelum memesan.")})
+    return warnings
+
+
+def request_warnings(request, kb=None):
+    """Tandai permintaan yang belum mencakup durasi/pemetaan tarif seluruh destinasi.
+
+    Peringatan ini bukan kesalahan input: nilai yang tidak diberikan tetap unknown.
+    Tujuannya agar pengguna melihat bahwa hasil "belum pasti" berasal dari input
+    yang belum lengkap, bukan dari semua destinasi yang benar-benar tidak diketahui.
+    """
+    if not isinstance(request, dict) or not isinstance(kb, dict):
+        return []
+    destinations = [row.get("id") for row in kb.get("destinations", []) if isinstance(row, dict)]
+    if not destinations:
+        return []
+    warnings = []
+    period = (kb.get("metadata") or {}).get("verified_period") or {}
+    start, end = period.get("from"), period.get("until")
+    request_date = request.get("date")
+    if start and end and isinstance(request_date, str):
+        try:
+            day = dt_date.fromisoformat(request_date)
+            lower = dt_date.fromisoformat(start)
+            upper = dt_date.fromisoformat(end)
+        except ValueError:
+            pass
+        else:
+            if not (lower <= day <= upper):
+                warnings.append({
+                    "code": "outside_verified_period",
+                    "references": ["request.date"],
+                    "message": (f"Tanggal {request_date} di luar periode snapshot terverifikasi "
+                                f"{start} sampai {end}. Jadwal dan tarif di luar periode itu tetap "
+                                "unknown; jangan menyimpulkan destinasi tutup dari ketiadaan data.")})
+    durations = {item.get("destination_id") for item in request.get("visit_durations", [])
+                 if isinstance(item, dict)}
+    missing_durations = [dest for dest in destinations if dest not in durations]
+    if missing_durations:
+        shown = ', '.join(missing_durations[:5]) + ('...' if len(missing_durations) > 5 else '')
+        warnings.append({
+            "code": "missing_visit_durations",
+            "references": missing_durations,
+            "message": (f"Durasi kunjungan belum diberikan untuk {len(missing_durations)} destinasi "
+                        f"({shown}). Query jadwal tetap dapat dijalankan, tetapi kelayakan kunjungan "
+                        "pada destinasi itu belum pasti.")})
+
+    tariff_categories = {}
+    for row in kb.get("tariffs", []):
+        if isinstance(row, dict):
+            tariff_categories.setdefault(row.get("destination_id"), set()).add(row.get("visitor_category"))
+    missing_mapping = set()
+    for entry in request.get("visitor_counts", []):
+        if not isinstance(entry, dict) or entry.get("count", 0) == 0:
+            continue
+        category = entry.get("visitor_category")
+        mapping = entry.get("tariff_categories", {})
+        for dest in destinations:
+            chosen = mapping.get(dest, category)
+            known = tariff_categories.get(dest)
+            if known and chosen not in known:
+                missing_mapping.add(dest)
+    if missing_mapping:
+        ordered = sorted(missing_mapping)
+        shown = ', '.join(ordered[:5]) + ('...' if len(ordered) > 5 else '')
+        warnings.append({
+            "code": "missing_tariff_categories",
+            "references": ordered,
+            "message": (f"Pemetaan kategori tarif belum cocok untuk {len(ordered)} destinasi "
+                        f"({shown}); mesin memakai visitor_category langsung dan dapat menghasilkan "
+                        "tarif belum diketahui.")})
     return warnings
 
 
@@ -435,12 +518,17 @@ def validate_request(request, kb=None):
         val = request.get(list_field)
         if not isinstance(val, list) or not all(isinstance(item, str) for item in val):
             raise ValueError(f"{list_field} harus berupa daftar string.")
+    preferred_facilities = request.get("preferred_facilities", [])
+    if not isinstance(preferred_facilities, list) or not all(
+            isinstance(item, str) and item.strip() for item in preferred_facilities):
+        raise ValueError("preferred_facilities harus berupa daftar nama fasilitas string.")
 
     if not isinstance(request.get("distinct_category_assignment"), bool):
         raise ValueError("distinct_category_assignment harus berupa boolean.")
 
     for opt_int_field in (
         "max_ticket_per_person_rp",
+        "max_total_per_person_rp",
         "max_interdestination_travel_min",
         "max_visit_duration_min",
     ):
@@ -492,61 +580,3 @@ def load_request(path, kb=None):
     """Muat dan validasi berkas JSON permintaan wisatawan."""
     request = load_json_object(path)
     return validate_request(request, kb=kb)
-
-
-def load_travel_times(kb_or_path, mode="mobil", location_ids=None):
-    """Muat fakta perjalanan berarah beserta sumbernya sesuai kontrak-modul.md.
-
-    Masukan:
-        kb_or_path: objek dict KB yang sudah dimuat, atau Path menuju berkas JSON KB / estimasi.
-        mode: moda perjalanan (default 'mobil'). Jika None, semua moda disertakan.
-        location_ids: opsional koleksi ID lokasi untuk menyaring asal/tujuan tertentu.
-
-    Keluaran:
-        dict dengan:
-        - 'records': daftar rekaman travel_times yang cocok
-        - 'by_pair': pemetaan (origin_id, destination_id, mode) -> rekaman fakta perjalanan beserta sumber
-        - 'sources': pemetaan source_id -> rekaman sumber terkait
-    """
-    if isinstance(kb_or_path, (str, Path)):
-        raw = load_json_object(kb_or_path)
-        if "destinations" in raw and "locations" in raw:
-            kb = validate_knowledge(raw)
-        else:
-            kb = raw
-    elif isinstance(kb_or_path, dict):
-        kb = kb_or_path
-    else:
-        raise ValueError("kb_or_path harus berupa dict KB atau path berkas JSON.")
-
-    sources_by_id = {src["id"]: src for src in kb.get("sources", []) if isinstance(src, dict) and "id" in src}
-    loc_filter = set(location_ids) if location_ids is not None else None
-
-    records = []
-    by_pair = {}
-    referenced_sources = {}
-
-    for row in kb.get("travel_times", []):
-        if mode is not None and row.get("mode") != mode:
-            continue
-        if loc_filter is not None and (
-            row.get("origin_id") not in loc_filter or row.get("destination_id") not in loc_filter
-        ):
-            continue
-        source_ids = list(row.get("source_ids", []))
-        resolved_sources = [sources_by_id[s] for s in source_ids if s in sources_by_id]
-        for s in source_ids:
-            if s in sources_by_id:
-                referenced_sources[s] = sources_by_id[s]
-        enriched = dict(row)
-        enriched["resolved_sources"] = resolved_sources
-        records.append(enriched)
-        key = (row["origin_id"], row["destination_id"], row["mode"])
-        by_pair[key] = enriched
-
-    return {
-        "mode": mode,
-        "records": records,
-        "by_pair": by_pair,
-        "sources": referenced_sources,
-    }

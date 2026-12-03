@@ -20,7 +20,8 @@
     "catalog_verification_report": "verification/portal-2026-12-01.json",
     "coordinate_verification_report": "verification/jamboree-2026-12-01.json",
     "completion_report": "verification/pelengkapan-2026-12-01.json",
-    "availability_recheck_report": "verification/pemeriksaan-jadwal-2026-12-01.json"
+    "availability_recheck_report": "verification/pemeriksaan-jadwal-2026-12-01.json",
+    "facility_verification_report": "data/verification/facility-2026-12-03.json"
   },
   "sources": [
     {
@@ -2030,6 +2031,86 @@
       "sha256": "1dc8a18734a922485b19955d707e7fd5bf3e6f9dc718682b6f90d867d04e3ebd",
       "snapshot_format": "normalized_travel_bundle",
       "verified_at": "2026-12-01"
+    },
+    {
+      "id": "SRC_SISPARNAS_KENJERAN_20261203",
+      "kind": "resmi",
+      "url": "https://sisparnas.kemenpar.go.id/p/85810",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Sisparnas: THP Kenjeran; tempat ibadah Ada, toilet khusus disabilitas/lansia Ada, parkir, jam operasional.",
+      "local_file": "raw/SRC_SISPARNAS_85810_2026-12-03.html",
+      "sha256": "156c3f83b21eaa78209cffdc5d99c58c424b5da45cea880d9db0a9d8d8a37fd9"
+    },
+    {
+      "id": "SRC_SISPARNAS_HOS_20261203",
+      "kind": "resmi",
+      "url": "https://sisparnas.kemenpar.go.id/p/92202",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Sisparnas: Museum HOS Tjokroaminoto; tempat ibadah Ada, toilet khusus disabilitas/lansia Ada.",
+      "local_file": "raw/SRC_SISPARNAS_92202_2026-12-03.html",
+      "sha256": "f7f9772f4a15b304f2dac8c4e46d2b2ad1c2f6bc49b0cdb7d9126a6f6216bfea"
+    },
+    {
+      "id": "SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203",
+      "kind": "resmi",
+      "url": "https://sisparnas.kemenpar.go.id/p/92203",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Sisparnas: Museum Olahraga; toilet khusus disabilitas Ada; tempat ibadah Ada (bertentangan dengan rekaman 62919).",
+      "local_file": "raw/SRC_SISPARNAS_92203_2026-12-03.html",
+      "sha256": "77ff72df2d8905591032c91280287134f27a2ae20f6432b77db82d9674ae7707"
+    },
+    {
+      "id": "SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203",
+      "kind": "resmi",
+      "url": "https://sisparnas.kemenpar.go.id/p/62919",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "terverifikasi_halaman_resmi",
+      "notes": "Sisparnas: Museum Olahraga Surabaya; toilet khusus disabilitas Ada; tempat ibadah Tidak Ada (bertentangan dengan rekaman 92203).",
+      "local_file": "raw/SRC_SISPARNAS_62919_2026-12-03.html",
+      "sha256": "2ac9cd460db0da50aa9bcf22235af9b6ef81b449505f93ae24ff625afbdaab67"
+    },
+    {
+      "id": "SRC_JURNAL_KENJERAN_20261203",
+      "kind": "komunitas",
+      "url": "https://ojs.daarulhuda.or.id/index.php/Socius/article/download/2121/2272",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "bukti_artikel_akademik",
+      "notes": "Artikel akademik Socius tentang THP Kenjeran; menyebut jalur landai untuk penyandang disabilitas di pintu masuk dan fasilitas ramah disabilitas. Arsip PDF dan hash tersimpan di data/raw.",
+      "local_file": "raw/SRC_JURNAL_KENJERAN_2026-12-03.pdf",
+      "sha256": "16bdcaf70b405b585c3a0e922863314911ddb45b9d82a5d43a945bf67f80a8f4"
+    },
+    {
+      "id": "SRC_DETIK_KENJERAN_ANAK_20261203",
+      "kind": "komunitas",
+      "url": "https://www.detik.com/jatim/wisata/d-7855036/warga-masih-sesaki-thp-kenjeran-di-momen-libur-lebaran",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "bukti_media",
+      "notes": "DetikJatim: rainbow slide dan becak dinosaurus dapat dimainkan anak-anak maupun dewasa di THP Kenjeran.",
+      "local_file": "raw/SRC_DETIK_KENJERAN_ANAK_2026-12-03.html",
+      "sha256": "943d009f9db209b089ff06140bd3effb8ba4224552e3cda2b44183c870992804"
+    },
+    {
+      "id": "SRC_DELIKJATIM_HOS_ANAK_20261203",
+      "kind": "komunitas",
+      "url": "https://delikjatim.com/2025/11/guru-bangsa-dalam-kenangan-tk-aisyiyah-01-surabaya-teladani-hos-tjokroaminoto-lewat-kunjungan-museum/",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "bukti_media",
+      "notes": "DelikJatim: kunjungan edukatif TK Aisyiyah 01 Surabaya ke Museum HOS Tjokroaminoto; anak-anak belajar sejarah.",
+      "local_file": "raw/SRC_DELIKJATIM_HOS_ANAK_2026-12-03.html",
+      "sha256": "f27e3b5e93d6adf149b88d56543048d06ffdff9f187fa673b90ba968109e9c66"
+    },
+    {
+      "id": "SRC_BERITAJATIM_OLAHRAGA_ANAK_20261203",
+      "kind": "komunitas",
+      "url": "https://beritajatim.com/melihat-lebih-dekat-museum-olahraga-surabaya-tempat-bersejarah-prestasi-indonesia",
+      "retrieved_at": "2026-12-03",
+      "verification_status": "bukti_media",
+      "notes": "BeritaJatim: Museum Olahraga disebut tempat tepat membawa anak-anak belajar.",
+      "local_file": "raw/SRC_BERITAJATIM_OLAHRAGA_ANAK_2026-12-03.html",
+      "sha256": "12e6e3fb8d671f8215f67b8da586d7f26ac216a894a7df801652c40e5ab765ea"
     }
   ],
   "locations": [
@@ -2451,10 +2532,13 @@
       "setting": "outdoor",
       "classification_basis": "Kurasi kategori dan setting dari jenis tempat serta deskripsi, bukan klasifikasi baku portal.",
       "facilities": {
-        "akses_kursi_roda": null,
+        "akses_kursi_roda": true,
         "tempat_ibadah": true,
-        "ramah_anak": null,
-        "gazebo": true
+        "ramah_anak": true,
+        "gazebo": true,
+        "anjungan": true,
+        "toilet_disabilitas": true,
+        "jalur_landai_disabilitas": true
       },
       "payment_methods": [
         "tunai",
@@ -2479,6 +2563,22 @@
         ],
         "facilities.gazebo": [
           "SRC_PORTAL_DETAIL_0L4ZJ4lM"
+        ],
+        "facilities.anjungan": [
+          "SRC_PORTAL_DETAIL_0L4ZJ4lM"
+        ],
+        "facilities.akses_kursi_roda": [
+          "SRC_JURNAL_KENJERAN_20261203",
+          "SRC_SISPARNAS_KENJERAN_20261203"
+        ],
+        "facilities.toilet_disabilitas": [
+          "SRC_SISPARNAS_KENJERAN_20261203"
+        ],
+        "facilities.jalur_landai_disabilitas": [
+          "SRC_JURNAL_KENJERAN_20261203"
+        ],
+        "facilities.ramah_anak": [
+          "SRC_DETIK_KENJERAN_ANAK_20261203"
         ]
       },
       "portal_api_ids": [
@@ -2500,7 +2600,12 @@
         "Menjaga kebersihan tempat wisata",
         "Mengikuti himbauan dan petunjuk petugas wisata",
         "Tiket yang sudah dibayar tidak dapat dikembalikan (non-refundable)"
-      ]
+      ],
+      "facility_verification_notes": {
+        "akses_kursi_roda": "Jalur landai pintu masuk untuk penyandang disabilitas menurut artikel Socius; bukan audit seluruh area atau bukti pintu masuk kendaraan.",
+        "tempat_ibadah": "Kata kunci 'musholla' muncul pada deskripsi halaman portal (SRC_PORTAL_DETAIL_0L4ZJ4lM, arsip raw/PORTAL_thpke-taman-hiburan-pantai-kenjeran_2026-12-01.html); nilai tempat_ibadah=true.",
+        "ramah_anak": "Berita menyebut wahana rainbow slide/becak dinosaurus untuk anak-anak; bukan audit fasilitas."
+      }
     },
     {
       "id": "DEST005",
@@ -2628,7 +2733,8 @@
       "facilities": {
         "akses_kursi_roda": null,
         "tempat_ibadah": true,
-        "ramah_anak": null
+        "ramah_anak": true,
+        "toilet_disabilitas": true
       },
       "payment_methods": [
         "qris"
@@ -2650,6 +2756,12 @@
         ],
         "facilities.tempat_ibadah": [
           "SRC_PORTAL_SIS_HOS_20261201"
+        ],
+        "facilities.toilet_disabilitas": [
+          "SRC_SISPARNAS_HOS_20261203"
+        ],
+        "facilities.ramah_anak": [
+          "SRC_DELIKJATIM_HOS_ANAK_20261203"
         ]
       },
       "portal_api_ids": [
@@ -2671,7 +2783,11 @@
         "Mengikuti himbauan dan petunjuk petugas wisata",
         "Tiket yang sudah dibayar tidak dapat dikembalikan (non-refundable)",
         "Ada tiket gratis khusus Pelajar asal Surabaya atau yang bersekolah di Surabaya untuk Museum Sepuluh Nopember. Kebijakan tiket gratis dinyatakan berlaku setelah diverifikasi oleh petugas loket."
-      ]
+      ],
+      "facility_verification_notes": {
+        "akses_kursi_roda": "Tidak ditemukan pada dataset, web, maupun CRSM (pemeriksaan 2026-12-03). Nilai tetap null; toilet_disabilitas bukan bukti akses kursi roda.",
+        "ramah_anak": "Berita menyebut kunjungan edukatif TK Aisyiyah; menunjukkan anak diterima, bukan audit fasilitas."
+      }
     },
     {
       "id": "DEST008",
@@ -2744,7 +2860,9 @@
       "facilities": {
         "akses_kursi_roda": true,
         "tempat_ibadah": null,
-        "ramah_anak": null
+        "ramah_anak": true,
+        "tactile_paving": true,
+        "toilet_disabilitas": true
       },
       "payment_methods": [
         "qris"
@@ -2766,6 +2884,16 @@
         ],
         "facilities.akses_kursi_roda": [
           "SRC_PORTAL_OSM_20261201"
+        ],
+        "facilities.tactile_paving": [
+          "SRC_PORTAL_OSM_20261201"
+        ],
+        "facilities.toilet_disabilitas": [
+          "SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203",
+          "SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203"
+        ],
+        "facilities.ramah_anak": [
+          "SRC_BERITAJATIM_OLAHRAGA_ANAK_20261203"
         ]
       },
       "portal_api_ids": [
@@ -2789,7 +2917,9 @@
         "Ada tiket gratis khusus Pelajar asal Surabaya atau yang bersekolah di Surabaya untuk Museum Sepuluh Nopember. Kebijakan tiket gratis dinyatakan berlaku setelah diverifikasi oleh petugas loket."
       ],
       "facility_verification_notes": {
-        "akses_kursi_roda": "Tag wheelchair=yes pada OSM way/450529576, Museum Olahraga Surabaya. Informasi komunitas pada snapshot; belum inspeksi lapangan dan tidak memverifikasi titik masuk kendaraan."
+        "akses_kursi_roda": "Tag wheelchair=yes pada OSM way/450529576, Museum Olahraga Surabaya. Informasi komunitas pada snapshot; belum inspeksi lapangan dan tidak memverifikasi titik masuk kendaraan.",
+        "tempat_ibadah": "Konflik belum diselesaikan: Sisparnas 92203 menyatakan Ada, Sisparnas 62919 menyatakan Tidak Ada. Tidak ditemukan bukti tambahan pada dataset, web, maupun CRSM; nilai tetap null.",
+        "ramah_anak": "Berita menyebut tempat tepat membawa anak-anak belajar; bukan audit fasilitas."
       }
     },
     {
@@ -3031,7 +3161,8 @@
         "kolam_renang": true,
         "toilet": true,
         "ruang_ganti": true,
-        "toilet_disabilitas": true
+        "toilet_disabilitas": true,
+        "taman_sensorik": true
       },
       "payment_methods": [
         "qris"
@@ -3071,6 +3202,10 @@
           "SRC_PORTAL_DETAIL_q240eO15"
         ],
         "facilities.toilet_disabilitas": [
+          "SRC_PORTAL_DETAIL_pXvWxNEm",
+          "SRC_PORTAL_DETAIL_q240eO15"
+        ],
+        "facilities.taman_sensorik": [
           "SRC_PORTAL_DETAIL_pXvWxNEm",
           "SRC_PORTAL_DETAIL_q240eO15"
         ]

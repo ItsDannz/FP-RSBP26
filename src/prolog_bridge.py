@@ -12,7 +12,7 @@ import subprocess
 import tempfile
 
 from scripts.convert_facts import convert, term
-from .data_loader import knowledge_warnings, validate_knowledge, validate_request
+from .data_loader import knowledge_warnings, request_warnings, validate_knowledge, validate_request
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,59 +30,15 @@ REQUIRED_RESULT_FIELDS = (
     "missing_information",
     "checks",
     "preference_score",
+    "preferred_facility_score",
 )
 
-VALID_CANDIDATE_STATUSES = {"layak", "tidak_layak", "belum_dapat_dipastikan"}
-
-
-def request_to_prolog_term(request):
-    """Ubah dict permintaan JSON menjadi term Prolog json([kv(...), ...]).
-
-    Nilai null dipetakan ke atom unknown, boolean ke true/false, angka ke literal
-    numerik, dan string ke atom bertanda kutip tunggal.
-    Catatan: Saat memanggil mesin Prolog Hazza (evaluate_candidate/3), bridge juga
-    menyediakan pemuatan JSON dict asli via json_read_dict/2 agar must_be(dict, R)
-    pada kb/perhitungan.pl terpenuhi.
-    """
-    return term(request)
+VALID_CANDIDATE_STATUSES = {"layak", "layak_bersyarat", "tidak_layak", "belum_dapat_dipastikan"}
 
 
 def route_to_prolog_term(route):
     """Ubah urutan ID destinasi menjadi daftar atom Prolog ['ID1', 'ID2', ...]."""
     return term([str(dest_id) for dest_id in route])
-
-
-def normalize_prolog_value(value):
-    """Normalkan nilai keluaran JSON dari Prolog kembali ke konvensi kontrak Python.
-
-    Di Prolog, nilai belum diketahui direpresentasikan sebagai atom 'unknown' atau null.
-    Ketika diserialisasi ke JSON oleh Prolog, atom 'unknown' menjadi string "unknown",
-    dan dikonversi kembali menjadi None (null) kecuali untuk atribut status domain
-    yang memang memakai string 'unknown' (seperti outcome check atau status travel_time).
-    """
-    if value == "unknown":
-        return None
-    if isinstance(value, list):
-        return [normalize_prolog_value(item) for item in value]
-    if isinstance(value, dict):
-        if set(value.keys()) == {"args", "functor"} and value.get("functor") == "json":
-            args = value.get("args", [])
-            if len(args) == 1 and isinstance(args[0], list):
-                converted = {}
-                for pair in args[0]:
-                    if isinstance(pair, dict) and pair.get("functor") == "kv":
-                        pair_args = pair.get("args", [])
-                        if len(pair_args) == 2:
-                            converted[str(pair_args[0])] = normalize_prolog_value(pair_args[1])
-                return converted
-        normalized = {}
-        for k, v in value.items():
-            if k in ("outcome", "status") and v == "unknown":
-                normalized[k] = "unknown"
-            else:
-                normalized[k] = normalize_prolog_value(v)
-        return normalized
-    return value
 
 
 def validate_evaluation_result(result, request=None, route=None):
@@ -204,20 +160,30 @@ def summarize_candidate_results(request, results, search_complete, **options):
         "results": results, "search_complete": search_complete}, **options)
 
 
-def filter_destinations(knowledge, request, *, categories=None, **options):
-    """CQ1/CQ2: periksa kunjungan tunggal, tanpa perjalanan atau kategori wajib paket."""
+def filter_destinations(knowledge, request, *, categories=None, mode="auto", **options):
+    """CQ1/CQ2: periksa kunjungan tunggal.
+
+    mode='schedule' hanya memeriksa status jadwal buka pada tanggal (CQ1);
+    mode='visit' memeriksa kunjungan dengan durasi dari request (CQ2);
+    mode='auto' memakai visit bila durasi diketahui atau max_visit_duration_min
+    diminta, selain itu schedule.
+    """
     validate_knowledge(knowledge)
     validate_request(request, kb=knowledge)
     categories = [] if categories is None else categories
     if not isinstance(categories, list) or any(not isinstance(c, str) or not c.strip() for c in categories):
         raise ValueError("categories harus berupa daftar kategori string tidak kosong.")
+    if mode not in ("auto", "schedule", "visit"):
+        raise ValueError("mode filter harus 'auto', 'schedule', atau 'visit'.")
     result = _run_operation(knowledge, {"operation": "filter_destinations", "request": request,
-        "categories": categories}, **options)
+        "categories": categories, "mode": mode}, **options)
     results = result["results"]
     return {"schema_version": "0.1", "request_id": request["request_id"],
         "dataset_kind": knowledge.get("metadata", {}).get("dataset_kind"),
-        "scope": result["scope"], "categories": categories, "request": request,
+        "scope": result["scope"], "mode": mode, "categories": categories, "request": request,
         "matched": [r for r in results if r["status"] == "layak"],
+        "conditional": [r for r in results if r["status"] == "layak_bersyarat"],
         "uncertain": [r for r in results if r["status"] == "belum_dapat_dipastikan"],
         "infeasible": [r for r in results if r["status"] == "tidak_layak"],
-        "data_warnings": knowledge_warnings(knowledge)}
+        "data_warnings": knowledge_warnings(knowledge),
+        "request_warnings": request_warnings(request, knowledge)}

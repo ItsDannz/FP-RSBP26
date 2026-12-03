@@ -8,7 +8,8 @@ from pathlib import Path
 
 from scripts.convert_facts import convert
 from scripts.evaluate_cq import evaluate_cq
-from src.data_loader import load_knowledge, load_request, validate_knowledge, validate_request
+from src.data_loader import (load_knowledge, load_request, request_warnings,
+                             validate_knowledge, validate_request)
 from src.main import present_results, present_destination_results
 from src.planner import apply_test_case_overrides, plan_packages, rank_feasible
 from src.prolog_bridge import evaluate_candidate, filter_destinations, summarize_candidate_results
@@ -93,6 +94,60 @@ class IntegrationChecks(unittest.TestCase):
         self.assertEqual(proposal['route'],['SIM_A','SIM_B'])
         self.assertEqual(self.request['budget_total_tickets_rp'],59999)
 
+    def test_cap_failure_references_request_and_suggests(self):
+        self.request['max_ticket_per_person_rp']=15000
+        self.request['budget_total_tickets_rp']=1000000
+        e = self.evaluate()
+        self.assertEqual(e['status'],'tidak_layak')
+        fails = [c for c in e['checks'] if c['rule_id']=='R03' and c['outcome']=='fail']
+        self.assertTrue(any('request.max_ticket_per_person_rp' in c['references'] for c in fails))
+        report = summarize_candidate_results(self.request,[e],False)
+        self.assertTrue(any(s['action']=='tinjau_batas_tiket' for s in report['suggestions']))
+
+    def test_budget_failure_with_unknown_total_still_suggests(self):
+        altered = copy.deepcopy(self.kb)
+        next(t for t in altered['tariffs'] if t['id']=='TAR_A_UMUM')['amount_rp']=None
+        self.request['budget_total_tickets_rp']=10000
+        e = evaluate_candidate(altered,self.request,['SIM_A','SIM_B'])
+        self.assertIsNone(e['ticket_total_rp'])
+        report = summarize_candidate_results(self.request,[e],False)
+        self.assertTrue(any(s['action']=='tinjau_anggaran' for s in report['suggestions']))
+
+    def test_preferred_facility_unknown_is_note_not_blocker(self):
+        self.request['preferred_facilities']=['toilet']
+        e = self.evaluate()
+        self.assertEqual(e['status'],'layak')
+        self.assertTrue(any(n['facility']=='toilet' and n['state'] is None
+                            for n in e['preferred_facility_notes']))
+
+    def test_preferred_facility_score_and_tiebreak(self):
+        self.request['preferred_facilities']=['tempat_ibadah']
+        e = self.evaluate()
+        self.assertEqual(e['preferred_facility_score'],1)
+        high={'status':'layak','preference_score':2,'preferred_facility_score':1,
+              'ticket_total_rp':50000,'finish_min':700,'route':['A','B']}
+        low={'status':'layak','preference_score':2,'preferred_facility_score':0,
+             'ticket_total_rp':50000,'finish_min':700,'route':['C','D']}
+        self.assertEqual(rank_feasible([low,high])[0]['route'],['A','B'])
+
+    def test_cumulative_per_person_cap(self):
+        self.request['max_total_per_person_rp']=30000
+        self.assertEqual(self.evaluate()['status'],'layak')
+        self.request['max_total_per_person_rp']=29999
+        e = self.evaluate()
+        self.assertEqual(e['status'],'tidak_layak')
+        self.assertTrue(any(c['rule_id']=='R03' and c['outcome']=='fail'
+                            and 'request.max_total_per_person_rp' in c['references']
+                            for c in e['checks']))
+
+    def test_limited_real_search_prefilters_closed_destinations(self):
+        real = load_knowledge(ROOT/'data/kb-nyata.json')
+        request = load_request(ROOT/'data/permintaan-portal.json',real)
+        report = plan_packages(real,request,max_candidates=10)
+        self.assertEqual(report['selection_strategy'],'prefilter+spread')
+        self.assertTrue(report['prefiltered_destinations'])
+        self.assertGreaterEqual(len(report['ranked_feasible']),1)
+
     def test_uppercase_weekday_works_after_validation(self):
         self.kb['schedules'][0].update(date=None,day_of_week='SENIN')
         self.assertEqual(self.evaluate()['status'],'layak')
@@ -132,6 +187,7 @@ class IntegrationChecks(unittest.TestCase):
         for scenario in report['scenarios']:
             with self.subTest(cq=scenario['cq']):self.assertTrue(scenario['passed'])
         self.assertEqual(len(report['scenarios']),8)
+        self.assertTrue(report['real_data']['cq4_real_passed'])
 
     def test_real_cli_uses_real_request(self):
         completed = subprocess.run(['python','-B','-m','src.main','--recommend','--kb','data/kb-nyata.json'],cwd=ROOT,capture_output=True,text=True,timeout=30)
@@ -140,7 +196,55 @@ class IntegrationChecks(unittest.TestCase):
         self.assertEqual(result['dataset_kind'],'nyata')
         real=load_knowledge(ROOT/'data/kb-nyata.json')
         self.assertEqual(result['evaluated_count'],len(real['destinations'])*(len(real['destinations'])-1))
+        self.assertEqual(result['request_id'],'REQ_PORTAL_CONTOH')
+        self.assertGreaterEqual(len(result['ranked_feasible']),1)
+        self.assertEqual(result['request_warnings'],[])
+
+    def test_real_cli_keeps_explicit_user_request(self):
+        completed = subprocess.run(['python','-B','-m','src.main','--recommend','--kb','data/kb-nyata.json',
+                                    '--request','data/permintaan-nyata.json'],cwd=ROOT,
+                                   capture_output=True,text=True,timeout=30)
+        self.assertEqual(completed.returncode,0,completed.stderr)
+        result = json.loads(completed.stdout)
         self.assertEqual(result['request_id'],'REQ_NYATA_CONTOH')
+        self.assertTrue(result['request_warnings'])
+
+    def test_request_warnings_distinguish_complete_and_incomplete_requests(self):
+        real = load_knowledge(ROOT/'data/kb-nyata.json')
+        user = load_request(ROOT/'data/permintaan-nyata.json', real)
+        portal = load_request(ROOT/'data/permintaan-portal.json', real)
+        self.assertTrue(request_warnings(user, real))
+        self.assertEqual(request_warnings(portal, real), [])
+        outside = copy.deepcopy(portal)
+        outside['date'] = '2026-12-10'
+        codes = {w['code'] for w in request_warnings(outside, real)}
+        self.assertIn('outside_verified_period', codes)
+
+    def test_schedule_filter_does_not_require_visit_duration(self):
+        request = copy.deepcopy(self.request)
+        request['visit_durations'] = [v for v in request['visit_durations']
+                                      if v['destination_id'] != 'SIM_B']
+        auto = filter_destinations(self.kb, request, categories=['alam'])
+        self.assertEqual({e['destination_id'] for e in auto['matched']}, {'SIM_B'})
+        self.assertEqual(auto['matched'][0]['mode'], 'schedule')
+        visit = filter_destinations(self.kb, request, categories=['alam'], mode='visit')
+        self.assertEqual({e['destination_id'] for e in visit['uncertain']}, {'SIM_B'})
+        self.assertTrue(any(m['field'] == 'visit_duration_min'
+                            for m in visit['uncertain'][0]['missing_information']))
+
+    def test_schedule_filter_reports_open_windows_without_start_time(self):
+        report = filter_destinations(self.kb, self.request, categories=['alam'], mode='schedule')
+        matched = report['matched'][0]
+        self.assertEqual(matched['schedule_status'], 'buka')
+        self.assertTrue(matched['windows'])
+        self.assertIsNone(matched['visit']['start_min'])
+        text = present_destination_results(report, self.kb)
+        self.assertIn('Jadwal / Kunjungan', text)
+        self.assertIn('buka', text)
+
+    def test_invalid_filter_mode_is_rejected(self):
+        with self.assertRaises(ValueError):
+            filter_destinations(self.kb, self.request, categories=['alam'], mode='invalid')
 
     def test_bridge_keeps_knowledge_and_facts_unchanged(self):
         before = copy.deepcopy(self.kb)
@@ -260,7 +364,7 @@ class IntegrationChecks(unittest.TestCase):
         self.request.update(required_facilities=['akses_kursi_roda','tempat_ibadah'],max_ticket_per_person_rp=49999)
         report=filter_destinations(self.kb,self.request,categories=['alam','budaya'])
         self.assertEqual({e['destination_id'] for e in report['matched']},{'SIM_A','SIM_B'})
-        self.assertEqual({e['destination_id'] for e in report['uncertain']},{'SIM_C'})
+        self.assertEqual({e['destination_id'] for e in report['conditional']},{'SIM_C'})
         self.assertIn('tanpa_perjalanan',report['scope'])
 
     def test_destination_query_does_not_claim_route_is_feasible(self):

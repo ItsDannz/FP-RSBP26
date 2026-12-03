@@ -6,3 +6,7 @@ __pycache__/
 /output/*
 !/output/.gitkeep
 !/output/README.md
+
+# Aset halaman mentah yang bukan bukti; simpan HTML/PDF/screenshot bagian bukti.
+data/raw/**/*_files/
+data/raw/**/*.css

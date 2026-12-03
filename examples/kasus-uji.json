@@ -164,7 +164,7 @@
       },
       "kb_overrides": [],
       "expected_fields": {
-        "status": "belum_dapat_dipastikan",
+        "status": "layak_bersyarat",
         "ticket_total_rp": 70000,
         "finish_min": 690
       },

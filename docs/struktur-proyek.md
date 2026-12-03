@@ -18,11 +18,16 @@ FP-RSBP26/
 │   ├── mulai-aturan.md
 │   ├── mulai-integrasi.md
 │   ├── verifikasi-data.md
-│   └── katalog-portal.md
+│   ├── katalog-portal.md
+│   └── data-belum-lengkap.md
 ├── data/
 │   ├── raw/
 │   ├── verification/
-│   │   └── 2026-12-01.json
+│   │   ├── 2026-12-01.json
+│   │   ├── jamboree-2026-12-01.json
+│   │   ├── pelengkapan-2026-12-01.json
+│   │   ├── pemeriksaan-jadwal-2026-12-01.json
+│   │   └── portal-2026-12-01.json
 │   ├── katalog-portal.json
 │   ├── permintaan-portal.json
 │   ├── kb-nyata.json

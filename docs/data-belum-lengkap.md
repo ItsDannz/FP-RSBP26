@@ -12,6 +12,8 @@ Respons tersebut belum membuktikan buka atau tutup. Status jadwal tetap null. Ja
 | DEST011 — Perahu Kalimas | Sesi yang tersedia, durasi satu putaran hingga kembali, kondisi operasional air/cuaca | Periksa halaman perahu pada hari kunjungan. Ketentuan layanan pagi menyebut pembukaan penjualan pukul 07.50; siang 12.50 dan malam 17.50. Bedakan rentang layanan dengan durasi satu putaran. | Faqih dan Hazza |
 | DEST013 — Jamboree | Sesi pada tanggal kunjungan untuk kedua jenis tiket | Periksa halaman tiket dewasa dan anak. Waktu rilis belum dapat dipastikan dari halaman aktif; jangan memindahkan ketentuan halaman lama tanpa konfirmasi. | Faqih |
 | DEST006 — Museum Pendidikan | Tarif Senin jika kelak ada kunjungan Senin yang dibuka | Cari harga resmi khusus Senin atau tanggal kunjungan. Pada contoh 7 Desember, jadwal sudah tutup sehingga kekurangan ini tidak menghalangi paket yang masih mungkin layak. | Faqih |
+| DEST007 — HOS Tjokroaminoto | `akses_kursi_roda` | Tidak ditemukan di dataset, web, maupun CRSM; toilet disabilitas bukan bukti akses kursi roda. Konfirmasi pengelola atau kunjungan lapangan diperlukan. | Faqih dan Hazza |
+| DEST009 — Museum Olahraga | `tempat_ibadah` | Dua profil Sisparnas bertentangan (Ada vs Tidak Ada); tidak ditemukan bukti tambahan di dataset, web, maupun CRSM. Nilai tetap null. | Faqih dan Hazza |
 | LOC002–LOC014 | Titik masuk atau parkir kendaraan yang sesuai dengan moda mobil | Cocokkan petunjuk masuk/parkir pengelola dan peta akses, atau catat pemeriksaan lapangan. Simpan koordinat, sumber, tanggal pemeriksaan, dan alasan kecocokan. Pin POI atau pusat bangunan saja belum cukup. | Azhar dibantu Faqih |
 
 Halaman resmi:

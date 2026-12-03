@@ -9,26 +9,32 @@ Gunakan Python 3.10+ dan SWI-Prolog (`swipl`). Python cukup memakai standard lib
 ```bash
 python -m src.main --recommend --format text
 python -m src.main --recommend --format text --verbose
-python -m src.main --filter-destinations --categories alam budaya --format text
+python -m src.main --filter-destinations --categories alam budaya --filter-mode schedule --format text
+python -m src.main --filter-destinations --categories edukasi kuliner --filter-mode visit --format text
 python -m src.main --evaluate --route SIM_A SIM_B --format text
 python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-portal.json --format text --output output/hasil-portal.json
 ```
 
-Tanpa `--kb`, program memakai simulasi dan `examples/permintaan.json`. Untuk KB berlabel `nyata`, permintaan bawaan adalah `data/permintaan-nyata.json`. Gunakan `--request PATH` untuk menggantinya. Permintaan contoh bukan fakta mengenai rencana wisatawan sebenarnya; tinjau tanggal, jumlah, kategori tarif, anggaran, dan durasinya.
+Tanpa `--kb`, program memakai simulasi dan `examples/permintaan.json`. Untuk KB berlabel `nyata`, program memakai `data/permintaan-nyata.json` bila permintaan itu sudah mencakup seluruh destinasi; jika belum, program memilih contoh lengkap `data/permintaan-portal.json` agar demo tidak berakhir "0 layak" hanya karena durasi/pemetaan tarif belum diisi. Gunakan `--request PATH` untuk memilih input sendiri. Permintaan contoh bukan fakta mengenai rencana wisatawan sebenarnya; tinjau tanggal, jumlah, kategori tarif, anggaran, dan durasinya.
+
+`--filter-mode schedule` menjawab CQ1 (destinasi buka pada tanggal, tanpa mewajibkan durasi); `visit` menjawab CQ2 (kunjungan dengan durasi); `auto` memilih menurut ketersediaan durasi. `request_warnings` pada keluaran menunjukkan durasi/pemetaan tarif yang belum diisi dan tanggal di luar periode snapshot; nilai itu tetap unknown, bukan error.
 
 Keluaran teks bawaan menampilkan ringkasan dan tiga paket layak teratas. `--top N` mengubah jumlah paket yang ditampilkan tanpa membatasi pencarian. `--verbose` menampilkan seluruh kandidat, jejak aturan, ID sumber, URL, dan tanggal pengambilan.
 
-`--demo` hanya menampilkan hitungan acuan yang sudah disimpan. `--evaluate` dan `--recommend` menjalankan inferensi. Untuk membatasi evaluasi, tambahkan `--max-candidates 10`; hasil tetap menyatakan pencarian belum lengkap jika masih ada kandidat yang belum diperiksa.
+`--demo` hanya menampilkan hitungan acuan yang sudah disimpan. `--evaluate` dan `--recommend` menjalankan inferensi. Untuk membatasi evaluasi, tambahkan `--max-candidates 10`; hasil tetap menyatakan pencarian belum lengkap. Batas ini memakai prefilter destinasi yang sudah terbukti gagal dan pemilihan round-robin per destinasi pertama, sehingga tidak selalu memeriksa ID awal saja.
 
 ## Perilaku keputusan
 
 - `layak`: seluruh batasan yang relevan terbukti terpenuhi.
+- `layak_bersyarat`: seluruh syarat lain terpenuhi, tetapi satu atau lebih fasilitas wajib masih `null`; kandidat diperingkat dalam kelompok terpisah dan tidak mengalahkan paket `layak`.
 - `tidak_layak`: sedikitnya satu pelanggaran terbukti.
-- `belum_dapat_dipastikan`: tidak ada pelanggaran terbukti, tetapi fakta wajib belum diketahui.
+- `belum_dapat_dipastikan`: tidak ada pelanggaran terbukti, tetapi fakta wajib selain fasilitas masih belum diketahui.
+
+Fasilitas yang hanya **diinginkan** dapat ditulis pada `preferred_facilities`; nilainya tidak memblokir kandidat, tetapi jumlah fasilitas yang terbukti `true` menjadi kriteria peringkat setelah skor kategori. Fasilitas yang **wajib** tetap berada di `required_facilities`; `null` pada fasilitas wajib menghasilkan `layak_bersyarat` bila syarat lain terpenuhi.
 
 Nilai `null`, `false`, dan `0` dipertahankan maknanya. Skor preferensi yang belum diketahui tetap `null`; paket layak tersebut ditampilkan terpisah tanpa peringkat. Usulan perubahan tidak mengubah permintaan otomatis dan harus dievaluasi ulang.
 
-Anggaran mencakup tiket seluruh wisatawan. Perjalanan satu hari menggunakan estimasi berarah untuk mobil; konsumsi, parkir, kemacetan langsung, dan perjalanan lintas tengah malam belum dihitung.
+Anggaran mencakup tiket seluruh wisatawan. `max_total_per_person_rp` membatasi jumlah tarif per orang di seluruh destinasi; `max_ticket_per_person_rp` membatasi tarif per destinasi. Perjalanan satu hari menggunakan estimasi berarah untuk mobil; konsumsi, parkir, kemacetan langsung, dan perjalanan lintas tengah malam belum dihitung.
 
 ## Data dan fakta
 
@@ -36,7 +42,7 @@ Anggaran mencakup tiket seluruh wisatawan. Perjalanan satu hari menggunakan esti
 
 Daftar lengkap ada di [katalog portal](data/katalog-portal.json) dan [panduan data seluruh portal](docs/katalog-portal.md). Nama, alamat, kategori hasil kurasi, ketentuan, pembayaran, tarif, sesi bertanggal, serta sumber disimpan sejauh tersedia. API kunjungan umumnya baru mencakup 1–7 Desember 2026; respons tanggal yang belum tersedia tidak diubah menjadi tutup.
 
-`data/permintaan-nyata.json` tetap merupakan input pengguna. Untuk mencoba seluruh destinasi, gunakan `data/permintaan-portal.json`: profil yang dikonfirmasi pengguna berisi **1 dewasa dan 1 anak**, durasi contoh 60 menit untuk destinasi biasa, dan durasi bus/perahu masih null. Pemetaan tarif Jamboree menggunakan kategori usia masing-masing; anak tidak otomatis mendapat tarif pelajar/gratis. Pada contoh 7 Desember terdapat dua paket layak Kenjeran–Museum H.O.S. Tjokroaminoto dengan tiket kelompok Rp30.000. Hasil bergantung pada sumber yang tersimpan serta estimasi titik POI; pintu masuk masih perlu diperiksa.
+`data/permintaan-nyata.json` tetap merupakan input pengguna. Untuk mencoba seluruh destinasi, gunakan `data/permintaan-portal.json`: profil contoh yang basisnya konfirmasi pengguna (artefak wawancara belum diarsipkan) berisi **1 dewasa dan 1 anak**, durasi contoh 60 menit untuk destinasi biasa, dan durasi bus/perahu masih null. Pemetaan tarif Jamboree menggunakan kategori usia masing-masing; anak tidak otomatis mendapat tarif pelajar/gratis. Pada contoh 7 Desember terdapat dua paket layak Kenjeran–Museum H.O.S. Tjokroaminoto dengan tiket kelompok Rp30.000. Hasil bergantung pada sumber yang tersimpan serta estimasi titik POI; pintu masuk masih perlu diperiksa.
 
 Pelengkapan dari sumber tersimpan dicatat pada `data/verification/pelengkapan-2026-12-01.json`: tarif Senin Siola, akses kursi roda Museum Olahraga menurut OSM, serta ketentuan pembukaan penjualan bus/perahu. Ketentuan penjualan belum menjadi pemeriksaan otomatis. Mesin melaporkan jadwal dan durasi yang sama-sama belum diketahui dalam satu evaluasi.
 
@@ -56,7 +62,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 92 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi serta melaporkan kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
+Tersedia 107 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
 
 ## Pembagian dan panduan
 

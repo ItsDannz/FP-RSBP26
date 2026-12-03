@@ -61,7 +61,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Hasil acuan saat perbaikan: 81 tes Python, 47 tes Prolog, dan 8/8 skenario CQ simulasi lulus. CQ1/CQ2 sudah berupa query destinasi tunggal. Alternatif hujan, batas jadwal malam, alasan peringkat, dan evaluasi ulang usulan anggaran sudah diuji. Hasil simulasi belum membuktikan semua CQ pada data nyata.
+Hasil acuan saat perbaikan: 107 tes Python, 50 tes Prolog, dan 8/8 skenario CQ simulasi lulus. CQ1/CQ2 sudah berupa query destinasi tunggal: CQ1 memakai mode `schedule` (jadwal buka tanpa mewajibkan durasi), CQ2 memakai mode `visit` (kunjungan dengan durasi). Alternatif hujan, batas jadwal malam, alasan peringkat, dan evaluasi ulang usulan anggaran sudah diuji. Hasil simulasi belum membuktikan semua CQ pada data nyata.
 
 ## Pembagian pekerjaan berikutnya
 
@@ -76,9 +76,12 @@ Usulan perubahan merupakan alternatif untuk kandidat tertentu. Masukkan perubaha
 ```bash
 python -m src.main --recommend --format text --top 3
 python -m src.main --recommend --format text --verbose
-python -m src.main --filter-destinations --categories alam budaya --format text
+python -m src.main --filter-destinations --categories alam budaya --filter-mode schedule --format text
+python -m src.main --filter-destinations --categories edukasi kuliner --filter-mode visit --format text
 ```
 
-Untuk query dengan data nyata, tambahkan `--kb data/kb-nyata.json`. Query destinasi memakai fasilitas, batas tiket, dan durasi dari berkas permintaan; ubah permintaan melalui `--request` bila diperlukan. Hasilnya hanya menyatakan kecocokan kunjungan tunggal, dengan cakupan tanpa perjalanan. Harga dan jadwal yang belum tersedia tetap unknown.
+Untuk query dengan data nyata, tambahkan `--kb data/kb-nyata.json`. Mode `schedule` hanya memeriksa status jadwal buka pada tanggal (CQ1) sehingga durasi rencana tidak diwajibkan; mode `visit` memeriksa kunjungan dengan durasi (CQ2); mode `auto` memilih menurut ketersediaan durasi. Query destinasi memakai fasilitas, batas tiket, dan durasi dari berkas permintaan; ubah permintaan melalui `--request` bila diperlukan. Hasilnya hanya menyatakan kecocokan kunjungan tunggal, dengan cakupan tanpa perjalanan. Harga dan jadwal yang belum tersedia tetap unknown.
+
+CLI memakai `data/permintaan-nyata.json` bila input itu sudah mencakup seluruh destinasi; jika belum, contoh lengkap `data/permintaan-portal.json` dipakai agar demo tidak berakhir "0 layak". `request_warnings` menunjukkan durasi/pemetaan tarif yang belum diisi tanpa mengubah nilainya menjadi angka rekaan.
 
 Keluaran ringkas menggabungkan kebutuhan verifikasi, saran serupa, dan kegagalan per aturan/fakta. Rincian seluruh kandidat dan sumber tersedia lewat --verbose; --top hanya membatasi tampilan. Koordinat identik dan titik akses yang secara eksplisit belum diverifikasi ditandai untuk ditinjau. Peringatan tidak mengubah angka estimasi atau menciptakan titik masuk rekaan.

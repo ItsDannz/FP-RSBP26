@@ -71,11 +71,27 @@ data_belum_diketahui(Paket, Bukti) :-
 
 % R09: pelanggaran terbukti didahulukan, lalu data belum pasti.
 % Gagal membuktikan paket_layak saja bukan bukti paket tidak layak.
+% Jika satu-satunya data yang belum pasti adalah fasilitas wajib, paket tetap
+% dilaporkan sebagai layak_bersyarat: syarat lain terbukti, fasilitas perlu dicek.
 status_paket(Paket, Status) :-
     ( alasan_tidak_layak(Paket, _) -> Status = tidak_layak
+    ; semua_terpenuhi_kecuali_fasilitas(Paket) ->
+        ( ada_fasilitas_belum_diketahui(Paket) -> Status = layak_bersyarat
+        ; Status = layak )
     ; data_belum_diketahui(Paket, _) -> Status = belum_dapat_dipastikan
-    ; paket_layak(Paket), Status = layak
+    ; Status = belum_dapat_dipastikan
     ).
+
+semua_terpenuhi_kecuali_fasilitas(Paket) :-
+    forall(member(Bukti, Paket.pemeriksaan),
+        ( Bukti.outcome == pass
+        ; Bukti.outcome == unknown,
+          get_dict(reason_code, Bukti, fasilitas_belum_diketahui) )).
+
+ada_fasilitas_belum_diketahui(Paket) :-
+    member(Bukti, Paket.pemeriksaan),
+    Bukti.outcome == unknown,
+    get_dict(reason_code, Bukti, fasilitas_belum_diketahui).
 
 % Penghubung antarmuka dan format keluaran berada di file terpisah.
 :- ensure_loaded('mesin.pl').

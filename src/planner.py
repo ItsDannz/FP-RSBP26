@@ -10,12 +10,12 @@ Mengikuti kontrak-modul.md dan aturan-dan-cq.md:
   ketika tidak ada paket layak.
 """
 
-from itertools import islice, permutations
+from itertools import permutations
 from math import perm
 
-from .data_loader import knowledge_warnings, validate_knowledge, validate_request
-from .prolog_bridge import (evaluate_candidate, evaluate_candidates, rank_candidate_results,
-                            summarize_candidate_results)
+from .data_loader import knowledge_warnings, request_warnings, validate_knowledge, validate_request
+from .prolog_bridge import (evaluate_candidate, evaluate_candidates, filter_destinations,
+                            rank_candidate_results, summarize_candidate_results)
 
 
 def generate_candidates(destination_ids, destination_count):
@@ -46,9 +46,35 @@ def _group_violations(results):
     return groups
 
 
-def summarize_conflicts_and_proposals(infeasible_results, uncertain_results, request):
-    report = summarize_candidate_results(request, infeasible_results + uncertain_results, True)
-    return {"violated_rules": _group_violations(infeasible_results), "proposals": report["suggestions"]}
+def _spread_routes(routes, limit):
+    """Pilih kandidat secara merata menurut destinasi pertama, bukan N urutan awal.
+
+    Permutasi biasa diurutkan menurut ID sehingga batas kecil selalu memeriksa
+    destinasi ber-ID awal. Round-robin per destinasi pertama memberi cakupan yang
+    lebih seimbang tanpa mengubah arti `max_candidates` sebagai batas evaluasi.
+    """
+    groups = {}
+    order = []
+    for route in routes:
+        key = route[0]
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(route)
+    selected = []
+    index = 0
+    while len(selected) < limit:
+        added = False
+        for key in order:
+            if index < len(groups[key]):
+                selected.append(groups[key][index])
+                added = True
+                if len(selected) >= limit:
+                    break
+        if not added:
+            break
+        index += 1
+    return selected
 
 
 def plan_packages(kb, request, *, evaluator=None, max_candidates=None):
@@ -73,9 +99,28 @@ def plan_packages(kb, request, *, evaluator=None, max_candidates=None):
 
     ids = [row["id"] for row in kb["destinations"]]
     total = perm(len(ids), request["destination_count"]) if len(ids) >= request["destination_count"] else 0
-    routes = generate_candidates(ids, request["destination_count"])
-    routes = [list(route) for route in (routes if max_candidates is None else islice(routes, max_candidates))]
-    complete = len(routes) == total
+    all_routes = [list(route) for route in generate_candidates(ids, request["destination_count"])]
+    prefiltered = []
+    strategy = "exhaustive"
+    if max_candidates is not None and max_candidates < total:
+        candidate_routes = all_routes
+        if evaluator is None:
+            try:
+                precheck = filter_destinations(kb, request, mode="schedule")
+                rejected = {row["destination_id"] for row in precheck["infeasible"]}
+                kept = [dest for dest in ids if dest not in rejected]
+                if rejected and len(kept) >= request["destination_count"]:
+                    candidate_routes = [route for route in all_routes
+                                        if not (set(route) & rejected)]
+                    prefiltered = sorted(rejected)
+            except (RuntimeError, ValueError):
+                candidate_routes = all_routes
+        routes = _spread_routes(candidate_routes, max_candidates)
+        complete = False
+        strategy = "prefilter+spread" if prefiltered else "spread"
+    else:
+        routes = all_routes
+        complete = True
     if evaluator is None:
         result = evaluate_candidates(kb, request, routes, search_complete=complete)
     else:
@@ -84,8 +129,11 @@ def plan_packages(kb, request, *, evaluator=None, max_candidates=None):
     status = result["status"]
     if status == "ditemukan_paket_layak":
         status = "layak_ditemukan" if complete else "layak_ditemukan_pencarian_belum_lengkap"
+    elif status == "layak_bersyarat":
+        status = "layak_bersyarat" if complete else "layak_bersyarat_pencarian_belum_lengkap"
+    conditional = result.get("conditional_feasible", [])
     conflict = None
-    if not (result["ranked_feasible"] or result["unranked_feasible"]):
+    if not (result["ranked_feasible"] or result["unranked_feasible"] or conditional):
         conflict = {"violated_rules": _group_violations(result["infeasible"]),
                     "proposals": result["suggestions"]}
     return {"schema_version": "0.1", "request_id": request["request_id"],
@@ -93,11 +141,18 @@ def plan_packages(kb, request, *, evaluator=None, max_candidates=None):
         "dataset_kind": kb.get("metadata", {}).get("dataset_kind"),
         "total_candidates": total, "evaluated_count": result["evaluated_count"],
         "search_complete": complete, "search_status": status,
+        "selection_strategy": strategy, "prefiltered_destinations": prefiltered,
         "ranking_complete": result["ranking_complete"],
         "ranked_feasible": result["ranked_feasible"], "unranked_feasible": result["unranked_feasible"],
+        "conditional_feasible": conditional,
+        "conditional_ranking_complete": result.get("conditional_ranking_complete"),
+        "conditional_ranking_explanations": result.get("conditional_ranking_explanations", []),
         "uncertain": result["uncertain"], "infeasible": result["infeasible"], "conflict_summary": conflict,
         "failure_summary": _group_violations(result["infeasible"]),
-        "ranking_explanations": result["ranking_explanations"], "data_warnings": knowledge_warnings(kb)}
+        "ranking_explanations": result["ranking_explanations"],
+        "suggestions": result["suggestions"],
+        "data_warnings": knowledge_warnings(kb),
+        "request_warnings": request_warnings(request, kb)}
 
 
 def apply_test_case_overrides(base_kb, base_request, case):

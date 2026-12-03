@@ -24,7 +24,8 @@
     "request_file": "permintaan-portal.json",
     "wni_dewasa": 1,
     "wni_anak": 1,
-    "basis": "konfirmasi_pengguna"
+    "basis": "konfirmasi_pengguna",
+    "evidence": "belum_ada_artefak_wawancara_atau_kuesioner_tersimpan"
   },
   "still_unknown": {
     "schedules_on_2026_12_07": [
@@ -62,7 +63,7 @@
     "Sumber komunitas fasilitas tidak membuktikan hasil inspeksi akses di lapangan."
   ],
   "validation": {
-    "python_tests": 87,
+    "python_tests": 107,
     "prolog_tests": 50,
     "cq_simulation_passed": 8,
     "cq_simulation_total": 8,
@@ -75,5 +76,116 @@
     "uncertain_count": 18,
     "infeasible_count": 136,
     "jamboree_adult_child_subtotal_rp": 25000
-  }
+  },
+  "facility_completed_additional": [
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.anjungan",
+      "value": true,
+      "source_id": "SRC_PORTAL_DETAIL_0L4ZJ4lM",
+      "evidence": "Deskripsi portal menyebut gazebo, anjungan, dan musholla."
+    },
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.tactile_paving",
+      "value": true,
+      "source_id": "SRC_PORTAL_OSM_20261201",
+      "evidence": "OSM way/450529576 memiliki tag tactile_paving=yes."
+    },
+    {
+      "destination_id": "DEST013",
+      "field": "facilities.taman_sensorik",
+      "value": true,
+      "source_id": "SRC_PORTAL_DETAIL_pXvWxNEm",
+      "evidence": "Deskripsi portal menyebut Taman Sensorik."
+    },
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.akses_kursi_roda",
+      "value": true,
+      "source_id": "SRC_JURNAL_KENJERAN_20261203",
+      "evidence": "Artikel Socius menyebut jalur landai pintu masuk untuk penyandang disabilitas; bukan audit seluruh area."
+    },
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.toilet_disabilitas",
+      "value": true,
+      "source_id": "SRC_SISPARNAS_KENJERAN_20261203",
+      "evidence": "Sisparnas: toilet khusus disabilitas dan lansia Ada."
+    },
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.jalur_landai_disabilitas",
+      "value": true,
+      "source_id": "SRC_JURNAL_KENJERAN_20261203",
+      "evidence": "Artikel Socius menyebut jalur landai di pintu masuk."
+    },
+    {
+      "destination_id": "DEST007",
+      "field": "facilities.toilet_disabilitas",
+      "value": true,
+      "source_id": "SRC_SISPARNAS_HOS_20261203",
+      "evidence": "Sisparnas: toilet khusus disabilitas dan lansia Ada."
+    },
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.toilet_disabilitas",
+      "value": true,
+      "source_id": "SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203",
+      "evidence": "Sisparnas 92203 dan 62919: toilet khusus disabilitas Ada."
+    },
+    {
+      "destination_id": "DEST004",
+      "field": "facilities.ramah_anak",
+      "value": true,
+      "source_id": "SRC_DETIK_KENJERAN_ANAK_20261203",
+      "evidence": "Berita menyebut wahana anak-anak di THP Kenjeran."
+    },
+    {
+      "destination_id": "DEST007",
+      "field": "facilities.ramah_anak",
+      "value": true,
+      "source_id": "SRC_DELIKJATIM_HOS_ANAK_20261203",
+      "evidence": "Berita menyebut kunjungan edukatif TK Aisyiyah 01."
+    },
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.ramah_anak",
+      "value": true,
+      "source_id": "SRC_BERITAJATIM_OLAHRAGA_ANAK_20261203",
+      "evidence": "Berita menyebut Museum Olahraga cocok untuk membawa anak-anak belajar."
+    }
+  ],
+  "facility_conflicts": [
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.tempat_ibadah",
+      "value": null,
+      "sources": [
+        {
+          "id": "SRC_SISPARNAS_MUSEUM_OLAHRAGA_92203_20261203",
+          "claim": "Ada"
+        },
+        {
+          "id": "SRC_SISPARNAS_MUSEUM_OLAHRAGA_62919_20261203",
+          "claim": "Tidak Ada"
+        }
+      ],
+      "resolution": "Belum diselesaikan; nilai tetap null. Hubungi PIC Museum Olahraga (Warda, 0313571100) untuk konfirmasi."
+    }
+  ],
+  "facility_unresolved": [
+    {
+      "destination_id": "DEST007",
+      "field": "facilities.akses_kursi_roda",
+      "value": null,
+      "reason": "tidak ditemukan di dataset, web, maupun CRSM"
+    },
+    {
+      "destination_id": "DEST009",
+      "field": "facilities.tempat_ibadah",
+      "value": null,
+      "reason": "konflik dua profil Sisparnas dan tidak ada bukti tambahan di dataset, web, maupun CRSM"
+    }
+  ]
 }

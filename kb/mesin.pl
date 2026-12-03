@@ -35,6 +35,7 @@ nilai_kandidat(PermintaanAwal, RuteAwal, Hasil) :-
 susun_hasil(Paket, Status, Hasil) :-
     Permintaan = Paket.permintaan,
     hitung_preferensi(Permintaan, Paket.rute, Status, Skor, BuktiSkor),
+    hitung_preferensi_fasilitas(Permintaan, Paket.rute, Status, SkorFasilitas),
     buat_pemeriksaan('R09', pass, ['request.constraints'],
         'Status diambil dari pelanggaran dan data wajib belum pasti.', [], BuktiStatus),
     buat_pemeriksaan('R11', pass, ['checks'],
@@ -48,12 +49,15 @@ susun_hasil(Paket, Status, Hasil) :-
     nilai_json(Paket.total_tiket, TotalJSON),
     nilai_json(Paket.selesai, SelesaiJSON),
     nilai_json(Skor, SkorJSON),
+    nilai_json(SkorFasilitas, SkorFasilitasJSON),
     catatan_pendaftaran(Permintaan,Paket.rute,Catatan),
+    catatan_fasilitas_preferensi(Permintaan,Paket.rute,CatatanPreferensi),
     Hasil = result{request_id:Permintaan.request_id, route:Paket.rute,
         status:Status, ticket_total_rp:TotalJSON, finish_min:SelesaiJSON,
-        preference_score:SkorJSON, visits:Paket.kunjungan, legs:Paket.perjalanan,
+        preference_score:SkorJSON, preferred_facility_score:SkorFasilitasJSON,
+        visits:Paket.kunjungan, legs:Paket.perjalanan,
         violations:Pelanggaran, missing_information:DataKurang, checks:SemuaBukti,
-        registration_notes:Catatan}.
+        registration_notes:Catatan, preferred_facility_notes:CatatanPreferensi}.
 
 % Ketentuan pemesanan dicatat, tanpa dianggap bukti kelayakan tarif.
 catatan_pendaftaran(R,Route,Notes) :-
@@ -62,6 +66,14 @@ catatan_pendaftaran(R,Route,Notes) :-
         (member(D,Route),member(V,R.visitor_counts),V.count>0,kategori_tarif(V,D,Cat),
          pilih_tarif(D,Cat,R.date,Ts),member(t(Id,_),Ts),tariff_registration_note(Id,Text),
          findall(S,sumber_referensi(Id,S),S0),sort(S0,Sources)),N0),sort(N0,Notes).
+
+% Fasilitas yang hanya diinginkan dicatat, tetapi tidak menjadi syarat wajib.
+catatan_fasilitas_preferensi(R,Route,Notes) :-
+    ambil_atribut(R,preferred_facilities,[],Fasilitas),
+    findall(note{destination_id:D,facility:F,state:S,status:tidak_dievaluasi_otomatis},
+        (member(D,Route),member(F,Fasilitas),
+         ( facility(D,F,S) -> true ; S=unknown )),N0),
+    sort(N0,Notes).
 
 % Alasan urutan memakai prioritas yang sama dengan kunci R10.
 jelaskan_peringkat([],[]).
@@ -75,37 +87,50 @@ jelaskan_peringkat([A,B|Rest],[Why|Whys]) :-
 alasan_perbandingan(A,B,preference_score,N,Message) :-
     A.preference_score>B.preference_score,!,N is A.preference_score-B.preference_score,
     buat_pesan('Mencakup ~w minat lebih banyak.',[N],Message).
+alasan_perbandingan(A,B,preferred_facility_score,N,Message) :-
+    A.preferred_facility_score>B.preferred_facility_score,!,N is A.preferred_facility_score-B.preferred_facility_score,
+    buat_pesan('Mencakup ~w fasilitas diinginkan lebih banyak.',[N],Message).
 alasan_perbandingan(A,B,ticket_total_rp,N,Message) :-
     A.ticket_total_rp<B.ticket_total_rp,!,N is B.ticket_total_rp-A.ticket_total_rp,
-    buat_pesan('Skor sama; total tiket ~w rupiah lebih murah.',[N],Message).
+    buat_pesan('Skor minat dan fasilitas sama; total tiket ~w rupiah lebih murah.',[N],Message).
 alasan_perbandingan(A,B,finish_min,N,Message) :-
     A.finish_min<B.finish_min,!,N is B.finish_min-A.finish_min,
     buat_pesan('Skor dan biaya sama; selesai ~w menit lebih awal.',[N],Message).
 alasan_perbandingan(_,_,route,0,'Skor, biaya, dan waktu sama; urutan ID menjadi pemecah seri.').
 
-% R10: hanya paket layak dengan skor diketahui yang diperingkat.
+% R10: hanya paket layak/bersyarat dengan skor diketahui yang diperingkat.
 urutkan_paket_layak(DaftarHasil, Terurut) :-
-    include(layak_dengan_skor, DaftarHasil, PaketLayak),
-    maplist(kunci_peringkat, PaketLayak, Pasangan),
+    urutkan_status(DaftarHasil, layak, Terurut).
+urutkan_paket_bersyarat(DaftarHasil, Terurut) :-
+    urutkan_status(DaftarHasil, layak_bersyarat, Terurut).
+urutkan_status(DaftarHasil, Tipe, Terurut) :-
+    include(hasil_status_skor(Tipe), DaftarHasil, Paket),
+    maplist(kunci_peringkat, Paket, Pasangan),
     keysort(Pasangan, PasanganTerurut),
     ambil_hasil_berurutan(PasanganTerurut, Terurut).
-layak_dengan_skor(Hasil) :- hasil_layak(Hasil),integer(Hasil.preference_score).
+hasil_status_skor(Tipe, Hasil) :- Hasil.status==Tipe, integer(Hasil.preference_score).
 
 % R12: kelengkapan pencarian ditentukan pembangkit kandidat milik Azhar.
 ringkas_pencarian(PermintaanAwal, DaftarHasil, PencarianLengkap, Ringkasan) :-
     normalisasi_masukan(PermintaanAwal, Permintaan),
     must_be(boolean, PencarianLengkap),
     include(hasil_layak, DaftarHasil, PaketLayak),
+    include(hasil_bersyarat, DaftarHasil, PaketBersyarat),
     status_pencarian(Permintaan, DaftarHasil, PencarianLengkap,
-        PaketLayak, Status, Usulan),
+        PaketLayak, PaketBersyarat, Status, Usulan),
     Ringkasan = summary{status:Status, search_complete:PencarianLengkap,
-        feasible_packages:PaketLayak, suggestions:Usulan}.
+        feasible_packages:PaketLayak, conditional_packages:PaketBersyarat,
+        suggestions:Usulan}.
 
-status_pencarian(Permintaan, DaftarHasil, Lengkap, PaketLayak, Status, Usulan) :-
+status_pencarian(Permintaan, DaftarHasil, Lengkap, PaketLayak, PaketBersyarat, Status, Usulan) :-
     ( PaketLayak \= [] ->
         Status = ditemukan_paket_layak, Usulan = []
     ; Lengkap == false ->
         Status = pencarian_belum_lengkap, kumpulkan_usulan(Permintaan,DaftarHasil,Usulan)
+    ; PaketBersyarat \= [] ->
+        Status = layak_bersyarat,
+        Usulan = [suggestion{action:verifikasi_fasilitas, status:usulan,
+            message:'Verifikasi fasilitas wajib yang belum diketahui sebelum memesan.'}]
     ; member(Hasil, DaftarHasil), Hasil.status == belum_dapat_dipastikan ->
         Status = belum_dapat_dipastikan,
         kumpulkan_usulan(Permintaan,DaftarHasil,Lain),
@@ -125,5 +150,7 @@ evaluate_candidate(Permintaan, Rute, Hasil) :-
     nilai_kandidat(Permintaan, Rute, Hasil).
 rank_feasible(DaftarHasil, Terurut) :-
     urutkan_paket_layak(DaftarHasil, Terurut).
+rank_conditional(DaftarHasil, Terurut) :-
+    urutkan_paket_bersyarat(DaftarHasil, Terurut).
 summarize_search(Permintaan, DaftarHasil, Lengkap, Ringkasan) :-
     ringkas_pencarian(Permintaan, DaftarHasil, Lengkap, Ringkasan).
