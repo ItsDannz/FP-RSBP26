@@ -1,17 +1,50 @@
 {
   "schema_version": "0.1",
-  "request_id": "REQ_SIM_001",
+  "request_id": "REQ_PORTAL_CONTOH",
   "date": "2026-12-07",
-  "start_location_id": "LOC_000",
-  "end_location_id": "LOC_000",
+  "start_location_id": "LOC001",
+  "end_location_id": "LOC001",
   "departure_min": 510,
   "deadline_min": 780,
   "destination_count": 3,
   "mode": "mobil",
   "visitor_counts": [
     {
-      "visitor_category": "umum",
-      "count": 1
+      "visitor_category": "wni_dewasa",
+      "count": 1,
+      "tariff_categories": {
+        "DEST001": "umum",
+        "DEST002": "umum",
+        "DEST003": "wni_umum",
+        "DEST004": "wni_umum",
+        "DEST005": "wni_umum",
+        "DEST006": "wni_umum",
+        "DEST007": "wni_umum",
+        "DEST008": "wni_umum",
+        "DEST009": "wni_umum",
+        "DEST010": "wni_umum",
+        "DEST011": "wni_umum",
+        "DEST012": "wni_umum",
+        "DEST013": "wni_dewasa",
+        "DEST014": "wni_umum",
+        "DEST015": "wni_umum",
+        "DEST016": "wni_umum",
+        "DEST017": "wni_umum",
+        "DEST018": "wni_umum",
+        "DEST019": "wni_umum",
+        "DEST020": "wni_umum",
+        "DEST021": "wni_umum",
+        "DEST022": "wni_umum",
+        "DEST023": "wni_umum",
+        "DEST024": "wni_umum",
+        "DEST025": "wni_umum",
+        "DEST026": "wni_umum",
+        "DEST027": "wni_umum",
+        "DEST028": "wni_umum",
+        "DEST029": "wni_umum",
+        "DEST030": "wni_umum"
+      },
+      "condition_evidence": {}
     }
   ],
   "available_payment_methods": [
@@ -21,14 +54,12 @@
   "budget_total_tickets_rp": 150000,
   "preferred_categories": [
     "budaya",
-    "alam",
-    "kuliner"
+    "edukasi"
   ],
   "required_categories": [
     "budaya",
     "alam",
-    "edukasi",
-    "kuliner"
+    "edukasi"
   ],
   "distinct_category_assignment": true,
   "required_facilities": [],
@@ -39,25 +70,158 @@
   "avoid_outdoor_when_raining": false,
   "visit_durations": [
     {
-      "destination_id": "SIM_A",
+      "destination_id": "DEST001",
       "duration_min": 60,
-      "basis": "masukan_simulasi"
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     {
-      "destination_id": "SIM_B",
+      "destination_id": "DEST002",
       "duration_min": 60,
-      "basis": "masukan_simulasi"
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     {
-      "destination_id": "SIM_C",
+      "destination_id": "DEST003",
       "duration_min": 60,
-      "basis": "masukan_simulasi"
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     {
-      "destination_id": "SIM_D",
+      "destination_id": "DEST004",
       "duration_min": 60,
-      "basis": "masukan_simulasi"
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST005",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST006",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST007",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST008",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST009",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST010",
+      "duration_min": null,
+      "basis": "belum_ditentukan_wisatawan"
+    },
+    {
+      "destination_id": "DEST011",
+      "duration_min": null,
+      "basis": "belum_ditentukan_wisatawan"
+    },
+    {
+      "destination_id": "DEST012",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST013",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST014",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST015",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST016",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST017",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST018",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST019",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST020",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST021",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST022",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST023",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST024",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST025",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST026",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST027",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST028",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST029",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST030",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     }
   ],
+  "notes": "Profil dikonfirmasi pengguna: 1 dewasa dan 1 anak (total 2 WNI). Jamboree memakai tarif usia masing-masing; destinasi lain memakai tarif umum yang dipetakan eksplisit. Anak tidak otomatis pelajar atau gratis, dan batas usia tiket perlu konfirmasi pengelola. Durasi contoh tempat biasa 60 menit untuk ditinjau wisatawan; bus/perahu belum diketahui.",
+  "visitor_profile_basis": "konfirmasi_pengguna_1_dewasa_1_anak",
+  "profile_evidence": "belum_ada_artefak_wawancara_atau_kuesioner_tersimpan",
   "max_total_per_person_rp": 150000
 }
