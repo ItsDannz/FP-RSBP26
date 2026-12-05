@@ -25,7 +25,24 @@
         "DEST010": "wni_umum",
         "DEST011": "wni_umum",
         "DEST012": "wni_umum",
-        "DEST013": "wni_dewasa"
+        "DEST013": "wni_dewasa",
+        "DEST014": "wni_umum",
+        "DEST015": "wni_umum",
+        "DEST016": "wni_umum",
+        "DEST017": "wni_umum",
+        "DEST018": "wni_umum",
+        "DEST019": "wni_umum",
+        "DEST020": "wni_umum",
+        "DEST021": "wni_umum",
+        "DEST022": "wni_umum",
+        "DEST023": "wni_umum",
+        "DEST024": "wni_umum",
+        "DEST025": "wni_umum",
+        "DEST026": "wni_umum",
+        "DEST027": "wni_umum",
+        "DEST028": "wni_umum",
+        "DEST029": "wni_umum",
+        "DEST030": "wni_umum"
       },
       "condition_evidence": {}
     },
@@ -45,7 +62,24 @@
         "DEST010": "wni_umum",
         "DEST011": "wni_umum",
         "DEST012": "wni_umum",
-        "DEST013": "wni_anak"
+        "DEST013": "wni_anak",
+        "DEST014": "wni_umum",
+        "DEST015": "wni_umum",
+        "DEST016": "wni_umum",
+        "DEST017": "wni_umum",
+        "DEST018": "wni_umum",
+        "DEST019": "wni_umum",
+        "DEST020": "wni_umum",
+        "DEST021": "wni_umum",
+        "DEST022": "wni_umum",
+        "DEST023": "wni_umum",
+        "DEST024": "wni_umum",
+        "DEST025": "wni_umum",
+        "DEST026": "wni_umum",
+        "DEST027": "wni_umum",
+        "DEST028": "wni_umum",
+        "DEST029": "wni_umum",
+        "DEST030": "wni_umum"
       },
       "condition_evidence": {}
     }
@@ -132,6 +166,91 @@
     },
     {
       "destination_id": "DEST013",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST014",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST015",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST016",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST017",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST018",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST019",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST020",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST021",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST022",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST023",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST024",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST025",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST026",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST027",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST028",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST029",
+      "duration_min": 60,
+      "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
+    },
+    {
+      "destination_id": "DEST030",
       "duration_min": 60,
       "basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     }
