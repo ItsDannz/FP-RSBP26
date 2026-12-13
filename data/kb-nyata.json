@@ -3210,6 +3210,22 @@
       "retrieved_at": "2026-12-13",
       "verification_status": "catatan_pengguna",
       "notes": "Pengguna menyatakan gerai Bebek Sinjay di Kaza Mall tidak memiliki mushala sendiri, tetapi Kaza Mall menyediakan mushola."
+    },
+    {
+      "id": "SRC_DETIK_SSCT_20261213",
+      "kind": "komunitas",
+      "url": "https://www.detik.com/jatim/wisata/d-8741568/tur-hari-pahlawan-bus-ssct-surabaya-ke-lokasi-lokasi-bersejarah",
+      "retrieved_at": "2026-12-13",
+      "verification_status": "terverifikasi_halaman_web",
+      "notes": "Artikel DetikJatim 7 November 2026: tur Bus SSCT berdurasi sekitar dua jam dengan titik awal/akhir Alun-alun Surabaya."
+    },
+    {
+      "id": "SRC_RADAR_KALIMAS_20261213",
+      "kind": "komunitas",
+      "url": "https://radarsurabaya.jawapos.com/surabaya/2604060026/jadi-alternatif-destinasi-wisata-wisata-perahu-kalimas-surabaya-ramai-saat-liburan",
+      "retrieved_at": "2026-12-13",
+      "verification_status": "terverifikasi_halaman_web",
+      "notes": "Radar Surabaya 6 April 2026: durasi setiap rute Wisata Perahu Kalimas sekitar 15 menit."
     }
   ],
   "locations": [

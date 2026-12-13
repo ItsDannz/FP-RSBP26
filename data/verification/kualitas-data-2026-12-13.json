@@ -37,7 +37,8 @@
     "Jadwal hanya mencakup 1-7 Desember 2026; tanggal di luar periode tidak diubah menjadi buka/tutup.",
     "Titik akses belum terverifikasi; koordinat adalah POI/pusat bangunan.",
     "Seluruh travel time berstatus estimated (OSRM), bukan hasil survei lapangan.",
-    "Sembilan destinasi kuliner belum memiliki daftar metode pembayaran lengkap."
+    "Sembilan destinasi kuliner belum memiliki daftar metode pembayaran lengkap.",
+    "Durasi bus/perahu adalah estimasi sumber, bukan durasi resmi Desember; statusnya perlu dikonfirmasi."
   ],
   "reports": {
     "snapshot": "verification/snapshot-reverifikasi-2026-12-13.json",
@@ -371,6 +372,26 @@
       ],
       "complete": false,
       "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    }
+  ],
+  "visit_duration_estimates": [
+    {
+      "destination_id": "DEST010",
+      "minutes": 120,
+      "basis": "Tur SSCT sekitar dua jam menurut portal/berita November 2026; belum dikonfirmasi untuk Desember.",
+      "source_ids": [
+        "SRC_PORTAL_DETAIL_yZNJ2Nal",
+        "SRC_DETIK_SSCT_20261213"
+      ]
+    },
+    {
+      "destination_id": "DEST011",
+      "minutes": 15,
+      "basis": "Rute Taman Prestasi-Monkasel sekitar 15 menit menurut Radar Surabaya 2026 dan arsip 2019; bergantung debit air/cuaca.",
+      "source_ids": [
+        "SRC_PORTAL_DETAIL_n9OVm4KJ",
+        "SRC_RADAR_KALIMAS_20261213"
+      ]
     }
   ]
 }

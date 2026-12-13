@@ -275,6 +275,8 @@ source('SRC_OSRM_KULINER_20261205', 'estimasi', 'https://router.project-osrm.org
 source('SRC_NAGANTOUR_SEGO_SAMBEL_20261213', 'komunitas', 'https://nagantour.com/warung-sego-sambel-mak-yeye/', '2026-12-13', 'terverifikasi_halaman_web').
 source('SRC_ASUMSI_TUNAI_KULINER_20261213', 'asumsi', unknown, '2026-12-13', 'asumsi_model_tim').
 source('SRC_CATATAN_PENGGUNA_KAZA_20261213', 'komunitas', unknown, '2026-12-13', 'catatan_pengguna').
+source('SRC_DETIK_SSCT_20261213', 'komunitas', 'https://www.detik.com/jatim/wisata/d-8741568/tur-hari-pahlawan-bus-ssct-surabaya-ke-lokasi-lokasi-bersejarah', '2026-12-13', 'terverifikasi_halaman_web').
+source('SRC_RADAR_KALIMAS_20261213', 'komunitas', 'https://radarsurabaya.jawapos.com/surabaya/2604060026/jadi-alternatif-destinasi-wisata-wisata-perahu-kalimas-surabaya-ramai-saat-liburan', '2026-12-13', 'terverifikasi_halaman_web').
 
 :- dynamic location/4.
 location('LOC001', 'Jalan Tunjungan', -7.25918000729017, 112.73889475303784).

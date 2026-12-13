@@ -76,6 +76,15 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 - `tempat_ibadah` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla.
 - `ramah_anak` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan anak.
 
+## Durasi aktivitas transportasi
+
+| Destinasi | Estimasi | Dasar |
+|---|---:|---|
+| DEST010 Bus SSCT | 120 menit | Portal/berita November 2026 menyebut tur sekitar dua jam; belum dikonfirmasi untuk Desember |
+| DEST011 Perahu Kalimas | 15 menit | Radar Surabaya 2026 dan arsip 2019 menyebut rute sekitar 15 menit; bergantung debit air dan cuaca |
+
+Durasi ini dipakai sebagai input rencana, bukan fakta resmi jadwal Desember.
+
 ## Metode pembayaran belum lengkap (9 destinasi)
 
 | ID | Destinasi | Metode tercatat | Catatan |

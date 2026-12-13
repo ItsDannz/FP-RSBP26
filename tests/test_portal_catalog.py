@@ -205,12 +205,16 @@ class PortalCatalogChecks(unittest.TestCase):
                 self.assertEqual(row['status'],'estimated')
                 self.assertIsNotNone(row['duration_min'])
 
-    def test_transport_activity_duration_is_not_inferred_from_generic_hours(self):
+    def test_transport_activity_duration_uses_sourced_estimates(self):
         request = load_request(ROOT/'data/permintaan-portal.json',self.kb)
-        for did in ('DEST010','DEST011'):
+        expected = {'DEST010':120,'DEST011':15}
+        for did,minutes in expected.items():
             dest = next(d for d in self.kb['destinations'] if d['id']==did)
+            entry = next(d for d in request['visit_durations'] if d['destination_id']==did)
             self.assertTrue(dest['returns_to_start'])
-            self.assertIsNone(next(d['duration_min'] for d in request['visit_durations'] if d['destination_id']==did))
+            self.assertEqual(entry['duration_min'],minutes)
+            self.assertIn('estimasi',entry['basis'])
+            self.assertTrue(entry['source_ids'])
             self.assertTrue(dest['visit_notes'])
 
     def test_new_source_check_retains_unpublished_dates_as_unknown(self):
@@ -272,12 +276,12 @@ class PortalDecisionChecks(unittest.TestCase):
         pending=pending.split('Kekurangan tambahan pada kandidat yang sudah gugur:')[0]
         self.assertNotIn('DEST006.tariff',pending)
         pending_lines=[line for line in pending.splitlines() if line.strip().startswith('- ')]
-        self.assertEqual(len(pending_lines),5)
+        self.assertEqual(len(pending_lines),3)
         self.assertTrue(all(re.search(r'\(\d+ kandidat\)$',line) for line in pending_lines))
         def count_with_reference(reference):
             return sum(1 for result in plan['uncertain']
                        if any(item['reference']==reference for item in result['missing_information']))
-        for reference in ('DEST010 [visit_duration_min]','SCH_DEST013_20261207 [schedule]'):
+        for reference in ('SCH_DEST010_20261207 [schedule]','SCH_DEST013_20261207 [schedule]'):
             line=next(line for line in pending_lines if reference in line)
             self.assertTrue(line.endswith(f'({count_with_reference(reference.split()[0])} kandidat)'))
         rejected=text.split('Kekurangan tambahan pada kandidat yang sudah gugur:')[1]
@@ -310,16 +314,16 @@ class PortalDecisionChecks(unittest.TestCase):
         self.assertEqual(result['status'],'belum_dapat_dipastikan')
         self.assertFalse(any(m['field']=='tariff' for m in result['missing_information']))
 
-    def test_missing_transport_durations_are_reported_alongside_missing_schedules(self):
+    def test_missing_transport_schedules_are_reported_without_duration_gap(self):
         result=evaluate_candidate(self.kb,self.request,['DEST010','DEST011'])
         self.assertEqual(result['status'],'belum_dapat_dipastikan')
         for did in ('DEST010','DEST011'):
-            self.assertTrue(any(m['reference']==did and m['field']=='visit_duration_min'
-                                for m in result['missing_information']))
+            self.assertFalse(any(m['reference']==did and m['field']=='visit_duration_min'
+                                 for m in result['missing_information']))
             self.assertTrue(any(m['reference']=='SCH_'+did+'_20261207' and m['field']=='schedule'
                                 for m in result['missing_information']))
 
-    def test_booking_information_reaches_engine_notes_without_filling_activity_duration(self):
+    def test_booking_information_reaches_engine_notes_with_duration_estimate(self):
         result=evaluate_candidate(self.kb,self.request,['DEST010','DEST011'])
         notes=' '.join(n['note'] for n in result['registration_notes'])
         self.assertIn('H-1 mulai pukul 09.00',notes)

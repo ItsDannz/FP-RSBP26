@@ -19,7 +19,7 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 
 Seluruh 14 pilihan tiket portal sudah dipetakan ke 13 destinasi unik. Tiket Jamboree dewasa dan anak merupakan satu tempat. Rincian sumber, kategori, dan keterbatasan ada di [panduan katalog](katalog-portal.md).
 
-Contoh terpisah bertanggal 7 Desember 2026 memakai dua wisatawan WNI umum, mulai/akhir LOC001, dua destinasi, dan durasi rencana 60 menit per tempat biasa. Bus dan perahu belum mempunyai durasi terverifikasi sehingga tetap null. Durasi contoh merupakan input rencana, bukan ketentuan resmi destinasi. `data/permintaan-nyata.json` milik pengguna dipertahankan; pilih berkas itu melalui --request jika ingin memakai rencana sendiri.
+Contoh terpisah bertanggal 7 Desember 2026 memakai dua wisatawan WNI umum, mulai/akhir LOC001, dua destinasi, dan durasi rencana 60 menit per tempat biasa. Bus dan perahu memakai estimasi 120 menit dan 15 menit dari sumber resmi/berita; durasi Desember belum dikonfirmasi. Durasi contoh merupakan input rencana, bukan ketentuan resmi destinasi. `data/permintaan-nyata.json` milik pengguna dipertahankan; pilih berkas itu melalui --request jika ingin memakai rencana sendiri.
 
 Pencarian contoh seluruh portal menilai 870 urutan: 22 layak, 120 belum pasti, dan 728 tidak layak. Pasangan Kenjeran–Museum H.O.S. Tjokroaminoto termasuk paket layak dengan tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI; pintu masuk tetap perlu diperiksa.
 

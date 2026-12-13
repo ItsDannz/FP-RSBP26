@@ -40,7 +40,7 @@ Koordinat destinasi baru berasal dari elemen OpenStreetMap yang dicocokkan, prof
 
 ## Menjalankan contoh seluruh portal
 
-Input pengguna `data/permintaan-nyata.json` dipertahankan. Contoh baru `data/permintaan-portal.json` menyalin profil tersebut dan menambahkan durasi rencana 60 menit untuk tempat biasa. Durasi ini **contoh untuk ditinjau wisatawan**, bukan durasi resmi. Durasi bus dan perahu tetap null karena deskripsi tur November tidak membuktikan durasi kegiatan Desember.
+Input pengguna `data/permintaan-nyata.json` dipertahankan. Contoh baru `data/permintaan-portal.json` menyalin profil tersebut dan menambahkan durasi rencana 60 menit untuk tempat biasa. Durasi ini **contoh untuk ditinjau wisatawan**, bukan durasi resmi. Durasi bus dan perahu memakai estimasi 120 menit dan 15 menit dari sumber resmi/berita; durasi Desember belum dikonfirmasi.
 
 ```bash
 python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-portal.json --format text
@@ -101,7 +101,7 @@ Tinjauan dibagi sesuai tugas: Faqih memeriksa fakta, nominal, fasilitas, dan sum
 
 ## Pemeriksaan ulang jadwal dan perapian hasil
 
-Keempat API untuk 7 Desember telah diminta ulang dan tetap memberikan `ERR_BAD_REQUEST` tanpa data sesi. Halaman detail bus, perahu, dan kedua jenis tiket Jamboree mempunyai teks yang sama dengan snapshot sebelumnya. Bukti terbaru tersedia pada `data/verification/pemeriksaan-jadwal-2026-12-01.json`; jadwal belum dapat dilengkapi sebagai buka/tutup dan durasi bus/perahu tetap belum diketahui.
+Keempat API untuk 7 Desember telah diminta ulang dan tetap memberikan `ERR_BAD_REQUEST` tanpa data sesi. Halaman detail bus, perahu, dan kedua jenis tiket Jamboree mempunyai teks yang sama dengan snapshot sebelumnya. Bukti terbaru tersedia pada `data/verification/pemeriksaan-jadwal-2026-12-01.json`; jadwal belum dapat dilengkapi sebagai buka/tutup, sedangkan durasi bus/perahu memakai estimasi 120/15 menit.
 
 Tampilan biasa sekarang mendahulukan kekurangan pada kandidat belum pasti, kemudian menampilkan kekurangan tambahan pada kandidat yang sudah gugur. Angka delapan pada tiap kekurangan utama menghitung kandidat belum pasti saja; kekurangan yang sama pada kandidat gugur tersedia pada `--verbose` dan JSON. Tarif Senin Museum Pendidikan dipisahkan karena kandidat yang memakainya sudah gugur oleh jadwal tutup.
 

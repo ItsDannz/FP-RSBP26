@@ -149,13 +149,21 @@
     },
     {
       "destination_id": "DEST010",
-      "duration_min": null,
-      "basis": "belum_ditentukan_wisatawan"
+      "duration_min": 120,
+      "basis": "estimasi_2_jam_sumber_resmi_belum_dikonfirmasi_desember",
+      "source_ids": [
+        "SRC_PORTAL_DETAIL_yZNJ2Nal",
+        "SRC_DETIK_SSCT_20261213"
+      ]
     },
     {
       "destination_id": "DEST011",
-      "duration_min": null,
-      "basis": "belum_ditentukan_wisatawan"
+      "duration_min": 15,
+      "basis": "estimasi_15_menit_sumber_berita_dan_arsip_2019",
+      "source_ids": [
+        "SRC_PORTAL_DETAIL_n9OVm4KJ",
+        "SRC_RADAR_KALIMAS_20261213"
+      ]
     },
     {
       "destination_id": "DEST012",

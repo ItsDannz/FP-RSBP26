@@ -158,7 +158,7 @@ Periksa:
 - `Kekurangan tambahan pada kandidat yang sudah gugur:`
 - `Data yang perlu ditinjau:`
 
-Contoh kekurangan yang masih nyata: jadwal `DEST010`, `DEST011`, `DEST013`; durasi kunjungan; fasilitas `null`.
+Contoh kekurangan yang masih nyata: jadwal `DEST010`, `DEST011`, `DEST013`; konfirmasi durasi bus/perahu; fasilitas `null`.
 
 ## CQ8 — usulan saat tidak ada paket
 
