@@ -7,6 +7,9 @@ FP-RSBP26/
 ├── README.md
 ├── FP-RSBP26.code-workspace
 ├── .vscode/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 ├── pembagian-tugas.md
 ├── model-data.md
 ├── aturan-dan-cq.md
@@ -19,15 +22,22 @@ FP-RSBP26/
 │   ├── mulai-integrasi.md
 │   ├── verifikasi-data.md
 │   ├── katalog-portal.md
-│   └── data-belum-lengkap.md
+│   ├── data-belum-lengkap.md
+│   ├── uji-manual-cq.md
+│   ├── laporan-proyek-2026-12-13.pdf
+│   └── laporan-progres-2026-12-13.pdf
 ├── data/
 │   ├── raw/
 │   ├── verification/
 │   │   ├── 2026-12-01.json
+│   │   ├── facility-2026-12-03.json
 │   │   ├── jamboree-2026-12-01.json
+│   │   ├── kuliner-dan-fasilitas-2026-12-13.json
 │   │   ├── pelengkapan-2026-12-01.json
 │   │   ├── pemeriksaan-jadwal-2026-12-01.json
-│   │   └── portal-2026-12-01.json
+│   │   ├── portal-2026-12-01.json
+│   │   ├── snapshot-2026-12-13.json
+│   │   └── snapshot-reverifikasi-2026-12-13.json
 │   ├── katalog-portal.json
 │   ├── permintaan-portal.json
 │   ├── kb-nyata.json
@@ -55,6 +65,7 @@ FP-RSBP26/
 │   ├── planner.py
 │   └── prolog_bridge.py
 ├── scripts/
+│   ├── benchmark_plan.py
 │   ├── convert_facts.py
 │   ├── collect_travel_times.py
 │   └── evaluate_cq.py
@@ -86,4 +97,4 @@ data/kb-nyata.json menjadi sumber pengumpulan data nyata. kb/facts.pl dihasilkan
 
 ## Status implementasi
 
-Program memvalidasi masukan, membentuk kandidat, menilai dan memeringkat paket melalui Prolog, menampilkan penjelasan, serta menyimpan JSON. Bridge menilai kumpulan kandidat dalam satu proses; pengambilan OSRM dan ekspor bundle perjalanan sudah tersedia. kb/muat_kb.pl memuat dataset aplikasi, sedangkan contoh-query.pl memakai fixture simulasi. Menampilkan hasil-diharapkan.json hanya hitungan acuan; inferensi dijalankan melalui --evaluate atau --recommend. Keterbatasan data nyata dicatat dalam [panduan integrasi](mulai-integrasi.md).
+Program memvalidasi masukan, membentuk kandidat, menilai dan memeringkat paket melalui Prolog, menampilkan penjelasan, serta menyimpan JSON. Bridge menilai kumpulan kandidat dalam satu proses; pengambilan OSRM dan ekspor bundle perjalanan sudah tersedia. CI menjalankan tes Python, tes Prolog, evaluasi CQ, dan smoke test CLI; benchmark pencarian tersedia melalui `scripts/benchmark_plan.py`. kb/muat_kb.pl memuat dataset aplikasi, sedangkan contoh-query.pl memakai fixture simulasi. Menampilkan hasil-diharapkan.json hanya hitungan acuan; inferensi dijalankan melalui --evaluate atau --recommend. Keterbatasan data nyata dicatat dalam [panduan integrasi](mulai-integrasi.md).
