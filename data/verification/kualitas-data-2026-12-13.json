@@ -1,0 +1,46 @@
+{
+  "report_id": "kualitas-data-2026-12-13",
+  "checked_at": "2026-12-13",
+  "scope": "Ringkasan keterbatasan data aktif setelah verifikasi snapshot 13 Desember 2026.",
+  "summary": {
+    "destinations": 30,
+    "locations": 31,
+    "schedules": 210,
+    "tariffs": 380,
+    "travel_times": 930,
+    "sources": 265,
+    "facilities_total": 118,
+    "facilities_null": 31,
+    "access_point_verified_false": 30,
+    "access_point_verified_null": 1,
+    "schedules_status_null": 20,
+    "schedule_dates": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "tariffs_zero": 126,
+    "tariffs_null": 0,
+    "payment_methods_incomplete": 9,
+    "travel_time_status": {
+      "estimated": 930
+    },
+    "snapshot_unavailable": 0
+  },
+  "notes": [
+    "Fasilitas null berarti belum diketahui, bukan false.",
+    "Tarif 0 pada destinasi kuliner berarti tidak ada tiket masuk; biaya makanan tidak dimodelkan.",
+    "Jadwal hanya mencakup 1-7 Desember 2026; tanggal di luar periode tidak diubah menjadi buka/tutup.",
+    "Titik akses belum terverifikasi; koordinat adalah POI/pusat bangunan.",
+    "Seluruh travel time berstatus estimated (OSRM), bukan hasil survei lapangan.",
+    "Sembilan destinasi kuliner belum memiliki daftar metode pembayaran lengkap."
+  ],
+  "reports": {
+    "snapshot": "verification/snapshot-reverifikasi-2026-12-13.json",
+    "culinary": "verification/kuliner-dan-fasilitas-2026-12-13.json"
+  }
+}

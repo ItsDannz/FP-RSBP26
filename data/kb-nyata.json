@@ -24,7 +24,8 @@
     "facility_verification_report": "data/verification/facility-2026-12-03.json",
     "culinary_and_facility_verification_report": "verification/kuliner-dan-fasilitas-2026-12-13.json",
     "snapshot_availability_report": "verification/snapshot-2026-12-13.json",
-    "snapshot_reverification_report": "verification/snapshot-reverifikasi-2026-12-13.json"
+    "snapshot_reverification_report": "verification/snapshot-reverifikasi-2026-12-13.json",
+    "data_quality_report": "verification/kualitas-data-2026-12-13.json"
   },
   "sources": [
     {

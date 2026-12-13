@@ -1,5 +1,7 @@
 # Data yang masih perlu dilengkapi
 
+Ringkasan kuantitatif keterbatasan data per 13 Desember 2026 tersedia di `data/verification/kualitas-data-2026-12-13.json`.
+
 Pemeriksaan ulang 1 Desember 2026 terhadap empat API resmi menghasilkan `ERR_BAD_REQUEST`, dengan pesan tanggal **7 Desember 2026 tidak dalam jangka waktu sesi** dan `data=null`. Halaman detail bus, perahu, dan dua jenis tiket Jamboree mempunyai teks yang sama dengan snapshot sebelumnya. Bukti respons, URL, waktu pengambilan, dan SHA-256 tersimpan pada `data/verification/pemeriksaan-jadwal-2026-12-01.json` beserta berkas `data/raw/RECHECK_*`.
 
 Respons tersebut belum membuktikan buka atau tutup. Status jadwal tetap null. Jadwal umum pada header, harga Senin, atau jadwal bulan sebelumnya belum membuktikan sesi kunjungan pada tanggal yang dipilih.
