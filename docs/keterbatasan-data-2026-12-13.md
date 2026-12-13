@@ -76,6 +76,18 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 - `tempat_ibadah` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla.
 - `ramah_anak` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan anak.
 
+## Jadwal
+
+- Cakupan jadwal hanya **1–7 Desember 2026**.
+- Ada **20 status jadwal null**: DEST004 (1), DEST010 (6), DEST011 (6), DEST013 (7).
+- Status null tidak diubah menjadi buka atau tutup.
+- Hari libur, last entry, dan kunjungan di luar periode belum dimodelkan.
+
+## Biaya makan
+
+- **51 tarif kuliner bernilai Rp0** berarti tidak ada tiket masuk.
+- Biaya makan/konsumsi tidak dimodelkan; anggaran paket hanya menghitung tiket.
+
 ## Durasi aktivitas transportasi
 
 | Destinasi | Estimasi | Dasar |

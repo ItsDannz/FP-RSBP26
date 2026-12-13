@@ -393,5 +393,20 @@
         "SRC_RADAR_KALIMAS_20261213"
       ]
     }
-  ]
+  ],
+  "schedule_limitations": {
+    "period": {
+      "from": "2026-12-01",
+      "until": "2026-12-07"
+    },
+    "status_null": 20,
+    "status_null_by_destination": {
+      "DEST004": 1,
+      "DEST010": 6,
+      "DEST011": 6,
+      "DEST013": 7
+    },
+    "note": "Status null tidak diubah menjadi buka/tutup. Hari libur, last entry, dan kunjungan di luar 1-7 Desember 2026 belum dimodelkan."
+  },
+  "food_cost_limitation": "Tarif kuliner Rp0 berarti tidak ada tiket masuk; biaya makan/konsumsi tidak dimodelkan dalam anggaran tiket paket."
 }
