@@ -15,6 +15,7 @@
 - [laporan-progres-2026-12-13.pdf](laporan-progres-2026-12-13.pdf) — laporan progres 23 halaman, kondisi 13 Desember 2026.
 - [laporan-progres-2026-12-13.docx](laporan-progres-2026-12-13.docx) dan [laporan-proyek-2026-12-13.docx](laporan-proyek-2026-12-13.docx) — sumber DOCX laporan terbaru.
 - `data/verification/kualitas-data-2026-12-13.json` — ringkasan kuantitatif fasilitas null, titik akses, jadwal, tarif, pembayaran, dan travel time.
+- [keterbatasan-data-2026-12-13.md](keterbatasan-data-2026-12-13.md) — rincian fasilitas null dan 9 destinasi dengan metode pembayaran belum lengkap.
 
 PDF/DOCX lama di folder ini dipertahankan sebagai arsip historis. Gunakan laporan bertanggal 13 Desember 2026 untuk angka terbaru.
 

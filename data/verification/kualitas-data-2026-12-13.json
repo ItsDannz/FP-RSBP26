@@ -42,5 +42,330 @@
   "reports": {
     "snapshot": "verification/snapshot-reverifikasi-2026-12-13.json",
     "culinary": "verification/kuliner-dan-fasilitas-2026-12-13.json"
-  }
+  },
+  "access_point_policy": "Koordinat lokasi tetap berupa POI/pusat bangunan. access_point_verified tetap false/null; tidak diubah menjadi pintu masuk kendaraan terverifikasi tanpa bukti lapangan.",
+  "travel_time_policy": "Seluruh 930 pasangan perjalanan tetap berstatus estimated dari OSRM. Nilai tidak dinaikkan menjadi terverifikasi lapangan dan tidak diubah tanpa pengambilan ulang.",
+  "facilities_null_detail": [
+    {
+      "destination_id": "DEST005",
+      "name": "Museum Dr. Soetomo",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Tetap null (cek Google Maps 2026-12-05): hanya tercantum toilet kursi roda tanpa bukti pintu masuk/parkir kursi roda."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Tetap null (cek Google Maps 2026-12-05): tidak tercantum di tab About dan 0 temuan pada ulasan untuk mushola/masjid/sholat."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST007",
+      "name": "Museum H.O.S Tjokroaminoto",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Tidak ditemukan bukti akses kursi roda penuh (cek ulang Google Maps 2026-12-05: hanya Wheelchair-accessible toilet, parkir kursi roda bertanda silang, lokasi di gang kecil, 0 ulasan kursi roda)."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST008",
+      "name": "Museum W.R. Soepratman",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Tetap null (cek Google Maps 2026-12-05): tab About menandai tidak ada parkir/toilet kursi roda; pintu masuk tidak tercantum, 0 ulasan kursi roda."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST009",
+      "name": "Museum Olahraga",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Konflik dua profil Sisparnas (Ada vs Tidak Ada). Cek ulang Google Maps 2026-12-05 (tab About & 191 ulasan untuk mushola/musholla/masjid/sholat/ibadah/wudhu) menghasilkan 0 temuan; nilai tetap null."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST011",
+      "name": "Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak ada mushala di perahu Kalimas. Taman Prestasi memiliki mushola, tetapi itu bukan fasilitas perahu; nilai destinasi dipertahankan null agar tidak mengklaim fasilitas yang tidak tersedia di seluruh rute."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST012",
+      "name": "Rumah Kelahiran Bung Karno",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Tetap null (cek Google Maps 2026-12-05): tab About menandai tidak ada parkir kursi roda (gang kecil), sementara ulasan menyebut pintu masuk hanya sebagian dapat diakses."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Tetap null (cek Google Maps 2026-12-05): tidak tercantum di tab About dan 0 temuan pada 361 ulasan untuk mushola/masjid/sholat."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST013",
+      "name": "Jamboree Playland",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada informasi terverifikasi tentang mushola; nilai dipertahankan null."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST015",
+      "name": "Nasi Cumi Pasar Atom Ibu Atun",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum di tab Tentang; lokasi berupa warung PKL pinggir jalan."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST018",
+      "name": "Sego Sambel Mak Yeye",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum bagian Anak-anak pada tab Tentang Google Maps."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST019",
+      "name": "Bebek Sinjay Kaza Mall",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Listing Google Maps Bebek Sinjay Kaza Mall tidak menyediakan tab Tentang; 0 ulasan menyebut kursi roda."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum pada 6 ulasan Google Maps gerai ini."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum pada listing Google Maps gerai ini."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST021",
+      "name": "LONTONG BALAP PAK GENDUT PKL SURABAYA",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab About dan 0 hasil pada pencarian ulasan mushola/musholla."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST022",
+      "name": "Rujak Cingur Delta (Kayoon)",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab About dan 0 ulasan untuk mushola/musholla."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST023",
+      "name": "Depot Bu Rudy Dharmahusada",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Konflik sumber komunitas: tab About menandai tidak ada akses kursi roda, sementara ulasan terbaru (Farhan Muhammad Andria, diedit 1 tahun lalu) menyebut gedung baru memiliki lift untuk pengguna kursi roda; tetap null sampai verifikasi fisik."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST025",
+      "name": "Bebek Goreng Purnama \"Asli\"",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab About dan 0 ulasan untuk mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum di tab About (konsep warung kaki lima tenda di pinggir jalan)."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST026",
+      "name": "Tahu Telor \"Pak Jayen\"",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum di tab Tentang Google Maps."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST027",
+      "name": "Tahu Campur H. ABD. Mahfud Asli Kalasan",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum di tab Tentang Google Maps."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST028",
+      "name": "Lontong Kupang Bu Wito",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum di tab Tentang Google Maps."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST029",
+      "name": "Semanggi Dempo",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST030",
+      "name": "Sop Buntut Gelora Pancasila & Ayam Bebek Rindu",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan kursi roda."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan anak."
+        }
+      ]
+    }
+  ],
+  "payment_methods_incomplete_detail": [
+    {
+      "destination_id": "DEST014",
+      "name": "Soto Ayam Lamongan CAK HAR",
+      "methods": [
+        "kartu_debit"
+      ],
+      "complete": false,
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    },
+    {
+      "destination_id": "DEST017",
+      "name": "Rawon Setan - Embong Malang",
+      "methods": [
+        "tunai",
+        "kartu_debit"
+      ],
+      "complete": false,
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    },
+    {
+      "destination_id": "DEST018",
+      "name": "Sego Sambel Mak Yeye",
+      "methods": [],
+      "complete": false,
+      "note": "Belum ada metode pembayaran yang tercatat."
+    },
+    {
+      "destination_id": "DEST019",
+      "name": "Bebek Sinjay Kaza Mall",
+      "methods": [],
+      "complete": false,
+      "note": "Belum ada metode pembayaran yang tercatat."
+    },
+    {
+      "destination_id": "DEST022",
+      "name": "Rujak Cingur Delta (Kayoon)",
+      "methods": [],
+      "complete": false,
+      "note": "Belum ada metode pembayaran yang tercatat."
+    },
+    {
+      "destination_id": "DEST023",
+      "name": "Depot Bu Rudy Dharmahusada",
+      "methods": [
+        "kartu_kredit",
+        "kartu_debit",
+        "qris",
+        "nfc"
+      ],
+      "complete": false,
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    },
+    {
+      "destination_id": "DEST024",
+      "name": "Zangrandi Ice Cream - Yos Sudarso",
+      "methods": [
+        "kartu_kredit",
+        "kartu_debit",
+        "qris",
+        "nfc"
+      ],
+      "complete": false,
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    },
+    {
+      "destination_id": "DEST027",
+      "name": "Tahu Campur H. ABD. Mahfud Asli Kalasan",
+      "methods": [
+        "qris",
+        "nfc"
+      ],
+      "complete": false,
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    },
+    {
+      "destination_id": "DEST030",
+      "name": "Sop Buntut Gelora Pancasila & Ayam Bebek Rindu",
+      "methods": [],
+      "complete": false,
+      "note": "Belum ada metode pembayaran yang tercatat."
+    }
+  ]
 }
