@@ -68,6 +68,13 @@ class VerifiedSources(unittest.TestCase):
             else:
                 self.assertEqual(source['verification_status'], 'perlu_verifikasi_ulang')
 
+    def test_metadata_report_references_exist(self):
+        for key, value in self.kb.get('metadata', {}).items():
+            if not isinstance(value, str) or not value.endswith('.json'):
+                continue
+            path = ROOT / value if value.startswith('data/') else ROOT / 'data' / value
+            self.assertTrue(path.exists(), f'{key} merujuk file yang tidak ada: {value}')
+
     def test_csv_origin_is_byte_identical_to_downloaded_kaggle_member(self):
         source = self.sources['SRC002']
         evidence = source['verification_evidence']

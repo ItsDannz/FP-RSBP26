@@ -62,7 +62,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 108 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
+Tersedia 109 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
 
 ## Pembagian dan panduan
 

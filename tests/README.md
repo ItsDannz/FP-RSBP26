@@ -8,7 +8,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 108 metode tes Python dan 50 tes Prolog:
+Tersedia 109 metode tes Python dan 50 tes Prolog:
 
 | Bagian | Cakupan |
 |---|---|

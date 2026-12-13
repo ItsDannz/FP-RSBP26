@@ -72,7 +72,7 @@ Bus dan perahu telah masuk KB, tetapi belum boleh dinyatakan layak hanya berdasa
 | `kb/facts.pl` | Konversi JSON untuk aplikasi; Hazza meninjau hasil inferensi |
 | `tests/test_portal_catalog.py` | Cakupan kartu, sumber, kategori tarif, tanggal unknown, matriks, dan keputusan Prolog |
 
-Validasi perubahan: 108 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
+Validasi perubahan: 109 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
 
 ## Pembaruan koordinat Jamboree
 
