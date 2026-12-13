@@ -272,6 +272,9 @@ source('SRC_GMAPS_DEST029_ABOUT_BOT_20261205', 'komunitas', 'https://www.google.
 source('SRC_GMAPS_DEST030_ABOUT_20261205', 'komunitas', 'https://www.google.com/maps/place/Sop+Buntut+Gelora+Pancasila+%26+Ayam+Bebek+Rindu/@-7.2880326,112.7301561,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fb9336c5f78b:0x382dd61fe1427349!8m2!3d-7.2880326!4d112.7301561!16s%2Fg%2F11gc9wx6hy', '2026-12-05', 'bukti_screenshot_gmaps').
 source('SRC_GMAPS_DEST030_SUASANA_20261205', 'komunitas', 'https://www.google.com/maps/place/Sop+Buntut+Gelora+Pancasila+%26+Ayam+Bebek+Rindu/@-7.2880326,112.7301561,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fb9336c5f78b:0x382dd61fe1427349!8m2!3d-7.2880326!4d112.7301561!16s%2Fg%2F11gc9wx6hy', '2026-12-05', 'bukti_screenshot_gmaps').
 source('SRC_OSRM_KULINER_20261205', 'estimasi', 'https://router.project-osrm.org/table/v1/driving/112.738895,-7.259180;112.737810,-7.246926;112.737995,-7.256297;112.737899,-7.245437;112.795538,-7.237800;112.735345,-7.250906;112.742964,-7.256217;112.737887,-7.252557;112.753797,-7.250618;112.731069,-7.286727;112.745285,-7.263933;112.743844,-7.261127;112.740651,-7.250859;112.718717,-7.319812;112.781359,-7.295717;112.743627,-7.240607;112.740105,-7.291850;112.735217,-7.259094;112.738050,-7.301370;112.758515,-7.248395;112.744225,-7.260108;112.731572,-7.256063;112.746619,-7.269714;112.770043,-7.267450;112.746122,-7.263414;112.743374,-7.278616;112.768051,-7.266781;112.757343,-7.258714;112.758707,-7.320516;112.723893,-7.260556;112.730156,-7.288033?annotations=duration', '2026-12-05', 'estimasi_osrm').
+source('SRC_NAGANTOUR_SEGO_SAMBEL_20261213', 'komunitas', 'https://nagantour.com/warung-sego-sambel-mak-yeye/', '2026-12-13', 'terverifikasi_halaman_web').
+source('SRC_ASUMSI_TUNAI_KULINER_20261213', 'asumsi', unknown, '2026-12-13', 'asumsi_model_tim').
+source('SRC_CATATAN_PENGGUNA_KAZA_20261213', 'komunitas', unknown, '2026-12-13', 'catatan_pengguna').
 
 :- dynamic location/4.
 location('LOC001', 'Jalan Tunjungan', -7.25918000729017, 112.73889475303784).
@@ -454,11 +457,11 @@ facility('DEST017', 'tempat_ibadah', true).
 facility('DEST017', 'ramah_anak', true).
 facility('DEST017', 'toilet', true).
 facility('DEST018', 'akses_kursi_roda', false).
-facility('DEST018', 'tempat_ibadah', unknown).
+facility('DEST018', 'tempat_ibadah', true).
 facility('DEST018', 'ramah_anak', unknown).
 facility('DEST018', 'toilet', true).
 facility('DEST019', 'akses_kursi_roda', unknown).
-facility('DEST019', 'tempat_ibadah', unknown).
+facility('DEST019', 'tempat_ibadah', true).
 facility('DEST019', 'ramah_anak', unknown).
 facility('DEST020', 'akses_kursi_roda', false).
 facility('DEST020', 'tempat_ibadah', false).
@@ -522,27 +525,36 @@ payment_method('DEST010', 'qris').
 payment_method('DEST011', 'qris').
 payment_method('DEST012', 'qris').
 payment_method('DEST013', 'qris').
+payment_method('DEST014', 'tunai').
 payment_method('DEST014', 'kartu_debit').
 payment_method('DEST015', 'tunai').
 payment_method('DEST016', 'tunai').
 payment_method('DEST017', 'tunai').
 payment_method('DEST017', 'kartu_debit').
+payment_method('DEST018', 'tunai').
+payment_method('DEST018', 'qris').
+payment_method('DEST019', 'tunai').
 payment_method('DEST020', 'tunai').
 payment_method('DEST021', 'tunai').
+payment_method('DEST022', 'tunai').
+payment_method('DEST023', 'tunai').
 payment_method('DEST023', 'kartu_kredit').
 payment_method('DEST023', 'kartu_debit').
 payment_method('DEST023', 'qris').
 payment_method('DEST023', 'nfc').
+payment_method('DEST024', 'tunai').
 payment_method('DEST024', 'kartu_kredit').
 payment_method('DEST024', 'kartu_debit').
 payment_method('DEST024', 'qris').
 payment_method('DEST024', 'nfc').
 payment_method('DEST025', 'tunai').
 payment_method('DEST026', 'tunai').
+payment_method('DEST027', 'tunai').
 payment_method('DEST027', 'qris').
 payment_method('DEST027', 'nfc').
 payment_method('DEST028', 'tunai').
 payment_method('DEST029', 'tunai').
+payment_method('DEST030', 'tunai').
 
 :- dynamic payment_list_complete/2.
 payment_list_complete('DEST001', true).
@@ -5327,6 +5339,7 @@ field_source('DEST014', 'name', 'SRC_GMAPS_DEST014_ABOUT_TOP_20261205').
 field_source('DEST014', 'address', 'SRC_GMAPS_DEST014_ABOUT_TOP_20261205').
 field_source('DEST014', 'setting', 'SRC_GMAPS_DEST014_ABOUT_TOP_20261205').
 field_source('DEST014', 'payment_methods', 'SRC_GMAPS_DEST014_ABOUT_BOT_20261205').
+field_source('DEST014', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST014', 'payment_methods_complete', 'SRC_GMAPS_DEST014_ABOUT_BOT_20261205').
 field_source('DEST014', 'categories', 'SRC_TRAVELOKA_KULINER_20261205').
 field_source('DEST014', 'categories', 'SRC_DLU_KULINER_20261205').
@@ -5370,20 +5383,24 @@ field_source('DEST017', 'facilities.toilet', 'SRC_GMAPS_DEST017_MUSHOLA_20261205
 field_source('DEST018', 'name', 'SRC_GMAPS_DEST018_ABOUT_TOP_20261205').
 field_source('DEST018', 'address', 'SRC_GMAPS_DEST018_ABOUT_TOP_20261205').
 field_source('DEST018', 'setting', 'SRC_GMAPS_DEST018_ABOUT_TOP_20261205').
-field_source('DEST018', 'payment_methods', 'SRC_GMAPS_DEST018_ABOUT_BOT_20261205').
+field_source('DEST018', 'payment_methods', 'SRC_NAGANTOUR_SEGO_SAMBEL_20261213').
+field_source('DEST018', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST018', 'payment_methods_complete', 'SRC_GMAPS_DEST018_ABOUT_BOT_20261205').
 field_source('DEST018', 'categories', 'SRC_TRAVELOKA_KULINER_20261205').
 field_source('DEST018', 'categories', 'SRC_DLU_KULINER_20261205').
 field_source('DEST018', 'categories', 'SRC_DISCOVERASR_KULINER_20261205').
 field_source('DEST018', 'facilities.akses_kursi_roda', 'SRC_GMAPS_DEST018_ABOUT_TOP_20261205').
 field_source('DEST018', 'facilities.toilet', 'SRC_GMAPS_DEST018_ABOUT_BOT_20261205').
+field_source('DEST018', 'facilities.tempat_ibadah', 'SRC_NAGANTOUR_SEGO_SAMBEL_20261213').
 field_source('DEST019', 'name', 'SRC_GMAPS_DEST019_RINGKASAN_20261205').
 field_source('DEST019', 'address', 'SRC_GMAPS_DEST019_RINGKASAN_20261205').
 field_source('DEST019', 'setting', 'SRC_GMAPS_DEST019_RINGKASAN_20261205').
 field_source('DEST019', 'payment_methods', 'SRC_GMAPS_DEST019_RINGKASAN_20261205').
+field_source('DEST019', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST019', 'payment_methods_complete', 'SRC_GMAPS_DEST019_RINGKASAN_20261205').
 field_source('DEST019', 'categories', 'SRC_TRAVELOKA_KULINER_20261205').
 field_source('DEST019', 'categories', 'SRC_DLU_KULINER_20261205').
+field_source('DEST019', 'facilities.tempat_ibadah', 'SRC_CATATAN_PENGGUNA_KAZA_20261213').
 field_source('DEST020', 'name', 'SRC_GMAPS_DEST020_ABOUT_TOP_20261205').
 field_source('DEST020', 'address', 'SRC_GMAPS_DEST020_ABOUT_TOP_20261205').
 field_source('DEST020', 'setting', 'SRC_GMAPS_DEST020_ABOUT_TOP_20261205').
@@ -5409,6 +5426,7 @@ field_source('DEST022', 'name', 'SRC_GMAPS_DEST022_ABOUT_TOP_20261205').
 field_source('DEST022', 'address', 'SRC_GMAPS_DEST022_ABOUT_TOP_20261205').
 field_source('DEST022', 'setting', 'SRC_GMAPS_DEST022_ABOUT_TOP_20261205').
 field_source('DEST022', 'payment_methods', 'SRC_GMAPS_DEST022_ABOUT_BOT_20261205').
+field_source('DEST022', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST022', 'payment_methods_complete', 'SRC_GMAPS_DEST022_ABOUT_BOT_20261205').
 field_source('DEST022', 'categories', 'SRC_DLU_KULINER_20261205').
 field_source('DEST022', 'categories', 'SRC_KEMENPAR_KULINER_20261205').
@@ -5419,6 +5437,7 @@ field_source('DEST023', 'name', 'SRC_GMAPS_DEST023_ABOUT_TOP_20261205').
 field_source('DEST023', 'address', 'SRC_GMAPS_DEST023_ABOUT_TOP_20261205').
 field_source('DEST023', 'setting', 'SRC_GMAPS_DEST023_ABOUT_TOP_20261205').
 field_source('DEST023', 'payment_methods', 'SRC_GMAPS_DEST023_ABOUT_BOT_20261205').
+field_source('DEST023', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST023', 'payment_methods_complete', 'SRC_GMAPS_DEST023_ABOUT_BOT_20261205').
 field_source('DEST023', 'categories', 'SRC_DLU_KULINER_20261205').
 field_source('DEST023', 'facilities.tempat_ibadah', 'SRC_GMAPS_DEST023_MUSHOLA_20261205').
@@ -5428,6 +5447,7 @@ field_source('DEST024', 'name', 'SRC_GMAPS_DEST024_ABOUT_TOP_20261205').
 field_source('DEST024', 'address', 'SRC_GMAPS_DEST024_ABOUT_TOP_20261205').
 field_source('DEST024', 'setting', 'SRC_GMAPS_DEST024_ABOUT_TOP_20261205').
 field_source('DEST024', 'payment_methods', 'SRC_GMAPS_DEST024_ABOUT_BOT_20261205').
+field_source('DEST024', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST024', 'payment_methods_complete', 'SRC_GMAPS_DEST024_ABOUT_BOT_20261205').
 field_source('DEST024', 'categories', 'SRC_DLU_KULINER_20261205').
 field_source('DEST024', 'facilities.akses_kursi_roda', 'SRC_GMAPS_DEST024_ABOUT_TOP_20261205').
@@ -5454,6 +5474,7 @@ field_source('DEST027', 'name', 'SRC_GMAPS_DEST027_ABOUT_TOP_20261205').
 field_source('DEST027', 'address', 'SRC_GMAPS_DEST027_ABOUT_TOP_20261205').
 field_source('DEST027', 'setting', 'SRC_GMAPS_DEST027_ABOUT_TOP_20261205').
 field_source('DEST027', 'payment_methods', 'SRC_GMAPS_DEST027_ABOUT_BOT_20261205').
+field_source('DEST027', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST027', 'payment_methods_complete', 'SRC_GMAPS_DEST027_ABOUT_BOT_20261205').
 field_source('DEST027', 'categories', 'SRC_KEMENPAR_KULINER_20261205').
 field_source('DEST027', 'facilities.akses_kursi_roda', 'SRC_GMAPS_DEST027_ABOUT_TOP_20261205').
@@ -5480,6 +5501,7 @@ field_source('DEST030', 'name', 'SRC_GMAPS_DEST030_ABOUT_20261205').
 field_source('DEST030', 'address', 'SRC_GMAPS_DEST030_ABOUT_20261205').
 field_source('DEST030', 'setting', 'SRC_GMAPS_DEST030_ABOUT_20261205').
 field_source('DEST030', 'payment_methods', 'SRC_GMAPS_DEST030_ABOUT_20261205').
+field_source('DEST030', 'payment_methods', 'SRC_ASUMSI_TUNAI_KULINER_20261213').
 field_source('DEST030', 'payment_methods_complete', 'SRC_GMAPS_DEST030_ABOUT_20261205').
 field_source('DEST030', 'categories', 'SRC_DISCOVERASR_KULINER_20261205').
 field_source('TAR_DEST001_UMUM', 'amount_rp', 'SRC010').

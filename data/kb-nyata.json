@@ -3177,6 +3177,39 @@
       "retrieved_at": "2026-12-05",
       "verification_status": "estimasi_osrm",
       "notes": "Estimasi waktu tempuh berarah dari OSRM Table API (pembulatan detik ke menit ke atas). Moda mobil; tanpa kemacetan langsung. Titik akses perlu diverifikasi."
+    },
+    {
+      "id": "SRC_NAGANTOUR_SEGO_SAMBEL_20261213",
+      "kind": "komunitas",
+      "url": "https://nagantour.com/warung-sego-sambel-mak-yeye/",
+      "retrieved_at": "2026-12-13",
+      "verification_status": "terverifikasi_halaman_web",
+      "notes": "Artikel Nagan Tour tentang Warung Sego Sambel Mak Yeye: menyebut parkir, toilet, mushola, dan pembayaran non-tunai.",
+      "local_file": "raw/SRC_NAGANTOUR_SEGO_SAMBEL_2026-12-13.html",
+      "sha256": "d25d0f1e76034e641d39181b7e516223d0a7c00e12d26490910ad3fd6f020c55",
+      "snapshot_status": "diperbarui_20261213",
+      "snapshot_note": "HTML artikel diambil 13 Desember 2026.",
+      "supplementary_snapshot": {
+        "local_file": "raw/SRC_NAGANTOUR_SEGO_SAMBEL_2026-12-13.jpg",
+        "sha256": "1ac5e3acbf0b0474d380a529816fb7fc71963fd75a14bed92a92820fcb7b38a1",
+        "note": "Screenshot artikel dari pengguna; bagian Fasilitas menyebut mushola."
+      }
+    },
+    {
+      "id": "SRC_ASUMSI_TUNAI_KULINER_20261213",
+      "kind": "asumsi",
+      "url": null,
+      "retrieved_at": "2026-12-13",
+      "verification_status": "asumsi_model_tim",
+      "notes": "Tunai ditambahkan sebagai metode pembayaran seluruh destinasi kuliner berdasarkan instruksi pengguna; belum diverifikasi per gerai."
+    },
+    {
+      "id": "SRC_CATATAN_PENGGUNA_KAZA_20261213",
+      "kind": "komunitas",
+      "url": null,
+      "retrieved_at": "2026-12-13",
+      "verification_status": "catatan_pengguna",
+      "notes": "Pengguna menyatakan gerai Bebek Sinjay di Kaza Mall tidak memiliki mushala sendiri, tetapi Kaza Mall menyediakan mushola."
     }
   ],
   "locations": [
@@ -4663,6 +4696,7 @@
         "ramah_anak": "Tab Tentang Google Maps mencantumkan Cocok untuk anak-anak; didukung ulasan keluarga (Thania Amira)."
       },
       "payment_methods": [
+        "tunai",
         "kartu_debit"
       ],
       "payment_methods_complete": false,
@@ -4685,7 +4719,8 @@
           "SRC_GMAPS_DEST014_ABOUT_TOP_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST014_ABOUT_BOT_20261205"
+          "SRC_GMAPS_DEST014_ABOUT_BOT_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST014_ABOUT_BOT_20261205"
@@ -4920,16 +4955,19 @@
       "classification_basis": "Kurasi kategori kuliner dari artikel rujukan dan setting dari foto/tab Tentang Google Maps.",
       "facilities": {
         "akses_kursi_roda": false,
-        "tempat_ibadah": null,
+        "tempat_ibadah": true,
         "ramah_anak": null,
         "toilet": true
       },
       "facility_verification_notes": {
         "akses_kursi_roda": "Tab Tentang Google Maps menandai tidak ada kursi, pintu masuk, maupun tempat parkir khusus kursi roda.",
-        "tempat_ibadah": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla.",
+        "tempat_ibadah": "Artikel Nagan Tour 13 Desember 2026: tersedia mushola yang nyaman dan bersih.",
         "ramah_anak": "Tidak tercantum bagian Anak-anak pada tab Tentang Google Maps."
       },
-      "payment_methods": [],
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ],
       "payment_methods_complete": false,
       "published_hours_notes": "Senin-Minggu 15:00-22:00 (Google Maps; artikel lama juga menyebut 21:00-04:00)",
       "source_ids": [
@@ -4950,7 +4988,8 @@
           "SRC_GMAPS_DEST018_ABOUT_TOP_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST018_ABOUT_BOT_20261205"
+          "SRC_NAGANTOUR_SEGO_SAMBEL_20261213",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST018_ABOUT_BOT_20261205"
@@ -4965,6 +5004,9 @@
         ],
         "facilities.toilet": [
           "SRC_GMAPS_DEST018_ABOUT_BOT_20261205"
+        ],
+        "facilities.tempat_ibadah": [
+          "SRC_NAGANTOUR_SEGO_SAMBEL_20261213"
         ]
       }
     },
@@ -4981,15 +5023,17 @@
       "classification_basis": "Kurasi kategori kuliner dari artikel rujukan dan setting dari foto/tab Tentang Google Maps.",
       "facilities": {
         "akses_kursi_roda": null,
-        "tempat_ibadah": null,
+        "tempat_ibadah": true,
         "ramah_anak": null
       },
       "facility_verification_notes": {
         "akses_kursi_roda": "Listing Google Maps Bebek Sinjay Kaza Mall tidak menyediakan tab Tentang; 0 ulasan menyebut kursi roda.",
-        "tempat_ibadah": "Tidak tercantum pada 6 ulasan Google Maps gerai ini.",
+        "tempat_ibadah": "Gerai tidak memiliki mushala sendiri; Kaza Mall menyediakan mushola (catatan pengguna 13 Desember 2026).",
         "ramah_anak": "Tidak tercantum pada listing Google Maps gerai ini."
       },
-      "payment_methods": [],
+      "payment_methods": [
+        "tunai"
+      ],
       "payment_methods_complete": false,
       "published_hours_notes": "Senin-Minggu 10:00-21:00 (Google Maps)",
       "source_ids": [
@@ -5009,7 +5053,8 @@
           "SRC_GMAPS_DEST019_RINGKASAN_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST019_RINGKASAN_20261205"
+          "SRC_GMAPS_DEST019_RINGKASAN_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST019_RINGKASAN_20261205"
@@ -5017,6 +5062,9 @@
         "categories": [
           "SRC_TRAVELOKA_KULINER_20261205",
           "SRC_DLU_KULINER_20261205"
+        ],
+        "facilities.tempat_ibadah": [
+          "SRC_CATATAN_PENGGUNA_KAZA_20261213"
         ]
       }
     },
@@ -5174,7 +5222,9 @@
         "tempat_ibadah": "Tidak tercantum di tab About dan 0 ulasan untuk mushola/musholla.",
         "ramah_anak": "Tab About Google Maps mencantumkan Family friendly pada bagian Crowd."
       },
-      "payment_methods": [],
+      "payment_methods": [
+        "tunai"
+      ],
       "payment_methods_complete": false,
       "published_hours_notes": "Senin-Minggu 09:00-21:00 (Google Maps)",
       "source_ids": [
@@ -5194,7 +5244,8 @@
           "SRC_GMAPS_DEST022_ABOUT_TOP_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST022_ABOUT_BOT_20261205"
+          "SRC_GMAPS_DEST022_ABOUT_BOT_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST022_ABOUT_BOT_20261205"
@@ -5237,6 +5288,7 @@
         "ramah_anak": "Tab About Google Maps mencantumkan Good for kids, High chairs available, dan Has kids' menu."
       },
       "payment_methods": [
+        "tunai",
         "kartu_kredit",
         "kartu_debit",
         "qris",
@@ -5262,7 +5314,8 @@
           "SRC_GMAPS_DEST023_ABOUT_TOP_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST023_ABOUT_BOT_20261205"
+          "SRC_GMAPS_DEST023_ABOUT_BOT_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST023_ABOUT_BOT_20261205"
@@ -5304,6 +5357,7 @@
         "ramah_anak": "Tab About Google Maps mencantumkan Good for kids; didukung ulasan keluarga (nurrohmah abduljamil, Javasaba Hana)."
       },
       "payment_methods": [
+        "tunai",
         "kartu_kredit",
         "kartu_debit",
         "qris",
@@ -5328,7 +5382,8 @@
           "SRC_GMAPS_DEST024_ABOUT_TOP_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST024_ABOUT_BOT_20261205"
+          "SRC_GMAPS_DEST024_ABOUT_BOT_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST024_ABOUT_BOT_20261205"
@@ -5491,6 +5546,7 @@
         "ramah_anak": "Tidak tercantum di tab Tentang Google Maps."
       },
       "payment_methods": [
+        "tunai",
         "qris",
         "nfc"
       ],
@@ -5512,7 +5568,8 @@
           "SRC_GMAPS_DEST027_ABOUT_TOP_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST027_ABOUT_BOT_20261205"
+          "SRC_GMAPS_DEST027_ABOUT_BOT_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST027_ABOUT_BOT_20261205"
@@ -5675,7 +5732,9 @@
         "tempat_ibadah": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla.",
         "ramah_anak": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan anak."
       },
-      "payment_methods": [],
+      "payment_methods": [
+        "tunai"
+      ],
       "payment_methods_complete": false,
       "published_hours_notes": "Senin-Minggu 07:00-21:00 (Google Maps; artikel DiscoverASR menyebut 17:00-23:00 pada alamat lama)",
       "source_ids": [
@@ -5694,7 +5753,8 @@
           "SRC_GMAPS_DEST030_ABOUT_20261205"
         ],
         "payment_methods": [
-          "SRC_GMAPS_DEST030_ABOUT_20261205"
+          "SRC_GMAPS_DEST030_ABOUT_20261205",
+          "SRC_ASUMSI_TUNAI_KULINER_20261213"
         ],
         "payment_methods_complete": [
           "SRC_GMAPS_DEST030_ABOUT_20261205"

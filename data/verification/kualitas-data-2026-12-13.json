@@ -10,7 +10,7 @@
     "travel_times": 930,
     "sources": 265,
     "facilities_total": 118,
-    "facilities_null": 31,
+    "facilities_null": 29,
     "access_point_verified_false": 30,
     "access_point_verified_null": 1,
     "schedules_status_null": 20,
@@ -143,10 +143,6 @@
       "name": "Sego Sambel Mak Yeye",
       "facilities": [
         {
-          "field": "tempat_ibadah",
-          "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla."
-        },
-        {
           "field": "ramah_anak",
           "note": "Tidak tercantum bagian Anak-anak pada tab Tentang Google Maps."
         }
@@ -159,10 +155,6 @@
         {
           "field": "akses_kursi_roda",
           "note": "Listing Google Maps Bebek Sinjay Kaza Mall tidak menyediakan tab Tentang; 0 ulasan menyebut kursi roda."
-        },
-        {
-          "field": "tempat_ibadah",
-          "note": "Tidak tercantum pada 6 ulasan Google Maps gerai ini."
         },
         {
           "field": "ramah_anak",
@@ -290,6 +282,7 @@
       "destination_id": "DEST014",
       "name": "Soto Ayam Lamongan CAK HAR",
       "methods": [
+        "tunai",
         "kartu_debit"
       ],
       "complete": false,
@@ -308,28 +301,36 @@
     {
       "destination_id": "DEST018",
       "name": "Sego Sambel Mak Yeye",
-      "methods": [],
+      "methods": [
+        "tunai",
+        "qris"
+      ],
       "complete": false,
-      "note": "Belum ada metode pembayaran yang tercatat."
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
     },
     {
       "destination_id": "DEST019",
       "name": "Bebek Sinjay Kaza Mall",
-      "methods": [],
+      "methods": [
+        "tunai"
+      ],
       "complete": false,
-      "note": "Belum ada metode pembayaran yang tercatat."
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
     },
     {
       "destination_id": "DEST022",
       "name": "Rujak Cingur Delta (Kayoon)",
-      "methods": [],
+      "methods": [
+        "tunai"
+      ],
       "complete": false,
-      "note": "Belum ada metode pembayaran yang tercatat."
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
     },
     {
       "destination_id": "DEST023",
       "name": "Depot Bu Rudy Dharmahusada",
       "methods": [
+        "tunai",
         "kartu_kredit",
         "kartu_debit",
         "qris",
@@ -342,6 +343,7 @@
       "destination_id": "DEST024",
       "name": "Zangrandi Ice Cream - Yos Sudarso",
       "methods": [
+        "tunai",
         "kartu_kredit",
         "kartu_debit",
         "qris",
@@ -354,6 +356,7 @@
       "destination_id": "DEST027",
       "name": "Tahu Campur H. ABD. Mahfud Asli Kalasan",
       "methods": [
+        "tunai",
         "qris",
         "nfc"
       ],
@@ -363,9 +366,11 @@
     {
       "destination_id": "DEST030",
       "name": "Sop Buntut Gelora Pancasila & Ayam Bebek Rindu",
-      "methods": [],
+      "methods": [
+        "tunai"
+      ],
       "complete": false,
-      "note": "Belum ada metode pembayaran yang tercatat."
+      "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
     }
   ]
 }

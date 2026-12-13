@@ -7,7 +7,7 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 - **Titik akses:** koordinat tetap berupa POI/pusat bangunan. `access_point_verified` tetap `false` atau `null`; tidak diubah menjadi pintu masuk kendaraan terverifikasi tanpa bukti lapangan.
 - **Travel time:** seluruh 930 pasangan perjalanan tetap berstatus `estimated` dari OSRM; tidak diubah menjadi terverifikasi lapangan.
 
-## Fasilitas null (31 dari 118)
+## Fasilitas null (29 dari 118)
 
 ### DEST005 — Museum Dr. Soetomo
 - `akses_kursi_roda` — Tetap null (cek Google Maps 2026-12-05): hanya tercantum toilet kursi roda tanpa bukti pintu masuk/parkir kursi roda.
@@ -37,12 +37,10 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 - `ramah_anak` — Tidak tercantum di tab Tentang; lokasi berupa warung PKL pinggir jalan.
 
 ### DEST018 — Sego Sambel Mak Yeye
-- `tempat_ibadah` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla.
 - `ramah_anak` — Tidak tercantum bagian Anak-anak pada tab Tentang Google Maps.
 
 ### DEST019 — Bebek Sinjay Kaza Mall
 - `akses_kursi_roda` — Listing Google Maps Bebek Sinjay Kaza Mall tidak menyediakan tab Tentang; 0 ulasan menyebut kursi roda.
-- `tempat_ibadah` — Tidak tercantum pada 6 ulasan Google Maps gerai ini.
 - `ramah_anak` — Tidak tercantum pada listing Google Maps gerai ini.
 
 ### DEST021 — LONTONG BALAP PAK GENDUT PKL SURABAYA
@@ -82,14 +80,14 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 
 | ID | Destinasi | Metode tercatat | Catatan |
 |---|---|---|---|
-| DEST014 | Soto Ayam Lamongan CAK HAR | `kartu_debit` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST014 | Soto Ayam Lamongan CAK HAR | `tunai`, `kartu_debit` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
 | DEST017 | Rawon Setan - Embong Malang | `tunai`, `kartu_debit` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST018 | Sego Sambel Mak Yeye | — | Belum ada metode pembayaran yang tercatat. |
-| DEST019 | Bebek Sinjay Kaza Mall | — | Belum ada metode pembayaran yang tercatat. |
-| DEST022 | Rujak Cingur Delta (Kayoon) | — | Belum ada metode pembayaran yang tercatat. |
-| DEST023 | Depot Bu Rudy Dharmahusada | `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST024 | Zangrandi Ice Cream - Yos Sudarso | `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST027 | Tahu Campur H. ABD. Mahfud Asli Kalasan | `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST030 | Sop Buntut Gelora Pancasila & Ayam Bebek Rindu | — | Belum ada metode pembayaran yang tercatat. |
+| DEST018 | Sego Sambel Mak Yeye | `tunai`, `qris` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST019 | Bebek Sinjay Kaza Mall | `tunai` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST022 | Rujak Cingur Delta (Kayoon) | `tunai` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST023 | Depot Bu Rudy Dharmahusada | `tunai`, `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST024 | Zangrandi Ice Cream - Yos Sudarso | `tunai`, `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST027 | Tahu Campur H. ABD. Mahfud Asli Kalasan | `tunai`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST030 | Sop Buntut Gelora Pancasila & Ayam Bebek Rindu | `tunai` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
 
 Rujukan mesin: `data/verification/kualitas-data-2026-12-13.json`.

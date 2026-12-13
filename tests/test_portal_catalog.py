@@ -260,7 +260,7 @@ class PortalDecisionChecks(unittest.TestCase):
                          len(self.kb['destinations'])*(len(self.kb['destinations'])-1))
         self.assertTrue(plan['search_complete'])
         feasible = {tuple(p['route']): p['ticket_total_rp'] for p in plan['ranked_feasible']}
-        self.assertEqual(len(feasible),19)
+        self.assertEqual(len(feasible),22)
         self.assertEqual(feasible[('DEST004','DEST007')],30000)
         self.assertEqual(feasible[('DEST007','DEST004')],30000)
         self.assertTrue(plan['uncertain'])
@@ -272,7 +272,7 @@ class PortalDecisionChecks(unittest.TestCase):
         pending=pending.split('Kekurangan tambahan pada kandidat yang sudah gugur:')[0]
         self.assertNotIn('DEST006.tariff',pending)
         pending_lines=[line for line in pending.splitlines() if line.strip().startswith('- ')]
-        self.assertEqual(len(pending_lines),10)
+        self.assertEqual(len(pending_lines),5)
         self.assertTrue(all(re.search(r'\(\d+ kandidat\)$',line) for line in pending_lines))
         def count_with_reference(reference):
             return sum(1 for result in plan['uncertain']
@@ -286,7 +286,7 @@ class PortalDecisionChecks(unittest.TestCase):
         verbose=present_results(plan,self.kb,verbose=True)
         self.assertIn('Kekurangan data pada kandidat yang sudah gugur:',verbose)
         self.assertIn('SCH_DEST010_20261207 [schedule]',verbose)
-        self.assertEqual(len(plan['uncertain']),123)
+        self.assertEqual(len(plan['uncertain']),120)
 
     def test_date_outside_portal_snapshot_remains_unknown_for_all_places(self):
         self.request['date']='2026-12-09'

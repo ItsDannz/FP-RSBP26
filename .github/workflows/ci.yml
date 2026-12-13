@@ -44,8 +44,8 @@ jobs:
               result = json.load(file)
 
           assert result['evaluated_count'] == 870, result['evaluated_count']
-          assert len(result['ranked_feasible']) == 19, len(result['ranked_feasible'])
-          assert len(result['uncertain']) == 123, len(result['uncertain'])
+          assert len(result['ranked_feasible']) == 22, len(result['ranked_feasible'])
+          assert len(result['uncertain']) == 120, len(result['uncertain'])
           assert len(result['infeasible']) == 728, len(result['infeasible'])
-          print('CLI smoke OK: 870 kandidat, 19 layak, 123 belum pasti, 728 tidak layak')
+          print('CLI smoke OK: 870 kandidat, 22 layak, 120 belum pasti, 728 tidak layak')
           PY

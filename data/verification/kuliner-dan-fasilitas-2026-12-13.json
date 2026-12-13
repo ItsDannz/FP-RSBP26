@@ -11,8 +11,9 @@
     "tariffs_zero": 51,
     "tariffs_null": 0,
     "facility_fields": 66,
-    "facility_fields_null": 22,
-    "payment_incomplete": 9
+    "facility_fields_null": 20,
+    "payment_incomplete": 9,
+    "payment_methods_incomplete": 9
   },
   "destinations": [
     {
@@ -27,6 +28,10 @@
         "SRC_GMAPS_DEST014_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST014_ABOUT_BOT_20261205",
         "SRC_GMAPS_DEST014_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_debit"
       ]
     },
     {
@@ -41,6 +46,9 @@
         "SRC_DISCOVERASR_KULINER_20261205",
         "SRC_GMAPS_DEST015_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST015_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -55,6 +63,9 @@
         "SRC_KEMENPAR_KULINER_20261205",
         "SRC_GMAPS_DEST016_ABOUT_20261205",
         "SRC_GMAPS_DEST016_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -70,6 +81,10 @@
         "SRC_GMAPS_DEST017_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST017_ABOUT_BOT_20261205",
         "SRC_GMAPS_DEST017_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_debit"
       ]
     },
     {
@@ -84,6 +99,10 @@
         "SRC_DISCOVERASR_KULINER_20261205",
         "SRC_GMAPS_DEST018_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST018_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "qris"
       ]
     },
     {
@@ -97,6 +116,9 @@
         "SRC_DLU_KULINER_20261205",
         "SRC_GMAPS_DEST019_RINGKASAN_20261205",
         "SRC_GMAPS_DEST019_ULASAN_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -111,6 +133,9 @@
         "SRC_GMAPS_DEST020_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST020_ABOUT_BOT_20261205",
         "SRC_GMAPS_DEST020_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -124,6 +149,9 @@
         "SRC_KEMENPAR_KULINER_20261205",
         "SRC_GMAPS_DEST021_HOURS_20261205",
         "SRC_GMAPS_DEST021_ABOUT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -137,6 +165,9 @@
         "SRC_KEMENPAR_KULINER_20261205",
         "SRC_GMAPS_DEST022_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST022_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -151,6 +182,13 @@
         "SRC_GMAPS_DEST023_ABOUT_BOT_20261205",
         "SRC_GMAPS_DEST023_MUSHOLA_20261205",
         "SRC_GMAPS_DEST023_KURSI_RODA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_kredit",
+        "kartu_debit",
+        "qris",
+        "nfc"
       ]
     },
     {
@@ -164,6 +202,13 @@
         "SRC_GMAPS_DEST024_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST024_ABOUT_BOT_20261205",
         "SRC_GMAPS_DEST024_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_kredit",
+        "kartu_debit",
+        "qris",
+        "nfc"
       ]
     },
     {
@@ -176,6 +221,9 @@
         "SRC_TRAVELOKA_KULINER_20261205",
         "SRC_GMAPS_DEST025_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST025_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -188,6 +236,9 @@
         "SRC_KEMENPAR_KULINER_20261205",
         "SRC_GMAPS_DEST026_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST026_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -200,6 +251,11 @@
         "SRC_KEMENPAR_KULINER_20261205",
         "SRC_GMAPS_DEST027_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST027_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "qris",
+        "nfc"
       ]
     },
     {
@@ -212,6 +268,9 @@
         "SRC_KEMENPAR_KULINER_20261205",
         "SRC_GMAPS_DEST028_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST028_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -225,6 +284,9 @@
         "SRC_GMAPS_DEST029_ABOUT_TOP_20261205",
         "SRC_GMAPS_DEST029_ABOUT_MID_20261205",
         "SRC_GMAPS_DEST029_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     },
     {
@@ -237,6 +299,9 @@
         "SRC_DISCOVERASR_KULINER_20261205",
         "SRC_GMAPS_DEST030_ABOUT_20261205",
         "SRC_GMAPS_DEST030_SUASANA_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
       ]
     }
   ],
@@ -246,7 +311,8 @@
       "SRC_DLU_KULINER_20261205",
       "SRC_TRAVELOKA_KULINER_20261205",
       "SRC_TRAVELOKA_KULINER_TEXT_20261205",
-      "SRC_DISCOVERASR_KULINER_20261205"
+      "SRC_DISCOVERASR_KULINER_20261205",
+      "SRC_NAGANTOUR_SEGO_SAMBEL_20261213"
     ],
     "google_maps": [
       "SRC_GMAPS_DEST014_ABOUT_BOT_20261205",
@@ -291,14 +357,20 @@
       "SRC_GMAPS_DEST030_ABOUT_20261205",
       "SRC_GMAPS_DEST030_SUASANA_20261205"
     ],
-    "asumsi": []
+    "asumsi": [
+      "SRC_ASUMSI_TUNAI_KULINER_20261213"
+    ],
+    "catatan_pengguna": [
+      "SRC_CATATAN_PENGGUNA_KAZA_20261213"
+    ]
   },
   "limitations": [
     "Tarif kuliner 0 berarti tidak ada tiket masuk; biaya makanan tidak dimodelkan.",
     "Jadwal kuliner berasal dari jam buka Google Maps ditambah asumsi slot waktu makan tim, bukan jadwal resmi tempat.",
     "Fasilitas yang tidak terlihat pada snapshot tetap null; 22 dari 66 atribut fasilitas masih null.",
     "Sembilan destinasi kuliner belum memiliki daftar metode pembayaran yang lengkap.",
-    "Titik akses dan koordinat masih berupa POI/pusat bangunan, belum pintu masuk kendaraan terverifikasi."
+    "Titik akses dan koordinat masih berupa POI/pusat bangunan, belum pintu masuk kendaraan terverifikasi.",
+    "Tunai ditambahkan sebagai asumsi untuk seluruh destinasi kuliner; daftar metode per gerai tetap belum lengkap."
   ],
   "snapshot_audit": {
     "report": "verification/snapshot-reverifikasi-2026-12-13.json",

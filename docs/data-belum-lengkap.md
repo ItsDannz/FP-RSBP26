@@ -49,4 +49,4 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 - Satu kandidat dapat mempunyai beberapa pelanggaran, sehingga hitungan per alasan dapat tumpang tindih.
 - Catatan pemesanan diringkas per destinasi pada tampilan biasa. Referensi tarif dan sumber tetap tersedia pada JSON dan tampilan rinci.
 
-Dengan bukti yang tersedia, hasil tetap 19 layak, 123 belum pasti, dan 728 tidak layak dari 870 urutan. Mengubah unknown menjadi buka, memberi durasi tanpa dasar, atau menandai pin POI sebagai pintu masuk terverifikasi akan mengubah kesimpulan tanpa menambah bukti.
+Dengan bukti yang tersedia, hasil tetap 22 layak, 120 belum pasti, dan 728 tidak layak dari 870 urutan. Mengubah unknown menjadi buka, memberi durasi tanpa dasar, atau menandai pin POI sebagai pintu masuk terverifikasi akan mengubah kesimpulan tanpa menambah bukti.
