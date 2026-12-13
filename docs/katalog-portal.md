@@ -22,7 +22,7 @@ Ini cakupan seluruh pilihan pada snapshot portal, bukan daftar seluruh objek wis
 
 ## Isi data dan sumber
 
-KB aktif berisi **30 destinasi**: 13 destinasi portal dan 17 destinasi kuliner. Terdapat 31 lokasi termasuk titik awal, 210 rekaman jadwal, 380 tarif, 265 sumber, dan 930 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
+KB aktif berisi **30 destinasi**: 13 destinasi portal dan 17 destinasi kuliner. Terdapat 31 lokasi termasuk titik awal, 210 rekaman jadwal, 380 tarif, 270 sumber, dan 930 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
 
 Data setiap tempat meliputi nama, alamat, deskripsi ringkas, kategori hasil kurasi, setting bila dapat ditentukan, fasilitas yang disebutkan, pembayaran, ketentuan, jam umum halaman, serta sumber. Kategori dan setting merupakan kurasi dari jenis/deskripsi tempat, bukan klaim klasifikasi baku portal.
 
