@@ -22,7 +22,7 @@ Ini cakupan seluruh pilihan pada snapshot portal, bukan daftar seluruh objek wis
 
 ## Isi data dan sumber
 
-KB aktif berisi 13 destinasi, 14 lokasi termasuk titik awal, 91 rekaman jadwal, 329 tarif, 184 sumber, dan 182 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
+KB aktif berisi **30 destinasi**: 13 destinasi portal dan 17 destinasi kuliner. Terdapat 31 lokasi termasuk titik awal, 210 rekaman jadwal, 380 tarif, 265 sumber, dan 930 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
 
 Data setiap tempat meliputi nama, alamat, deskripsi ringkas, kategori hasil kurasi, setting bila dapat ditentukan, fasilitas yang disebutkan, pembayaran, ketentuan, jam umum halaman, serta sumber. Kategori dan setting merupakan kurasi dari jenis/deskripsi tempat, bukan klaim klasifikasi baku portal.
 
@@ -47,7 +47,7 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-portal.json --format text --verbose
 ```
 
-Pada contoh **7 Desember 2026**, **1 dewasa dan 1 anak WNI** pada profil contoh berbasis konfirmasi pengguna (artefak wawancara belum diarsipkan), waktu 08.30–13.00, anggaran tiket Rp100.000, dan batas antardestinasi 20 menit, pencarian memeriksa seluruh 156 urutan: **2 layak, 18 belum pasti, 136 tidak layak**. Pasangan layak adalah Kenjeran dan Museum H.O.S. Tjokroaminoto, total tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI yang tersimpan. Hasil tersebut berlaku dalam model dan snapshot, dengan peringatan verifikasi akses tetap ditampilkan.
+Pada contoh **7 Desember 2026**, **1 dewasa dan 1 anak WNI** pada profil contoh berbasis konfirmasi pengguna (artefak wawancara belum diarsipkan), waktu 08.30–13.00, anggaran tiket Rp100.000, dan batas antardestinasi 20 menit, pencarian memeriksa seluruh 870 urutan: **19 layak, 123 belum pasti, 728 tidak layak**. Salah satu pasangan layak adalah Kenjeran dan Museum H.O.S. Tjokroaminoto, total tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI yang tersimpan. Hasil tersebut berlaku dalam model dan snapshot, dengan peringatan verifikasi akses tetap ditampilkan.
 
 Contoh terpisah diperlukan karena input pengguna lama belum berisi durasi untuk sepuluh destinasi tambahan. CLI kini memilih contoh portal secara otomatis bila input pengguna belum mencakup seluruh destinasi; `--request` tetap memaksa pilihan. Menjalankan input lama tetap sah, tetapi informasi rencana yang belum diisi dapat membuat kandidat baru belum pasti dan ditandai `request_warnings`.
 
@@ -72,7 +72,7 @@ Bus dan perahu telah masuk KB, tetapi belum boleh dinyatakan layak hanya berdasa
 | `kb/facts.pl` | Konversi JSON untuk aplikasi; Hazza meninjau hasil inferensi |
 | `tests/test_portal_catalog.py` | Cakupan kartu, sumber, kategori tarif, tanggal unknown, matriks, dan keputusan Prolog |
 
-Validasi perubahan: 107 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
+Validasi perubahan: 108 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
 
 ## Pembaruan koordinat Jamboree
 

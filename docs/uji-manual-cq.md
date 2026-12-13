@@ -185,7 +185,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python3 -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Acuan saat ini: **107 tes Python**, **50 tes Prolog**, **8/8 CQ simulasi**, CQ4 data nyata lulus.
+Acuan saat ini: **108 tes Python**, **50 tes Prolog**, **8/8 CQ simulasi**, CQ4 data nyata lulus.
 
 ## Kekurangan yang masih terlihat saat uji manual
 

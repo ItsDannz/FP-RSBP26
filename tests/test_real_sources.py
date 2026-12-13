@@ -25,6 +25,7 @@ class VerifiedSources(unittest.TestCase):
         self.assertGreaterEqual(len(snapshots), 26)
         for source in snapshots:
             with self.subTest(source=source['id']):
+                self.assertNotEqual(source.get('snapshot_status'), 'tidak_tersedia')
                 path = ROOT / 'data' / source['local_file']
                 self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), source['sha256'])
                 metadata = path.with_name(path.name + '.metadata.json')
@@ -33,6 +34,39 @@ class VerifiedSources(unittest.TestCase):
                     self.assertEqual(capture['status'], 200)
                     self.assertEqual(capture['sha256'], source['sha256'])
                     self.assertEqual(capture['url'], source['url'])
+
+    def test_reverified_snapshots_keep_new_hashes_and_audit_trail(self):
+        old = json.loads((ROOT / 'data/verification/snapshot-2026-12-13.json').read_text())
+        report = json.loads((ROOT / 'data/verification/snapshot-reverifikasi-2026-12-13.json').read_text())
+        old_rows = {row['id']: row for row in old['sources']}
+        rows = {row['id']: row for row in report['sources']}
+        self.assertEqual(set(rows), set(old_rows))
+        self.assertEqual(report['summary']['recaptured'], 29)
+        self.assertEqual(report['summary']['still_unavailable'], 0)
+        for source_id, row in rows.items():
+            source = self.sources[source_id]
+            self.assertTrue(source['snapshot_note'])
+            if not row['file']:
+                self.assertEqual(source['snapshot_status'], 'tidak_tersedia')
+                self.assertNotIn('local_file', source)
+                self.assertNotIn('sha256', source)
+                self.assertEqual(source['verification_status'], 'perlu_verifikasi_ulang')
+                continue
+            self.assertEqual(source['retrieved_at'], '2026-12-13')
+            self.assertEqual(source['local_file'], row['file'])
+            self.assertEqual(source['sha256'], row['sha256'])
+            path = ROOT / 'data' / source['local_file']
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), source['sha256'])
+            self.assertEqual(source['snapshot_status'], 'diperbarui_20261213')
+            self.assertEqual(source['previous_snapshot']['local_file'], old_rows[source_id]['local_file'])
+            self.assertEqual(source['previous_snapshot']['sha256'], old_rows[source_id]['sha256'])
+            if row['supported']:
+                self.assertIn(source['verification_status'],
+                              {'terverifikasi_snapshot_20261213', 'terverifikasi_halaman_resmi',
+                               'terverifikasi_halaman_web', 'bukti_tangkapan_browser',
+                               'arsip_pdf_pengguna', 'arsip_html_pengguna'})
+            else:
+                self.assertEqual(source['verification_status'], 'perlu_verifikasi_ulang')
 
     def test_csv_origin_is_byte_identical_to_downloaded_kaggle_member(self):
         source = self.sources['SRC002']
@@ -101,15 +135,27 @@ class VerifiedSources(unittest.TestCase):
         decision = self.audit['source_precedence'][0]
         self.assertEqual((decision['general_price_list'], decision['selected']), (7000, 15000))
 
-    def test_unverified_facility_claims_are_unknown_with_previous_snapshot(self):
-        old = json.loads((ROOT / 'data' / self.audit['old_snapshot']).read_text())
-        previous = {d['id']: d for d in old['destinations']}
+    def test_facility_claims_record_snapshot_visibility(self):
+        report = json.loads((ROOT / 'data/verification/snapshot-reverifikasi-2026-12-13.json').read_text())
+        rows = {row['id']: row for row in report['sources']}
         current = {d['id']: d for d in self.kb['destinations']}
         self.assertEqual(len(self.audit['facility_claims_requiring_verification']), 5)
         for claim in self.audit['facility_claims_requiring_verification']:
             dest, _, facility = claim['reference'].split('.')
-            self.assertIs(previous[dest]['facilities'][facility], True)
-            self.assertIsNone(current[dest]['facilities'][facility])
+            field = f'facilities.{facility}'
+            self.assertIs(current[dest]['facilities'][facility], True)
+            self.assertIn('Google Maps', current[dest]['facility_verification_notes'][facility])
+            refs = current[dest]['field_sources'][field]
+            self.assertTrue(refs)
+            for source_id in refs:
+                self.assertIn(source_id, rows)
+                self.assertTrue((ROOT / 'data' / self.sources[source_id]['local_file']).exists())
+                expected = ('terverifikasi_snapshot_20261213' if rows[source_id]['supported']
+                            else 'perlu_verifikasi_ulang')
+                self.assertEqual(self.sources[source_id]['verification_status'], expected)
+        self.assertTrue(rows['SRC_GMAPS_DEST001_DEST002_ABOUT_20261205']['supported'])
+        self.assertTrue(rows['SRC_GMAPS_DEST001_DEST002_MUSHOLA_20261205']['supported'])
+        self.assertTrue(rows['SRC_GMAPS_DEST003_MUSHOLA_20261205']['supported'])
 
     def test_original_travel_snapshot_keeps_coordinate_order_and_distinct_pairs(self):
         refresh = self.audit['travel_refresh']

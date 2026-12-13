@@ -41,10 +41,10 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 
 ## Membaca hasil terbaru
 
-- Bagian **kandidat belum pasti** hanya menghitung kandidat dengan status belum pasti. Pada contoh saat ini, masing-masing kekurangan jadwal/durasi terkait muncul pada delapan kandidat tersebut.
+- Bagian **kandidat belum pasti** hanya menghitung kandidat dengan status belum pasti. Setiap baris menampilkan jumlah kandidat yang terdampak; satu kandidat dapat muncul pada beberapa baris.
 - Bagian **kandidat yang sudah gugur** menampilkan kekurangan tambahan yang belum disebutkan di bagian sebelumnya. Data itu tetap perlu diperbaiki, tetapi pengisiannya saja belum membatalkan pelanggaran yang sudah terbukti.
 - `--verbose` menampilkan kekurangan pada kedua status secara lengkap, termasuk yang sama; JSON mempertahankan seluruh hasil dan referensi per kandidat.
 - Satu kandidat dapat mempunyai beberapa pelanggaran, sehingga hitungan per alasan dapat tumpang tindih.
 - Catatan pemesanan diringkas per destinasi pada tampilan biasa. Referensi tarif dan sumber tetap tersedia pada JSON dan tampilan rinci.
 
-Dengan bukti yang tersedia, hasil tetap 2 layak, 18 belum pasti, dan 136 tidak layak. Mengubah unknown menjadi buka, memberi durasi tanpa dasar, atau menandai pin POI sebagai pintu masuk terverifikasi akan mengubah kesimpulan tanpa menambah bukti.
+Dengan bukti yang tersedia, hasil tetap 19 layak, 123 belum pasti, dan 728 tidak layak dari 870 urutan. Mengubah unknown menjadi buka, memberi durasi tanpa dasar, atau menandai pin POI sebagai pintu masuk terverifikasi akan mengubah kesimpulan tanpa menambah bukti.

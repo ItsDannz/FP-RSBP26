@@ -113,6 +113,7 @@ def evaluate_cq():
     cq4_real = {
         'rain': {'date': '2026-12-01', 'weather': 'hujan',
                  'search_status': real_rain_plan['search_status'],
+                 'search_complete': real_rain_plan['search_complete'],
                  'ranked_feasible': len(real_rain_plan['ranked_feasible']),
                  'conditional_feasible': len(real_rain_plan['conditional_feasible']),
                  'uncertain': len(real_rain_plan['uncertain']),
@@ -120,14 +121,18 @@ def evaluate_cq():
                  'all_ranked_indoor': rain_indoor},
         'night': {'date': '2026-12-01', 'departure_min': 1140, 'deadline_min': 1320,
                   'search_status': real_night_plan['search_status'],
+                  'search_complete': real_night_plan['search_complete'],
                   'ranked_feasible': len(real_night_plan['ranked_feasible']),
                   'conditional_feasible': len(real_night_plan['conditional_feasible']),
                   'uncertain': len(real_night_plan['uncertain']),
                   'infeasible': len(real_night_plan['infeasible'])},
     }
+    # Data kuliner menambah tempat yang buka malam, sehingga jadwal malam tidak lagi
+    # diharapkan kosong. Yang diuji adalah pencarian lengkap dan hasil hujan yang indoor.
     cq4_real_passed = (bool(real_rain_plan['ranked_feasible']) and rain_indoor
-                       and real_night_plan['search_status'] in ('tidak_ada_paket_layak',
-                                                               'belum_dapat_dipastikan'))
+                       and real_rain_plan['search_complete']
+                       and real_night_plan['search_complete']
+                       and real_night_plan['evaluated_count'] == real_plan['evaluated_count'])
     completeness = summarize_knowledge_completeness(real)
     return {'scope': ('Delapan skenario CQ pada simulasi: CQ1/CQ2 destinasi tunggal, alternatif hujan/malam, '
                       'alasan peringkat, dan evaluasi ulang usulan anggaran. Data nyata memakai contoh '
