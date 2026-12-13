@@ -9,4 +9,12 @@
 - [data-belum-lengkap.md](data-belum-lengkap.md) merinci data yang masih perlu diverifikasi, termasuk fasilitas dan titik akses.
 - [uji-manual-cq.md](uji-manual-cq.md) memberi perintah manual CQ1–CQ8 beserta hasil acuan dan kekurangannya.
 
+## Laporan status terbaru
+
+- [laporan-proyek-2026-12-13.pdf](laporan-proyek-2026-12-13.pdf) — laporan proyek 26 halaman, kondisi 13 Desember 2026.
+- [laporan-progres-2026-12-13.pdf](laporan-progres-2026-12-13.pdf) — laporan progres 23 halaman, kondisi 13 Desember 2026.
+- [laporan-progres-2026-12-13.docx](laporan-progres-2026-12-13.docx) dan [laporan-proyek-2026-12-13.docx](laporan-proyek-2026-12-13.docx) — sumber DOCX laporan terbaru.
+
+PDF/DOCX lama di folder ini dipertahankan sebagai arsip historis. Gunakan laporan bertanggal 13 Desember 2026 untuk angka terbaru.
+
 Dokumen model-data.md, aturan-dan-cq.md, kontrak-modul.md, serta pembagian-tugas.md berada pada folder utama. Baca dokumen tersebut ketika mengubah atribut, aturan, atau cara modul terhubung. Perbarui panduan terkait setelah tim mengubah perilaku atau pembagian pekerjaan.

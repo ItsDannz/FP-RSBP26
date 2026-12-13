@@ -22,7 +22,7 @@
     "completion_report": "verification/pelengkapan-2026-12-01.json",
     "availability_recheck_report": "verification/pemeriksaan-jadwal-2026-12-01.json",
     "facility_verification_report": "data/verification/facility-2026-12-03.json",
-    "culinary_and_facility_verification_report": "verification/kuliner-dan-fasilitas-2026-12-05.json",
+    "culinary_and_facility_verification_report": "verification/kuliner-dan-fasilitas-2026-12-13.json",
     "snapshot_availability_report": "verification/snapshot-2026-12-13.json",
     "snapshot_reverification_report": "verification/snapshot-reverifikasi-2026-12-13.json"
   },

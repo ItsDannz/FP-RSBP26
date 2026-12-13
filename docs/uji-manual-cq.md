@@ -192,8 +192,8 @@ Acuan saat ini: **108 tes Python**, **50 tes Prolog**, **8/8 CQ simulasi**, CQ4 
 1. **CQ1** hanya punya satu destinasi cocok (`DEST004`). `DEST007` bergantung pada akses kursi roda yang tidak ditemukan; `DEST009` punya konflik tempat ibadah.
 2. **CQ2** punya dua destinasi cocok (`DEST004`, `DEST007`), tetapi `DEST009` tutup 7 Desember dan `DEST013` jadwalnya belum diketahui.
 3. **CQ3 data nyata** belum menemukan paket tiga destinasi yang terbukti; aturan CQ3 baru terbukti pada simulasi.
-4. **CQ4 malam** masih `belum_dapat_dipastikan`, bukan penolakan mutlak.
-5. **Fasilitas**: 29 dari 51 atribut masih `null`.
+4. **CQ4 malam** sekarang menemukan paket kuliner yang buka malam; yang diuji adalah pencarian lengkap dan hasil hujan yang tetap indoor.
+5. **Fasilitas**: 31 dari 118 atribut masih `null`.
 6. **Data**: snapshot hanya 1–7 Desember; DEST010/DEST011/DEST013 jadwal belum lengkap; titik akses belum diverifikasi.
 7. **CQ8**: usulan belum dievaluasi ulang otomatis.
-8. Semua perubahan belum di-commit.
+8. Perubahan ada pada branch `revisi/snapshot-2026-12-13`.

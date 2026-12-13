@@ -38,7 +38,7 @@ Anggaran mencakup tiket seluruh wisatawan. `max_total_per_person_rp` membatasi j
 
 ## Data dan fakta
 
-`data/kb-nyata.json` mencakup seluruh **14 pilihan tiket pada snapshot portal**, dipetakan ke **13 destinasi unik**, ditambah **17 destinasi kuliner**, sehingga total **30 destinasi**. Tiket dewasa dan anak Jamboree Playland merupakan satu tempat. Terdapat 31 lokasi, 210 jadwal bertanggal, 380 tarif, 265 sumber, dan 930 pasangan perjalanan berarah yang seluruhnya sudah memiliki estimasi OSRM. Koordinat POI Jamboree dicocokkan melalui Google Maps; pintu masuk kendaraan tetap perlu diverifikasi. Seluruh 29 snapshot sumber sudah tersedia pada 13 Desember 2026: 28 diambil ulang otomatis dan 1 PDF DLU dari sesi browser pengguna. Rincian hasil dan klaim yang perlu ditinjau ada di `data/verification/snapshot-reverifikasi-2026-12-13.json`. Cakupan lengkap berarti semua pilihan portal telah dipetakan, bukan semua atribut pasti diketahui.
+`data/kb-nyata.json` mencakup seluruh **14 pilihan tiket pada snapshot portal**, dipetakan ke **13 destinasi unik**, ditambah **17 destinasi kuliner**, sehingga total **30 destinasi**. Tiket dewasa dan anak Jamboree Playland merupakan satu tempat. Terdapat 31 lokasi, 210 jadwal bertanggal, 380 tarif, 265 sumber, dan 930 pasangan perjalanan berarah yang seluruhnya sudah memiliki estimasi OSRM. Koordinat POI Jamboree dicocokkan melalui Google Maps; pintu masuk kendaraan tetap perlu diverifikasi. Seluruh 29 snapshot sumber sudah tersedia pada 13 Desember 2026: 28 diambil ulang otomatis dan 1 arsip HTML+PDF DLU dari sesi browser pengguna. Hasil audit: 27 klaim didukung bukti dan 2 klaim `tempat_ibadah` diturunkan ke `null`. Rincian ada di `data/verification/snapshot-reverifikasi-2026-12-13.json`. Cakupan lengkap berarti semua pilihan portal telah dipetakan, bukan semua atribut pasti diketahui.
 
 Daftar lengkap ada di [katalog portal](data/katalog-portal.json) dan [panduan data seluruh portal](docs/katalog-portal.md). Nama, alamat, kategori hasil kurasi, ketentuan, pembayaran, tarif, sesi bertanggal, serta sumber disimpan sejauh tersedia. API kunjungan umumnya baru mencakup 1–7 Desember 2026; respons tanggal yang belum tersedia tidak diubah menjadi tutup.
 
@@ -79,5 +79,7 @@ Tersedia 108 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario
 - [Struktur proyek](docs/struktur-proyek.md)
 - [Panduan aturan](docs/mulai-aturan.md)
 - [Model data](model-data.md), [kontrak modul](kontrak-modul.md), dan [aturan/CQ](aturan-dan-cq.md)
+
+Laporan status terbaru: [laporan proyek 13 Desember 2026](docs/laporan-proyek-2026-12-13.pdf) dan [laporan progres 13 Desember 2026](docs/laporan-progres-2026-12-13.pdf).
 
 Target akuisisi 10–15 destinasi merupakan rencana tim. Acuan minimal fakta/instance dalam tugas tidak berarti wajib mempunyai 50 destinasi; hitung fakta bermakna dan dokumentasikan evaluasinya dalam laporan.
