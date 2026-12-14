@@ -1,18 +1,18 @@
 {
   "report_id": "kualitas-data-2026-12-13",
   "checked_at": "2026-12-13",
-  "scope": "Ringkasan keterbatasan data aktif setelah verifikasi snapshot 13 Desember 2026.",
+  "scope": "Ringkasan keterbatasan data aktif (80 destinasi) setelah penggabungan main dan audit 13 Desember 2026.",
   "summary": {
-    "destinations": 30,
-    "locations": 31,
-    "schedules": 210,
-    "tariffs": 380,
-    "travel_times": 930,
-    "sources": 265,
-    "facilities_total": 118,
-    "facilities_null": 29,
-    "access_point_verified_false": 30,
-    "access_point_verified_null": 1,
+    "destinations": 80,
+    "locations": 101,
+    "schedules": 2122,
+    "tariffs": 457,
+    "travel_times": 10100,
+    "sources": 355,
+    "facilities_total": 318,
+    "facilities_null": 120,
+    "access_point_verified_false": 80,
+    "access_point_verified_null": 21,
     "schedules_status_null": 20,
     "schedule_dates": [
       "2026-12-01",
@@ -23,13 +23,13 @@
       "2026-12-06",
       "2026-12-07"
     ],
-    "tariffs_zero": 126,
-    "tariffs_null": 0,
+    "tariffs_zero": 163,
+    "tariffs_null": 4,
     "payment_methods_incomplete": 9,
     "travel_time_status": {
-      "estimated": 930
+      "estimated": 10100
     },
-    "snapshot_unavailable": 0
+    "snapshot_unavailable": 1
   },
   "notes": [
     "Fasilitas null berarti belum diketahui, bukan false.",
@@ -276,6 +276,634 @@
           "note": "Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan anak."
         }
       ]
+    },
+    {
+      "destination_id": "DEST031",
+      "name": "Ekowisata Mangrove Wonorejo",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST032",
+      "name": "Taman Harmoni Keputih",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST033",
+      "name": "Taman Air Mancur Menari Kenjeran",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST034",
+      "name": "Taman Prestasi Surabaya",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST035",
+      "name": "Monumen Kapal Selam Surabaya",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST036",
+      "name": "Taman Kunang-Kunang",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST037",
+      "name": "Taman Buah Surabaya (Sutorejo)",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST038",
+      "name": "Taman Pelangi Surabaya",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST039",
+      "name": "Hutan Bambu Keputih Surabaya",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST040",
+      "name": "Taman Keputran",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST042",
+      "name": "Taman Barunawati",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST043",
+      "name": "Kenjeran Park",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST045",
+      "name": "Kebun Bibit Wonorejo",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST046",
+      "name": "Taman Ekspresi Dan Perpustakaan",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST047",
+      "name": "Kebun Binatang Surabaya",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST048",
+      "name": "Rumah Batik Surabaya (Kampung Batik Putat Jaya)",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST049",
+      "name": "Ciputra Waterpark Surabaya",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST052",
+      "name": "Museum TNI AL Loka Jala Crana",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST053",
+      "name": "Jembatan Merah Surabaya",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST054",
+      "name": "Museum De Javasche Bank (Museum Bank Indonesia Surabaya)",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST055",
+      "name": "Kampung Keraton Surabaya (Gapura Kraton Surabaya)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST056",
+      "name": "Klenteng Sanggar Agung",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST057",
+      "name": "Museum Kesehatan Dr. Adhyatma, MPH",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST058",
+      "name": "Monumen Jalesveva Jayamahe",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST059",
+      "name": "Patung Sura dan Buaya",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST060",
+      "name": "Pantai Ria Kenjeran",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST061",
+      "name": "Waterpark Kenjeran Surabaya",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST062",
+      "name": "Balai Kota Surabaya (Taman Surya)",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST063",
+      "name": "Patung Buddha Empat Rupa",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST064",
+      "name": "Monumen Bambu Runcing Surabaya",
+      "facilities": [
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST065",
+      "name": "House of Sampoerna",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST067",
+      "name": "Taman Hiburan Rakyat",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST068",
+      "name": "Taman Mundu",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST069",
+      "name": "Taman Bungkul",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST070",
+      "name": "Taman Flora Bratang Surabaya",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST071",
+      "name": "Gereja Katolik Kelahiran Santa Perawan Maria (Kepanjen)",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST073",
+      "name": "Kampung Jelita (Jepang Bali Kita)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST074",
+      "name": "Kampung Lawas Maspati",
+      "facilities": [
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST075",
+      "name": "Kampung Wisata Pecinan Kapasan Dalam (Kampung Kungfu)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST076",
+      "name": "Desa Wisata Peneleh Heritage (Kampung Lawang Seketeng)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST077",
+      "name": "Masjid Jami' Peneleh",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST078",
+      "name": "Makam Belanda Peneleh (Makam Eropa Peneleh)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "ramah_anak",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST079",
+      "name": "Langgar Dukur Kayu 1893 (Langgar Dukur Peneleh)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
+    },
+    {
+      "destination_id": "DEST080",
+      "name": "Sumur Jobong (Sumur Majapahit Peneleh)",
+      "facilities": [
+        {
+          "field": "akses_kursi_roda",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "tempat_ibadah",
+          "note": "Belum ada bukti."
+        },
+        {
+          "field": "toilet_disabilitas",
+          "note": "Belum ada bukti."
+        }
+      ]
     }
   ],
   "payment_methods_incomplete_detail": [
@@ -406,7 +1034,8 @@
       "DEST011": 6,
       "DEST013": 7
     },
-    "note": "Status null tidak diubah menjadi buka/tutup. Hari libur, last entry, dan kunjungan di luar 1-7 Desember 2026 belum dimodelkan."
+    "weekly_schedule_start": "2026-12-08",
+    "note": "Status null tidak diubah menjadi buka/tutup. Jadwal mingguan mulai 8 Desember 2026 dipakai untuk sebagian destinasi; hari libur, last entry, dan kunjungan multi-hari belum dimodelkan."
   },
   "food_cost_limitation": "Tarif kuliner Rp0 berarti tidak ada tiket masuk; biaya makan/konsumsi tidak dimodelkan dalam anggaran tiket paket."
 }

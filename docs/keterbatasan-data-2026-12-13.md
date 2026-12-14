@@ -5,9 +5,31 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 ## Kebijakan titik akses dan travel time
 
 - **Titik akses:** koordinat tetap berupa POI/pusat bangunan. `access_point_verified` tetap `false` atau `null`; tidak diubah menjadi pintu masuk kendaraan terverifikasi tanpa bukti lapangan.
-- **Travel time:** seluruh 930 pasangan perjalanan tetap berstatus `estimated` dari OSRM; tidak diubah menjadi terverifikasi lapangan.
+- **Travel time:** seluruh 10.100 pasangan perjalanan tetap berstatus `estimated` dari OSRM; tidak diubah menjadi terverifikasi lapangan.
 
-## Fasilitas null (29 dari 118)
+## Jadwal
+
+- Cakupan jadwal portal hanya **1–7 Desember 2026**.
+- Jadwal mingguan mulai **8 Desember 2026** dipakai untuk sebagian destinasi.
+- Ada **20 status jadwal null**: DEST004 (1), DEST010 (6), DEST011 (6), DEST013 (7).
+- Status null tidak diubah menjadi buka atau tutup.
+- Hari libur, last entry, kunjungan multi-hari, dan di luar periode belum dimodelkan.
+
+## Biaya makan
+
+- Ada **163 tarif bernilai Rp0** (termasuk tiket masuk gratis dan kuliner).
+- Biaya makan/konsumsi tidak dimodelkan; anggaran paket hanya menghitung tiket.
+
+## Durasi aktivitas transportasi
+
+| Destinasi | Estimasi | Dasar |
+|---|---:|---|
+| DEST010 Bus SSCT | 120 menit | Portal/berita November 2026 menyebut tur sekitar dua jam; belum dikonfirmasi untuk Desember |
+| DEST011 Perahu Kalimas | 15 menit | Radar Surabaya 2026 dan arsip 2019 menyebut rute sekitar 15 menit; bergantung debit air dan cuaca |
+
+Durasi ini dipakai sebagai input rencana, bukan fakta resmi jadwal Desember.
+
+## Fasilitas null (120 dari 318)
 
 ### DEST005 — Museum Dr. Soetomo
 - `akses_kursi_roda` — Tetap null (cek Google Maps 2026-12-05): hanya tercantum toilet kursi roda tanpa bukti pintu masuk/parkir kursi roda.
@@ -76,26 +98,184 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 - `tempat_ibadah` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan mushola/musholla.
 - `ramah_anak` — Tidak tercantum di tab Tentang dan 0 hasil pada pencarian ulasan anak.
 
-## Jadwal
+### DEST031 — Ekowisata Mangrove Wonorejo
+- `toilet_disabilitas` — Belum ada bukti.
 
-- Cakupan jadwal hanya **1–7 Desember 2026**.
-- Ada **20 status jadwal null**: DEST004 (1), DEST010 (6), DEST011 (6), DEST013 (7).
-- Status null tidak diubah menjadi buka atau tutup.
-- Hari libur, last entry, dan kunjungan di luar periode belum dimodelkan.
+### DEST032 — Taman Harmoni Keputih
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
 
-## Biaya makan
+### DEST033 — Taman Air Mancur Menari Kenjeran
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
 
-- **51 tarif kuliner bernilai Rp0** berarti tidak ada tiket masuk.
-- Biaya makan/konsumsi tidak dimodelkan; anggaran paket hanya menghitung tiket.
+### DEST034 — Taman Prestasi Surabaya
+- `toilet_disabilitas` — Belum ada bukti.
 
-## Durasi aktivitas transportasi
+### DEST035 — Monumen Kapal Selam Surabaya
+- `toilet_disabilitas` — Belum ada bukti.
 
-| Destinasi | Estimasi | Dasar |
-|---|---:|---|
-| DEST010 Bus SSCT | 120 menit | Portal/berita November 2026 menyebut tur sekitar dua jam; belum dikonfirmasi untuk Desember |
-| DEST011 Perahu Kalimas | 15 menit | Radar Surabaya 2026 dan arsip 2019 menyebut rute sekitar 15 menit; bergantung debit air dan cuaca |
+### DEST036 — Taman Kunang-Kunang
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
 
-Durasi ini dipakai sebagai input rencana, bukan fakta resmi jadwal Desember.
+### DEST037 — Taman Buah Surabaya (Sutorejo)
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST038 — Taman Pelangi Surabaya
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST039 — Hutan Bambu Keputih Surabaya
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST040 — Taman Keputran
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST042 — Taman Barunawati
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST043 — Kenjeran Park
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST045 — Kebun Bibit Wonorejo
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST046 — Taman Ekspresi Dan Perpustakaan
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST047 — Kebun Binatang Surabaya
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST048 — Rumah Batik Surabaya (Kampung Batik Putat Jaya)
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST049 — Ciputra Waterpark Surabaya
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST052 — Museum TNI AL Loka Jala Crana
+- `tempat_ibadah` — Belum ada bukti.
+
+### DEST053 — Jembatan Merah Surabaya
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST054 — Museum De Javasche Bank (Museum Bank Indonesia Surabaya)
+- `tempat_ibadah` — Belum ada bukti.
+
+### DEST055 — Kampung Keraton Surabaya (Gapura Kraton Surabaya)
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST056 — Klenteng Sanggar Agung
+- `akses_kursi_roda` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST057 — Museum Kesehatan Dr. Adhyatma, MPH
+- `akses_kursi_roda` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST058 — Monumen Jalesveva Jayamahe
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST059 — Patung Sura dan Buaya
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST060 — Pantai Ria Kenjeran
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST061 — Waterpark Kenjeran Surabaya
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST062 — Balai Kota Surabaya (Taman Surya)
+- `tempat_ibadah` — Belum ada bukti.
+
+### DEST063 — Patung Buddha Empat Rupa
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST064 — Monumen Bambu Runcing Surabaya
+- `tempat_ibadah` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST065 — House of Sampoerna
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST067 — Taman Hiburan Rakyat
+- `akses_kursi_roda` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST068 — Taman Mundu
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST069 — Taman Bungkul
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST070 — Taman Flora Bratang Surabaya
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST071 — Gereja Katolik Kelahiran Santa Perawan Maria (Kepanjen)
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST073 — Kampung Jelita (Jepang Bali Kita)
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST074 — Kampung Lawas Maspati
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST075 — Kampung Wisata Pecinan Kapasan Dalam (Kampung Kungfu)
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST076 — Desa Wisata Peneleh Heritage (Kampung Lawang Seketeng)
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST077 — Masjid Jami' Peneleh
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST078 — Makam Belanda Peneleh (Makam Eropa Peneleh)
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `ramah_anak` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST079 — Langgar Dukur Kayu 1893 (Langgar Dukur Peneleh)
+- `akses_kursi_roda` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
+
+### DEST080 — Sumur Jobong (Sumur Majapahit Peneleh)
+- `akses_kursi_roda` — Belum ada bukti.
+- `tempat_ibadah` — Belum ada bukti.
+- `toilet_disabilitas` — Belum ada bukti.
 
 ## Metode pembayaran belum lengkap (9 destinasi)
 
