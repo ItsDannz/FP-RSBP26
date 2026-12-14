@@ -228,5 +228,7 @@
     "tariffs": 457,
     "sources": 347
   },
-  "archive_folder": "data/raw/jadesta-2026-12-13/"
+  "archive_folder": null,
+  "archive_folder_missing_path": "data/raw/jadesta-2026-12-13/",
+  "archive_folder_note": "Folder arsip tidak tersedia di origin/main; file Jadesta tersimpan flat di data/raw/."
 }

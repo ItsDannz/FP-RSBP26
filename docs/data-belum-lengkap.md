@@ -1,5 +1,7 @@
 # Data yang masih perlu dilengkapi
 
+Ringkasan kuantitatif keterbatasan data per 13 Desember 2026 tersedia di `data/verification/kualitas-data-2026-12-13.json`. Rincian fasilitas null dan metode pembayaran belum lengkap ada di [keterbatasan-data-2026-12-13.md](keterbatasan-data-2026-12-13.md). Durasi bus/perahu sekarang memakai estimasi 120/15 menit; durasi Desember belum dikonfirmasi.
+
 Pemeriksaan ulang 1 Desember 2026 terhadap empat API resmi menghasilkan `ERR_BAD_REQUEST`, dengan pesan tanggal **7 Desember 2026 tidak dalam jangka waktu sesi** dan `data=null`. Halaman detail bus, perahu, dan dua jenis tiket Jamboree mempunyai teks yang sama dengan snapshot sebelumnya. Bukti respons, URL, waktu pengambilan, dan SHA-256 tersimpan pada `data/verification/pemeriksaan-jadwal-2026-12-01.json` beserta berkas `data/raw/RECHECK_*`.
 
 Respons tersebut belum membuktikan buka atau tutup. Status jadwal tetap null. Jadwal umum pada header, harga Senin, atau jadwal bulan sebelumnya belum membuktikan sesi kunjungan pada tanggal yang dipilih.
@@ -41,10 +43,10 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 
 ## Membaca hasil terbaru
 
-- Bagian **kandidat belum pasti** hanya menghitung kandidat dengan status belum pasti. Pada contoh saat ini, masing-masing kekurangan jadwal/durasi terkait muncul pada delapan kandidat tersebut.
+- Bagian **kandidat belum pasti** hanya menghitung kandidat dengan status belum pasti. Setiap baris menampilkan jumlah kandidat yang terdampak; satu kandidat dapat muncul pada beberapa baris.
 - Bagian **kandidat yang sudah gugur** menampilkan kekurangan tambahan yang belum disebutkan di bagian sebelumnya. Data itu tetap perlu diperbaiki, tetapi pengisiannya saja belum membatalkan pelanggaran yang sudah terbukti.
 - `--verbose` menampilkan kekurangan pada kedua status secara lengkap, termasuk yang sama; JSON mempertahankan seluruh hasil dan referensi per kandidat.
 - Satu kandidat dapat mempunyai beberapa pelanggaran, sehingga hitungan per alasan dapat tumpang tindih.
 - Catatan pemesanan diringkas per destinasi pada tampilan biasa. Referensi tarif dan sumber tetap tersedia pada JSON dan tampilan rinci.
 
-Dengan bukti yang tersedia, hasil tetap 2 layak, 18 belum pasti, dan 136 tidak layak. Mengubah unknown menjadi buka, memberi durasi tanpa dasar, atau menandai pin POI sebagai pintu masuk terverifikasi akan mengubah kesimpulan tanpa menambah bukti.
+Dengan bukti yang tersedia, hasil tetap 1.378 layak, 355 belum pasti, dan 4.587 tidak layak dari 6.320 urutan. Mengubah unknown menjadi buka, memberi durasi tanpa dasar, atau menandai pin POI sebagai pintu masuk terverifikasi akan mengubah kesimpulan tanpa menambah bukti.

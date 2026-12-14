@@ -1,0 +1,10 @@
+{
+  "url": "https://router.project-osrm.org/table/v1/driving/",
+  "retrieved_at": "2026-12-15T04:09:12+07:00",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "7b4b6bca91570f37751dbcd95c7f37bdb2848e57145f526ba3f792b78ae7a6b9",
+  "size_bytes": 5912,
+  "capture_view": "osrm_table_loc097",
+  "note": "Perhitungan ulang 200 pasangan LOC097 setelah koordinat diperbarui ke Terminal 1 Bandara Juanda."
+}

@@ -1,4 +1,5 @@
 """Cakupan semua kartu portal dan pemetaan ke fakta aplikasi; tanpa jaringan."""
+import copy
 import json
 import hashlib
 import re
@@ -26,9 +27,13 @@ class PortalCatalogChecks(unittest.TestCase):
         links = set(re.findall(r'href="(https://tiketwisata\.surabaya\.go\.id/destination/[^"#]+)"', home))
         self.assertEqual(links, {e['url'] for e in self.catalog['entries']})
         self.assertEqual(len(links), 14)
-        self.assertEqual({e['destination_id'] for e in self.catalog['entries']},
-                         {d['id'] for d in self.kb['destinations']})
-        self.assertEqual(len(self.kb['destinations']), 13)
+        catalog_ids = {e['destination_id'] for e in self.catalog['entries']}
+        kb_ids = {d['id'] for d in self.kb['destinations']}
+        self.assertEqual(len(catalog_ids), 13)
+        self.assertTrue(catalog_ids <= kb_ids)
+        self.assertEqual(catalog_ids, {f'DEST{number:03d}' for number in range(1, 14)})
+        self.assertEqual(len(kb_ids), 80)
+        self.assertTrue(kb_ids - catalog_ids)
 
     def test_jamboree_ticket_variants_are_one_place_with_age_specific_tariffs(self):
         entries = [e for e in self.catalog['entries'] if 'Jamboree' in e['name']]
@@ -41,7 +46,9 @@ class PortalCatalogChecks(unittest.TestCase):
         self.assertEqual({t['amount_rp'] for t in tariffs if 'anak' in t['visitor_category']}, {5000})
 
     def test_unavailable_api_dates_are_not_converted_to_closed(self):
-        unknown = [s for s in self.kb['schedules'] if s['status'] is None]
+        unknown = [s for s in self.kb['schedules']
+                   if s['status'] is None and s.get('date')
+                   and '2026-12-01' <= s['date'] <= '2026-12-07']
         self.assertEqual(len(unknown), 20)
         for schedule in unknown:
             self.assertFalse(schedule['complete'])
@@ -53,11 +60,23 @@ class PortalCatalogChecks(unittest.TestCase):
                                 for c in captures))
         self.assertTrue(all(not r['available'] for e in self.catalog['entries']
                             for r in e['session_responses'] if r['date'] in {'2026-12-08','2026-12-09'}))
+        window = self.kb.get('metadata', {}).get('schedule_window')
+        if window:
+            self.assertEqual(window['days'], 7)
+            report = json.loads((ROOT / 'data' / window['crawler_report']).read_text())
+            self.assertEqual(report['reference_date'], window['reference_date'])
+            self.assertEqual(report['window']['from'], window['from'])
+            self.assertEqual(report['window']['to'], window['to'])
 
     def test_operational_windows_include_only_available_dated_sessions(self):
-        new_schedules = [s for s in self.kb['schedules'] if s['destination_id'] not in {'DEST001','DEST002','DEST003'}]
-        self.assertEqual(len(new_schedules), 70)
-        for schedule in new_schedules:
+        snapshot_schedules = [s for s in self.kb['schedules']
+                              if s['destination_id'] not in {'DEST001','DEST002','DEST003'}
+                              and (not s.get('date') or s['date'] <= '2026-12-07')]
+        self.assertEqual(len(snapshot_schedules), 1912)
+        portal_schedules = [s for s in self.kb['schedules']
+                            if s['status_basis'] == 'portal_reservasi_bertanggal']
+        self.assertGreaterEqual(len(portal_schedules), 70)
+        for schedule in portal_schedules:
             captures = [json.loads((ROOT/'data'/self.sources[sid]['local_file']).read_text())
                         for sid in schedule['source_ids']]
             if schedule['status'] == 'open':
@@ -74,6 +93,18 @@ class PortalCatalogChecks(unittest.TestCase):
             if schedule['status'] == 'closed':
                 self.assertEqual(schedule['windows'], [])
                 self.assertTrue(all(c['rc']=='SUCCESS' and not c['data']['status']['is_open'] for c in captures))
+
+        non_portal_schedules = [s for s in snapshot_schedules
+                               if s['status_basis'] != 'portal_reservasi_bertanggal']
+        self.assertEqual(len(non_portal_schedules), 1842)
+        for schedule in non_portal_schedules:
+            self.assertTrue(schedule['source_ids'])
+            self.assertTrue(schedule['complete'])
+            self.assertIn(schedule['status'], {'open', 'closed'})
+            if schedule['status'] == 'open':
+                self.assertTrue(schedule['windows'])
+            else:
+                self.assertEqual(schedule['windows'], [])
 
     def test_kenjeran_weekend_and_museum_nationality_prices_remain_distinct(self):
         def amount(dest, category, day):
@@ -167,9 +198,10 @@ class PortalCatalogChecks(unittest.TestCase):
     def test_full_travel_matrix_retains_unknown_coordinate_pairs(self):
         locations = {l['id']:l for l in self.kb['locations']}
         travel = self.kb['travel_times']
-        self.assertEqual(len(travel),14*13)
+        self.assertEqual(len(travel),len(locations)*(len(locations)-1))
         self.assertEqual(sum(row['status']=='unknown' for row in travel),0)
-        self.assertEqual(sum('LOC014' in (row['origin_id'],row['destination_id']) for row in travel),26)
+        self.assertEqual(sum('LOC014' in (row['origin_id'],row['destination_id']) for row in travel),
+                         2*(len(locations)-1))
         self.assertEqual(len({(t['origin_id'],t['destination_id'],t['mode']) for t in travel}),len(travel))
         for row in travel:
             missing = any(locations[row[key]]['latitude'] is None for key in ('origin_id','destination_id'))
@@ -180,12 +212,16 @@ class PortalCatalogChecks(unittest.TestCase):
                 self.assertEqual(row['status'],'estimated')
                 self.assertIsNotNone(row['duration_min'])
 
-    def test_transport_activity_duration_is_not_inferred_from_generic_hours(self):
+    def test_transport_activity_duration_uses_sourced_estimates(self):
         request = load_request(ROOT/'data/permintaan-portal.json',self.kb)
-        for did in ('DEST010','DEST011'):
+        expected = {'DEST010':120,'DEST011':15}
+        for did,minutes in expected.items():
             dest = next(d for d in self.kb['destinations'] if d['id']==did)
+            entry = next(d for d in request['visit_durations'] if d['destination_id']==did)
             self.assertTrue(dest['returns_to_start'])
-            self.assertIsNone(next(d['duration_min'] for d in request['visit_durations'] if d['destination_id']==did))
+            self.assertEqual(entry['duration_min'],minutes)
+            self.assertIn('estimasi',entry['basis'])
+            self.assertTrue(entry['source_ids'])
             self.assertTrue(dest['visit_notes'])
 
     def test_new_source_check_retains_unpublished_dates_as_unknown(self):
@@ -231,11 +267,13 @@ class PortalDecisionChecks(unittest.TestCase):
 
     def test_expanded_weekday_example_evaluates_every_route_and_finds_verified_pair(self):
         plan = plan_packages(self.kb,self.request)
-        self.assertEqual(plan['evaluated_count'],156)
+        self.assertEqual(plan['evaluated_count'],
+                         len(self.kb['destinations'])*(len(self.kb['destinations'])-1))
         self.assertTrue(plan['search_complete'])
-        self.assertEqual({tuple(p['route']) for p in plan['ranked_feasible']},
-                         {('DEST004','DEST007'),('DEST007','DEST004')})
-        self.assertTrue(all(p['ticket_total_rp']==30000 for p in plan['ranked_feasible']))
+        feasible = {tuple(p['route']): p['ticket_total_rp'] for p in plan['ranked_feasible']}
+        self.assertEqual(len(feasible),1378)
+        self.assertEqual(feasible[('DEST004','DEST007')],30000)
+        self.assertEqual(feasible[('DEST007','DEST004')],30000)
         self.assertTrue(plan['uncertain'])
 
     def test_missing_data_priority_separates_pending_routes_from_rejected_routes(self):
@@ -244,23 +282,42 @@ class PortalDecisionChecks(unittest.TestCase):
         pending=text.split('Informasi yang perlu dilengkapi pada kandidat belum pasti:')[1]
         pending=pending.split('Kekurangan tambahan pada kandidat yang sudah gugur:')[0]
         self.assertNotIn('DEST006.tariff',pending)
-        self.assertIn('DEST010 [visit_duration_min]',pending)
-        self.assertIn('SCH_DEST013_20261207 [schedule]',pending)
-        self.assertEqual(pending.count('(8 kandidat)'),5)
+        pending_lines=[line for line in pending.splitlines() if line.strip().startswith('- ')]
+        self.assertEqual(len(pending_lines),3)
+        self.assertTrue(all(re.search(r'\(\d+ kandidat\)$',line) for line in pending_lines))
+        def count_with_reference(reference):
+            return sum(1 for result in plan['uncertain']
+                       if any(item['reference']==reference for item in result['missing_information']))
+        for reference in ('SCH_DEST010_20261207 [schedule]','SCH_DEST013_20261207 [schedule]'):
+            line=next(line for line in pending_lines if reference in line)
+            self.assertTrue(line.endswith(f'({count_with_reference(reference.split()[0])} kandidat)'))
         rejected=text.split('Kekurangan tambahan pada kandidat yang sudah gugur:')[1]
         self.assertIn('DEST006.tariff.wni_umum [tariff]',rejected)
         self.assertIn('jumlah per alasan dapat tumpang tindih',text)
         verbose=present_results(plan,self.kb,verbose=True)
         self.assertIn('Kekurangan data pada kandidat yang sudah gugur:',verbose)
         self.assertIn('SCH_DEST010_20261207 [schedule]',verbose)
-        self.assertEqual(len(plan['uncertain']),18)
+        self.assertEqual(len(plan['uncertain']),355)
 
     def test_date_outside_portal_snapshot_remains_unknown_for_all_places(self):
         self.request['date']='2026-12-09'
-        result=filter_destinations(self.kb,self.request)
+        kb=copy.deepcopy(self.kb)
+        portal_ids={s['destination_id'] for s in kb['schedules']
+                    if s['status_basis']=='portal_reservasi_bertanggal'}
+        kb['destinations']=[d for d in kb['destinations'] if d['id'] in portal_ids]
+        kb['schedules']=[s for s in kb['schedules']
+                         if s['status_basis']=='portal_reservasi_bertanggal']
+        kb['tariffs']=[t for t in kb['tariffs'] if t['destination_id'] in portal_ids]
+        request=copy.deepcopy(self.request)
+        for group in request['visitor_counts']:
+            group['tariff_categories']={k:v for k,v in group['tariff_categories'].items()
+                                        if k in portal_ids}
+        request['visit_durations']=[v for v in request['visit_durations']
+                                    if v['destination_id'] in portal_ids]
+        result=filter_destinations(kb,request)
         self.assertEqual(result['matched'],[])
         self.assertEqual(result['infeasible'],[])
-        self.assertEqual(len(result['uncertain']),13)
+        self.assertEqual(len(result['uncertain']),len(kb['destinations']))
 
     def test_jamboree_schedule_remains_unknown_after_travel_is_resolved(self):
         result=evaluate_candidate(self.kb,self.request,['DEST007','DEST013'])
@@ -277,16 +334,16 @@ class PortalDecisionChecks(unittest.TestCase):
         self.assertEqual(result['status'],'belum_dapat_dipastikan')
         self.assertFalse(any(m['field']=='tariff' for m in result['missing_information']))
 
-    def test_missing_transport_durations_are_reported_alongside_missing_schedules(self):
+    def test_missing_transport_schedules_are_reported_without_duration_gap(self):
         result=evaluate_candidate(self.kb,self.request,['DEST010','DEST011'])
         self.assertEqual(result['status'],'belum_dapat_dipastikan')
         for did in ('DEST010','DEST011'):
-            self.assertTrue(any(m['reference']==did and m['field']=='visit_duration_min'
-                                for m in result['missing_information']))
+            self.assertFalse(any(m['reference']==did and m['field']=='visit_duration_min'
+                                 for m in result['missing_information']))
             self.assertTrue(any(m['reference']=='SCH_'+did+'_20261207' and m['field']=='schedule'
                                 for m in result['missing_information']))
 
-    def test_booking_information_reaches_engine_notes_without_filling_activity_duration(self):
+    def test_booking_information_reaches_engine_notes_with_duration_estimate(self):
         result=evaluate_candidate(self.kb,self.request,['DEST010','DEST011'])
         notes=' '.join(n['note'] for n in result['registration_notes'])
         self.assertIn('H-1 mulai pukul 09.00',notes)

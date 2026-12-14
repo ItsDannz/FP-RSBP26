@@ -1,0 +1,755 @@
+{
+  "report_id": "audit-50-destinasi-2026-12-15",
+  "audited_at": "2026-12-15",
+  "scope": "Audit 50 destinasi tambahan DEST031-DEST080 pada KB 80 destinasi (branch integrasi/main-80).",
+  "summary": {
+    "destinations_audited": 50,
+    "total_destinations": 80,
+    "sources_total": 455,
+    "new_destination_source_ids": 69,
+    "schedules_new": 1378,
+    "tariffs_new": 57,
+    "facilities_total_new": 200,
+    "facilities_null_new": 91,
+    "payment_methods_incomplete_new": 4,
+    "closed_permanent": 4,
+    "travel_times_total": 10100,
+    "travel_times_estimated": 10100,
+    "schedule_source_id_duplicates_remaining": 0,
+    "closed_payment_null": 4
+  },
+  "duration_basis": {
+    "sumber_csv_src002": 23,
+    "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau": 18,
+    "sumber_web_1_2_jam": 3,
+    "sumber_csv_dan_atourin_2_3_jam": 1,
+    "tanpa_pola": 4,
+    "sumber_web_bookcabin_30_60_mnt": 1
+  },
+  "default_duration_90_without_source": [
+    {
+      "destination_id": "DEST034",
+      "name": "Taman Prestasi Surabaya"
+    },
+    {
+      "destination_id": "DEST040",
+      "name": "Taman Keputran"
+    },
+    {
+      "destination_id": "DEST050",
+      "name": "Masjid Muhammad Cheng Hoo Surabaya"
+    },
+    {
+      "destination_id": "DEST052",
+      "name": "Museum TNI AL Loka Jala Crana"
+    },
+    {
+      "destination_id": "DEST055",
+      "name": "Kampung Keraton Surabaya (Gapura Kraton Surabaya)"
+    },
+    {
+      "destination_id": "DEST061",
+      "name": "Waterpark Kenjeran Surabaya"
+    },
+    {
+      "destination_id": "DEST063",
+      "name": "Patung Buddha Empat Rupa"
+    },
+    {
+      "destination_id": "DEST070",
+      "name": "Taman Flora Bratang Surabaya"
+    },
+    {
+      "destination_id": "DEST071",
+      "name": "Gereja Katolik Kelahiran Santa Perawan Maria (Kepanjen)"
+    },
+    {
+      "destination_id": "DEST072",
+      "name": "Wisata Bahari Sontoh Laut (Desa Wisata Sontoh Laut)"
+    },
+    {
+      "destination_id": "DEST073",
+      "name": "Kampung Jelita (Jepang Bali Kita)"
+    },
+    {
+      "destination_id": "DEST074",
+      "name": "Kampung Lawas Maspati"
+    },
+    {
+      "destination_id": "DEST075",
+      "name": "Kampung Wisata Pecinan Kapasan Dalam (Kampung Kungfu)"
+    },
+    {
+      "destination_id": "DEST076",
+      "name": "Desa Wisata Peneleh Heritage (Kampung Lawang Seketeng)"
+    },
+    {
+      "destination_id": "DEST077",
+      "name": "Masjid Jami' Peneleh"
+    },
+    {
+      "destination_id": "DEST078",
+      "name": "Makam Belanda Peneleh (Makam Eropa Peneleh)"
+    },
+    {
+      "destination_id": "DEST079",
+      "name": "Langgar Dukur Kayu 1893 (Langgar Dukur Peneleh)"
+    },
+    {
+      "destination_id": "DEST080",
+      "name": "Sumur Jobong (Sumur Majapahit Peneleh)"
+    }
+  ],
+  "duration_request_missing": [],
+  "closed_permanent_detail": [
+    {
+      "destination_id": "DEST049",
+      "name": "Ciputra Waterpark Surabaya",
+      "payment_methods": [],
+      "payment_methods_complete": null,
+      "tariff_amounts": [
+        null
+      ]
+    },
+    {
+      "destination_id": "DEST057",
+      "name": "Museum Kesehatan Dr. Adhyatma, MPH",
+      "payment_methods": [],
+      "payment_methods_complete": null,
+      "tariff_amounts": [
+        null
+      ]
+    },
+    {
+      "destination_id": "DEST065",
+      "name": "House of Sampoerna",
+      "payment_methods": [],
+      "payment_methods_complete": null,
+      "tariff_amounts": [
+        null
+      ]
+    },
+    {
+      "destination_id": "DEST067",
+      "name": "Taman Hiburan Rakyat",
+      "payment_methods": [],
+      "payment_methods_complete": null,
+      "tariff_amounts": [
+        null
+      ]
+    }
+  ],
+  "facilities_null_by_field": {
+    "toilet_disabilitas": 41,
+    "akses_kursi_roda": 24,
+    "tempat_ibadah": 16,
+    "ramah_anak": 10
+  },
+  "facilities_null_destinations": [
+    {
+      "destination_id": "DEST031",
+      "name": "Ekowisata Mangrove Wonorejo",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST032",
+      "name": "Taman Harmoni Keputih",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST033",
+      "name": "Taman Air Mancur Menari Kenjeran",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST034",
+      "name": "Taman Prestasi Surabaya",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST035",
+      "name": "Monumen Kapal Selam Surabaya",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST036",
+      "name": "Taman Kunang-Kunang",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST037",
+      "name": "Taman Buah Surabaya (Sutorejo)",
+      "nulls": [
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST038",
+      "name": "Taman Pelangi Surabaya",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST039",
+      "name": "Hutan Bambu Keputih Surabaya",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST040",
+      "name": "Taman Keputran",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST042",
+      "name": "Taman Barunawati",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST043",
+      "name": "Kenjeran Park",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST045",
+      "name": "Kebun Bibit Wonorejo",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST046",
+      "name": "Taman Ekspresi Dan Perpustakaan",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST047",
+      "name": "Kebun Binatang Surabaya",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST048",
+      "name": "Rumah Batik Surabaya (Kampung Batik Putat Jaya)",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST049",
+      "name": "Ciputra Waterpark Surabaya",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST052",
+      "name": "Museum TNI AL Loka Jala Crana",
+      "nulls": [
+        "tempat_ibadah"
+      ]
+    },
+    {
+      "destination_id": "DEST053",
+      "name": "Jembatan Merah Surabaya",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST054",
+      "name": "Museum De Javasche Bank (Museum Bank Indonesia Surabaya)",
+      "nulls": [
+        "tempat_ibadah"
+      ]
+    },
+    {
+      "destination_id": "DEST055",
+      "name": "Kampung Keraton Surabaya (Gapura Kraton Surabaya)",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST056",
+      "name": "Klenteng Sanggar Agung",
+      "nulls": [
+        "akses_kursi_roda",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST057",
+      "name": "Museum Kesehatan Dr. Adhyatma, MPH",
+      "nulls": [
+        "akses_kursi_roda",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST058",
+      "name": "Monumen Jalesveva Jayamahe",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST059",
+      "name": "Patung Sura dan Buaya",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST060",
+      "name": "Pantai Ria Kenjeran",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST061",
+      "name": "Waterpark Kenjeran Surabaya",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST062",
+      "name": "Balai Kota Surabaya (Taman Surya)",
+      "nulls": [
+        "tempat_ibadah"
+      ]
+    },
+    {
+      "destination_id": "DEST063",
+      "name": "Patung Buddha Empat Rupa",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST064",
+      "name": "Monumen Bambu Runcing Surabaya",
+      "nulls": [
+        "tempat_ibadah",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST065",
+      "name": "House of Sampoerna",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST067",
+      "name": "Taman Hiburan Rakyat",
+      "nulls": [
+        "akses_kursi_roda",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST068",
+      "name": "Taman Mundu",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST069",
+      "name": "Taman Bungkul",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST070",
+      "name": "Taman Flora Bratang Surabaya",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST071",
+      "name": "Gereja Katolik Kelahiran Santa Perawan Maria (Kepanjen)",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST073",
+      "name": "Kampung Jelita (Jepang Bali Kita)",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST074",
+      "name": "Kampung Lawas Maspati",
+      "nulls": [
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST075",
+      "name": "Kampung Wisata Pecinan Kapasan Dalam (Kampung Kungfu)",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST076",
+      "name": "Desa Wisata Peneleh Heritage (Kampung Lawang Seketeng)",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST077",
+      "name": "Masjid Jami' Peneleh",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST078",
+      "name": "Makam Belanda Peneleh (Makam Eropa Peneleh)",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "ramah_anak",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST079",
+      "name": "Langgar Dukur Kayu 1893 (Langgar Dukur Peneleh)",
+      "nulls": [
+        "akses_kursi_roda",
+        "toilet_disabilitas"
+      ]
+    },
+    {
+      "destination_id": "DEST080",
+      "name": "Sumur Jobong (Sumur Majapahit Peneleh)",
+      "nulls": [
+        "akses_kursi_roda",
+        "tempat_ibadah",
+        "toilet_disabilitas"
+      ]
+    }
+  ],
+  "schedule_summary": {
+    "basis": {
+      "jam_buka_gmaps_slot_per_entitas": 1284,
+      "tutup_permanen_terkonfirmasi": 4,
+      "terverifikasi_gmaps_dan_kumparan_slot_90_menit": 7,
+      "terverifikasi_gmaps_dan_jadesta_slot_90_menit": 23,
+      "terverifikasi_gmaps_kumparan_dan_jadesta_slot_90_menit": 7,
+      "terverifikasi_idntimes_jatimprov_dan_gmaps_slot_90_menit": 10,
+      "terverifikasi_detik_2025_slot_90_menit": 31,
+      "terverifikasi_idntimes_ketik_dan_gmaps_slot_90_menit": 6,
+      "terverifikasi_gmaps_dan_idntimes_slot_90_menit": 6
+    },
+    "status": {
+      "open": 1364,
+      "closed": 14
+    },
+    "no_date_and_no_day_of_week": 575,
+    "no_date_day_of_week_counts": {
+      "null": 575
+    },
+    "min_per_destination": 1,
+    "max_per_destination": 193,
+    "valid_from_values": [
+      "2026-12-01"
+    ]
+  },
+  "tariff_summary": {
+    "null_amount": 4,
+    "zero_amount": 37,
+    "generic_without_date_or_weekday": 50,
+    "null_tariff_ids": [
+      "TAR_DEST049_WNI_UMUM",
+      "TAR_DEST057_WNI_UMUM",
+      "TAR_DEST065_WNI_UMUM",
+      "TAR_DEST067_WNI_UMUM"
+    ],
+    "zero_tariff_count": 37,
+    "min_per_destination": 1,
+    "max_per_destination": 7
+  },
+  "travel_time_summary": {
+    "total": 10100,
+    "status": {
+      "estimated": 10100
+    },
+    "min_duration": 0,
+    "max_duration": 39,
+    "zero_duration_pairs": [
+      {
+        "id": "TT_OSRM_mobil_LOC057_LOC064",
+        "origin_id": "LOC057",
+        "destination_id": "LOC064",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 0,
+        "source_ids": [
+          "SRC_OSRM_JADESTA_20261213"
+        ]
+      },
+      {
+        "id": "TT_OSRM_mobil_LOC064_LOC057",
+        "origin_id": "LOC064",
+        "destination_id": "LOC057",
+        "mode": "mobil",
+        "status": "estimated",
+        "duration_min": 0,
+        "source_ids": [
+          "SRC_OSRM_JADESTA_20261213"
+        ]
+      }
+    ]
+  },
+  "locations_summary": {
+    "new_locations": 70,
+    "access_point_verified": {
+      "false": 50,
+      "null": 20
+    },
+    "hub_outside_or_boundary": [
+      {
+        "location_id": "LOC096",
+        "name": "Terminal Purabaya (Bungurasih)",
+        "latitude": -7.350692,
+        "longitude": 112.724379
+      },
+      {
+        "location_id": "LOC097",
+        "name": "Bandara Internasional Juanda (Terminal 1)",
+        "latitude": -7.379831,
+        "longitude": 112.786853
+      }
+    ]
+  },
+  "sources_summary": {
+    "sources_without_local_file": [
+      "SRC001",
+      "SRC003",
+      "SRC004",
+      "SRC005",
+      "SRC006",
+      "SRC007",
+      "SRC008",
+      "SRC009",
+      "SRC_OSRM_20261130T142528484874",
+      "SRC_ASUMSI_SLOT_KULINER_20261205",
+      "SRC_ASUMSI_TARIF_KULINER_20261205",
+      "SRC_OSRM_KULINER_20261205",
+      "SRC_KEBIJAKAN_SLOT_DURASI_20261213",
+      "SRC_OSRM_CSV_20261213",
+      "SRC_OSRM_JADESTA_20261213",
+      "SRC_HUB_LOKASI_SURABAYA_20261214",
+      "SRC_OSRM_HUB_20261214",
+      "SRC_ASUMSI_TUNAI_KULINER_20261213",
+      "SRC_CATATAN_PENGGUNA_KAZA_20261213",
+      "SRC_DETIK_SSCT_20261213",
+      "SRC_RADAR_KALIMAS_20261213"
+    ],
+    "sources_with_local_file_without_metadata": [
+      "SRC002",
+      "SRC_OSRM_20261130T180538110558",
+      "SRC_OSRM_20261130T183217010227",
+      "SRC_MAPS_JAMBOREE_20261201",
+      "SRC_OSRM_20261130T191426347171",
+      "SRC_GMAPS_AUDIT_BATCH1_20261213",
+      "SRC_GMAPS_SHOT_BATCH1_20261213",
+      "SRC_GMAPS_AUDIT_BATCH2_20261213",
+      "SRC_GMAPS_SHOT_BATCH2_20261213",
+      "SRC_GMAPS_AUDIT_BATCH3_20261213",
+      "SRC_GMAPS_SHOT_BATCH3_20261213",
+      "SRC_GMAPS_AUDIT_BATCH4_20261213",
+      "SRC_GMAPS_SHOT_BATCH4_20261213",
+      "SRC_JADESTA_SHOT_20261213",
+      "SRC_GMAPS_SHOT_JADESTA_20261213",
+      "SRC_GMAPS_AUDIT_JADESTA_20261213"
+    ],
+    "missing_verification_report_paths": [],
+    "snapshot_unavailable": [
+      "SRC_HUB_LOKASI_SURABAYA_20261214"
+    ],
+    "new_destination_source_count_min": 2,
+    "new_destination_source_count_max": 6,
+    "superseded_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261214",
+    "active_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261215",
+    "hub_osrm_source": "SRC_OSRM_HUB_LOC097_20261215"
+  },
+  "fixes_applied": {
+    "deduplicated_schedule_source_ids": 1640
+  },
+  "findings": [
+    {
+      "severity": "resolved",
+      "finding": "Bukti 20 lokasi hub sudah diambil dari OSM Nominatim dan LOC097 diperbarui ke koordinat Terminal 1 OSM.",
+      "impact": "200 travel time terkait LOC097 dihitung ulang via OSRM; sumber baru SRC_HUB_LOKASI_SURABAYA_20261215 dan SRC_OSRM_HUB_LOC097_20261215."
+    },
+    {
+      "severity": "resolved",
+      "finding": "Status pembayaran 4 destinasi tutup permanen diset payment_methods_complete=null.",
+      "impact": "Daftar kosong tidak lagi diklaim lengkap."
+    },
+    {
+      "severity": "resolved",
+      "finding": "Path arsip laporan CSV/Jadesta sudah ditandai null dengan catatan file tidak tersedia.",
+      "impact": "Tidak ada lagi path menggantung yang terlihat seperti file ada."
+    },
+    {
+      "severity": "resolved",
+      "finding": "Durasi laporan CSV sudah dilengkapi active_request_duration_min/basis.",
+      "impact": "Perbedaan DEST004/010/011/013 terdokumentasi eksplisit."
+    },
+    {
+      "severity": "mitigated",
+      "finding": "18 destinasi tetap memakai estimasi awal 90 menit, tetapi sudah dilabeli estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau.",
+      "impact": "Bukan fakta terverifikasi; perlu sumber bila ingin diangkat."
+    },
+    {
+      "severity": "mitigated",
+      "finding": "575 jadwal harian dan 50 tarif generik didokumentasikan lewat metadata schedule_interpretation dan tariff_interval_interpretation.",
+      "impact": "Asumsi harian/umum tercatat; bukan jadwal/tarif resmi per hari."
+    },
+    {
+      "severity": "resolved",
+      "finding": "1.640 duplicate source_ids pada jadwal sudah dideduplikasi.",
+      "impact": "Tidak ada duplikat source_ids tersisa."
+    },
+    {
+      "severity": "open-low",
+      "finding": "Dua pasangan travel time LOC057-LOC064 tetap 0 menit.",
+      "impact": "Nilai dibiarkan sebagai hasil OSRM; perlu dicek bila ingin presisi lebih tinggi."
+    },
+    {
+      "severity": "open-low",
+      "finding": "16 source dengan local_file belum punya .metadata.json.",
+      "impact": "Metadata capture belum lengkap untuk sebagian bukti."
+    },
+    {
+      "severity": "open-low",
+      "finding": "LOC096 Terminal Purabaya dan LOC097 Bandara Juanda berada di luar batas administratif Kota Surabaya.",
+      "impact": "Dipertahankan sebagai hub transportasi luar kota; perlu disebut dalam laporan."
+    },
+    {
+      "severity": "open-medium",
+      "finding": "91 dari 200 field fasilitas DEST031-DEST080 masih null.",
+      "impact": "Tetap unknown; bukan false."
+    }
+  ],
+  "duration_report_mismatch": [],
+  "hub_evidence": {
+    "source_id": "SRC_HUB_LOKASI_SURABAYA_20261215",
+    "file": "raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json",
+    "retrieved_at": "2026-12-15T04:00:37+07:00",
+    "hubs_verified": 20,
+    "distance_km": {
+      "LOC082": 0.091,
+      "LOC083": 0.033,
+      "LOC084": 0.154,
+      "LOC085": 0.033,
+      "LOC086": 0.147,
+      "LOC087": 0.068,
+      "LOC088": 0.131,
+      "LOC089": 0.27,
+      "LOC090": 0.342,
+      "LOC091": 0.363,
+      "LOC092": 0.141,
+      "LOC093": 0.132,
+      "LOC094": 0.143,
+      "LOC095": 0.02,
+      "LOC096": 0.04,
+      "LOC097": 0.0,
+      "LOC098": 0.037,
+      "LOC099": 0.101,
+      "LOC100": 0.031,
+      "LOC101": 0.113
+    },
+    "max_distance_km": 0.363,
+    "discrepancy_over_0_5_km": [],
+    "note": "Koordinat lama tidak diubah; selisih terhadap kandidat OSM terdekat dicatat untuk ditinjau.",
+    "loc097_update": {
+      "old": {
+        "latitude": -7.379831,
+        "longitude": 112.786853
+      },
+      "new": {
+        "latitude": -7.3746748,
+        "longitude": 112.7941457
+      },
+      "travel_times_recomputed": 200,
+      "osrm_source": "SRC_OSRM_HUB_LOC097_20261215"
+    }
+  },
+  "report_paths_status": "fixed: old_snapshot/archive_folder diset null dengan note"
+}

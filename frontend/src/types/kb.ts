@@ -104,6 +104,7 @@ export interface KBMetadataResponse {
   metadata: {
     updated_at?: string
     verified_period?: { from?: string; until?: string }
+    schedule_window?: { from?: string; to?: string; days?: number; crawled_at?: string }
     notes?: string
     [key: string]: unknown
   }

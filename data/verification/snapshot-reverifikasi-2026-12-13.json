@@ -1,0 +1,259 @@
+{
+  "report_id": "snapshot-reverifikasi-2026-12-13",
+  "checked_at": "2026-12-13",
+  "method": "Ambil ulang halaman web dengan curl/browser, tangkapan Google Maps melalui browser, PDF DLU dari sesi browser pengguna, hash SHA-256 file baru, dan pemeriksaan teks yang terlihat.",
+  "summary": {
+    "sources_rechecked": 29,
+    "recaptured": 29,
+    "still_unavailable": 0,
+    "claims_supported": 27,
+    "claims_set_null": 2,
+    "claims_needing_review": 0
+  },
+  "sources": [
+    {
+      "id": "SRC_GMAPS_DEST001_DEST002_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST001_DEST002_about_2026-12-13.png",
+      "sha256": "0b04b1b9e764ecc292e0af7bdae04aa5e5f09edb7f20a29ce44518997ab20040",
+      "view": "about",
+      "supported": true,
+      "note": "Tab About menampilkan parkir, pintu masuk, dan toilet akses kursi roda."
+    },
+    {
+      "id": "SRC_GMAPS_DEST001_DEST002_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST001_DEST002_mushola_review_2026-12-13.png",
+      "sha256": "500fe77727702e207ce3b2fac7b731c59895052632cd7b188575772893844791",
+      "view": "reviews_search",
+      "supported": true,
+      "note": "Screenshot pengguna: pencarian \"mushala\" dan review Dimas Ayuna menyebut mushala.",
+      "supplementary_snapshot": {
+        "local_file": "raw/GMAPS_DEST001_DEST002_about_user_2026-12-13.png",
+        "sha256": "1258be9360a6730ab3dac0512938d13f8c37a0c3e341e9c4ab24d34b24a1c3a9",
+        "note": "Bagian Tentang juga menampilkan \"Cocok untuk anak-anak\"."
+      }
+    },
+    {
+      "id": "SRC_GMAPS_DEST003_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST003_about_user_2026-12-13.png",
+      "sha256": "9075e453bd960802fc2d01bbc382b4cb3546b16ca4f16d8b835c3243307bc56b",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan aksesibilitas dan 'Cocok untuk anak-anak'."
+    },
+    {
+      "id": "SRC_GMAPS_DEST003_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST003_mushola_2026-12-13.png",
+      "sha256": "d0fffd56fd9edbf5552bf70ed4966c9aaedd48f3635c4998e7d9fa5618a6fa13",
+      "view": "reviews",
+      "supported": true,
+      "note": "Chip Prayer room dan review khanz deaila terlihat."
+    },
+    {
+      "id": "SRC_GMAPS_DEST005_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST005_about_user_2026-12-13.png",
+      "sha256": "e8bacbd1984d0928c764d61b8289b54b4b9cfadebcbf0ad0596f7933da7a0b34",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan toilet kursi roda dan 'Cocok untuk anak-anak'."
+    },
+    {
+      "id": "SRC_GMAPS_DEST005_ANAK_20261205",
+      "file": "raw/GMAPS_DEST005_about_user_2026-12-13.png",
+      "sha256": "e8bacbd1984d0928c764d61b8289b54b4b9cfadebcbf0ad0596f7933da7a0b34",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Cocok untuk anak-anak'; review spesifik tetap disimpan sebagai bukti tambahan."
+    },
+    {
+      "id": "SRC_GMAPS_DEST006_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST006_about_2026-12-13.png",
+      "sha256": "83c829f55bb61b4c66adf524a2ce770141bf04651eaffefa3ba84fdecdd6b89c",
+      "view": "about",
+      "supported": true,
+      "note": "Parkir, pintu masuk, dan toilet akses kursi roda terlihat."
+    },
+    {
+      "id": "SRC_GMAPS_DEST006_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST006_mushola_2026-12-13.png",
+      "sha256": "9ae94e33ec10ece5f1dc58a0f4eb238f8a818c2f79c6d996bfc702b38e644d5e",
+      "view": "reviews",
+      "supported": true,
+      "note": "Chip prayer room 25 terlihat."
+    },
+    {
+      "id": "SRC_GMAPS_DEST006_RAMAH_ANAK_20261205",
+      "file": "raw/GMAPS_DEST006_about_user_2026-12-13.png",
+      "sha256": "3436b10c2326f448e133c6c779eea4457ae50e5b6255a8e7fb7c3ab7ba301fd1",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Ramah keluarga' dan 'Cocok untuk anak-anak'."
+    },
+    {
+      "id": "SRC_GMAPS_DEST007_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST007_about_2026-12-13.png",
+      "sha256": "3636c7ad5e1675992750393aadfe851941a1056f3a52d4be4e5e2bf99483ec2e",
+      "view": "about",
+      "supported": true,
+      "note": "Hanya toilet akses kursi roda yang tercantum, sesuai catatan."
+    },
+    {
+      "id": "SRC_GMAPS_DEST008_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST008_about_user_2026-12-13.png",
+      "sha256": "847813ec9d63f3e12bcfc4bf7c3b283f3ee8d97a8186f5b00ee09f36b5426fce",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Ramah keluarga', 'Cocok untuk anak-anak', dan status kursi roda."
+    },
+    {
+      "id": "SRC_GMAPS_DEST008_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST008_mushola_2026-12-13.png",
+      "sha256": "e05db7c11e4f1464cb27a442f37579119426172407dbcb769e99874ac509c7f6",
+      "view": "reviews",
+      "supported": true,
+      "note": "Chip prayer room 2 terlihat."
+    },
+    {
+      "id": "SRC_GMAPS_DEST009_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST009_about_2026-12-13.png",
+      "sha256": "707cf1d1f21fa76f3a4d15d4abe245ea5b0ad21453da6f03d6e75fd16336665d",
+      "view": "about",
+      "supported": true,
+      "note": "Tidak ada tempat ibadah yang tercantum; hanya toilet akses kursi roda."
+    },
+    {
+      "id": "SRC_GMAPS_DEST010_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST010_about_user_2026-12-13.png",
+      "sha256": "fc531af180823633369127c2bf2465093ba652ed50ec7b098b9d588d06b1610e",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Cocok untuk anak-anak' dan 'Taman bermain'."
+    },
+    {
+      "id": "SRC_GMAPS_DEST010_MASJID_20261205",
+      "file": "raw/GMAPS_DEST010_masjid_2026-12-13.png",
+      "sha256": "7545e6cf93ae2fc820a7ba19f0911ebf993d600de5646c4c5eb886270d2f0e92",
+      "view": "overview",
+      "supported": true,
+      "note": "Overview mencantumkan Masjid As Sakinah Alun Alun Surabaya."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_KALIMAS_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST011_kalimas_about_user_2026-12-13.png",
+      "sha256": "762ef038e1f6e0e25371488e1422e4b9519d12e4846f42f8061a4ffa22e60064",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Cocok untuk anak-anak', 'Taman bermain', dan pintu masuk kursi roda."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_KALIMAS_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST011_kalimas_mushola_2026-12-13.png",
+      "sha256": "1067ee4c5874b54243e2fc152d5646f6171b18da856f150449621745991eaa32",
+      "view": "reviews",
+      "supported": false,
+      "note": "Tidak ada mushala di perahu Kalimas; DEST011.tempat_ibadah diturunkan menjadi null.",
+      "outcome": "null"
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_TAMAN_PRESTASI_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST011_taman_prestasi_about_user_2026-12-13.png",
+      "sha256": "26dd5b2be86c78ddbaca23bad93d2be3c97f32f05ce36948b02f77be8ed6d082",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Cocok untuk anak-anak', 'Taman bermain', 'Ayunan', dan 'Perosotan'."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_TAMAN_PRESTASI_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST011_taman_prestasi_mushola_2026-12-13.png",
+      "sha256": "ec780a12607097ff9148a03901aa2322f560482baea91c7a16259b01068e75b5",
+      "view": "reviews",
+      "supported": true,
+      "note": "Chip prayer room 52 terlihat."
+    },
+    {
+      "id": "SRC_GMAPS_DEST012_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST012_about_user_2026-12-13.png",
+      "sha256": "832febc82f7848294bb33dcf54a93d0e725c3d0961c8906b5f238637aef43868",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Cocok untuk anak-anak' dan status parkir kursi roda."
+    },
+    {
+      "id": "SRC_GMAPS_DEST012_KIDS_20261205",
+      "file": "raw/GMAPS_DEST012_about_user_2026-12-13.png",
+      "sha256": "832febc82f7848294bb33dcf54a93d0e725c3d0961c8906b5f238637aef43868",
+      "view": "about_user",
+      "supported": true,
+      "note": "Screenshot pengguna 13 Desember 2026: tab Tentang menampilkan 'Cocok untuk anak-anak'; review spesifik tetap disimpan sebagai bukti tambahan."
+    },
+    {
+      "id": "SRC_GMAPS_DEST013_ABOUT_20261205",
+      "file": "raw/GMAPS_DEST013_about_2026-12-13.png",
+      "sha256": "8bd7a51489fff8d9f31c8faeb87b97fd90fb6aee12a307f167cd4be7ca090f83",
+      "view": "about",
+      "supported": true,
+      "note": "Pintu masuk dan toilet akses kursi roda terlihat."
+    },
+    {
+      "id": "SRC_GMAPS_DEST013_MUSHOLA_20261205",
+      "file": "raw/GMAPS_DEST013_mushola_2026-12-13.png",
+      "sha256": "f0cd30e9a4a88b499e62fb4fb9d0dbc0adc3d69ee981af80d8f1e85dd3eea34a",
+      "view": "reviews",
+      "supported": false,
+      "note": "Belum ada informasi terverifikasi; DEST013.tempat_ibadah diturunkan menjadi null.",
+      "outcome": "null"
+    },
+    {
+      "id": "SRC_GMAPS_DEST013_OUTDOOR_20261205",
+      "file": "raw/GMAPS_DEST013_overview_outdoor_2026-12-13.png",
+      "sha256": "55c1ccc253d128a0ebf8b01be42dd9529150d6171817a4c1104342a28555a98f",
+      "view": "overview",
+      "supported": true,
+      "note": "Overview menampilkan kolam renang dan area bermain terbuka."
+    },
+    {
+      "id": "SRC_KEMENPAR_KULINER_20261205",
+      "file": "raw/SRC_KEMENPAR_KULINER_2026-12-13.html",
+      "sha256": "162dc02a15bfaac292246caa4b29d42953901aad4ba3e51c4f57c1c46e66f14e",
+      "view": "html",
+      "supported": true,
+      "note": "Halaman resmi Kemenpar diambil ulang; judul dan isi 8 kuliner khas Surabaya cocok."
+    },
+    {
+      "id": "SRC_DISCOVERASR_KULINER_20261205",
+      "file": "raw/SRC_DISCOVERASR_KULINER_2026-12-13.html",
+      "sha256": "3af3b6e620cff1e4575e06c21a1acd08f874e3f2517c0fdf84320b0c44600815",
+      "view": "html",
+      "supported": true,
+      "note": "HTML dari sesi pengguna; nilai kunci klien dihapus (redacted); judul dan isi kuliner terlihat."
+    },
+    {
+      "id": "SRC_TRAVELOKA_KULINER_20261205",
+      "file": "raw/SRC_TRAVELOKA_KULINER_2026-12-13.png",
+      "sha256": "619c84f76c9865994f4ff189eb3cd0d2a0175f29b1fe20ef02b82bd7b5caa61b",
+      "view": "full_page",
+      "supported": true,
+      "note": "Screenshot halaman penuh Traveloka 13 Desember 2026; 10 makanan viral beserta nama tempat dan kisaran harga terlihat."
+    },
+    {
+      "id": "SRC_TRAVELOKA_KULINER_TEXT_20261205",
+      "file": "raw/SRC_TRAVELOKA_KULINER_2026-12-13.json",
+      "sha256": "223bf0451d7a6e2ef91b765751ca7ecd564ab3f42a40ac683fa85940fba496a0",
+      "view": "dom_text",
+      "supported": true,
+      "note": "Ekstraksi teks Traveloka 13 Desember 2026; 10 makanan viral dan kisaran harga tercantum."
+    },
+    {
+      "id": "SRC_DLU_KULINER_20261205",
+      "file": "raw/SRC_DLU_KULINER_2026-12-13.html",
+      "sha256": "664be10e3cc59988a2796d3e6c6df79be6626d1fa10c758aee6c71e5eecec6fd",
+      "view": "html_simpan_pengguna",
+      "supported": true,
+      "note": "HTML dari sesi pengguna; judul dan 15 tempat kuliner terlihat.",
+      "supplementary_snapshot": {
+        "local_file": "raw/SRC_DLU_KULINER_2026-12-13.pdf",
+        "sha256": "b9a81202db2bb2d07a6cd0b9d32c4d93bbec2bd6e81ccdffabf3ce4967b6dc20",
+        "note": "PDF 20 halaman dari sesi browser pengguna."
+      }
+    }
+  ]
+}

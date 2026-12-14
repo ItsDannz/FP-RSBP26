@@ -1,0 +1,286 @@
+{
+  "report_id": "snapshot-availability-2026-12-13",
+  "checked_at": "2026-12-13",
+  "scope": "Sumber pada data/kb-nyata.json yang mencantumkan local_file tetapi filenya tidak ditemukan di data/raw. Pemeriksaan origin/main memakai git ls-tree -r --name-only origin/main.",
+  "summary": {
+    "sources_with_local_file_before_audit": 253,
+    "missing_local_snapshots": 29,
+    "missing_present_on_origin_main": 0,
+    "missing_absent_on_origin_main": 29,
+    "web_snapshots": 5,
+    "google_maps_screenshots": 24
+  },
+  "policy": {
+    "local_file_removed": true,
+    "sha256_removed": true,
+    "url_and_retrieved_at_retained": true,
+    "verification_status": "perlu_verifikasi_ulang",
+    "snapshot_status": "tidak_tersedia",
+    "note": "Klaim snapshot dipindahkan ke laporan ini agar tidak hilang. Nilai fakta tidak diubah; bukti lokal untuk sumber tersebut harus dicari atau diverifikasi ulang."
+  },
+  "sources": [
+    {
+      "id": "SRC_KEMENPAR_KULINER_20261205",
+      "local_file": "raw/SRC_KEMENPAR_KULINER_2026-12-05.html",
+      "sha256": "162dc02a15bfaac292246caa4b29d42953901aad4ba3e51c4f57c1c46e66f14e",
+      "url": "https://kemenpar.go.id/berita/8-kuliner-khas-surabaya-yang-wajib-dicoba-saat-berkunjung-ke-kota-pahlawan",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "terverifikasi_halaman_resmi",
+      "reason": "Snapshot web tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_DLU_KULINER_20261205",
+      "local_file": "raw/SRC_DLU_KULINER_2026-12-05.html",
+      "sha256": "649070a786ec5c98c84c68d0273f2d1d5a6055550d62cfac51d6040041c9d229",
+      "url": "https://dlu.co.id/event-promotion/wisata-kuliner-surabaya-yang-wajib-dicoba/",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "arsip_html_pengguna",
+      "reason": "Snapshot web tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_TRAVELOKA_KULINER_20261205",
+      "local_file": "raw/SRC_TRAVELOKA_KULINER_2026-12-05.png",
+      "sha256": "54e572cf7c2454fc64694f7dde61641ba74c9bea7fea190e8a7f0b6437a239d6",
+      "url": "https://www.traveloka.com/id-id/explore/culinary/makanan-viral-di-surabaya-terbaru-acc/320098",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_tangkapan_browser",
+      "reason": "Snapshot web tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_TRAVELOKA_KULINER_TEXT_20261205",
+      "local_file": "raw/SRC_TRAVELOKA_KULINER_2026-12-05.json",
+      "sha256": "6e5374825ff97c842537f59a46196bd2132ee6c2e8053ba30205bea3fb207dfc",
+      "url": "https://www.traveloka.com/id-id/explore/culinary/makanan-viral-di-surabaya-terbaru-acc/320098",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_tangkapan_browser",
+      "reason": "Snapshot web tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_DISCOVERASR_KULINER_20261205",
+      "local_file": "raw/SRC_DISCOVERASR_KULINER_2026-12-05.html",
+      "sha256": "cfd86e734049518834064d88872dc750fb0e04456d8e50cff6dbc93bca1d9f8a",
+      "url": "https://www.discoverasr.com/id/destinations/indonesia/surabaya/tiga-belas-wisata-kuliner-malam-di-surabaya",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "terverifikasi_halaman_web",
+      "reason": "Snapshot web tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST001_DEST002_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST001_DEST002_about_2026-12-05.png",
+      "sha256": "0d94a2ce74869cf62a27c26dca06357f8c5b833144d86cd1a46c6b1e5c81784b",
+      "url": "https://www.google.com/maps/place/Monumen+Tugu+Pahlawan+dan+Museum+Sepuluh+Nopember+Surabaya/@-7.2455497,112.7352931,17z/data=!4m7!3m6!1s0x2dd7f93fc001bc5d:0x110e38d8a6c23fbe!8m2!3d-7.245555!4d112.7378627!10e1!16s%2Fg%2F11f01txlq2",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST001_DEST002_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST001_DEST002_mushola_2026-12-05.png",
+      "sha256": "b1a9bff188c4b179c01b87a20837ba3f0ed7987f0daf2b75f6c4bd23447102c9",
+      "url": "https://www.google.com/maps/place/Monumen+Tugu+Pahlawan+dan+Museum+Sepuluh+Nopember+Surabaya/@-7.2455497,112.7352931,17z/data=!4m7!3m6!1s0x2dd7f93fc001bc5d:0x110e38d8a6c23fbe!8m2!3d-7.245555!4d112.7378627!10e1!16s%2Fg%2F11f01txlq2",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST003_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST003_about_2026-12-05.png",
+      "sha256": "c45d43c79f9e5d4b1a54607d6bc8d5a7126706f1cb345ab2f38cffed06b87e38",
+      "url": "https://www.google.com/maps/place/Siola+Surabaya+Museum/@-7.256291,112.735,17z/data=!4m7!3m6!1s0x2dd7f942c75df75b:0xc57e15b6db89588b!8m2!3d-7.2562963!4d112.7375696!10e1!16s%2Fg%2F1pzsyxbxv",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST003_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST003_mushola_2026-12-05.png",
+      "sha256": "c47cd6c7f9eeeec4d6f454f21c36c171c0025d2a9ec2b1dd7b1deff32faccdca",
+      "url": "https://www.google.com/maps/place/Siola+Surabaya+Museum/@-7.256291,112.735,17z/data=!4m7!3m6!1s0x2dd7f942c75df75b:0xc57e15b6db89588b!8m2!3d-7.2562963!4d112.7375696!10e1!16s%2Fg%2F1pzsyxbxv",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST005_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST005_about_2026-12-05.png",
+      "sha256": "940997993a08a9627f592599e6e7a72c06d4f8967d4d76deb6fcc554dc869af9",
+      "url": "https://www.google.com/maps/place/Museum+Dr.+Soetomo/@-7.2507478,112.7354098,17z/data=!4m7!3m6!1s0x2dd7f9410727e011:0x544b9a3d7ee4bfc9!8m2!3d-7.2507478!4d112.7354098!10e1!16s%2Fg%2F1hc94p_jk",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST005_ANAK_20261205",
+      "local_file": "raw/GMAPS_DEST005_anak_2026-12-05.png",
+      "sha256": "2db17209c8e6041e045265fe97ac8ebed8ead07fe779d080e270acc532af122e",
+      "url": "https://www.google.com/maps/place/Museum+Dr.+Soetomo/@-7.2507478,112.7354098,17z/data=!4m7!3m6!1s0x2dd7f9410727e011:0x544b9a3d7ee4bfc9!8m2!3d-7.2507478!4d112.7354098!10e1!16s%2Fg%2F1hc94p_jk",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST006_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST006_about_2026-12-05.png",
+      "sha256": "f0f62fc39c57b6e1cf426f3ef8e355db655021d98b1b65884d02413a8975acf7",
+      "url": "https://www.google.com/maps/place/Museum+Pendidikan+Surabaya/@-7.2561911,112.7429998,17z/data=!4m7!3m6!1s0x2dd7f9308aaf797d:0xde33a60013bfd725!8m2!3d-7.2561911!4d112.7429998!10e1!16s%2Fg%2F11fpsm5l6n",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST006_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST006_mushola_2026-12-05.png",
+      "sha256": "5adca6febd263aab27213c1b7972ed7565ed3dcd74c50736a4f41bdb00c2a32b",
+      "url": "https://www.google.com/maps/place/Museum+Pendidikan+Surabaya/@-7.2561911,112.7429998,17z/data=!4m7!3m6!1s0x2dd7f9308aaf797d:0xde33a60013bfd725!8m2!3d-7.2561911!4d112.7429998!10e1!16s%2Fg%2F11fpsm5l6n",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST006_RAMAH_ANAK_20261205",
+      "local_file": "raw/GMAPS_DEST006_ramah_anak_2026-12-05.png",
+      "sha256": "4a9734fc0fd10c71d2d2fcdfc65f320709a488028c87ee6c60fc9d843cc6ce91",
+      "url": "https://www.google.com/maps/place/Museum+Pendidikan+Surabaya/@-7.2561911,112.7429998,17z/data=!4m7!3m6!1s0x2dd7f9308aaf797d:0xde33a60013bfd725!8m2!3d-7.2561911!4d112.7429998!10e1!16s%2Fg%2F11fpsm5l6n",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST007_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST007_about_2026-12-05.png",
+      "sha256": "d7536cdd57ff620de586b2eb179beab5dd4642867cd0c57dd51711a1ebe8412c",
+      "url": "https://www.google.com/maps/place/Museum+H.+O.+S.+Tjokroaminoto/@-7.2525006,112.7377711,17z/data=!4m7!3m6!1s0x2dd7f9b178b9c013:0x58f9a33cc4dce09e!8m2!3d-7.2525006!4d112.7377711!10e1!16s%2Fg%2F11b6b9tjng",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST008_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST008_about_2026-12-05.png",
+      "sha256": "4c47ad53d7ffef7982973fecc48bca617bba1f9180b28ebe649f5ed622aa312f",
+      "url": "https://www.google.com/maps/place/Rumah+Wafat+Wage+Rudolf+Supratman/@-7.2506301,112.7511999,17z/data=!4m8!3m7!1s0x2dd7f90a58b20643:0x228668e7ab001bd!8m2!3d-7.2506354!4d112.7537695!9m1!1b1!16s%2Fg%2F11fk1jxcqh",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST008_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST008_mushola_2026-12-05.png",
+      "sha256": "4ba3a4210c2da6547c3797b6dbc8f45370629ea119aba5d50e1583e96ee4e822",
+      "url": "https://www.google.com/maps/place/Rumah+Wafat+Wage+Rudolf+Supratman/@-7.2506301,112.7511999,17z/data=!4m8!3m7!1s0x2dd7f90a58b20643:0x228668e7ab001bd!8m2!3d-7.2506354!4d112.7537695!9m1!1b1!16s%2Fg%2F11fk1jxcqh",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST009_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST009_about_2026-12-05.png",
+      "sha256": "1263f9d5b478143b28088a745e0d05bacc40406b502c4bb1540ef302fa9a971e",
+      "url": "https://www.google.com/maps/place/Museum+Olahraga+Surabaya/@-7.2867912,112.7284973,17z/data=!4m8!3m7!1s0x2dd7fb4ee430e3ab:0x79f8833b1326b969!8m2!3d-7.2867965!4d112.7310669!9m1!1b1!16s%2Fg%2F11rfdk4_56",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST010_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST010_about_2026-12-05.png",
+      "sha256": "7f3372a64545837a8dfdded17a320adb4cf6d08d81f1aae366c3819dacaff4ad",
+      "url": "https://www.google.com/maps/place/Alun+-+Alun+Surabaya/@-7.2638268,112.7430721,17z/data=!4m12!1m2!2m1!1sAlun-Alun+Surabaya+Balai+Pemuda!3m8!1s0x2dd7f92cdeef8595:0xd38a95482769b82c!8m2!3d-7.2642809!4d112.7455301!9m1!1b1!16s%2Fg%2F11kn291r80",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST010_MASJID_20261205",
+      "local_file": "raw/GMAPS_DEST010_masjid_2026-12-05.png",
+      "sha256": "7a229a28b9ae8b7e2319c1adba77344e3d18adc429d5bb66b5bbe50fcf5410c3",
+      "url": "https://www.google.com/maps/place/Alun+-+Alun+Surabaya/@-7.2638268,112.7430721,17z/data=!4m12!1m2!2m1!1sAlun-Alun+Surabaya+Balai+Pemuda!3m8!1s0x2dd7f92cdeef8595:0xd38a95482769b82c!8m2!3d-7.2642809!4d112.7455301!9m1!1b1!16s%2Fg%2F11kn291r80",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_KALIMAS_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST011_kalimas_about_2026-12-05.png",
+      "sha256": "512f5182e723548ea3c084d1ddc7659be4cff10733616708fa0ac13e73b283b4",
+      "url": "https://www.google.com/maps/place/Kalimas+Boat+Tour/@-7.2638268,112.7430721,17z/data=!4m10!1m2!2m1!1sWisata+Perahu+Kalimas+Taman+Prestasi+Surabaya!3m6!1s0x2dd7f9b444e7c3e7:0x3edf6db2144b5416!8m2!3d-7.2622758!4d112.743619!16s%2Fg%2F11tp6c2d8w",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_KALIMAS_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST011_kalimas_mushola_2026-12-05.png",
+      "sha256": "72487b28d007a115a0605882db3633988bec850bc22039fded1df8b9f75d0b4a",
+      "url": "https://www.google.com/maps/place/Kalimas+Boat+Tour/@-7.2638268,112.7430721,17z/data=!4m10!1m2!2m1!1sWisata+Perahu+Kalimas+Taman+Prestasi+Surabaya!3m6!1s0x2dd7f9b444e7c3e7:0x3edf6db2144b5416!8m2!3d-7.2622758!4d112.743619!16s%2Fg%2F11tp6c2d8w",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_TAMAN_PRESTASI_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST011_taman_prestasi_about_2026-12-05.png",
+      "sha256": "03c480023541437438084dbc5bc4e5fa76fa05c8e631edfc846df2c92a0a9bc8",
+      "url": "https://www.google.com/maps/place/Taman+Prestasi+Surabaya/@-7.2614722,112.7428284,17z/data=!3m1!4b1!4m10!1m2!2m1!1sWisata+Perahu+Kalimas+Taman+Prestasi+Surabaya!3m6!1s0x2dd7f966cbf14633:0xa3125b26dcc2d9ea!8m2!3d-7.2614722!4d112.7428284!16s%2Fg%2F11bxfw7cgj",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST011_TAMAN_PRESTASI_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST011_taman_prestasi_mushola_2026-12-05.png",
+      "sha256": "809dc98bb10f5b04c95106a55bfe792fba0fc896e46a1e51eb9c5bdc5d6541e8",
+      "url": "https://www.google.com/maps/place/Taman+Prestasi+Surabaya/@-7.2614722,112.7428284,17z/data=!3m1!4b1!4m10!1m2!2m1!1sWisata+Perahu+Kalimas+Taman+Prestasi+Surabaya!3m6!1s0x2dd7f966cbf14633:0xa3125b26dcc2d9ea!8m2!3d-7.2614722!4d112.7428284!16s%2Fg%2F11bxfw7cgj",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST012_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST012_about_2026-12-05.png",
+      "sha256": "9554ac2f1d5f8271ca5e3f23c206bc7f8a75abc74880f0baa3d69a18ecc69df2",
+      "url": "https://www.google.com/maps/place/Tempat+Kelahiran+Soekarno/@-7.250866,112.740653,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f96a3e4608a1:0x8b3eb286ba34d8a4!8m2!3d-7.250866!4d112.740653!16s%2Fg%2F11gdkpggks",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST012_KIDS_20261205",
+      "local_file": "raw/GMAPS_DEST012_review_kids_2026-12-05.png",
+      "sha256": "1284064bb1a5430dbf68947ca29418d01db67a5f7dcc343caa2061a8ff547e2e",
+      "url": "https://www.google.com/maps/place/Tempat+Kelahiran+Soekarno/@-7.250866,112.740653,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f96a3e4608a1:0x8b3eb286ba34d8a4!8m2!3d-7.250866!4d112.740653!16s%2Fg%2F11gdkpggks",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST013_ABOUT_20261205",
+      "local_file": "raw/GMAPS_DEST013_about_2026-12-05.png",
+      "sha256": "6620e1ef368020395e5538f1affa478ee5d3cb8c58179caf4d1ba757db680e41",
+      "url": "https://www.google.com/maps/place/Jambangan+Swimming+Pool/@-7.3198122,112.7187174,17z/data=!4m8!3m7!1s0x2dd7fb0490ad93cb:0xa8afdc482d85f157!8m2!3d-7.3198122!4d112.7187174!9m1!1b1!16s%2Fg%2F11j91p6fqh",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST013_MUSHOLA_20261205",
+      "local_file": "raw/GMAPS_DEST013_mushola_2026-12-05.png",
+      "sha256": "fbf7a91d08a890d71f5eb63257768024940efb1b736bb83f4da7e6000d4fecf0",
+      "url": "https://www.google.com/maps/place/Jambangan+Swimming+Pool/@-7.3198122,112.7187174,17z/data=!4m8!3m7!1s0x2dd7fb0490ad93cb:0xa8afdc482d85f157!8m2!3d-7.3198122!4d112.7187174!9m1!1b1!16s%2Fg%2F11j91p6fqh",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    },
+    {
+      "id": "SRC_GMAPS_DEST013_OUTDOOR_20261205",
+      "local_file": "raw/GMAPS_DEST013_overview_outdoor_2026-12-05.png",
+      "sha256": "17c8bbfeeb9ce90c68dba01e7cca307a33957f43778ae55d228646af17827f57",
+      "url": "https://www.google.com/maps/place/Jambangan+Swimming+Pool/@-7.3198122,112.7187174,17z/data=!4m8!3m7!1s0x2dd7fb0490ad93cb:0xa8afdc482d85f157!8m2!3d-7.3198122!4d112.7187174!9m1!1b1!16s%2Fg%2F11j91p6fqh",
+      "retrieved_at": "2026-12-05",
+      "previous_verification_status": "bukti_screenshot_gmaps",
+      "reason": "Screenshot Google Maps tidak ditemukan di data/raw dan tidak ada di origin/main."
+    }
+  ],
+  "superseded_by": "snapshot-reverifikasi-2026-12-13.json",
+  "superseded_note": "Sebagian besar snapshot telah diambil ulang pada 13 Desember 2026; laporan ini dipertahankan sebagai riwayat audit."
+}

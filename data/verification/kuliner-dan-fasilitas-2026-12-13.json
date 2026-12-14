@@ -1,0 +1,382 @@
+{
+  "report_id": "kuliner-dan-fasilitas-2026-12-13",
+  "checked_at": "2026-12-13",
+  "scope": "17 destinasi kuliner DEST014-DEST030: jadwal, tarif, fasilitas, pembayaran, dan sumber.",
+  "summary": {
+    "destinations": 17,
+    "schedules": 119,
+    "schedules_open": 118,
+    "schedules_closed": 1,
+    "tariffs": 51,
+    "tariffs_zero": 51,
+    "tariffs_null": 0,
+    "facility_fields": 66,
+    "facility_fields_null": 20,
+    "payment_incomplete": 9,
+    "payment_methods_incomplete": 9
+  },
+  "destinations": [
+    {
+      "id": "DEST014",
+      "name": "Soto Ayam Lamongan CAK HAR",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_TRAVELOKA_KULINER_20261205",
+        "SRC_DLU_KULINER_20261205",
+        "SRC_GMAPS_DEST014_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST014_ABOUT_BOT_20261205",
+        "SRC_GMAPS_DEST014_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_debit"
+      ]
+    },
+    {
+      "id": "DEST015",
+      "name": "Nasi Cumi Pasar Atom Ibu Atun",
+      "setting": "outdoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_TRAVELOKA_KULINER_20261205",
+        "SRC_DLU_KULINER_20261205",
+        "SRC_DISCOVERASR_KULINER_20261205",
+        "SRC_GMAPS_DEST015_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST015_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST016",
+      "name": "Rawon Kalkulator",
+      "setting": "outdoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_TRAVELOKA_KULINER_20261205",
+        "SRC_DISCOVERASR_KULINER_20261205",
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST016_ABOUT_20261205",
+        "SRC_GMAPS_DEST016_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST017",
+      "name": "Rawon Setan - Embong Malang",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DLU_KULINER_20261205",
+        "SRC_DISCOVERASR_KULINER_20261205",
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST017_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST017_ABOUT_BOT_20261205",
+        "SRC_GMAPS_DEST017_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_debit"
+      ]
+    },
+    {
+      "id": "DEST018",
+      "name": "Sego Sambel Mak Yeye",
+      "setting": "outdoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_TRAVELOKA_KULINER_20261205",
+        "SRC_DLU_KULINER_20261205",
+        "SRC_DISCOVERASR_KULINER_20261205",
+        "SRC_GMAPS_DEST018_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST018_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "qris"
+      ]
+    },
+    {
+      "id": "DEST019",
+      "name": "Bebek Sinjay Kaza Mall",
+      "setting": "indoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_TRAVELOKA_KULINER_20261205",
+        "SRC_DLU_KULINER_20261205",
+        "SRC_GMAPS_DEST019_RINGKASAN_20261205",
+        "SRC_GMAPS_DEST019_ULASAN_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST020",
+      "name": "Sate Kelopo Ondomohen Bu Asih",
+      "setting": "indoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DLU_KULINER_20261205",
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST020_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST020_ABOUT_BOT_20261205",
+        "SRC_GMAPS_DEST020_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST021",
+      "name": "LONTONG BALAP PAK GENDUT PKL SURABAYA",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DLU_KULINER_20261205",
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST021_HOURS_20261205",
+        "SRC_GMAPS_DEST021_ABOUT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST022",
+      "name": "Rujak Cingur Delta (Kayoon)",
+      "setting": "indoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DLU_KULINER_20261205",
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST022_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST022_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST023",
+      "name": "Depot Bu Rudy Dharmahusada",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DLU_KULINER_20261205",
+        "SRC_GMAPS_DEST023_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST023_ABOUT_BOT_20261205",
+        "SRC_GMAPS_DEST023_MUSHOLA_20261205",
+        "SRC_GMAPS_DEST023_KURSI_RODA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_kredit",
+        "kartu_debit",
+        "qris",
+        "nfc"
+      ]
+    },
+    {
+      "id": "DEST024",
+      "name": "Zangrandi Ice Cream - Yos Sudarso",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DLU_KULINER_20261205",
+        "SRC_GMAPS_DEST024_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST024_ABOUT_BOT_20261205",
+        "SRC_GMAPS_DEST024_MUSHOLA_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "kartu_kredit",
+        "kartu_debit",
+        "qris",
+        "nfc"
+      ]
+    },
+    {
+      "id": "DEST025",
+      "name": "Bebek Goreng Purnama \"Asli\"",
+      "setting": "outdoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_TRAVELOKA_KULINER_20261205",
+        "SRC_GMAPS_DEST025_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST025_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST026",
+      "name": "Tahu Telor \"Pak Jayen\"",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST026_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST026_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST027",
+      "name": "Tahu Campur H. ABD. Mahfud Asli Kalasan",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST027_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST027_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai",
+        "qris",
+        "nfc"
+      ]
+    },
+    {
+      "id": "DEST028",
+      "name": "Lontong Kupang Bu Wito",
+      "setting": "indoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST028_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST028_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST029",
+      "name": "Semanggi Dempo",
+      "setting": "mixed",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_KEMENPAR_KULINER_20261205",
+        "SRC_GMAPS_DEST029_ABOUT_TOP_20261205",
+        "SRC_GMAPS_DEST029_ABOUT_MID_20261205",
+        "SRC_GMAPS_DEST029_ABOUT_BOT_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    },
+    {
+      "id": "DEST030",
+      "name": "Sop Buntut Gelora Pancasila & Ayam Bebek Rindu",
+      "setting": "indoor",
+      "schedules": 7,
+      "tariffs": 3,
+      "source_ids": [
+        "SRC_DISCOVERASR_KULINER_20261205",
+        "SRC_GMAPS_DEST030_ABOUT_20261205",
+        "SRC_GMAPS_DEST030_SUASANA_20261205"
+      ],
+      "payment_methods": [
+        "tunai"
+      ]
+    }
+  ],
+  "source_families": {
+    "artikel_web": [
+      "SRC_KEMENPAR_KULINER_20261205",
+      "SRC_DLU_KULINER_20261205",
+      "SRC_TRAVELOKA_KULINER_20261205",
+      "SRC_TRAVELOKA_KULINER_TEXT_20261205",
+      "SRC_DISCOVERASR_KULINER_20261205",
+      "SRC_NAGANTOUR_SEGO_SAMBEL_20261213"
+    ],
+    "google_maps": [
+      "SRC_GMAPS_DEST014_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST014_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST014_MUSHOLA_20261205",
+      "SRC_GMAPS_DEST015_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST015_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST016_ABOUT_20261205",
+      "SRC_GMAPS_DEST016_MUSHOLA_20261205",
+      "SRC_GMAPS_DEST017_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST017_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST017_MUSHOLA_20261205",
+      "SRC_GMAPS_DEST018_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST018_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST019_RINGKASAN_20261205",
+      "SRC_GMAPS_DEST019_ULASAN_20261205",
+      "SRC_GMAPS_DEST020_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST020_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST020_MUSHOLA_20261205",
+      "SRC_GMAPS_DEST021_ABOUT_20261205",
+      "SRC_GMAPS_DEST021_HOURS_20261205",
+      "SRC_GMAPS_DEST022_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST022_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST023_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST023_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST023_KURSI_RODA_20261205",
+      "SRC_GMAPS_DEST023_MUSHOLA_20261205",
+      "SRC_GMAPS_DEST024_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST024_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST024_MUSHOLA_20261205",
+      "SRC_GMAPS_DEST025_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST025_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST026_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST026_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST027_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST027_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST028_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST028_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST029_ABOUT_BOT_20261205",
+      "SRC_GMAPS_DEST029_ABOUT_MID_20261205",
+      "SRC_GMAPS_DEST029_ABOUT_TOP_20261205",
+      "SRC_GMAPS_DEST030_ABOUT_20261205",
+      "SRC_GMAPS_DEST030_SUASANA_20261205"
+    ],
+    "asumsi": [
+      "SRC_ASUMSI_TUNAI_KULINER_20261213"
+    ],
+    "catatan_pengguna": [
+      "SRC_CATATAN_PENGGUNA_KAZA_20261213"
+    ]
+  },
+  "limitations": [
+    "Tarif kuliner 0 berarti tidak ada tiket masuk; biaya makanan tidak dimodelkan.",
+    "Jadwal kuliner berasal dari jam buka Google Maps ditambah asumsi slot waktu makan tim, bukan jadwal resmi tempat.",
+    "Fasilitas yang tidak terlihat pada snapshot tetap null; 22 dari 66 atribut fasilitas masih null.",
+    "Sembilan destinasi kuliner belum memiliki daftar metode pembayaran yang lengkap.",
+    "Titik akses dan koordinat masih berupa POI/pusat bangunan, belum pintu masuk kendaraan terverifikasi.",
+    "Tunai ditambahkan sebagai asumsi untuk seluruh destinasi kuliner; daftar metode per gerai tetap belum lengkap."
+  ],
+  "snapshot_audit": {
+    "report": "verification/snapshot-reverifikasi-2026-12-13.json",
+    "sources_rechecked": 29,
+    "claims_supported": 27,
+    "claims_set_null": 2,
+    "claims_needing_review": 0
+  }
+}
