@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <title>SIDITA | Ciputra Water Park</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="https://sidita.disbudpar.jatimprov.go.id/assets/img/favicon.ico" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap core CSS -->
+    <link href="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- DataTables -->
+<link rel="stylesheet" href="https://sidita.disbudpar.jatimprov.go.id/vendor/datatables-bs4/css/dataTables.bootstrap4.min.css">
+<link rel="stylesheet" href="https://sidita.disbudpar.jatimprov.go.id/vendor/datatables-responsive/css/responsive.bootstrap4.min.css">
+<link rel="stylesheet" href="https://sidita.disbudpar.jatimprov.go.id/vendor/datatables-buttons/css/buttons.bootstrap4.min.css">
+
+  <!-- Vendor CSS Files -->
+  <link href="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/css/fontawesome.css" rel="stylesheet">
+  <link href="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/css/style.css" rel="stylesheet">
+  <link href="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/css/owl.css" rel="stylesheet">
+  <link href="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/css/animate.css" rel="stylesheet">
+  <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A==" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js" integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA==" crossorigin=""></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+  <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css" />
+  <script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+
+
+  <style>
+    .mapp {
+      /* margin-right: 100px; */
+      height: 600px;
+      border-radius: 5px;
+      z-index: 10;
+    }
+
+    .map-detail {
+      /* margin-right: 100px; */
+      height: 300px;
+      border-radius: 5px;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+    <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+<!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <nav class="main-nav">
+                    <!-- ***** Logo Start ***** -->
+                    <a href="https://sidita.disbudpar.jatimprov.go.id" class="logo">
+                        <img src="https://sidita.disbudpar.jatimprov.go.id/assets/img/siditalogo.png" alt="" height="50" width="50" style="width: 50px !important;">
+                    </a>
+                    <!-- ***** Logo End ***** -->
+                    <!-- ***** Menu Start ***** -->
+                    <ul class="nav">
+                        <li><a class="" href="https://sidita.disbudpar.jatimprov.go.id">Home</a></li>
+                        <li><a class="active" href="https://sidita.disbudpar.jatimprov.go.id/destinasi" >Destinasi</a></li>
+                        <li><a class="" href="https://sidita.disbudpar.jatimprov.go.id/hotel">Hotel</a></li>
+                        <li><a class="" href="https://sidita.disbudpar.jatimprov.go.id/event">Event</a></li>
+                        <li><a class="" href="https://sidita.disbudpar.jatimprov.go.id/wisataramahmuslim">Wisata Ramah Muslim</a></li>
+                    </ul>   
+                    <a class='menu-trigger'>
+                        <span>Menu</span>
+                    </a>
+                    <!-- ***** Menu End ***** -->
+                </nav>
+            </div>
+        </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+    
+<div class="second-page-heading" style="background: white; padding: 55px 0px 0px 0px;">
+</div>
+
+ <div class="visit-country">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="items">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-12 col-sm-12">
+                      <div class="heading-name">
+                        <h3>Ciputra Water Park</h3>
+                        <p style="color: grey; margin-left: 3px"><i class="fas fa-map-marker-alt" style="margin-right: 5px;"></i>Jl. Waterpark Boulevard Jl. Citraland Surabaya, Made, Kec. Sambikerep, Kota SBY, Jawa Timur 60219</p>
+                      </div>
+                    
+                      <div class="image mt-2">
+                                                  <img src="https://sidita.disbudpar.jatimprov.go.id/storage/foto-dtw/5d12a_1670297840.jpg" alt="Ciputra Water Park">
+                                              </div>
+                    </div>
+                    <div class="col-lg-12 col-sm-12">
+                      <div class="right-content mt-2">
+                      <div class="isi-ket" style="font-family: 'Poppins', sans-serif;"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>            
+              
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="items">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="item">
+                  <div class="row">
+                   
+                    <div class="col-lg-12 col-sm-12">
+                      <div class="heading-name" style="padding: 5px;">
+                         <h5><i class="fas fa-map-marked-alt"></i> Maps</h5>
+                      </div>
+                      <div id="map3" class="map-detail rounded mt-2"></div>
+                      <a class="btn btn-primary btn-sm mt-3" style="width: 100%; padding: 8px !important; background: #22b3c1; border: 0;" href="https://sidita.disbudpar.jatimprov.go.id/destinasi/direction?destinasi=Ciputra%20Water%20Park&amp;lat=-7.2844820062413&amp;long=112.63251182825" ><i class="fas fa-location-arrow"></i> Open Direction</a>
+                      <div class="text-success">
+                        <hr>
+                      </div>
+
+                      <div class="row">
+                       
+                        <div class="col-md-2">          
+                            <button type="button" style="padding: 9px 12px !important; border-radius:30px; background: #22b3c1; border: 0;" class="btn btn-primary btn-sm"><i class="fas fa-city" aria-hidden="true"></i>
+                            </button> 
+                        </div>
+
+                        <div class="col-md-10">
+                            <h6 style="font-weight: 700 !important; margin: 0px !important;">Kabupaten/Kota</h6>
+                            <div class="sub-info">
+                                <i>Kota Surabaya</i></div>
+                        </div>
+                    
+                      </div>
+
+                     <div class="row mt-3">
+                       
+                        <div class="col-md-2">          
+                            <button type="button" style="padding: 9px 15px !important; border-radius:30px; background: #22b3c1; border: 0;" class="btn btn-primary btn-sm"><i class="fa fa-map-marker-alt" aria-hidden="true"></i>
+                            </button> 
+                        </div>
+
+                        <div class="col-md-10">
+                            <h6 style="font-weight: 700 !important; margin: 0px !important;">Alamat</h6>
+                            <div class="sub-info">
+                                <i>Jl. Waterpark Boulevard Jl. Citraland Surabaya, Made, Kec. Sambikerep, Kota SBY, Jawa Timur 60219</i></div>
+                        </div>
+                    
+                    </div>
+
+                     <div class="row mt-3">
+                       
+                        <div class="col-md-2">          
+                                    <button type="button" style="padding: 9px 15px !important; border-radius:30px; background: #22b3c1; border: 0;" class="btn btn-primary btn-sm"><i class="fas fa-thumbtack" aria-hidden="true"></i>
+                                    </button> 
+                        </div>
+
+                        <div class="col-md-10">
+                            <h6 style="font-weight: 700 !important; margin: 0px !important;">Titik Koordinat</h6>
+                            <div class="sub-info">
+                                <i>-7.2844820062413</i>, <i>112.63251182825</i>
+                            </div>
+                      </div>
+
+                      <div class="row mt-3">
+                       
+                        <div class="col-md-2">          
+                                    <button type="button" style="padding: 9px 13px !important; border-radius:30px; background: #22b3c1; border: 0;" class="btn btn-primary btn-sm"><i class="fa fa-clock" aria-hidden="true"></i>
+                                    </button> 
+                        </div>
+
+                        <div class="col-md-10">
+                            <h6 style="font-weight: 700 !important; margin: 0px !important;">Status Buka</h6>
+                            <div class="sub-info">
+                                                                <span class="badge bg-danger">Tutup Permanen</span>
+                                                            </div>
+                        </div>
+                    
+                    </div>
+                    
+                    </div>
+
+                       
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+    var map2 = L.map('map3').setView([-7.2844820062413, 112.63251182825], 12);
+    var tiles = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: 'Map by Openstreetmap',
+    }).addTo(map2);
+    setInterval(function() {
+        map2.invalidateSize();
+    }, 100);
+    map2.scrollWheelZoom.disable();
+    var marker = L.marker([-7.2844820062413, 112.63251182825]).addTo(map2);
+    // var marker = L.marker([-7.7783226, 111.698101]).addTo(map);
+    marker.bindPopup("<b>Ciputra Water Park</b>");
+    marker.openPopup();
+    
+</script> 
+
+
+    <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <p>Copyright © 2026          </p>
+          <p style="margin-top: -5px;">Dinas Kebudayaan dan Pariwisata Provinsi Jawa Timur 
+          </p>
+          
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Modal -->
+   <div class="modal fade" id="detailData" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+       <div class="modal-dialog modal-fullscreen">
+           <div class="modal-content">
+               <div class="modal-header">
+                   <h4 class="modal-title" id="modal-title" style="text-transform: uppercase;"></h4>
+                   <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               </div>
+               <div class="modal-body" id="modal-content">
+                   Mohon Tunggu Sebentar ...
+               </div>
+               <div class="modal-footer">
+                   <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Tutup Detail Data</button>
+               </div>
+           </div>
+       </div>
+   </div>    <!-- Vendor JS Files -->
+<script src="https://sidita.disbudpar.jatimprov.go.id/vendor/jquery/jquery.min.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/vendor/bootstrap/js/bootstrap.min.js"></script>
+
+<script src="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/js/isotope.min.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/js/owl-carousel.js"></script>
+
+<script src="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/js/tabs.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/js/popup.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/assets/landing_page/js/custom.js"></script>
+
+<!-- DataTables  & Plugins -->
+<script src="https://sidita.disbudpar.jatimprov.go.id/admin/plugins/datatables/jquery.dataTables.min.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/admin/plugins/datatables-bs4/js/dataTables.bootstrap4.min.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/admin/plugins/datatables-responsive/js/dataTables.responsive.min.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/admin/plugins/datatables-responsive/js/responsive.bootstrap4.min.js "></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/admin/plugins/datatables-buttons/js/dataTables.buttons.min.js"></script>
+<script src="https://sidita.disbudpar.jatimprov.go.id/admin/plugins/datatables-buttons/js/buttons.bootstrap4.min.js"></script>
+
+<!-- Template Main JS File -->
+<script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+
+<script>
+    $(function() {
+        new DataTable('#exampleTable');
+
+    });
+</script>
+
+<script>
+    $(".option").click(function() {
+        $(".option").removeClass("active");
+        $(this).addClass("active");
+    });
+</script>
+
+<script>
+    function getdatamap(jenis) {
+        kategori = $('#kategori').val();
+        wilayah = $('#wilayah').val();
+        console.log(wilayah);
+        if (jenis == 'destinasi') {
+            $.ajax({
+                type: 'GET',
+                url: 'https://sidita.disbudpar.jatimprov.go.id/peta/getfiltereddtw',
+                data: {
+                    'kategori': kategori,
+                    'wilayah': wilayah,
+                },
+                success: function(data) {
+                    $('#mymap').html(data.msg);
+                },
+                error: function(xhr) {
+                    console.log(xhr);
+                }
+            });
+        } else {
+            $.ajax({
+                type: 'GET',
+                url: 'https://sidita.disbudpar.jatimprov.go.id/peta/getfilteredhotel',
+                data: {
+                    'wilayah': wilayah,
+                },
+                success: function(data) {
+                    $('#mymap').html(data.msg);
+                },
+                error: function(xhr) {
+                    console.log(xhr);
+                }
+            });
+        }
+    }
+
+    function getdataevent() {
+        kota = $('#kota').val();
+        bulan = $('#bulan').val();
+        $('#data-event').html("Tunggu Sebentar");
+        $.ajax({
+            type: 'GET',
+            url: 'https://sidita.disbudpar.jatimprov.go.id/event/cari',
+            data: {
+                'kota': kota,
+                'bulan': bulan,
+            },
+            success: function(data) {
+                $('#data-event').html(data.msg);
+            },
+            error: function(xhr) {
+                console.log(xhr);
+            }
+        });
+    }
+
+    function showdetaildata(id, jenis) {
+        $('#modal-title').html("");
+        $('#modal-content').html("<div class=\"text-center my-3\"><img src=\"https://sidita.disbudpar.jatimprov.go.id/assets/img/loading.gif\" width=\"50\"><br>Mohon Tunggu Sebentar ...</div>");
+        $.ajax({
+            type: 'GET',
+            url: 'https://sidita.disbudpar.jatimprov.go.id/peta/showdetaildata',
+            data: {
+                'id': id,
+                'jenis': jenis,
+            },
+            success: function(data) {
+                $('#modal-title').html(data.title);
+                $('#modal-content').html(data.msg);
+            },
+            error: function(xhr) {
+                console.log(xhr);
+            }
+        });
+    }
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1f9db69a91b34a5e930231131fd93039","spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
