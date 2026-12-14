@@ -24,6 +24,14 @@ python -m scripts.collect_travel_times --kb data/kb-nyata.json --output output/k
 
 `unreachable` dengan durasi null berarti OSRM tidak menemukan rute. `unknown` dengan durasi null berarti estimasi belum diperoleh. Nilai 0 hanya dipertahankan jika memang dikembalikan OSRM, termasuk ketika dua lokasi memiliki koordinat sama; nilai itu perlu ditinjau, bukan diubah menjadi angka perkiraan. Estimasi tidak memasukkan lalu lintas langsung dan tidak membuktikan titik masuk sudah benar.
 
+## Benchmark pencarian
+
+```bash
+python -m scripts.benchmark_plan --repeat 3
+```
+
+Skrip mengukur waktu `plan_packages` pada KB dan permintaan aktif. Keluaran berisi jumlah kandidat, status hasil, serta waktu minimum/median/maksimum. Ini alat pemantauan performa, bukan bukti kualitas rekomendasi.
+
 ## Evaluasi CQ
 
 ```bash

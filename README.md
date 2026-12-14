@@ -38,11 +38,11 @@ Anggaran mencakup tiket seluruh wisatawan. `max_total_per_person_rp` membatasi j
 
 ## Data dan fakta
 
-`data/kb-nyata.json` mencakup seluruh **14 pilihan tiket pada snapshot portal**, dipetakan ke **13 destinasi unik**. Tiket dewasa dan anak Jamboree Playland merupakan satu tempat. Terdapat 14 lokasi, 91 jadwal bertanggal, 329 tarif, 184 sumber, dan 182 pasangan perjalanan yang seluruhnya sudah memiliki estimasi OSRM. Koordinat POI Jamboree dicocokkan melalui Google Maps; pintu masuk kendaraan tetap perlu diverifikasi. Cakupan lengkap berarti semua pilihan portal telah dipetakan, bukan semua atribut pasti diketahui.
+`data/kb-nyata.json` mencakup seluruh **14 pilihan tiket pada snapshot portal**, dipetakan ke **13 destinasi unik**, ditambah **17 destinasi kuliner**, ditambah 41 destinasi dataset CSV dan 9 destinasi Jadesta, sehingga total **80 destinasi**. Tiket dewasa dan anak Jamboree Playland merupakan satu tempat. Terdapat 101 lokasi, 2.122 jadwal, 457 tarif, 355 sumber, dan 10.100 pasangan perjalanan berarah yang seluruhnya sudah memiliki estimasi OSRM. Koordinat POI Jamboree dicocokkan melalui Google Maps; pintu masuk kendaraan tetap perlu diverifikasi. Seluruh 29 snapshot sumber sudah tersedia pada 13 Desember 2026: 28 diperbarui melalui pengambilan otomatis dan tangkapan pengguna, serta 1 arsip HTML+PDF DLU dari sesi browser pengguna. Hasil audit: 27 klaim didukung bukti dan 2 klaim `tempat_ibadah` diturunkan ke `null`. Rincian ada di `data/verification/snapshot-reverifikasi-2026-12-13.json`. Cakupan lengkap berarti semua pilihan portal telah dipetakan, bukan semua atribut pasti diketahui.
 
 Daftar lengkap ada di [katalog portal](data/katalog-portal.json) dan [panduan data seluruh portal](docs/katalog-portal.md). Nama, alamat, kategori hasil kurasi, ketentuan, pembayaran, tarif, sesi bertanggal, serta sumber disimpan sejauh tersedia. API kunjungan umumnya baru mencakup 1–7 Desember 2026; respons tanggal yang belum tersedia tidak diubah menjadi tutup.
 
-`data/permintaan-nyata.json` tetap merupakan input pengguna. Untuk mencoba seluruh destinasi, gunakan `data/permintaan-portal.json`: profil contoh yang basisnya konfirmasi pengguna (artefak wawancara belum diarsipkan) berisi **1 dewasa dan 1 anak**, durasi contoh 60 menit untuk destinasi biasa, dan durasi bus/perahu masih null. Pemetaan tarif Jamboree menggunakan kategori usia masing-masing; anak tidak otomatis mendapat tarif pelajar/gratis. Pada contoh 7 Desember terdapat dua paket layak Kenjeran–Museum H.O.S. Tjokroaminoto dengan tiket kelompok Rp30.000. Hasil bergantung pada sumber yang tersimpan serta estimasi titik POI; pintu masuk masih perlu diperiksa.
+`data/permintaan-nyata.json` tetap merupakan input pengguna. Untuk mencoba seluruh destinasi, gunakan `data/permintaan-portal.json`: profil contoh yang basisnya konfirmasi pengguna (artefak wawancara belum diarsipkan) berisi **1 dewasa dan 1 anak**, durasi contoh 60 menit untuk destinasi biasa, serta estimasi bus 120 menit dan perahu 15 menit. Pemetaan tarif Jamboree menggunakan kategori usia masing-masing; anak tidak otomatis mendapat tarif pelajar/gratis. Pada contoh 7 Desember, pencarian 6.320 urutan menghasilkan 1.378 paket layak, 355 belum pasti, dan 4.587 tidak layak; pasangan Kenjeran–Museum H.O.S. Tjokroaminoto termasuk paket layak dengan tiket kelompok Rp30.000. Hasil bergantung pada sumber yang tersimpan serta estimasi titik POI; pintu masuk masih perlu diperiksa.
 
 Pelengkapan dari sumber tersimpan dicatat pada `data/verification/pelengkapan-2026-12-01.json`: tarif Senin Siola, akses kursi roda Museum Olahraga menurut OSM, serta ketentuan pembukaan penjualan bus/perahu. Ketentuan penjualan belum menjadi pemeriksaan otomatis. Mesin melaporkan jadwal dan durasi yang sama-sama belum diketahui dalam satu evaluasi.
 
@@ -62,7 +62,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 107 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
+Tersedia 109 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
 
 ## Pembagian dan panduan
 
@@ -79,5 +79,7 @@ Tersedia 107 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario
 - [Struktur proyek](docs/struktur-proyek.md)
 - [Panduan aturan](docs/mulai-aturan.md)
 - [Model data](model-data.md), [kontrak modul](kontrak-modul.md), dan [aturan/CQ](aturan-dan-cq.md)
+
+Laporan status terbaru: [laporan proyek 13 Desember 2026](docs/laporan-proyek-2026-12-13.pdf) dan [laporan progres 13 Desember 2026](docs/laporan-progres-2026-12-13.pdf).
 
 Target akuisisi 10–15 destinasi merupakan rencana tim. Acuan minimal fakta/instance dalam tugas tidak berarti wajib mempunyai 50 destinasi; hitung fakta bermakna dan dokumentasikan evaluasinya dalam laporan.

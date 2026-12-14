@@ -249,13 +249,21 @@
     },
     {
       "destination_id": "DEST010",
-      "duration_min": null,
-      "basis": "belum_ditentukan_wisatawan"
+      "duration_min": 120,
+      "basis": "estimasi_2_jam_sumber_resmi_belum_dikonfirmasi_desember",
+      "source_ids": [
+        "SRC_PORTAL_DETAIL_yZNJ2Nal",
+        "SRC_DETIK_SSCT_20261213"
+      ]
     },
     {
       "destination_id": "DEST011",
-      "duration_min": null,
-      "basis": "belum_ditentukan_wisatawan"
+      "duration_min": 15,
+      "basis": "estimasi_15_menit_sumber_berita_dan_arsip_2019",
+      "source_ids": [
+        "SRC_PORTAL_DETAIL_n9OVm4KJ",
+        "SRC_RADAR_KALIMAS_20261213"
+      ]
     },
     {
       "destination_id": "DEST012",
@@ -603,7 +611,7 @@
       "basis": "default_90_menit_tanpa_sumber"
     }
   ],
-  "notes": "Profil dikonfirmasi pengguna: 1 dewasa dan 1 anak (total 2 WNI). Jamboree memakai tarif usia masing-masing; destinasi lain memakai tarif umum yang dipetakan eksplisit. Anak tidak otomatis pelajar atau gratis, dan batas usia tiket perlu konfirmasi pengelola. Durasi contoh tempat biasa 60 menit untuk ditinjau wisatawan; bus/perahu belum diketahui.",
+  "notes": "Profil dikonfirmasi pengguna: 1 dewasa dan 1 anak (total 2 WNI). Jamboree memakai tarif usia masing-masing; destinasi lain memakai tarif umum yang dipetakan eksplisit. Anak tidak otomatis pelajar atau gratis, dan batas usia tiket perlu konfirmasi pengelola. Durasi contoh tempat biasa 60 menit; bus 120 menit dan perahu 15 menit adalah estimasi sumber, belum dikonfirmasi untuk Desember.",
   "visitor_profile_basis": "konfirmasi_pengguna_1_dewasa_1_anak",
   "profile_evidence": "belum_ada_artefak_wawancara_atau_kuesioner_tersimpan"
 }

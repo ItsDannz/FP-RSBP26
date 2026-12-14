@@ -1,6 +1,6 @@
 # Verifikasi data nyata — 1 Desember 2026
 
-Catatan ini merekam verifikasi **tiga destinasi awal**. Dataset aktif kemudian diperluas menjadi 13 destinasi; lihat [katalog seluruh portal](katalog-portal.md). Angka enam kandidat dan 67 tes di bawah merupakan hasil tahap awal, bukan hitungan dataset aktif setelah perluasan.
+Catatan ini merekam verifikasi **tiga destinasi awal**. Dataset aktif kemudian diperluas menjadi 13 destinasi portal, lalu 30 destinasi setelah 17 destinasi kuliner ditambahkan; lihat [katalog seluruh portal](katalog-portal.md). Angka enam kandidat dan 67 tes di bawah merupakan hasil tahap awal, bukan hitungan dataset aktif setelah perluasan.
 
 Perubahan ini melengkapi KB tiga destinasi yang sudah dikumpulkan Faqih. Bahan sumber asli tersimpan di `data/raw/`; laporan terstruktur berada di `data/verification/2026-12-01.json`. KB sebelumnya diarsipkan di `data/raw/kb-sebelum-verifikasi-2026-12-01.json`.
 
@@ -70,4 +70,4 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tes sumber memeriksa snapshot secara offline, sedangkan tes integrasi menjalankan SWI-Prolog. Hasil verifikasi saat perubahan (historis): 67 tes Python, 47 tes Prolog, dan 8 skenario CQ simulasi; suite aktif kini 107 tes Python dan 50 tes Prolog. Kelulusan simulasi tidak membuktikan semua CQ telah terpenuhi pada tiga destinasi nyata.
+Tes sumber memeriksa snapshot secara offline, sedangkan tes integrasi menjalankan SWI-Prolog. Hasil verifikasi saat perubahan (historis): 67 tes Python, 47 tes Prolog, dan 8 skenario CQ simulasi; suite aktif kini 109 tes Python dan 50 tes Prolog. Kelulusan simulasi tidak membuktikan semua CQ telah terpenuhi pada tiga destinasi nyata.

@@ -19,9 +19,9 @@ python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan
 
 Seluruh 14 pilihan tiket portal sudah dipetakan ke 13 destinasi unik. Tiket Jamboree dewasa dan anak merupakan satu tempat. Rincian sumber, kategori, dan keterbatasan ada di [panduan katalog](katalog-portal.md).
 
-Contoh terpisah bertanggal 7 Desember 2026 memakai dua wisatawan WNI umum, mulai/akhir LOC001, dua destinasi, dan durasi rencana 60 menit per tempat biasa. Bus dan perahu belum mempunyai durasi terverifikasi sehingga tetap null. Durasi contoh merupakan input rencana, bukan ketentuan resmi destinasi. `data/permintaan-nyata.json` milik pengguna dipertahankan; pilih berkas itu melalui --request jika ingin memakai rencana sendiri.
+Contoh terpisah bertanggal 7 Desember 2026 memakai dua wisatawan WNI umum, mulai/akhir LOC001, dua destinasi, dan durasi rencana 60 menit per tempat biasa. Bus dan perahu memakai estimasi 120 menit dan 15 menit dari sumber resmi/berita; durasi Desember belum dikonfirmasi. Durasi contoh merupakan input rencana, bukan ketentuan resmi destinasi. `data/permintaan-nyata.json` milik pengguna dipertahankan; pilih berkas itu melalui --request jika ingin memakai rencana sendiri.
 
-Pencarian contoh seluruh portal menilai 156 urutan: dua layak, 18 belum pasti, dan 136 tidak layak. Pasangan Kenjeran–Museum H.O.S. Tjokroaminoto mempunyai tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI; pintu masuk tetap perlu diperiksa.
+Pencarian contoh seluruh portal menilai 6.320 urutan: 1.378 layak, 355 belum pasti, dan 4.587 tidak layak. Pasangan Kenjeran–Museum H.O.S. Tjokroaminoto termasuk paket layak dengan tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI; pintu masuk tetap perlu diperiksa.
 
 ## Pekerjaan data yang masih perlu dilakukan
 
@@ -39,7 +39,7 @@ Pemetaan kategori tarif pada contoh bukan bukti kelayakan tarif pelajar, usia, a
 
 ## Memperbarui perjalanan dan fakta
 
-Matriks aktif memuat 182 pasangan dan seluruhnya memiliki estimasi OSRM, termasuk 26 pasangan Jamboree yang sebelumnya unknown. Koordinat saat ini berupa titik POI/pusat bangunan, belum bukti pintu masuk kendaraan. Pengambilan berikutnya dilakukan setelah titik akses ditinjau:
+Matriks aktif memuat 10.100 pasangan dan seluruhnya memiliki estimasi OSRM, termasuk 200 pasangan yang melibatkan lokasi Jamboree. Koordinat saat ini berupa titik POI/pusat bangunan, belum bukti pintu masuk kendaraan. Pengambilan berikutnya dilakukan setelah titik akses ditinjau:
 
 ```bash
 python -m scripts.collect_travel_times --kb data/kb-nyata.json --output output/kb-dengan-travel-times.json --travel-output output/travel_times.json
@@ -61,7 +61,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Hasil acuan saat perbaikan: 107 tes Python, 50 tes Prolog, dan 8/8 skenario CQ simulasi lulus. CQ1/CQ2 sudah berupa query destinasi tunggal: CQ1 memakai mode `schedule` (jadwal buka tanpa mewajibkan durasi), CQ2 memakai mode `visit` (kunjungan dengan durasi). Alternatif hujan, batas jadwal malam, alasan peringkat, dan evaluasi ulang usulan anggaran sudah diuji. Hasil simulasi belum membuktikan semua CQ pada data nyata.
+Hasil acuan saat perbaikan: 109 tes Python, 50 tes Prolog, dan 8/8 skenario CQ simulasi lulus. CQ1/CQ2 sudah berupa query destinasi tunggal: CQ1 memakai mode `schedule` (jadwal buka tanpa mewajibkan durasi), CQ2 memakai mode `visit` (kunjungan dengan durasi). Alternatif hujan, batas jadwal malam, alasan peringkat, dan evaluasi ulang usulan anggaran sudah diuji. Hasil simulasi belum membuktikan semua CQ pada data nyata.
 
 ## Pembagian pekerjaan berikutnya
 

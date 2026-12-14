@@ -1,0 +1,25 @@
+{
+  "url": "https://www.discoverasr.com/id/destinations/indonesia/surabaya/tiga-belas-wisata-kuliner-malam-di-surabaya",
+  "retrieved_at": "2026-12-13T08:51:55+07:00",
+  "status": 200,
+  "content_type": "text/html",
+  "sha256": "3af3b6e620cff1e4575e06c21a1acd08f874e3f2517c0fdf84320b0c44600815",
+  "size_bytes": 452923,
+  "capture_view": "html",
+  "note": "HTML halaman DiscoverASR dari sesi pengguna; nilai kunci klien dihapus (redacted) sebelum disimpan.",
+  "redactions": [
+    "GOOGLE_MAP",
+    "OPEN_STREET_MAP",
+    "ASCOTT_SERVICE",
+    "ODX_MIGRATION_CLIENT_ID",
+    "ODX_MIGRATION_HEXA_CLIENT_ID",
+    "ODX_MEMBER_SERVICE_CLIENT_ID",
+    "FACEBOOK_APP_ID",
+    "GOOGLE_CLIENT_ID",
+    "INSTAGRAM_APP_ID",
+    "WEIBO_APP_ID",
+    "MERCHANT_ID",
+    "BRAZE_SDK",
+    "ODX_CHINA_ONLINE_CLIENT_ID"
+  ]
+}

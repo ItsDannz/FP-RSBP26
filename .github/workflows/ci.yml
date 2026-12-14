@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - "revisi/**"
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install SWI-Prolog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y swi-prolog-nox
+
+      - name: Python tests
+        run: python -B -m unittest discover -s tests -v
+
+      - name: Prolog tests
+        run: swipl -q -s tests/test_rules.pl -g run_tests -t halt
+
+      - name: CQ evaluation
+        run: python -B -m scripts.evaluate_cq --output /tmp/evaluasi-cq.json
+
+      - name: CLI smoke test
+        run: |
+          python -B -m src.main --recommend --kb data/kb-nyata.json \
+            --request data/permintaan-portal.json --format json > /tmp/hasil.json
+          python - <<'PY'
+          import json
+
+          with open('/tmp/hasil.json') as file:
+              result = json.load(file)
+
+          assert result['evaluated_count'] == 6320, result['evaluated_count']
+          assert len(result['ranked_feasible']) == 1378, len(result['ranked_feasible'])
+          assert len(result['uncertain']) == 355, len(result['uncertain'])
+          assert len(result['infeasible']) == 4587, len(result['infeasible'])
+          print('CLI smoke OK: 6320 kandidat, 1378 layak, 355 belum pasti, 4587 tidak layak')
+          PY

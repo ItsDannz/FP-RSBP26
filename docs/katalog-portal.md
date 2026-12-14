@@ -22,7 +22,7 @@ Ini cakupan seluruh pilihan pada snapshot portal, bukan daftar seluruh objek wis
 
 ## Isi data dan sumber
 
-KB aktif berisi 13 destinasi, 14 lokasi termasuk titik awal, 91 rekaman jadwal, 329 tarif, 184 sumber, dan 182 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
+KB aktif berisi **80 destinasi**: 13 destinasi portal, 17 destinasi kuliner, 41 destinasi CSV, dan 9 destinasi Jadesta. Terdapat 101 lokasi termasuk titik awal, 2.122 rekaman jadwal, 457 tarif, 355 sumber, dan 10.100 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
 
 Data setiap tempat meliputi nama, alamat, deskripsi ringkas, kategori hasil kurasi, setting bila dapat ditentukan, fasilitas yang disebutkan, pembayaran, ketentuan, jam umum halaman, serta sumber. Kategori dan setting merupakan kurasi dari jenis/deskripsi tempat, bukan klaim klasifikasi baku portal.
 
@@ -40,14 +40,14 @@ Koordinat destinasi baru berasal dari elemen OpenStreetMap yang dicocokkan, prof
 
 ## Menjalankan contoh seluruh portal
 
-Input pengguna `data/permintaan-nyata.json` dipertahankan. Contoh baru `data/permintaan-portal.json` menyalin profil tersebut dan menambahkan durasi rencana 60 menit untuk tempat biasa. Durasi ini **contoh untuk ditinjau wisatawan**, bukan durasi resmi. Durasi bus dan perahu tetap null karena deskripsi tur November tidak membuktikan durasi kegiatan Desember.
+Input pengguna `data/permintaan-nyata.json` dipertahankan. Contoh baru `data/permintaan-portal.json` menyalin profil tersebut dan menambahkan durasi rencana 60 menit untuk tempat biasa. Durasi ini **contoh untuk ditinjau wisatawan**, bukan durasi resmi. Durasi bus dan perahu memakai estimasi 120 menit dan 15 menit dari sumber resmi/berita; durasi Desember belum dikonfirmasi.
 
 ```bash
 python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-portal.json --format text
 python -m src.main --recommend --kb data/kb-nyata.json --request data/permintaan-portal.json --format text --verbose
 ```
 
-Pada contoh **7 Desember 2026**, **1 dewasa dan 1 anak WNI** pada profil contoh berbasis konfirmasi pengguna (artefak wawancara belum diarsipkan), waktu 08.30–13.00, anggaran tiket Rp100.000, dan batas antardestinasi 20 menit, pencarian memeriksa seluruh 156 urutan: **2 layak, 18 belum pasti, 136 tidak layak**. Pasangan layak adalah Kenjeran dan Museum H.O.S. Tjokroaminoto, total tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI yang tersimpan. Hasil tersebut berlaku dalam model dan snapshot, dengan peringatan verifikasi akses tetap ditampilkan.
+Pada contoh **7 Desember 2026**, **1 dewasa dan 1 anak WNI** pada profil contoh berbasis konfirmasi pengguna (artefak wawancara belum diarsipkan), waktu 08.30–13.00, anggaran tiket Rp100.000, dan batas antardestinasi 20 menit, pencarian memeriksa seluruh 6.320 urutan: **1.378 layak, 355 belum pasti, 4.587 tidak layak**. Salah satu pasangan layak adalah Kenjeran dan Museum H.O.S. Tjokroaminoto, total tiket kelompok Rp30.000. Urutan Kenjeran dahulu selesai 11.02 berdasarkan estimasi titik POI yang tersimpan. Hasil tersebut berlaku dalam model dan snapshot, dengan peringatan verifikasi akses tetap ditampilkan.
 
 Contoh terpisah diperlukan karena input pengguna lama belum berisi durasi untuk sepuluh destinasi tambahan. CLI kini memilih contoh portal secara otomatis bila input pengguna belum mencakup seluruh destinasi; `--request` tetap memaksa pilihan. Menjalankan input lama tetap sah, tetapi informasi rencana yang belum diisi dapat membuat kandidat baru belum pasti dan ditandai `request_warnings`.
 
@@ -72,7 +72,7 @@ Bus dan perahu telah masuk KB, tetapi belum boleh dinyatakan layak hanya berdasa
 | `kb/facts.pl` | Konversi JSON untuk aplikasi; Hazza meninjau hasil inferensi |
 | `tests/test_portal_catalog.py` | Cakupan kartu, sumber, kategori tarif, tanggal unknown, matriks, dan keputusan Prolog |
 
-Validasi perubahan: 107 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
+Validasi perubahan: 109 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
 
 ## Pembaruan koordinat Jamboree
 
@@ -101,7 +101,7 @@ Tinjauan dibagi sesuai tugas: Faqih memeriksa fakta, nominal, fasilitas, dan sum
 
 ## Pemeriksaan ulang jadwal dan perapian hasil
 
-Keempat API untuk 7 Desember telah diminta ulang dan tetap memberikan `ERR_BAD_REQUEST` tanpa data sesi. Halaman detail bus, perahu, dan kedua jenis tiket Jamboree mempunyai teks yang sama dengan snapshot sebelumnya. Bukti terbaru tersedia pada `data/verification/pemeriksaan-jadwal-2026-12-01.json`; jadwal belum dapat dilengkapi sebagai buka/tutup dan durasi bus/perahu tetap belum diketahui.
+Keempat API untuk 7 Desember telah diminta ulang dan tetap memberikan `ERR_BAD_REQUEST` tanpa data sesi. Halaman detail bus, perahu, dan kedua jenis tiket Jamboree mempunyai teks yang sama dengan snapshot sebelumnya. Bukti terbaru tersedia pada `data/verification/pemeriksaan-jadwal-2026-12-01.json`; jadwal belum dapat dilengkapi sebagai buka/tutup, sedangkan durasi bus/perahu memakai estimasi 120/15 menit.
 
 Tampilan biasa sekarang mendahulukan kekurangan pada kandidat belum pasti, kemudian menampilkan kekurangan tambahan pada kandidat yang sudah gugur. Angka delapan pada tiap kekurangan utama menghitung kandidat belum pasti saja; kekurangan yang sama pada kandidat gugur tersedia pada `--verbose` dan JSON. Tarif Senin Museum Pendidikan dipisahkan karena kandidat yang memakainya sudah gugur oleh jadwal tutup.
 
