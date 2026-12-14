@@ -1,0 +1,193 @@
+[
+  {
+    "csv_id": 404,
+    "exact_name": "Kenjeran Park",
+    "google_maps_url": "https://www.google.com/maps/place/Kenjeran+Park/@-7.2525859,112.7943556,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f9efbb9ec3d5:0x671745ebef4daa!8m2!3d-7.2525912!4d112.7969305!16s%2Fg%2F11g68_jjk_?hl=en",
+    "lat": -7.2525912,
+    "lng": 112.7969305,
+    "address": "Jl. Sukolilo Larangan, Sukolilo Baru, Kec. Bulak, Surabaya, Jawa Timur 60122",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "9.00 am–5.00 pm", "Monday": "9.00 am–5.00 pm", "Tuesday": "9.00 am–5.00 pm", "Wednesday": "9.00 am–5.00 pm", "Thursday": "9.00 am–5.00 pm", "Friday": "9.00 am–5.00 pm", "Saturday": "9.00 am–5.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No Accessibility section in About tab."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews confirm prayer room & 2-floor mosque inside complex."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Public toilet only."}
+    },
+    "ticket_price_evidence": "Rp 15.000",
+    "payment_methods_evidence": "kartu, tunai",
+    "screenshot": "C:/Users/asus/.gemini/antigravity/brain/16c9fe52-a372-49e2-8186-11a933a5488c/browser_evidence/f8b538c2-9bc3-4b44-b132-0c5e9b563115/final_step_106.png"
+  },
+  {
+    "csv_id": 424,
+    "exact_name": "Pantai Ria Kenjeran",
+    "google_maps_url": "https://www.google.com/maps/place/Ria+Beach+Kenjeran/@-7.2509111,112.7983583,17z/data=!3m1!4b1!4m6!3m5!1s0x2e79be2f20f43191:0xad5c2fdaadec1f28!8m2!3d-7.2509164!4d112.8009332!16s%2Fg%2F1tj3hh0v?hl=en",
+    "lat": -7.2509164,
+    "lng": 112.8009332,
+    "address": "Jl. Sukolilo No.100, Sukolilo Baru, Kec. Bulak, Surabaya, Jawa Timur 60122",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "8.00 am–4.00 pm", "Monday": "8.00 am–4.00 pm", "Tuesday": "8.00 am–4.00 pm", "Wednesday": "8.00 am–4.00 pm", "Thursday": "8.00 am–4.00 pm", "Friday": "8.00 am–4.00 pm", "Saturday": "8.00 am–4.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> Wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews note prayer room access."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Toilet only."}
+    },
+    "ticket_price_evidence": "Rp 15.000",
+    "payment_methods_evidence": "tunai"
+  },
+  {
+    "csv_id": 425,
+    "exact_name": "Waterpark Kenjeran Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Waterpark+Kenjeran/@-7.2477963,112.7998235,17z/data=!4m8!3m7!1s0x2dd7f9e61a20291d:0xbca24da19379cb19!8m2!3d-7.2477963!4d112.7998235!9m1!1b1!16s%2Fg%2F1hm48wwbn?hl=en",
+    "lat": -7.2477963,
+    "lng": 112.7998235,
+    "address": "Jl. Pantai Ria Kenjeran, Sukolilo Baru, Kec. Bulak, Surabaya, Jawa Timur 60122",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "7.00 am–6.00 pm", "Monday": "9.00 am–6.00 pm", "Tuesday": "9.00 am–6.00 pm", "Wednesday": "9.00 am–6.00 pm", "Thursday": "9.00 am–6.00 pm", "Friday": "9.00 am–6.00 pm", "Saturday": "7.00 am–6.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No About tab."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews confirm prayer room."},
+      "ramah_anak": {"value": true, "evidence": "Review chips: children's pool (17), children's play area (8)."},
+      "toilet_disabilitas": {"value": null, "evidence": "No accessible toilet evidence."}
+    },
+    "ticket_price_evidence": "Rp 40.000",
+    "payment_methods_evidence": "tunai"
+  },
+  {
+    "csv_id": 430,
+    "exact_name": "Atlantis Land Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Atlantis+Land/@-7.2525898,112.7997314,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f9c325b22d9d:0x8699df8a60e7c5a2!8m2!3d-7.2525951!4d112.8023063!16s%2Fg%2F11gfd6q90s?hl=en",
+    "lat": -7.2525951,
+    "lng": 112.8023063,
+    "address": "Jl. Sukolilo Lor No.100, Sukolilo Baru, Kec. Bulak, Surabaya, Jawa Timur 60122",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "10.00 am–6.00 pm", "Monday": "10.00 am–6.00 pm", "Tuesday": "10.00 am–6.00 pm", "Wednesday": "10.00 am–6.00 pm", "Thursday": "10.00 am–6.00 pm", "Friday": "10.00 am–6.00 pm", "Saturday": "10.00 am–6.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park, entrance, toilet."},
+      "tempat_ibadah": {"value": true, "evidence": "Review chip: Prayer room (8)."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids birthday; review chips children's rides (29), children's pool (15)."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab -> wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Rp 100.000 weekday, Rp 125.000 weekend",
+    "payment_methods_evidence": "kartu, qris, tunai"
+  },
+  {
+    "csv_id": 410,
+    "exact_name": "Ciputra Waterpark Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Ciputra+watrepak/data=!4m7!3m6!1s0x2dd7fd2cdf8a93e7:0x679aded297f2766d!8m2!3d-7.2852102!4d112.6329245!16s%2Fg%2F11k9jrhxy4!19sChIJ55OK3yz91y0RbXbyl9Lemmc?hl=en",
+    "lat": -7.2852102,
+    "lng": 112.6329245,
+    "address": "Waterpark Boulevard CitraLand, Made, Kec. Sambikerep, Surabaya, Jawa Timur 60219",
+    "operational_status": "permanently_closed",
+    "opening_hours": null,
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "Permanently closed."},
+      "tempat_ibadah": {"value": null, "evidence": "Permanently closed."},
+      "ramah_anak": {"value": null, "evidence": "Permanently closed."},
+      "toilet_disabilitas": {"value": null, "evidence": "Permanently closed."}
+    },
+    "ticket_price_evidence": null,
+    "payment_methods_evidence": null
+  },
+  {
+    "csv_id": 395,
+    "exact_name": "Taman Prestasi Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Prestasi+Surabaya/@-7.2614669,112.7402535,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f966cbf14633:0xa3125b26dcc2d9ea!8m2!3d-7.2614722!4d112.7428284!16s%2Fg%2F11bxfw7cgj?hl=en",
+    "lat": -7.2614722,
+    "lng": 112.7428284,
+    "address": "Jl. Ketabang Kali No.6, Ketabang, Kec. Genteng, Surabaya, Jawa Timur 60272",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "7.00 am–9.00 pm", "Monday": "7.00 am–9.00 pm", "Tuesday": "7.00 am–9.00 pm", "Wednesday": "7.00 am–9.00 pm", "Thursday": "7.00 am–9.00 pm", "Friday": "7.00 am–9.00 pm", "Saturday": "7.00 am–9.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park and entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Review chip: prayer room (52)."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Playground; review chip children's play area (299)."},
+      "toilet_disabilitas": {"value": null, "evidence": "Public toilet only."}
+    },
+    "ticket_price_evidence": "Free park entry",
+    "payment_methods_evidence": "gratis, tunai"
+  },
+  {
+    "csv_id": 399,
+    "exact_name": "Taman Pelangi",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Pelangi/@-7.3275551,112.7286493,17z/data=!4m8!3m7!1s0x2dd7fb69dbf567ff:0x2993db27b0539b3d!8m2!3d-7.3275604!4d112.7312242!9m1!1b1!16s%2Fg%2F11b721z8jg?hl=en",
+    "lat": -7.3275604,
+    "lng": 112.7312242,
+    "address": "Jl. Ahmad Yani No.138, Gayungan, Kec. Gayungan, Surabaya, Jawa Timur 60235",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> Wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews confirm prayer room."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Public toilet only."}
+    },
+    "ticket_price_evidence": "Free admission",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 401,
+    "exact_name": "Taman Keputran",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Keputran/@-7.27321,112.7415271,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fbdc6d18b9e1:0xb65ab72ac77ca66a!8m2!3d-7.2732153!4d112.744102!16s%2Fg%2F11g9qh8fd1?hl=en",
+    "lat": -7.2732153,
+    "lng": 112.744102,
+    "address": "Jl. Kayoon No.90, Embong Kaliasin, Kec. Genteng, Surabaya, Jawa Timur 60271",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No About tab."},
+      "tempat_ibadah": {"value": null, "evidence": "0 review matches for mushola/masjid."},
+      "ramah_anak": {"value": false, "evidence": "Reviews explicitly state no play facilities for children."},
+      "toilet_disabilitas": {"value": null, "evidence": "Portable toilets only."}
+    },
+    "ticket_price_evidence": "Free public park",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 407,
+    "exact_name": "Taman Ekspresi Dan Perpustakaan",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Ekspresi+Dan+Perpustakaan/@-7.2573019,112.741145,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f966192051db:0x73421d48f52c1f0f!8m2!3d-7.2573072!4d112.7437199!16s%2Fg%2F11bwh9_1gl?hl=en",
+    "lat": -7.2573072,
+    "lng": 112.7437199,
+    "address": "Jl. Genteng Kali No.67, Genteng, Kec. Genteng, Surabaya, Jawa Timur 60275",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "7.30 am–4.00 pm", "Monday": "7.30 am–4.00 pm", "Tuesday": "7.30 am–4.00 pm", "Wednesday": "7.30 am–4.00 pm", "Thursday": "7.30 am–4.00 pm", "Friday": "7.30 am–4.00 pm", "Saturday": "7.30 am–10.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> Wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Review confirms prayer room."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Public toilet only."}
+    },
+    "ticket_price_evidence": "Free park & library entry",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 431,
+    "exact_name": "Taman Hiburan Rakyat",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Hiburan+Rakyat/@-7.2522857,112.7494263,17z/data=!4m15!1m8!3m7!1s0x2dd7f96e10ebbd11:0x5ec5b99212ab2c93!2sTaman+Hiburan+Rakyat!8m2!3d-7.252291!4d112.7520012!10e1!16s%2Fm%2F0k9bhcb!3m5!1s0x2dd7f96e10ebbd11:0x5ec5b99212ab2c93!8m2!3d-7.252291!4d112.7520012!16s%2Fm%2F0k9bhcb?hl=en",
+    "lat": -7.252291,
+    "lng": 112.7520012,
+    "address": "Jl. Kusuma Bangsa No.116-118, Tambaksari, Kec. Tambaksari, Surabaya, Jawa Timur 60136",
+    "operational_status": "permanently_closed",
+    "opening_hours": null,
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "Permanently closed since August 2018."},
+      "tempat_ibadah": {"value": true, "evidence": "Review mentions mosque still exists though venue is non-operational."},
+      "ramah_anak": {"value": null, "evidence": "Permanently closed since August 2018."},
+      "toilet_disabilitas": {"value": null, "evidence": "Permanently closed."}
+    },
+    "ticket_price_evidence": null,
+    "payment_methods_evidence": null
+  }
+]

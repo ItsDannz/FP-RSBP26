@@ -1,0 +1,194 @@
+[
+  {
+    "csv_id": 392,
+    "exact_name": "Ekowisata Mangrove Wonorejo",
+    "google_maps_url": "https://www.google.com/maps/place/Mangrove+Wonorejo+Ecotourism/@-7.3073743,112.8123905,14z/data=!4m10!1m2!2m1!1sEkowisata+Mangrove+Wonorejo+Surabaya!3m6!1s0x2dd7f064d69009bd:0xb47f9fdd085dae10!8m2!3d-7.3073636!4d112.8232904!15sCiRFa293aXNhdGEgTWFuZ3JvdmUgV29ub3Jlam8gU3VyYWJheWFaJiIkZWtvd2lzYXRhIG1hbmdyb3ZlIHdvbm9yZWpvIHN1cmFiYXlhkgESdG91cmlzdF9hdHRyYWN0aW9umgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJJYTNGbWMwVjNFQUXgAQD6AQQIABBH!16s%2Fg%2F11g9w5qv7m?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.3073636,
+    "lng": 112.8232904,
+    "address": "Jl. Wonorejo Timur No.1, Wonorejo, Kec. Rungkut, Surabaya, Jawa Timur 60296",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "8.00 am–4.00 pm", "Monday": "8.00 am–4.00 pm", "Tuesday": "8.00 am–4.00 pm", "Wednesday": "8.00 am–4.00 pm", "Thursday": "8.00 am–4.00 pm", "Friday": "8.00 am–4.00 pm", "Saturday": "8.00 am–4.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": false, "evidence": "About tab -> No wheelchair-accessible car park, No wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Overview mentions mosque; Reviews chip 'prayer room · 27'."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has toilet only."}
+    },
+    "ticket_price_evidence": "Free entry to area (optional boat Rp 25.000 adult / Rp 15.000 child)",
+    "payment_methods_evidence": "gratis, tunai",
+    "screenshot": "C:/Users/asus/.gemini/antigravity/brain/16c9fe52-a372-49e2-8186-11a933a5488c/browser_evidence/63137f77-033f-4117-b8cb-c65f5f568478/final_step_71.png"
+  },
+  {
+    "csv_id": 393,
+    "exact_name": "Taman Harmoni Keputih",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Harmoni+Keputih/@-7.2952158,112.8009854,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fa7a177ebfbd:0x94c826f638ea1d55!8m2!3d-7.2952211!4d112.8035603!16s%2Fg%2F11cjj1kf5k?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2952211,
+    "lng": 112.8035603,
+    "address": "Jl. Keputih Tegal Tim. II No.249, Keputih, Kec. Sukolilo, Surabaya, Jawa Timur 60111",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "6.00 am–5.00 pm", "Monday": "6.00 am–5.00 pm", "Tuesday": "6.00 am–5.00 pm", "Wednesday": "6.00 am–5.00 pm", "Thursday": "6.00 am–5.00 pm", "Friday": "6.00 am–5.00 pm", "Saturday": "6.00 am–5.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No Accessibility section."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews topic chip 'prayer room · 40'."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has public toilet only."}
+    },
+    "ticket_price_evidence": "Free entry (52 reviews, Traveloka, TravelsPromo)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 400,
+    "exact_name": "Hutan Bambu Keputih Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Bamboo+Forest+Keputih+Surabaya/@-7.2941856,112.7991489,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f900d37fae9b:0x637bddc13af0df47!8m2!3d-7.2941909!4d112.8017238!16s%2Fg%2F11b7rtm8fv?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2941909,
+    "lng": 112.8017238,
+    "address": "PR42+8MH, Jl. Raya Marina Asri, Keputih, Kec. Sukolilo, Surabaya, Jawa Timur 60111",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": false, "evidence": "About tab -> No wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews confirm prayer room / mushola."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has toilet only."}
+    },
+    "ticket_price_evidence": "Free entry (parking Rp 3.000)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 406,
+    "exact_name": "Kebun Bibit Wonorejo",
+    "google_maps_url": "https://www.google.com/maps/place/Kebun+Bibit+Wonorejo/@-7.3123075,112.7865978,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fa8cf321a5d3:0xa20235fc28e1ca1a!8m2!3d-7.3123075!4d112.7891727!16s%2Fg%2F11b75nr3gh?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.3123075,
+    "lng": 112.7891727,
+    "address": "Kebun Bibit, Jl. Raya Kendalsari, Wonorejo, Kec. Rungkut, Surabaya, Jawa Timur 60296",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "8.00 am–5.00 pm", "Monday": "8.00 am–5.00 pm", "Tuesday": "8.00 am–5.00 pm", "Wednesday": "8.00 am–5.00 pm", "Thursday": "8.00 am–5.00 pm", "Friday": "8.00 am–5.00 pm", "Saturday": "8.00 am–5.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> Has wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Review confirms prayer room adjacent to SWK."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has public toilet only."}
+    },
+    "ticket_price_evidence": "Free admission (31 reviews)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 397,
+    "exact_name": "Taman Kunang-Kunang",
+    "google_maps_url": "https://www.google.com/maps/place/Kunang+Kunang+Park/@-7.3182543,112.7817034,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7faecf437a521:0xc20515bde56f72ce!8m2!3d-7.3182543!4d112.7842783!16s%2Fg%2F11b6cphwhr?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.3182543,
+    "lng": 112.7842783,
+    "address": "Jl. Penjaringan Tim. No.22A, Penjaringan Sari, Kec. Rungkut, Surabaya, Jawa Timur 60297",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No Accessibility section."},
+      "tempat_ibadah": {"value": false, "evidence": "Review notes no prayer room inside area."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has public toilet only."}
+    },
+    "ticket_price_evidence": "Free entry",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 398,
+    "exact_name": "Taman Buah Surabaya (Sutorejo)",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Buah/@-7.2662139,112.7772566,15z/data=!4m10!1m2!2m1!1sTaman+Buah+Surabaya!3m6!1s0x2dd7fa1daed3496f:0x56f16ff0753bd4db!8m2!3d-7.2662139!4d112.795281!15sChNUYW1hbiBCdWFoIFN1cmFiYXlhkgEGZ2FyZGVu4AEA!16s%2Fg%2F11cjhbpr36?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2662139,
+    "lng": 112.795281,
+    "address": "Jl. Sutorejo Utara Blok E No.1, Dukuh Sutorejo, Kec. Mulyorejo, Surabaya, Jawa Timur 60113",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": false, "evidence": "About tab -> No wheelchair-accessible car park, No wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": null, "evidence": "No reviews mention mushola/masjid."},
+      "ramah_anak": {"value": null, "evidence": "No Children section."},
+      "toilet_disabilitas": {"value": null, "evidence": "No toilet info."}
+    },
+    "ticket_price_evidence": "Free public park",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 403,
+    "exact_name": "Taman Barunawati",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Barunawati/@-7.2220559,112.7294218,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f8dbe21fd6e7:0x3c62c2a288e92d0b!8m2!3d-7.2220559!4d112.7319967!16s%2Fg%2F11b6dpg7t_?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2220559,
+    "lng": 112.7319967,
+    "address": "Perak Barat, Kec. Krembangan, Surabaya, Jawa Timur 60165",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "3.00 am–11.00 pm", "Monday": "3.00 am–11.00 pm", "Tuesday": "3.00 am–11.00 pm", "Wednesday": "3.00 am–11.00 pm", "Thursday": "3.00 am–11.00 pm", "Friday": "3.00 am–11.00 pm", "Saturday": "3.00 am–11.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No Accessibility section."},
+      "tempat_ibadah": {"value": null, "evidence": "No reviews mention mushola/masjid."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "No toilet info."}
+    },
+    "ticket_price_evidence": "Free public park",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 405,
+    "exact_name": "Surabaya North Quay",
+    "google_maps_url": "https://www.google.com/maps/place/Surabaya+North+Quay/@-7.1969273,112.729708,17z/data=!3m1!4b1!4m6!3m5!1s0x2e778f2099fd4fa9:0xc1c1d0cff4cc2710!8m2!3d-7.1969273!4d112.7322829!16s%2Fg%2F11clycmn5j?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.1969273,
+    "lng": 112.7322829,
+    "address": "Jl. Jamrud Utara, Perak Utara, Kec. Pabean Cantian, Surabaya, Jawa Timur 60165",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "12.00–8.00 pm", "Monday": "Closed", "Tuesday": "12.00–7.00 pm", "Wednesday": "12.00–7.00 pm", "Thursday": "12.00–7.00 pm", "Friday": "1.00–7.00 pm", "Saturday": "12.00–8.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park, entrance, toilet."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews topic 'prayer room · 97'."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab -> wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Rp 10.000 reguler",
+    "payment_methods_evidence": "kartu, qris"
+  },
+  {
+    "csv_id": 394,
+    "merged_csv_id": 435,
+    "exact_name": "Taman Air Mancur Menari Kenjeran",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Air+Mancur+Menari+Kenjeran/@-7.2356933,112.7929485,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f9c4fb73a6d3:0x3f849d545ee0ea29!8m2!3d-7.2356933!4d112.7955234!16s%2Fg%2F11cly1qhkp?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2356933,
+    "lng": 112.7955234,
+    "address": "QQ7W+P6C, Kenjeran, Kec. Bulak, Surabaya, Jawa Timur 60123",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "7.00–8.30 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No Accessibility section."},
+      "tempat_ibadah": {"value": null, "evidence": "No reviews mention mushola."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has toilet only."}
+    },
+    "ticket_price_evidence": "Free entry (7 reviews)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 436,
+    "exact_name": "Taman Flora Bratang Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Flora+Bratang+Surabaya/@-7.2956334,112.7591292,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fbb2807f4593:0x51d06bd30548e1d6!8m2!3d-7.2956334!4d112.7617041!16s%2Fg%2F11c6dzw5g7?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2956334,
+    "lng": 112.7617041,
+    "address": "Jl. Raya Bratang Binangun, Baratajaya, Kec. Gubeng, Surabaya, Jawa Timur 60284",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "7.00 am–5.00 pm", "Monday": "7.00 am–5.00 pm", "Tuesday": "7.00 am–5.00 pm", "Wednesday": "7.00 am–5.00 pm", "Thursday": "7.00 am–5.00 pm", "Friday": "7.00 am–5.00 pm", "Saturday": "7.00 am–5.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park and entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews topic 'prayer room · 61'."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Has playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has public toilet only."}
+    },
+    "ticket_price_evidence": "Free entry (159 reviews)",
+    "payment_methods_evidence": "gratis"
+  }
+]

@@ -14,3 +14,5 @@ data/raw/**/*.css
 node_modules/
 __pycache__/
 *.pyc
+
+data/raw/SRC_WEB_DURASI_KBS_20261213.html

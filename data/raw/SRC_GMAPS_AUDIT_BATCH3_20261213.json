@@ -1,0 +1,212 @@
+[
+  {
+    "csv_id": 432,
+    "exact_name": "Taman Mundu",
+    "google_maps_url": "https://www.google.com/maps/place/Taman+Mundu/@-7.2515993,112.7520234,17z/data=!4m8!3m7!1s0x2dd7f9717b3e06b7:0x597ce3c7f0c8762e!8m2!3d-7.2516046!4d112.7545983!9m1!1b1!16s%2Fg%2F11b6p30wtr?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2516046,
+    "lng": 112.7545983,
+    "address": "PQX3+9R5, Jl. Juwet, Tambaksari, Kec. Tambaksari, Surabaya, Jawa Timur 60136",
+    "operational_status": "open",
+    "opening_hours": null,
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> Accessibility: wheelchair-accessible car park and entrance."},
+      "tempat_ibadah": {"value": false, "evidence": "Not in About tab; review asks to add a prayer room."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Children: Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Public toilet listed, no wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Free admission",
+    "payment_methods_evidence": "gratis",
+    "screenshot": "C:/Users/asus/.gemini/antigravity/brain/16c9fe52-a372-49e2-8186-11a933a5488c/browser_evidence/f156b966-04b8-4a1b-98c8-67d8ce2b6423/final_step_61.png"
+  },
+  {
+    "csv_id": 434,
+    "exact_name": "Bungkul Park (Taman Bungkul)",
+    "google_maps_url": "https://www.google.com/maps/place/Bungkul+Park/@-7.2913415,112.7372469,17z/data=!4m16!1m9!3m8!1s0x2dd7fbbe1837258d:0x6de4060b6596563f!2sBungkul+Park!8m2!3d-7.2913468!4d112.7398218!9m1!1b1!16s%2Fg%2F121_bvsv!3m5!1s0x2dd7fbbe1837258d:0x6de4060b6596563f!8m2!3d-7.2913468!4d112.7398218!16s%2Fg%2F121_bvsv?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2913468,
+    "lng": 112.7398218,
+    "address": "Taman Bungkul St, Darmo, Wonokromo, Surabaya, East Java 60241",
+    "operational_status": "open",
+    "opening_hours": {"note": "Open 24 hours public space"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park and entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Overview Directory lists Musholla Taman Bungkul."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Children: Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Public toilet only."}
+    },
+    "ticket_price_evidence": "Free entry",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 402,
+    "exact_name": "Food Junction Grand Pakuwon",
+    "google_maps_url": "https://www.google.com/maps/place/Food+Junction+Grand+Pakuwon/@-7.250811,112.6591365,17z/data=!4m10!1m2!2m1!1sFood+Junction+Grand+Pakuwon+Surabaya!3m6!1s0x2dd7fe5e03b36bd9:0x87afc2e0d1d7c464!8m2!3d-7.251022!4d112.6620053!15sCiRGb29kIEp1bmN0aW9uIEdyYW5kIFBha3V3b24gU3VyYWJheWFaJiIkZm9vZCBqdW5jdGlvbiBncmFuZCBwYWt1d29uIHN1cmFiYXlhkgEKZm9vZF9jb3VydJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQycEtVMkZWTVUxVU1IUlBZWHBLY0ZnelRsbFZSemx5WkRKWmQxUldSUkFC4AEA-gEFCMECEDo!16s%2Fg%2F11cjhzwt4m?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.251022,
+    "lng": 112.6620053,
+    "address": "Jalan Grand Banjar Mutiara Asri No.1, Banjar Sugihan, Kec. Tandes, Surabaya, Jawa Timur 60184",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "11.00 am–10.00 pm", "Monday": "11.00 am–10.00 pm", "Tuesday": "11.00 am–10.00 pm", "Wednesday": "11.00 am–10.00 pm", "Thursday": "11.00 am–10.00 pm", "Friday": "11.00 am–10.00 pm", "Saturday": "11.00 am–10.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park, entrance, toilet."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews topic tag 'Prayer room · 72'."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab -> wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Free entrance",
+    "payment_methods_evidence": "kartu, qris, tunai"
+  },
+  {
+    "csv_id": 408,
+    "exact_name": "Kebun Binatang Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Surabaya+Zoo/@-7.2961906,112.7340804,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fb97917c2fad:0x21b1122d5fe174cc!8m2!3d-7.2961959!4d112.7366553!16s%2Fm%2F0j51vc7?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2961959,
+    "lng": 112.7366553,
+    "address": "Jl. Setail No.1, Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "8.00 am–4.00 pm", "Monday": "8.00 am–4.00 pm", "Tuesday": "8.00 am–4.00 pm", "Wednesday": "8.00 am–4.00 pm", "Thursday": "8.00 am–4.00 pm", "Friday": "8.00 am–4.00 pm", "Saturday": "8.00 am–4.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park and entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews topic tag 'prayer room · 67'."},
+      "ramah_anak": {"value": true, "evidence": "About tab -> Good for kids, Playground."},
+      "toilet_disabilitas": {"value": null, "evidence": "Not listed in About tab."}
+    },
+    "ticket_price_evidence": "Rp 15.000",
+    "payment_methods_evidence": "tunai"
+  },
+  {
+    "csv_id": 411,
+    "exact_name": "Masjid Muhammad Cheng Hoo Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Muhammad+Cheng+Hoo+Mosque/@-7.2519997,112.7444525,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f9b7653c6f77:0x4c32c403f15c5939!8m2!3d-7.252005!4d112.7470274!16s%2Fg%2F11b6gqf5zb?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.252005,
+    "lng": 112.7470274,
+    "address": "Jl. Gading No.2, Ketabang, Kec. Genteng, Surabaya, Jawa Timur 60272",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "4.00 am–10.00 pm", "Monday": "4.00 am–10.00 pm", "Tuesday": "4.00 am–10.00 pm", "Wednesday": "4.00 am–10.00 pm", "Thursday": "4.00 am–10.00 pm", "Friday": "4.00 am–10.00 pm", "Saturday": "4.00 am–10.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park, entrance, toilet."},
+      "tempat_ibadah": {"value": true, "evidence": "Active Mosque."},
+      "ramah_anak": {"value": true, "evidence": "Reviews note family & school children visits."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab -> wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Gratis",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 412,
+    "exact_name": "Masjid Nasional Al-Akbar Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Al-Akbar+National+Mosque+Surabaya/@-7.3367713,112.7127331,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fba9cfb6dfab:0x6fe7210ef241206!8m2!3d-7.3367766!4d112.715308!16s%2Fg%2F120yl6q8?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.3367766,
+    "lng": 112.715308,
+    "address": "Jl. Masjid Al-AkbarTimur No.1, Pagesangan, Kec. Jambangan, Surabaya, Jawa Timur 60233",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Open 24 hours", "Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park, entrance, toilet."},
+      "tempat_ibadah": {"value": true, "evidence": "Active Mosque."},
+      "ramah_anak": {"value": true, "evidence": "Masjid Edu Park & kids play areas."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab -> wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Mosque gratis; Tower optional Rp 10.000 adult / Rp 7.000 child",
+    "payment_methods_evidence": "gratis, tunai"
+  },
+  {
+    "csv_id": 417,
+    "exact_name": "Klenteng Sanggar Agung",
+    "google_maps_url": "https://www.google.com/maps/place/Sanggar+Agung+Temple/@-7.247236,112.7996477,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f9b908223be3:0x323ac83a2ab1ff6a!8m2!3d-7.2472413!4d112.8022226!16s%2Fm%2F0k9bhcs?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2472413,
+    "lng": 112.8022226,
+    "address": "Jl. Sukolilo No.100, Sukolilo Baru, Kecamatan Pantai Kenjeran, Surabaya, East Java 60122",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "7.00 am–8.00 pm", "Monday": "7.00 am–8.00 pm", "Tuesday": "7.00 am–8.00 pm", "Wednesday": "7.00 am–8.00 pm", "Thursday": "7.00 am–8.00 pm", "Friday": "7.00 am–8.00 pm", "Saturday": "7.00 am–8.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "Not listed in About tab."},
+      "tempat_ibadah": {"value": true, "evidence": "Taoist/Tridharma Temple (no mushola mentioned)."},
+      "ramah_anak": {"value": null, "evidence": "Not listed in About tab."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has toilet only."}
+    },
+    "ticket_price_evidence": "Free temple entry (inside Kenpark gate)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 427,
+    "exact_name": "Patung Buddha Empat Rupa",
+    "google_maps_url": "https://www.google.com/maps/place/4+Brahma+Statue+Arts/@-7.2472788,112.7985065,17z/data=!4m10!1m2!2m1!1sPatung+Buddha+Empat+Rupa+Surabaya!3m6!1s0x2dd7f9e7ab0c45f1:0x4f2edddef340be2a!8m2!3d-7.2472841!4d112.8010814!15sCiFQYXR1bmcgQnVkZGhhIEVtcGF0IFJ1cGEgU3VyYWJheWFaIyIhcGF0dW5nIGJ1ZGRoYSBlbXBhdCBydXBhIHN1cmFiYXlhkgEJc2N1bHB0dXJlmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0MGNGcFZXbVpoVlZWNVUxUmFiV1F4U2xaU00ydzFXbFZTTkdJd1JSQULgAQD6AQUI-wIQQA!16s%2Fg%2F1hm48ldmd?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2472841,
+    "lng": 112.8010814,
+    "address": "Jl. Pantai Ria Kenjeran No.8, Sukolilo Baru, Kec. Bulak, Surabaya, Jawa Timur 60122",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "8.00 am–5.00 pm", "Monday": "8.00 am–5.00 pm", "Tuesday": "8.00 am–5.00 pm", "Wednesday": "8.00 am–5.00 pm", "Thursday": "8.00 am–5.00 pm", "Friday": "8.00 am–5.00 pm", "Saturday": "8.00 am–5.00 pm"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No About tab."},
+      "tempat_ibadah": {"value": false, "evidence": "No mushola mentioned."},
+      "ramah_anak": {"value": true, "evidence": "Cultural park for family / weekend vacation with kids."},
+      "toilet_disabilitas": {"value": null, "evidence": "No toilet mentions."}
+    },
+    "ticket_price_evidence": "Free entry to statue (inside Kenpark gate)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 437,
+    "exact_name": "Gereja Katolik Kelahiran Santa Perawan Maria",
+    "google_maps_url": "https://www.google.com/maps/place/Catholic+Church+of+the+Nativity+of+the+Blessed+Virgin+Mary+-+Kepanjen/@-7.242159,112.7341019,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f93e77f9bc45:0x740e4583ff183577!8m2!3d-7.2421643!4d112.7366768!16s%2Fg%2F120jxn15?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2421643,
+    "lng": 112.7366768,
+    "address": "Jl. Kepanjen No.4-6, Krembangan Sel., Kec. Krembangan, Surabaya, Jawa Timur 60175",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "5.30 am–9.00 pm", "Monday": "5.30 am–9.00 pm", "Tuesday": "5.30 am–9.00 pm", "Wednesday": "5.30 am–9.00 pm", "Thursday": "5.30 am–9.00 pm", "Friday": "5.30 am–9.00 pm", "Saturday": "5.30 am–9.00 pm"},
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab -> wheelchair-accessible car park and entrance."},
+      "tempat_ibadah": {"value": true, "evidence": "Active Catholic Church."},
+      "ramah_anak": {"value": true, "evidence": "Reviews mention BIAK children sessions & front garden."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has toilet only."}
+    },
+    "ticket_price_evidence": "Gratis",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 409,
+    "exact_name": "Rumah Batik Surabaya (Kampung Batik Putat Jaya)",
+    "google_maps_url": "https://www.google.com/maps/place/Kampung+Batik/@-7.2787307,112.7158781,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fbf779a0c10d:0x99449722b9eaf749!8m2!3d-7.278736!4d112.718453!16s%2Fg%2F11c0r4_nhy?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.278736,
+    "lng": 112.718453,
+    "address": "Jl. Putat Jaya Barat VIII B No.31, Putat Jaya, Kec. Sawahan, Surabaya, Jawa Timur 60255",
+    "operational_status": "open",
+    "opening_hours": {"Sunday": "Closed", "Monday": "9.00 am–5.00 pm", "Tuesday": "9.00 am–5.00 pm", "Wednesday": "9.00 am–5.00 pm", "Thursday": "9.00 am–5.00 pm", "Friday": "9.00 am–5.00 pm", "Saturday": "9.00 am–5.00 pm"},
+    "setting": "indoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": false, "evidence": "About tab -> No wheelchair-accessible car park, No wheelchair-accessible entrance."},
+      "tempat_ibadah": {"value": false, "evidence": "Not in About tab; no reviews mention mushola."},
+      "ramah_anak": {"value": true, "evidence": "Review notes good educational place for children."},
+      "toilet_disabilitas": {"value": null, "evidence": "Has toilet only."}
+    },
+    "ticket_price_evidence": "Gratis entry",
+    "payment_methods_evidence": "kartu, tunai"
+  },
+  {
+    "csv_id": 416,
+    "exact_name": "Kampung Keraton Surabaya (Gapura Kraton Surabaya)",
+    "google_maps_url": "https://www.google.com/maps/place/Poort+van+het+Hertogdom+Soerabaia/@-7.2499589,112.735958,17z/data=!4m10!1m2!2m1!1sKeraton+Surabaya+Jl.+Kramat+Gantung!3m6!1s0x2dd7f9001a0b14cb:0xc0981f2e6cd8d431!8m2!3d-7.2496832!4d112.7385961!15sCiNLZXJhdG9uIFN1cmFiYXlhIEpsLiBLcmFtYXQgR2FudHVuZ5IBE2hpc3RvcmljYWxfbGFuZG1hcmvgAQA!16s%2Fg%2F11mltdldyk?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2496832,
+    "lng": 112.7385961,
+    "address": "Jl. Kramat Gantung, Alun-alun Contong, Kec. Bubutan, Surabaya, Jawa Timur 60174",
+    "operational_status": "open",
+    "opening_hours": {"note": "Open 24 hours historic neighborhood/alley"},
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No About tab on landmark."},
+      "tempat_ibadah": {"value": null, "evidence": "No About tab."},
+      "ramah_anak": {"value": null, "evidence": "No About tab."},
+      "toilet_disabilitas": {"value": null, "evidence": "No About tab."}
+    },
+    "ticket_price_evidence": "Free public neighborhood",
+    "payment_methods_evidence": "gratis"
+  }
+]

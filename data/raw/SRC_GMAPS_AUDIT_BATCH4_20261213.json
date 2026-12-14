@@ -1,0 +1,229 @@
+[
+  {
+    "csv_id": 396,
+    "requested_name": "Monumen Kapal Selam (Monkasel) Surabaya",
+    "exact_name": "Monumen Kapal Selam Surabaya",
+    "google_maps_url": "https://www.google.com/maps/place/Monumen+Kapal+Selam+Surabaya/@-7.2655857,112.7477523,17z/data=!4m8!3m7!1s0x2dd7f9628df520e5:0x577443720136fb0b!8m2!3d-7.265591!4d112.7503272!9m1!1b1!16s%2Fg%2F121_5bz_?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.265591,
+    "lng": 112.7503272,
+    "address": "Jl. Pemuda No.39, Embong Kaliasin, Kec. Genteng, Surabaya, Jawa Timur 60271",
+    "operational_status": "open",
+    "opening_hours": {
+      "Monday": "8.00 am–9.00 pm",
+      "Tuesday": "8.00 am–9.00 pm",
+      "Wednesday": "8.00 am–9.00 pm",
+      "Thursday": "8.00 am–9.00 pm",
+      "Friday": "8.00 am–9.00 pm",
+      "Saturday": "8.00 am–9.00 pm",
+      "Sunday": "8.00 am–9.00 pm"
+    },
+    "typical_duration_text": null,
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab lists Accessibility: Wheelchair-accessible car park."},
+      "tempat_ibadah": {"value": true, "evidence": "Reviews topic chip shows 'prayer room · 21'."},
+      "ramah_anak": {"value": true, "evidence": "About tab lists Children: Good for kids, Discounts for kids; Reviews chip shows 'Children's education · 98'."},
+      "toilet_disabilitas": {"value": null, "evidence": "About tab lists Toilet and Gender-neutral toilets, with no Wheelchair-accessible toilet listed."}
+    },
+    "ticket_price_evidence": "Rp 15.000 locals, Rp 25.000 foreign visitors",
+    "payment_methods_evidence": "QRIS, tunai",
+    "screenshot": "C:/Users/asus/.gemini/antigravity/brain/16c9fe52-a372-49e2-8186-11a933a5488c/browser_evidence/df525318-903f-4711-9106-69c20d1e70d6/final_step_79.png"
+  },
+  {
+    "csv_id": 413,
+    "requested_name": "Museum TNI AL Loka Jala Crana Surabaya",
+    "exact_name": "Museum TNI AL Loka Jala Crana",
+    "google_maps_url": "https://www.google.com/maps/place/Museum+TNI+AL+Loka+Jala+Crana/@-7.2271797,112.7164221,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f92a55555555:0x26519de6b6dac08!8m2!3d-7.227185!4d112.718997!16s%2Fg%2F1pzq39nbs?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.227185,
+    "lng": 112.718997,
+    "address": "Akademi TNI Angkatan Laut, Jl. Moro Krembangan, Bumimoro, Kec. Krembangan, Surabaya, Jawa Timur 60178",
+    "operational_status": "open",
+    "opening_hours": {
+      "Monday": "8.00 am–2.00 pm",
+      "Tuesday": "8.00 am–2.00 pm",
+      "Wednesday": "8.00 am–2.00 pm",
+      "Thursday": "8.00 am–2.00 pm",
+      "Friday": "8.00 am–2.00 pm",
+      "Saturday": "Closed",
+      "Sunday": "Closed"
+    },
+    "typical_duration_text": null,
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab lists Accessibility: Wheelchair-accessible toilet."},
+      "tempat_ibadah": {"value": null, "evidence": "About tab lists no prayer room; Reviews searches for 'mushola', 'masjid', and 'prayer' returned 0 matches."},
+      "ramah_anak": {"value": true, "evidence": "About tab lists Children: Good for kids; Reviews chip shows 'study tour · 5'."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab lists Accessibility: Wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Gratis per web sources",
+    "payment_methods_evidence": null
+  },
+  {
+    "csv_id": 414,
+    "requested_name": "Jembatan Merah Surabaya",
+    "exact_name": "Red Bridge",
+    "google_maps_url": "https://www.google.com/maps/place/Red+Bridge/@-7.2365883,112.735659,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f943896352f7:0x7d62cf3eadc749b9!8m2!3d-7.2365936!4d112.7382339!16s%2Fg%2F11jzxjgcpp?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2365936,
+    "lng": 112.7382339,
+    "address": "South Krembangan, Krembangan, Surabaya, East Java",
+    "operational_status": "open",
+    "opening_hours": {"Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours", "Sunday": "Open 24 hours"},
+    "typical_duration_text": null,
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No About tab on Google Maps."},
+      "tempat_ibadah": {"value": null, "evidence": "No About tab; Reviews search for 'mushola' returned 0 matches."},
+      "ramah_anak": {"value": null, "evidence": "No About tab on Google Maps."},
+      "toilet_disabilitas": {"value": null, "evidence": "No About tab on Google Maps."}
+    },
+    "ticket_price_evidence": "Public open-access bridge; free",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 415,
+    "requested_name": "Museum De Javasche Bank Surabaya (Museum Bank Indonesia Surabaya)",
+    "exact_name": "De Javasche Bank",
+    "google_maps_url": "https://www.google.com/maps/place/De+Javasche+Bank/@-7.2353886,112.7341897,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f922ef7a959d:0xddbdd454fd8f7afc!8m2!3d-7.2353939!4d112.7367646!16s%2Fm%2F012w498d?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2353939,
+    "lng": 112.7367646,
+    "address": "Jl. Garuda No.1, Krembangan Sel., Kec. Krembangan, Surabaya, Jawa Timur 60175",
+    "operational_status": "open",
+    "opening_hours": {"Monday": "Closed", "Tuesday": "8.00 am–4.00 pm", "Wednesday": "8.00 am–4.00 pm", "Thursday": "8.00 am–4.00 pm", "Friday": "8.00 am–4.00 pm", "Saturday": "8.00 am–4.00 pm", "Sunday": "8.00 am–4.00 pm"},
+    "typical_duration_text": null,
+    "setting": "indoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab lists Accessibility: Wheelchair-accessible toilet."},
+      "tempat_ibadah": {"value": null, "evidence": "About tab lists no prayer room; Reviews searches for 'mushola' and 'masjid' returned 0 matches."},
+      "ramah_anak": {"value": true, "evidence": "About tab lists Children: Good for kids."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab lists Accessibility: Wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Free entry (35 reviews)",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 421,
+    "requested_name": "Museum Kesehatan Dr. Adhyatma Surabaya",
+    "exact_name": "Museum Kesehatan Dr. Adhyatma, MPH",
+    "google_maps_url": "https://www.google.com/maps/place/Museum+Kesehatan+Dr.+Adhyatma,+MPH/@-7.2403227,112.7288561,17z/data=!4m7!3m6!1s0x2dd7f924ee526f07:0x96c9afdc7c30999d!8m2!3d-7.240328!4d112.731431!10e1!16s%2Fg%2F1pv2q6k9y?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.240328,
+    "lng": 112.731431,
+    "address": "Jl. Indrapura No.17, Kemayoran, Kec. Krembangan, Surabaya, Jawa Timur 60176",
+    "operational_status": "permanently_closed",
+    "opening_hours": null,
+    "typical_duration_text": null,
+    "setting": "indoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "Permanently closed; no Accessibility items."},
+      "tempat_ibadah": {"value": true, "evidence": "Historical review mentions prayer room; currently Permanently closed."},
+      "ramah_anak": {"value": null, "evidence": "About tab lists no Children attribute."},
+      "toilet_disabilitas": {"value": null, "evidence": "No disability toilet info."}
+    },
+    "ticket_price_evidence": "Historical Rp 1.500–2.000; currently Permanently closed",
+    "payment_methods_evidence": null
+  },
+  {
+    "csv_id": 422,
+    "requested_name": "Monumen Jalesveva Jayamahe (Monjaya) Surabaya",
+    "exact_name": "Monumen Jalesveva Jayamahe",
+    "google_maps_url": "https://www.google.com/maps/place/Monumen+Jalesveva+Jayamahe/@-7.1954695,112.7369457,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f963d2d4fb4d:0x3265e9a095885998!8m2!3d-7.1954748!4d112.7395206!16s%2Fg%2F1q5jblmjl?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.1954748,
+    "lng": 112.7395206,
+    "address": "Armada Timur Ujung, Ujung, Kec. Semampir, Surabaya, Jawa Timur 60155",
+    "operational_status": "open",
+    "opening_hours": {"Monday": "7.00 am–3.00 pm", "Tuesday": "7.00 am–3.00 pm", "Wednesday": "7.00 am–3.00 pm", "Thursday": "7.00 am–3.00 pm", "Friday": "7.00 am–3.00 pm", "Saturday": "Closed", "Sunday": "Closed"},
+    "typical_duration_text": null,
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "About tab lists no Accessibility items."},
+      "tempat_ibadah": {"value": null, "evidence": "No prayer room found in About or reviews."},
+      "ramah_anak": {"value": true, "evidence": "About tab lists Children: Good for kids."},
+      "toilet_disabilitas": {"value": null, "evidence": "No Accessibility or Toilet items."}
+    },
+    "ticket_price_evidence": "Free for monument area per web sources",
+    "payment_methods_evidence": null
+  },
+  {
+    "csv_id": 423,
+    "requested_name": "Patung Sura dan Buaya (depan Kebun Binatang Surabaya)",
+    "exact_name": "Suro and Boyo Statue",
+    "google_maps_url": "https://www.google.com/maps/place/Suro+and+Boyo+Statue/@-7.2960187,112.7360757,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7fb97dde14831:0x9e68091c03f959fb!8m2!3d-7.296024!4d112.7386506!16s%2Fg%2F1230v9vx?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.296024,
+    "lng": 112.7386506,
+    "address": "Jl. Diponegoro No.1-B, Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241",
+    "operational_status": "open",
+    "opening_hours": {"Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours", "Sunday": "Open 24 hours"},
+    "typical_duration_text": null,
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "No Accessibility items."},
+      "tempat_ibadah": {"value": null, "evidence": "0 review matches for mushola/masjid."},
+      "ramah_anak": {"value": null, "evidence": "No Children section."},
+      "toilet_disabilitas": {"value": null, "evidence": "No Accessibility or Amenities items."}
+    },
+    "ticket_price_evidence": "Free roadside landmark",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 426,
+    "requested_name": "Balai Kota Surabaya (Taman Surya)",
+    "exact_name": "Surabaya City Hall",
+    "google_maps_url": "https://www.google.com/maps/place/Surabaya+City+Hall/@-7.2591978,112.7443776,17z/data=!4m8!3m7!1s0x2dd7f9646b08d2f3:0xb888b6981b3cdc59!8m2!3d-7.2592031!4d112.7469525!9m1!1b1!16s%2Fg%2F1ywqfxlz8?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2592031,
+    "lng": 112.7469525,
+    "address": "Jl. Taman Surya No.1, Ketabang, Kec. Genteng, Surabaya, Jawa Timur 60272",
+    "operational_status": "open",
+    "opening_hours": {"Monday": "8.00 am–4.00 pm", "Tuesday": "8.00 am–4.00 pm", "Wednesday": "8.00 am–4.00 pm", "Thursday": "8.00 am–4.00 pm", "Friday": "8.00 am–4.00 pm", "Saturday": "Closed", "Sunday": "Closed"},
+    "typical_duration_text": null,
+    "setting": "mixed",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab lists Wheelchair-accessible car park, entrance, and toilet."},
+      "tempat_ibadah": {"value": null, "evidence": "0 review matches for mushola."},
+      "ramah_anak": {"value": true, "evidence": "Reviews chip shows children's play area (10 reviews)."},
+      "toilet_disabilitas": {"value": true, "evidence": "About tab lists Wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Free admission",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 428,
+    "requested_name": "Monumen Bambu Runcing Surabaya",
+    "exact_name": "Monumen Bambu Runcing",
+    "google_maps_url": "https://www.google.com/maps/place/Monumen+Bambu+Runcing/@-7.2592031,112.7469525,17z/data=!4m6!3m5!1s0x2dd7fbddb2a74839:0x88761ff5fd601d21!8m2!3d-7.267778!4d112.7443989!16s%2Fg%2F1pzt98g9p?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.267778,
+    "lng": 112.7443989,
+    "address": "PPJV+VQJ, Jl. Panglima Sudirman, Embong Kaliasin, Kec. Genteng, Surabaya, Jawa Timur 60271",
+    "operational_status": "open",
+    "opening_hours": {"Monday": "Open 24 hours", "Tuesday": "Open 24 hours", "Wednesday": "Open 24 hours", "Thursday": "Open 24 hours", "Friday": "Open 24 hours", "Saturday": "Open 24 hours", "Sunday": "Open 24 hours"},
+    "typical_duration_text": null,
+    "setting": "outdoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": true, "evidence": "About tab lists Wheelchair-accessible car park."},
+      "tempat_ibadah": {"value": null, "evidence": "0 review matches for mushola/masjid."},
+      "ramah_anak": {"value": true, "evidence": "About tab lists Children: Good for kids."},
+      "toilet_disabilitas": {"value": null, "evidence": "No Toilet or Wheelchair-accessible toilet."}
+    },
+    "ticket_price_evidence": "Free public monument",
+    "payment_methods_evidence": "gratis"
+  },
+  {
+    "csv_id": 429,
+    "requested_name": "House of Sampoerna Surabaya",
+    "exact_name": "House of Sampoerna",
+    "google_maps_url": "https://www.google.com/maps/place/House+of+Sampoerna/@-7.230812,112.7316595,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd7f9cfe868dbd9:0x7f23d49a9dde15de!8m2!3d-7.2308173!4d112.7342344!16s%2Fg%2F11h32ydphp?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "lat": -7.2308173,
+    "lng": 112.7342344,
+    "address": "Taman Jl. Sampoerna No.6, Krembangan Utara, Kec. Pabean Cantian, Surabaya, Jawa Timur 60163",
+    "operational_status": "permanently_closed",
+    "opening_hours": null,
+    "typical_duration_text": null,
+    "setting": "indoor",
+    "facilities": {
+      "akses_kursi_roda": {"value": null, "evidence": "Permanently closed."},
+      "tempat_ibadah": {"value": null, "evidence": "Permanently closed."},
+      "ramah_anak": {"value": null, "evidence": "Permanently closed."},
+      "toilet_disabilitas": {"value": null, "evidence": "Permanently closed."}
+    },
+    "ticket_price_evidence": null,
+    "payment_methods_evidence": null
+  }
+]
