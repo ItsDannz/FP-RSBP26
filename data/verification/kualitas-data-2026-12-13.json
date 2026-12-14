@@ -25,11 +25,16 @@
     ],
     "tariffs_zero": 163,
     "tariffs_null": 4,
-    "payment_methods_incomplete": 9,
+    "payment_methods_incomplete": 13,
     "travel_time_status": {
       "estimated": 10100
     },
-    "snapshot_unavailable": 1
+    "snapshot_unavailable": 1,
+    "closed_payment_null": 4,
+    "active_snapshot_unavailable": 0,
+    "historical_snapshot_unavailable": [
+      "SRC_HUB_LOKASI_SURABAYA_20261214"
+    ]
   },
   "notes": [
     "Fasilitas null berarti belum diketahui, bukan false.",
@@ -1000,6 +1005,34 @@
       ],
       "complete": false,
       "note": "Daftar metode belum lengkap; baru sebagian metode tercatat."
+    },
+    {
+      "destination_id": "DEST049",
+      "name": "Ciputra Waterpark Surabaya",
+      "methods": [],
+      "complete": null,
+      "note": "Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku."
+    },
+    {
+      "destination_id": "DEST057",
+      "name": "Museum Kesehatan Dr. Adhyatma, MPH",
+      "methods": [],
+      "complete": null,
+      "note": "Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku."
+    },
+    {
+      "destination_id": "DEST065",
+      "name": "House of Sampoerna",
+      "methods": [],
+      "complete": null,
+      "note": "Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku."
+    },
+    {
+      "destination_id": "DEST067",
+      "name": "Taman Hiburan Rakyat",
+      "methods": [],
+      "complete": null,
+      "note": "Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku."
     }
   ],
   "visit_duration_estimates": [

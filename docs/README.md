@@ -11,9 +11,9 @@
 
 ## Laporan status terbaru
 
-- [laporan-proyek-2026-12-13.pdf](laporan-proyek-2026-12-13.pdf) — laporan proyek 26 halaman, kondisi 13 Desember 2026.
-- [laporan-progres-2026-12-13.pdf](laporan-progres-2026-12-13.pdf) — laporan progres 23 halaman, kondisi 13 Desember 2026.
-- [laporan-progres-2026-12-13.docx](laporan-progres-2026-12-13.docx) dan [laporan-proyek-2026-12-13.docx](laporan-proyek-2026-12-13.docx) — sumber DOCX laporan terbaru.
+- [laporan-proyek-2026-12-15.pdf](laporan-proyek-2026-12-15.pdf) — laporan proyek 26 halaman, kondisi 15 Desember 2026.
+- [laporan-progres-2026-12-15.pdf](laporan-progres-2026-12-15.pdf) — laporan progres 23 halaman, kondisi 15 Desember 2026.
+- [laporan-progres-2026-12-15.docx](laporan-progres-2026-12-15.docx) dan [laporan-proyek-2026-12-15.docx](laporan-proyek-2026-12-15.docx) — sumber DOCX laporan terbaru.
 - `data/verification/kualitas-data-2026-12-13.json` — ringkasan kuantitatif fasilitas null, titik akses, jadwal, tarif, pembayaran, dan travel time.
 - [keterbatasan-data-2026-12-13.md](keterbatasan-data-2026-12-13.md) — rincian fasilitas null dan 9 destinasi dengan metode pembayaran belum lengkap.
 - [audit-50-destinasi-2026-12-15.md](audit-50-destinasi-2026-12-15.md) — audit mendalam DEST031–DEST080 setelah penggabungan `main`.

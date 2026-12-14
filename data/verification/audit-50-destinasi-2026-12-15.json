@@ -11,15 +11,16 @@
     "tariffs_new": 57,
     "facilities_total_new": 200,
     "facilities_null_new": 91,
-    "payment_methods_incomplete_new": 0,
+    "payment_methods_incomplete_new": 4,
     "closed_permanent": 4,
     "travel_times_total": 10100,
     "travel_times_estimated": 10100,
-    "schedule_source_id_duplicates_remaining": 0
+    "schedule_source_id_duplicates_remaining": 0,
+    "closed_payment_null": 4
   },
   "duration_basis": {
     "sumber_csv_src002": 23,
-    "default_90_menit_tanpa_sumber": 18,
+    "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau": 18,
     "sumber_web_1_2_jam": 3,
     "sumber_csv_dan_atourin_2_3_jam": 1,
     "tanpa_pola": 4,
@@ -105,7 +106,7 @@
       "destination_id": "DEST049",
       "name": "Ciputra Waterpark Surabaya",
       "payment_methods": [],
-      "payment_methods_complete": true,
+      "payment_methods_complete": null,
       "tariff_amounts": [
         null
       ]
@@ -114,7 +115,7 @@
       "destination_id": "DEST057",
       "name": "Museum Kesehatan Dr. Adhyatma, MPH",
       "payment_methods": [],
-      "payment_methods_complete": true,
+      "payment_methods_complete": null,
       "tariff_amounts": [
         null
       ]
@@ -123,7 +124,7 @@
       "destination_id": "DEST065",
       "name": "House of Sampoerna",
       "payment_methods": [],
-      "payment_methods_complete": true,
+      "payment_methods_complete": null,
       "tariff_amounts": [
         null
       ]
@@ -132,7 +133,7 @@
       "destination_id": "DEST067",
       "name": "Taman Hiburan Rakyat",
       "payment_methods": [],
-      "payment_methods_complete": true,
+      "payment_methods_complete": null,
       "tariff_amounts": [
         null
       ]
@@ -636,25 +637,15 @@
       "SRC_GMAPS_SHOT_JADESTA_20261213",
       "SRC_GMAPS_AUDIT_JADESTA_20261213"
     ],
-    "missing_verification_report_paths": [
-      {
-        "report": "data/verification/destinasi-csv-2026-12-13.json",
-        "field": "old_snapshot",
-        "path": "raw/destinasi-csv-2026-12-13/osrm-dan-arsip/kb-sebelum-destinasi-csv-2026-12-13.json"
-      },
-      {
-        "report": "data/verification/jadesta-2026-12-13.json",
-        "field": "archive_folder",
-        "path": "data/raw/jadesta-2026-12-13/"
-      }
-    ],
+    "missing_verification_report_paths": [],
     "snapshot_unavailable": [
       "SRC_HUB_LOKASI_SURABAYA_20261214"
     ],
     "new_destination_source_count_min": 2,
     "new_destination_source_count_max": 6,
     "superseded_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261214",
-    "active_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261215"
+    "active_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261215",
+    "hub_osrm_source": "SRC_OSRM_HUB_LOC097_20261215"
   },
   "fixes_applied": {
     "deduplicated_schedule_source_ids": 1640
@@ -662,77 +653,61 @@
   "findings": [
     {
       "severity": "resolved",
-      "finding": "Bukti 20 lokasi hub sudah diambil dari OSM Nominatim pada 15 Desember 2026 (SRC_HUB_LOKASI_SURABAYA_20261215).",
-      "impact": "Semua 20 query berhasil; koordinat lama dipertahankan dan selisih terhadap OSM dicatat."
+      "finding": "Bukti 20 lokasi hub sudah diambil dari OSM Nominatim dan LOC097 diperbarui ke koordinat Terminal 1 OSM.",
+      "impact": "200 travel time terkait LOC097 dihitung ulang via OSRM; sumber baru SRC_HUB_LOKASI_SURABAYA_20261215 dan SRC_OSRM_HUB_LOC097_20261215."
     },
     {
-      "severity": "high",
-      "finding": "18 destinasi menggunakan estimasi durasi default 90 menit tanpa sumber.",
-      "impact": "Durasi kunjungan bukan fakta terverifikasi; perlu ditinjau atau diganti null."
+      "severity": "resolved",
+      "finding": "Status pembayaran 4 destinasi tutup permanen diset payment_methods_complete=null.",
+      "impact": "Daftar kosong tidak lagi diklaim lengkap."
     },
     {
-      "severity": "medium",
-      "finding": "575 jadwal tidak memiliki date maupun day_of_week (slot harian generik) dan 50 tarif tidak memiliki date/day_of_week.",
-      "impact": "Granularitas hari tidak terdokumentasi; perlu konfirmasi apakah berlaku harian atau perlu dipisah per hari."
+      "severity": "resolved",
+      "finding": "Path arsip laporan CSV/Jadesta sudah ditandai null dengan catatan file tidak tersedia.",
+      "impact": "Tidak ada lagi path menggantung yang terlihat seperti file ada."
     },
     {
-      "severity": "medium",
-      "finding": "4 destinasi tutup permanen masih memiliki tarif (amount null) dan payment_methods_complete=true dengan payment_methods kosong.",
-      "impact": "Status pembayaran destinasi tutup tidak konsisten; pertimbangkan null/false atau penanda khusus."
+      "severity": "resolved",
+      "finding": "Durasi laporan CSV sudah dilengkapi active_request_duration_min/basis.",
+      "impact": "Perbedaan DEST004/010/011/013 terdokumentasi eksplisit."
     },
     {
-      "severity": "medium",
-      "finding": "2 pasangan travel time bernilai 0 menit antara LOC057 (Klenteng Sanggar Agung) dan LOC064 (Patung Buddha Empat Rupa).",
-      "impact": "Lokasi berdekatan; perlu dicek apakah 0 menit memang hasil OSRM atau pembulatan."
+      "severity": "mitigated",
+      "finding": "18 destinasi tetap memakai estimasi awal 90 menit, tetapi sudah dilabeli estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau.",
+      "impact": "Bukan fakta terverifikasi; perlu sumber bila ingin diangkat."
     },
     {
-      "severity": "medium",
-      "finding": "Laporan verifikasi CSV/Jadesta merujuk folder/berkas arsip yang tidak ada.",
-      "impact": "Jejak arsip lama tidak dapat dibuka dari path yang tercatat."
+      "severity": "mitigated",
+      "finding": "575 jadwal harian dan 50 tarif generik didokumentasikan lewat metadata schedule_interpretation dan tariff_interval_interpretation.",
+      "impact": "Asumsi harian/umum tercatat; bukan jadwal/tarif resmi per hari."
     },
     {
-      "severity": "low",
-      "finding": "16 source dengan local_file belum memiliki .metadata.json.",
-      "impact": "Metadata capture tidak tersedia untuk sebagian bukti."
+      "severity": "resolved",
+      "finding": "1.640 duplicate source_ids pada jadwal sudah dideduplikasi.",
+      "impact": "Tidak ada duplikat source_ids tersisa."
     },
     {
-      "severity": "low",
-      "finding": "Terdapat 1.640 duplicate source_ids pada jadwal; sudah dideduplikasi.",
-      "impact": "Data menjadi lebih bersih setelah perbaikan."
+      "severity": "open-low",
+      "finding": "Dua pasangan travel time LOC057-LOC064 tetap 0 menit.",
+      "impact": "Nilai dibiarkan sebagai hasil OSRM; perlu dicek bila ingin presisi lebih tinggi."
     },
     {
-      "severity": "low",
-      "finding": "Laporan destinasi-csv mencatat durasi berbeda untuk DEST004, DEST010, DEST011, dan DEST013 dibanding data/permintaan-portal.json yang aktif.",
-      "impact": "Laporan audit historis perlu dibaca bersama request aktif atau disinkronkan."
+      "severity": "open-low",
+      "finding": "16 source dengan local_file belum punya .metadata.json.",
+      "impact": "Metadata capture belum lengkap untuk sebagian bukti."
     },
     {
-      "severity": "medium",
-      "finding": "LOC097 Terminal 1 Bandara Juanda memiliki selisih 0,988 km antara koordinat lama dan kandidat OSM Terminal 1.",
-      "impact": "Perlu ditinjau apakah koordinat lama menunjuk terminal/area lain; koordinat belum diubah."
+      "severity": "open-low",
+      "finding": "LOC096 Terminal Purabaya dan LOC097 Bandara Juanda berada di luar batas administratif Kota Surabaya.",
+      "impact": "Dipertahankan sebagai hub transportasi luar kota; perlu disebut dalam laporan."
+    },
+    {
+      "severity": "open-medium",
+      "finding": "91 dari 200 field fasilitas DEST031-DEST080 masih null.",
+      "impact": "Tetap unknown; bukan false."
     }
   ],
-  "duration_report_mismatch": [
-    {
-      "destination_id": "DEST004",
-      "request_duration_min": 60,
-      "csv_report_duration_min": 120
-    },
-    {
-      "destination_id": "DEST010",
-      "request_duration_min": 120,
-      "csv_report_duration_min": 90
-    },
-    {
-      "destination_id": "DEST011",
-      "request_duration_min": 15,
-      "csv_report_duration_min": 90
-    },
-    {
-      "destination_id": "DEST013",
-      "request_duration_min": 60,
-      "csv_report_duration_min": 90
-    }
-  ],
+  "duration_report_mismatch": [],
   "hub_evidence": {
     "source_id": "SRC_HUB_LOKASI_SURABAYA_20261215",
     "file": "raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json",
@@ -754,23 +729,27 @@
       "LOC094": 0.143,
       "LOC095": 0.02,
       "LOC096": 0.04,
-      "LOC097": 0.988,
+      "LOC097": 0.0,
       "LOC098": 0.037,
       "LOC099": 0.101,
       "LOC100": 0.031,
       "LOC101": 0.113
     },
-    "max_distance_km": 0.988,
-    "discrepancy_over_0_5_km": [
-      {
-        "location_id": "LOC097",
-        "name": "Bandara Internasional Juanda (Terminal 1)",
-        "query": "Terminal 1 Bandara Juanda",
-        "distance_km": 0.988,
-        "selected_display_name": "Terminal 1 Bandara Juanda, Jalan Tol Waru–Juanda, Segoro Tambak, Sedati, Sidoarjo, Jawa Timur, 61253, Indonesia",
-        "selected_osm": "node/10288593416"
-      }
-    ],
-    "note": "Koordinat lama tidak diubah; selisih terhadap kandidat OSM terdekat dicatat untuk ditinjau."
-  }
+    "max_distance_km": 0.363,
+    "discrepancy_over_0_5_km": [],
+    "note": "Koordinat lama tidak diubah; selisih terhadap kandidat OSM terdekat dicatat untuk ditinjau.",
+    "loc097_update": {
+      "old": {
+        "latitude": -7.379831,
+        "longitude": 112.786853
+      },
+      "new": {
+        "latitude": -7.3746748,
+        "longitude": 112.7941457
+      },
+      "travel_times_recomputed": 200,
+      "osrm_source": "SRC_OSRM_HUB_LOC097_20261215"
+    }
+  },
+  "report_paths_status": "fixed: old_snapshot/archive_folder diset null dengan note"
 }

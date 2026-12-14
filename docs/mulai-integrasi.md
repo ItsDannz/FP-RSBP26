@@ -61,7 +61,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Hasil acuan saat perbaikan: 109 tes Python, 50 tes Prolog, dan 8/8 skenario CQ simulasi lulus. CQ1/CQ2 sudah berupa query destinasi tunggal: CQ1 memakai mode `schedule` (jadwal buka tanpa mewajibkan durasi), CQ2 memakai mode `visit` (kunjungan dengan durasi). Alternatif hujan, batas jadwal malam, alasan peringkat, dan evaluasi ulang usulan anggaran sudah diuji. Hasil simulasi belum membuktikan semua CQ pada data nyata.
+Hasil acuan saat perbaikan: 114 tes Python, 50 tes Prolog, dan 8/8 skenario CQ simulasi lulus. CQ1/CQ2 sudah berupa query destinasi tunggal: CQ1 memakai mode `schedule` (jadwal buka tanpa mewajibkan durasi), CQ2 memakai mode `visit` (kunjungan dengan durasi). Alternatif hujan, batas jadwal malam, alasan peringkat, dan evaluasi ulang usulan anggaran sudah diuji. Hasil simulasi belum membuktikan semua CQ pada data nyata.
 
 ## Pembagian pekerjaan berikutnya
 

@@ -1,7 +1,7 @@
 {
   "recorded_at": "2026-12-13T13:31:36.215269+07:00",
   "method": "Audit Google Maps (4 batch paralel) + arsip HTML 40 halaman web/resmi/berita + durasi terverifikasi (default 90 menit bila tanpa sumber) + jadwal mingguan entitas per-slot berlaku mulai 2026-12-01.",
-  "old_snapshot": "raw/destinasi-csv-2026-12-13/osrm-dan-arsip/kb-sebelum-destinasi-csv-2026-12-13.json",
+  "old_snapshot": null,
   "csv_filtering": {
     "total_surabaya_rows": 46,
     "already_in_kb": [
@@ -69,7 +69,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST032": {
       "name": "Taman Harmoni Keputih",
@@ -79,7 +81,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST033": {
       "name": "Taman Air Mancur Menari Kenjeran",
@@ -89,7 +93,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 45,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST034": {
       "name": "Taman Prestasi Surabaya",
@@ -99,7 +105,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST035": {
       "name": "Monumen Kapal Selam Surabaya",
@@ -109,7 +117,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST036": {
       "name": "Taman Kunang-Kunang",
@@ -119,7 +129,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 45,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST037": {
       "name": "Taman Buah Surabaya (Sutorejo)",
@@ -129,7 +141,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST038": {
       "name": "Taman Pelangi Surabaya",
@@ -139,7 +153,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 20,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST039": {
       "name": "Hutan Bambu Keputih Surabaya",
@@ -149,7 +165,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 25,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST040": {
       "name": "Taman Keputran",
@@ -159,7 +177,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST041": {
       "name": "Food Junction Grand Pakuwon",
@@ -169,7 +189,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 120,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST042": {
       "name": "Taman Barunawati",
@@ -179,7 +201,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST043": {
       "name": "Kenjeran Park",
@@ -189,7 +213,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 120,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST044": {
       "name": "Surabaya North Quay",
@@ -199,7 +225,9 @@
       "source_ids": [
         "SRC_WEB_SNQ_INFO_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "sumber_web_1_2_jam"
     },
     "DEST045": {
       "name": "Kebun Bibit Wonorejo",
@@ -209,7 +237,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST046": {
       "name": "Taman Ekspresi Dan Perpustakaan",
@@ -219,7 +249,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 45,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST047": {
       "name": "Kebun Binatang Surabaya",
@@ -230,7 +262,9 @@
         "SRC002",
         "SRC_WEB_DURASI_KBS_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 180,
+      "active_request_basis": "sumber_csv_dan_atourin_2_3_jam"
     },
     "DEST048": {
       "name": "Rumah Batik Surabaya (Kampung Batik Putat Jaya)",
@@ -240,7 +274,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 15,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST049": {
       "name": "Ciputra Waterpark Surabaya",
@@ -250,7 +286,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": true
+      "permanently_closed": true,
+      "active_request_duration_min": 90,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST050": {
       "name": "Masjid Muhammad Cheng Hoo Surabaya",
@@ -260,7 +298,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST051": {
       "name": "Masjid Nasional Al-Akbar Surabaya",
@@ -270,7 +310,9 @@
       "source_ids": [
         "SRC_ALAKBAR_WEB_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "sumber_web_1_2_jam"
     },
     "DEST052": {
       "name": "Museum TNI AL Loka Jala Crana",
@@ -280,7 +322,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST053": {
       "name": "Jembatan Merah Surabaya",
@@ -290,7 +334,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST054": {
       "name": "Museum De Javasche Bank (Museum Bank Indonesia Surabaya)",
@@ -300,7 +346,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST055": {
       "name": "Kampung Keraton Surabaya (Gapura Kraton Surabaya)",
@@ -310,7 +358,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST056": {
       "name": "Klenteng Sanggar Agung",
@@ -320,7 +370,9 @@
       "source_ids": [
         "SRC_WEB_SANGGARAGUNG_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "sumber_web_1_2_jam"
     },
     "DEST057": {
       "name": "Museum Kesehatan Dr. Adhyatma, MPH",
@@ -330,7 +382,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": true
+      "permanently_closed": true,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST058": {
       "name": "Monumen Jalesveva Jayamahe",
@@ -340,7 +394,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 15,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST059": {
       "name": "Patung Sura dan Buaya",
@@ -350,7 +406,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST060": {
       "name": "Pantai Ria Kenjeran",
@@ -360,7 +418,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 45,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST061": {
       "name": "Waterpark Kenjeran Surabaya",
@@ -370,7 +430,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST062": {
       "name": "Balai Kota Surabaya (Taman Surya)",
@@ -380,7 +442,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST063": {
       "name": "Patung Buddha Empat Rupa",
@@ -390,7 +454,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST064": {
       "name": "Monumen Bambu Runcing Surabaya",
@@ -400,7 +466,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 15,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST065": {
       "name": "House of Sampoerna",
@@ -410,7 +478,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": true
+      "permanently_closed": true,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST066": {
       "name": "Atlantis Land Surabaya",
@@ -420,7 +490,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 120,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST067": {
       "name": "Taman Hiburan Rakyat",
@@ -430,7 +502,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": true
+      "permanently_closed": true,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST068": {
       "name": "Taman Mundu",
@@ -440,7 +514,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST069": {
       "name": "Taman Bungkul",
@@ -450,7 +526,9 @@
       "source_ids": [
         "SRC_WEB_DURASI_BUNGKUL_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 45,
+      "active_request_basis": "sumber_web_bookcabin_30_60_mnt"
     },
     "DEST070": {
       "name": "Taman Flora Bratang Surabaya",
@@ -460,7 +538,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST071": {
       "name": "Gereja Katolik Kelahiran Santa Perawan Maria (Kepanjen)",
@@ -470,7 +550,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 90,
+      "active_request_basis": "default_90_menit_tanpa_sumber"
     },
     "DEST001": {
       "name": "Monumen Tugu Pahlawan",
@@ -481,7 +563,9 @@
         "SRC002",
         "SRC_WEB_DURASI_MUSEUM_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 30,
+      "active_request_basis": "sumber_csv_dan_translia"
     },
     "DEST002": {
       "name": "Museum Sepuluh November",
@@ -491,7 +575,9 @@
       "source_ids": [
         "SRC_WEB_DURASI_MUSEUM_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST003": {
       "name": "Museum Surabaya Gedung Siola",
@@ -501,7 +587,9 @@
       "source_ids": [
         "SRC002"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 45,
+      "active_request_basis": "sumber_csv_src002"
     },
     "DEST004": {
       "name": "Taman Hiburan Pantai Kenjeran",
@@ -511,7 +599,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST005": {
       "name": "Museum Dr. Soetomo",
@@ -521,7 +611,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST006": {
       "name": "Museum Pendidikan",
@@ -531,7 +623,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST007": {
       "name": "Museum H.O.S Tjokroaminoto",
@@ -541,7 +635,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST008": {
       "name": "Museum W.R. Soepratman",
@@ -551,7 +647,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST009": {
       "name": "Museum Olahraga",
@@ -561,7 +659,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST010": {
       "name": "Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour)",
@@ -571,7 +671,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 120,
+      "active_request_basis": "estimasi_2_jam_sumber_resmi_belum_dikonfirmasi_desember"
     },
     "DEST011": {
       "name": "Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL",
@@ -581,7 +683,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 15,
+      "active_request_basis": "estimasi_15_menit_sumber_berita_dan_arsip_2019"
     },
     "DEST012": {
       "name": "Rumah Kelahiran Bung Karno",
@@ -591,7 +695,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST013": {
       "name": "Jamboree Playland",
@@ -601,7 +707,9 @@
       "source_ids": [
         "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST014": {
       "name": "Soto Ayam Lamongan CAK HAR",
@@ -611,7 +719,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST015": {
       "name": "Nasi Cumi Pasar Atom Ibu Atun",
@@ -621,7 +731,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST016": {
       "name": "Rawon Kalkulator",
@@ -631,7 +743,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST017": {
       "name": "Rawon Setan - Embong Malang",
@@ -641,7 +755,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST018": {
       "name": "Sego Sambel Mak Yeye",
@@ -651,7 +767,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST019": {
       "name": "Bebek Sinjay Kaza Mall",
@@ -661,7 +779,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST020": {
       "name": "Sate Kelopo Ondomohen Bu Asih",
@@ -671,7 +791,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST021": {
       "name": "LONTONG BALAP PAK GENDUT PKL SURABAYA",
@@ -681,7 +803,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST022": {
       "name": "Rujak Cingur Delta (Kayoon)",
@@ -691,7 +815,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST023": {
       "name": "Depot Bu Rudy Dharmahusada",
@@ -701,7 +827,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST024": {
       "name": "Zangrandi Ice Cream - Yos Sudarso",
@@ -711,7 +839,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST025": {
       "name": "Bebek Goreng Purnama \"Asli\"",
@@ -721,7 +851,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST026": {
       "name": "Tahu Telor \"Pak Jayen\"",
@@ -731,7 +863,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST027": {
       "name": "Tahu Campur H. ABD. Mahfud Asli Kalasan",
@@ -741,7 +875,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST028": {
       "name": "Lontong Kupang Bu Wito",
@@ -751,7 +887,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST029": {
       "name": "Semanggi Dempo",
@@ -761,7 +899,9 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     },
     "DEST030": {
       "name": "Sop Buntut Gelora Pancasila & Ayam Bebek Rindu",
@@ -771,7 +911,13 @@
       "source_ids": [
         "SRC_ASUMSI_SLOT_KULINER_20261205"
       ],
-      "permanently_closed": false
+      "permanently_closed": false,
+      "active_request_duration_min": 60,
+      "active_request_basis": "masukan_contoh_untuk_ditinjau_wisatawan"
     }
-  }
+  },
+  "old_snapshot_missing_path": "raw/destinasi-csv-2026-12-13/osrm-dan-arsip/kb-sebelum-destinasi-csv-2026-12-13.json",
+  "old_snapshot_note": "Arsip lama tidak tersedia di origin/main; path historis disimpan di old_snapshot_missing_path.",
+  "active_request_reference": "data/permintaan-portal.json",
+  "duration_sync_note": "duration_min adalah hasil audit CSV; permintaan aktif dapat memakai nilai berbeda (DEST004/010/011/013). Lihat active_request_duration_min."
 }

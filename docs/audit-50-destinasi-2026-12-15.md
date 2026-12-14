@@ -12,14 +12,14 @@ Branch: `integrasi/main-80`
 | Jadwal baru | 1378 |
 | Tarif baru | 57 |
 | Fasilitas null (baru) | 91 / 200 |
-| Pembayaran belum lengkap (baru) | 0 |
+| Pembayaran belum lengkap/tidak berlaku (baru) | 4 |
 | Destinasi tutup permanen | 4 |
 | Travel time total | 10100 |
 | Duplikat source_ids jadwal tersisa | 0 |
 
 ## Bukti koordinat 20 hub
 
-Bukti OSM Nominatim sudah disimpan di `data/raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json` (hash `d4c464e57dbf9b855696b1344678cec0aa399913822f4233b20ea211291a2124`).
+Bukti OSM Nominatim: `data/raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json` (hash `d4c464e57dbf9b855696b1344678cec0aa399913822f4233b20ea211291a2124`).
 
 | ID | Distance OSM vs koordinat lama (km) |
 |---|---:|
@@ -38,36 +38,36 @@ Bukti OSM Nominatim sudah disimpan di `data/raw/hub-lokasi-2026-12-15/SRC_HUB_LO
 | LOC094 | 0.143 |
 | LOC095 | 0.020 |
 | LOC096 | 0.040 |
-| LOC097 | 0.988 |
+| LOC097 | 0.000 |
 | LOC098 | 0.037 |
 | LOC099 | 0.101 |
 | LOC100 | 0.031 |
 | LOC101 | 0.113 |
 
-Maksimum selisih: **0.988 km**. Selisih > 0,5 km:
-- LOC097 Terminal 1 Bandara Juanda (0,988 km) — koordinat lama belum diubah, perlu ditinjau.
+LOC097 sudah diperbarui ke koordinat OSM Terminal 1 Bandara Juanda (-7.3746748, 112.7941457); 200 travel time terkait dihitung ulang dengan sumber `SRC_OSRM_HUB_LOC097_20261215`.
 
-## Temuan utama
+## Keputusan dan status temuan
 
-- **RESOLVED** — Bukti 20 lokasi hub sudah diambil dari OSM Nominatim pada 15 Desember 2026 (SRC_HUB_LOKASI_SURABAYA_20261215). Semua 20 query berhasil; koordinat lama dipertahankan dan selisih terhadap OSM dicatat.
-- **HIGH** — 18 destinasi menggunakan estimasi durasi default 90 menit tanpa sumber. Durasi kunjungan bukan fakta terverifikasi; perlu ditinjau atau diganti null.
-- **MEDIUM** — 575 jadwal tidak memiliki date maupun day_of_week (slot harian generik) dan 50 tarif tidak memiliki date/day_of_week. Granularitas hari tidak terdokumentasi; perlu konfirmasi apakah berlaku harian atau perlu dipisah per hari.
-- **MEDIUM** — 4 destinasi tutup permanen masih memiliki tarif (amount null) dan payment_methods_complete=true dengan payment_methods kosong. Status pembayaran destinasi tutup tidak konsisten; pertimbangkan null/false atau penanda khusus.
-- **MEDIUM** — 2 pasangan travel time bernilai 0 menit antara LOC057 (Klenteng Sanggar Agung) dan LOC064 (Patung Buddha Empat Rupa). Lokasi berdekatan; perlu dicek apakah 0 menit memang hasil OSRM atau pembulatan.
-- **MEDIUM** — Laporan verifikasi CSV/Jadesta merujuk folder/berkas arsip yang tidak ada. Jejak arsip lama tidak dapat dibuka dari path yang tercatat.
-- **LOW** — 16 source dengan local_file belum memiliki .metadata.json. Metadata capture tidak tersedia untuk sebagian bukti.
-- **LOW** — Terdapat 1.640 duplicate source_ids pada jadwal; sudah dideduplikasi. Data menjadi lebih bersih setelah perbaikan.
-- **LOW** — Laporan destinasi-csv mencatat durasi berbeda untuk DEST004, DEST010, DEST011, dan DEST013 dibanding data/permintaan-portal.json yang aktif. Laporan audit historis perlu dibaca bersama request aktif atau disinkronkan.
-- **MEDIUM** — LOC097 Terminal 1 Bandara Juanda memiliki selisih 0,988 km antara koordinat lama dan kandidat OSM Terminal 1. Perlu ditinjau apakah koordinat lama menunjuk terminal/area lain; koordinat belum diubah.
+- **RESOLVED** — Bukti 20 lokasi hub sudah diambil dari OSM Nominatim dan LOC097 diperbarui ke koordinat Terminal 1 OSM. 200 travel time terkait LOC097 dihitung ulang via OSRM; sumber baru SRC_HUB_LOKASI_SURABAYA_20261215 dan SRC_OSRM_HUB_LOC097_20261215.
+- **RESOLVED** — Status pembayaran 4 destinasi tutup permanen diset payment_methods_complete=null. Daftar kosong tidak lagi diklaim lengkap.
+- **RESOLVED** — Path arsip laporan CSV/Jadesta sudah ditandai null dengan catatan file tidak tersedia. Tidak ada lagi path menggantung yang terlihat seperti file ada.
+- **RESOLVED** — Durasi laporan CSV sudah dilengkapi active_request_duration_min/basis. Perbedaan DEST004/010/011/013 terdokumentasi eksplisit.
+- **MITIGATED** — 18 destinasi tetap memakai estimasi awal 90 menit, tetapi sudah dilabeli estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau. Bukan fakta terverifikasi; perlu sumber bila ingin diangkat.
+- **MITIGATED** — 575 jadwal harian dan 50 tarif generik didokumentasikan lewat metadata schedule_interpretation dan tariff_interval_interpretation. Asumsi harian/umum tercatat; bukan jadwal/tarif resmi per hari.
+- **RESOLVED** — 1.640 duplicate source_ids pada jadwal sudah dideduplikasi. Tidak ada duplikat source_ids tersisa.
+- **OPEN-LOW** — Dua pasangan travel time LOC057-LOC064 tetap 0 menit. Nilai dibiarkan sebagai hasil OSRM; perlu dicek bila ingin presisi lebih tinggi.
+- **OPEN-LOW** — 16 source dengan local_file belum punya .metadata.json. Metadata capture belum lengkap untuk sebagian bukti.
+- **OPEN-LOW** — LOC096 Terminal Purabaya dan LOC097 Bandara Juanda berada di luar batas administratif Kota Surabaya. Dipertahankan sebagai hub transportasi luar kota; perlu disebut dalam laporan.
+- **OPEN-MEDIUM** — 91 dari 200 field fasilitas DEST031-DEST080 masih null. Tetap unknown; bukan false.
 
 ## Destinasi tutup permanen
 
 | ID | Nama | Payment methods | Complete | Tarif |
 |---|---|---|---|---|
-| DEST049 | Ciputra Waterpark Surabaya | — | True | [None] |
-| DEST057 | Museum Kesehatan Dr. Adhyatma, MPH | — | True | [None] |
-| DEST065 | House of Sampoerna | — | True | [None] |
-| DEST067 | Taman Hiburan Rakyat | — | True | [None] |
+| DEST049 | Ciputra Waterpark Surabaya | — | None | [None] |
+| DEST057 | Museum Kesehatan Dr. Adhyatma, MPH | — | None | [None] |
+| DEST065 | House of Sampoerna | — | None | [None] |
+| DEST067 | Taman Hiburan Rakyat | — | None | [None] |
 
 ## Sebaran fasilitas null
 
@@ -81,7 +81,7 @@ Maksimum selisih: **0.988 km**. Selisih > 0,5 km:
 ## Jadwal dan tarif
 
 - Jadwal baru: {'open': 1364, 'closed': 14}
-- Jadwal tanpa date dan day_of_week: 575
+- Jadwal tanpa date dan day_of_week: 575 (ditafsirkan sebagai slot harian; lihat `schedule_interpretation` di metadata KB)
 - Tarif amount null: 4
 - Tarif amount 0: 37
 - Tarif tanpa date/day_of_week: 50
@@ -90,15 +90,12 @@ Maksimum selisih: **0.988 km**. Selisih > 0,5 km:
 
 - Menghapus 1.640 `source_ids` duplikat pada jadwal.
 - Mengambil bukti 20 hub dari OSM Nominatim dan menautkannya ke LOC082–LOC101.
-- Menandai sumber hub lama sebagai `superseded_by` sumber baru.
+- Memperbarui koordinat LOC097 ke Terminal 1 Bandara Juanda dan menghitung ulang 200 travel time terkait.
+- Menyetel `payment_methods_complete=null` untuk 4 destinasi tutup permanen.
+- Menandai path arsip yang hilang sebagai null dengan catatan.
+- Melengkapi laporan CSV dengan `active_request_duration_min`/`basis`.
+- Melabeli 18 durasi default sebagai estimasi awal yang perlu ditinjau.
+- Menambahkan metadata interpretasi jadwal harian dan tarif umum.
 
-## Rekomendasi
-
-1. Tinjau koordinat LOC097 karena selisih 0,988 km terhadap OSM Terminal 1.
-2. Tinjau 18 durasi default 90 menit tanpa sumber.
-3. Konfirmasi apakah 575 jadwal tanpa hari/tanggal berlaku harian.
-4. Putuskan status pembayaran untuk 4 destinasi tutup permanen.
-5. Periksa dua pasangan travel time 0 menit.
-6. Sinkronkan laporan `destinasi-csv-2026-12-13.json` dengan request aktif.
 
 Rujukan mesin: `data/verification/audit-50-destinasi-2026-12-15.json`.

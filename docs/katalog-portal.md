@@ -22,7 +22,7 @@ Ini cakupan seluruh pilihan pada snapshot portal, bukan daftar seluruh objek wis
 
 ## Isi data dan sumber
 
-KB aktif berisi **80 destinasi**: 13 destinasi portal, 17 destinasi kuliner, 41 destinasi CSV, dan 9 destinasi Jadesta. Terdapat 101 lokasi termasuk titik awal, 2.122 rekaman jadwal, 457 tarif, 355 sumber, dan 10.100 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
+KB aktif berisi **80 destinasi**: 13 destinasi portal, 17 destinasi kuliner, 41 destinasi CSV, dan 9 destinasi Jadesta. Terdapat 101 lokasi termasuk titik awal, 2.122 rekaman jadwal, 457 tarif, 357 sumber, dan 10.100 pasangan perjalanan berarah. Seluruh pasangan sudah mempunyai estimasi OSRM setelah koordinat Jamboree diperbarui. Tarif disimpan per tanggal dan kategori; banyak rekaman tidak berarti banyak destinasi baru.
 
 Data setiap tempat meliputi nama, alamat, deskripsi ringkas, kategori hasil kurasi, setting bila dapat ditentukan, fasilitas yang disebutkan, pembayaran, ketentuan, jam umum halaman, serta sumber. Kategori dan setting merupakan kurasi dari jenis/deskripsi tempat, bukan klaim klasifikasi baku portal.
 
@@ -72,7 +72,7 @@ Bus dan perahu telah masuk KB, tetapi belum boleh dinyatakan layak hanya berdasa
 | `kb/facts.pl` | Konversi JSON untuk aplikasi; Hazza meninjau hasil inferensi |
 | `tests/test_portal_catalog.py` | Cakupan kartu, sumber, kategori tarif, tanggal unknown, matriks, dan keputusan Prolog |
 
-Validasi perubahan: 109 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
+Validasi perubahan: 114 tes Python, 50 tes Prolog, dan delapan skenario CQ simulasi. Hasil simulasi tidak membuktikan semua pertanyaan proposal sudah terjawab pada data nyata.
 
 ## Pembaruan koordinat Jamboree
 

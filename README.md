@@ -38,7 +38,7 @@ Anggaran mencakup tiket seluruh wisatawan. `max_total_per_person_rp` membatasi j
 
 ## Data dan fakta
 
-`data/kb-nyata.json` mencakup seluruh **14 pilihan tiket pada snapshot portal**, dipetakan ke **13 destinasi unik**, ditambah **17 destinasi kuliner**, ditambah 41 destinasi dataset CSV dan 9 destinasi Jadesta, sehingga total **80 destinasi**. Tiket dewasa dan anak Jamboree Playland merupakan satu tempat. Terdapat 101 lokasi, 2.122 jadwal, 457 tarif, 355 sumber, dan 10.100 pasangan perjalanan berarah yang seluruhnya sudah memiliki estimasi OSRM. Koordinat POI Jamboree dicocokkan melalui Google Maps; pintu masuk kendaraan tetap perlu diverifikasi. Seluruh 29 snapshot sumber sudah tersedia pada 13 Desember 2026: 28 diperbarui melalui pengambilan otomatis dan tangkapan pengguna, serta 1 arsip HTML+PDF DLU dari sesi browser pengguna. Hasil audit: 27 klaim didukung bukti dan 2 klaim `tempat_ibadah` diturunkan ke `null`. Rincian ada di `data/verification/snapshot-reverifikasi-2026-12-13.json`. Cakupan lengkap berarti semua pilihan portal telah dipetakan, bukan semua atribut pasti diketahui.
+`data/kb-nyata.json` mencakup seluruh **14 pilihan tiket pada snapshot portal**, dipetakan ke **13 destinasi unik**, ditambah **17 destinasi kuliner**, ditambah 41 destinasi dataset CSV dan 9 destinasi Jadesta, sehingga total **80 destinasi**. Tiket dewasa dan anak Jamboree Playland merupakan satu tempat. Terdapat 101 lokasi, 2.122 jadwal, 457 tarif, 357 sumber, dan 10.100 pasangan perjalanan berarah yang seluruhnya sudah memiliki estimasi OSRM. Koordinat POI Jamboree dicocokkan melalui Google Maps; pintu masuk kendaraan tetap perlu diverifikasi. Seluruh 29 snapshot sumber sudah tersedia pada 13 Desember 2026: 28 diperbarui melalui pengambilan otomatis dan tangkapan pengguna, serta 1 arsip HTML+PDF DLU dari sesi browser pengguna. Hasil audit: 27 klaim didukung bukti dan 2 klaim `tempat_ibadah` diturunkan ke `null`. Rincian ada di `data/verification/snapshot-reverifikasi-2026-12-13.json`. Cakupan lengkap berarti semua pilihan portal telah dipetakan, bukan semua atribut pasti diketahui.
 
 Daftar lengkap ada di [katalog portal](data/katalog-portal.json) dan [panduan data seluruh portal](docs/katalog-portal.md). Nama, alamat, kategori hasil kurasi, ketentuan, pembayaran, tarif, sesi bertanggal, serta sumber disimpan sejauh tersedia. API kunjungan umumnya baru mencakup 1–7 Desember 2026; respons tanggal yang belum tersedia tidak diubah menjadi tutup.
 
@@ -62,7 +62,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 109 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
+Tersedia 114 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario kemampuan CQ pada simulasi, melaporkan CQ4 hujan/malam pada data nyata, serta kesiapan data nyata. CQ1/CQ2 memakai query destinasi tunggal; CQ1 memakai mode jadwal tanpa durasi, CQ2 memakai mode kunjungan dengan durasi. Skenario lain mencakup alternatif indoor saat hujan, penolakan jadwal malam yang sudah tutup, alasan peringkat, dan evaluasi ulang usulan anggaran. Lulus simulasi tidak membuktikan seluruh CQ sudah terjawab pada data nyata.
 
 ## Pembagian dan panduan
 
@@ -80,6 +80,6 @@ Tersedia 109 tes Python dan 50 tes Prolog. Skrip evaluasi menjalankan 8 skenario
 - [Panduan aturan](docs/mulai-aturan.md)
 - [Model data](model-data.md), [kontrak modul](kontrak-modul.md), dan [aturan/CQ](aturan-dan-cq.md)
 
-Laporan status terbaru: [laporan proyek 13 Desember 2026](docs/laporan-proyek-2026-12-13.pdf) dan [laporan progres 13 Desember 2026](docs/laporan-progres-2026-12-13.pdf).
+Laporan status terbaru: [laporan proyek 15 Desember 2026](docs/laporan-proyek-2026-12-15.pdf) dan [laporan progres 15 Desember 2026](docs/laporan-progres-2026-12-15.pdf).
 
 Target akuisisi 10–15 destinasi merupakan rencana tim. Acuan minimal fakta/instance dalam tugas tidak berarti wajib mempunyai 50 destinasi; hitung fakta bermakna dan dokumentasikan evaluasinya dalam laporan.

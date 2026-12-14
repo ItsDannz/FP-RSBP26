@@ -5,15 +5,15 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 ## Kebijakan titik akses dan travel time
 
 - **Titik akses:** koordinat tetap berupa POI/pusat bangunan. `access_point_verified` tetap `false` atau `null`; tidak diubah menjadi pintu masuk kendaraan terverifikasi tanpa bukti lapangan.
-- **Travel time:** seluruh 10.100 pasangan perjalanan tetap berstatus `estimated` dari OSRM; tidak diubah menjadi terverifikasi lapangan.
+- **Travel time:** seluruh 10.100 pasangan perjalanan tetap berstatus `estimated` dari OSRM; LOC097 dihitung ulang setelah koordinat diperbarui ke Terminal 1 Bandara Juanda.
 
 ## Jadwal
 
 - Cakupan jadwal portal hanya **1–7 Desember 2026**.
 - Jadwal mingguan mulai **8 Desember 2026** dipakai untuk sebagian destinasi.
+- 575 jadwal DEST031–DEST080 tanpa date/day_of_week diperlakukan sebagai slot harian berdasarkan jam buka entitas; lihat metadata `schedule_interpretation`.
 - Ada **20 status jadwal null**: DEST004 (1), DEST010 (6), DEST011 (6), DEST013 (7).
 - Status null tidak diubah menjadi buka atau tutup.
-- Hari libur, last entry, kunjungan multi-hari, dan di luar periode belum dimodelkan.
 
 ## Biaya makan
 
@@ -27,7 +27,7 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 | DEST010 Bus SSCT | 120 menit | Portal/berita November 2026 menyebut tur sekitar dua jam; belum dikonfirmasi untuk Desember |
 | DEST011 Perahu Kalimas | 15 menit | Radar Surabaya 2026 dan arsip 2019 menyebut rute sekitar 15 menit; bergantung debit air dan cuaca |
 
-Durasi ini dipakai sebagai input rencana, bukan fakta resmi jadwal Desember.
+18 destinasi DEST031–DEST080 memakai estimasi awal 90 menit tanpa sumber; dilabeli `estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau`.
 
 ## Fasilitas null (120 dari 318)
 
@@ -277,18 +277,22 @@ Durasi ini dipakai sebagai input rencana, bukan fakta resmi jadwal Desember.
 - `tempat_ibadah` — Belum ada bukti.
 - `toilet_disabilitas` — Belum ada bukti.
 
-## Metode pembayaran belum lengkap (9 destinasi)
+## Metode pembayaran belum lengkap / tidak berlaku (13 destinasi)
 
-| ID | Destinasi | Metode tercatat | Catatan |
-|---|---|---|---|
-| DEST014 | Soto Ayam Lamongan CAK HAR | `tunai`, `kartu_debit` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST017 | Rawon Setan - Embong Malang | `tunai`, `kartu_debit` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST018 | Sego Sambel Mak Yeye | `tunai`, `qris` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST019 | Bebek Sinjay Kaza Mall | `tunai` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST022 | Rujak Cingur Delta (Kayoon) | `tunai` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST023 | Depot Bu Rudy Dharmahusada | `tunai`, `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST024 | Zangrandi Ice Cream - Yos Sudarso | `tunai`, `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST027 | Tahu Campur H. ABD. Mahfud Asli Kalasan | `tunai`, `qris`, `nfc` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
-| DEST030 | Sop Buntut Gelora Pancasila & Ayam Bebek Rindu | `tunai` | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| ID | Destinasi | Metode tercatat | Status | Catatan |
+|---|---|---|---|---|
+| DEST014 | Soto Ayam Lamongan CAK HAR | `tunai`, `kartu_debit` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST017 | Rawon Setan - Embong Malang | `tunai`, `kartu_debit` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST018 | Sego Sambel Mak Yeye | `tunai`, `qris` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST019 | Bebek Sinjay Kaza Mall | `tunai` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST022 | Rujak Cingur Delta (Kayoon) | `tunai` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST023 | Depot Bu Rudy Dharmahusada | `tunai`, `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST024 | Zangrandi Ice Cream - Yos Sudarso | `tunai`, `kartu_kredit`, `kartu_debit`, `qris`, `nfc` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST027 | Tahu Campur H. ABD. Mahfud Asli Kalasan | `tunai`, `qris`, `nfc` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST030 | Sop Buntut Gelora Pancasila & Ayam Bebek Rindu | `tunai` | False | Daftar metode belum lengkap; baru sebagian metode tercatat. |
+| DEST049 | Ciputra Waterpark Surabaya | — | None | Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku. |
+| DEST057 | Museum Kesehatan Dr. Adhyatma, MPH | — | None | Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku. |
+| DEST065 | House of Sampoerna | — | None | Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku. |
+| DEST067 | Taman Hiburan Rakyat | — | None | Destinasi tutup permanen; payment_methods_complete=null karena pembayaran tidak berlaku. |
 
 Rujukan mesin: `data/verification/kualitas-data-2026-12-13.json`.

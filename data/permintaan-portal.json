@@ -378,7 +378,7 @@
     {
       "destination_id": "DEST034",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST035",
@@ -408,7 +408,7 @@
     {
       "destination_id": "DEST040",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST041",
@@ -458,7 +458,7 @@
     {
       "destination_id": "DEST050",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST051",
@@ -468,7 +468,7 @@
     {
       "destination_id": "DEST052",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST053",
@@ -483,7 +483,7 @@
     {
       "destination_id": "DEST055",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST056",
@@ -493,7 +493,7 @@
     {
       "destination_id": "DEST057",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST058",
@@ -513,7 +513,7 @@
     {
       "destination_id": "DEST061",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST062",
@@ -523,7 +523,7 @@
     {
       "destination_id": "DEST063",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST064",
@@ -543,7 +543,7 @@
     {
       "destination_id": "DEST067",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST068",
@@ -558,57 +558,57 @@
     {
       "destination_id": "DEST070",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST071",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST072",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST073",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST074",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST075",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST076",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST077",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST078",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST079",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     },
     {
       "destination_id": "DEST080",
       "duration_min": 90,
-      "basis": "default_90_menit_tanpa_sumber"
+      "basis": "estimasi_awal_90_menit_tanpa_sumber_perlu_ditinjau"
     }
   ],
   "notes": "Profil dikonfirmasi pengguna: 1 dewasa dan 1 anak (total 2 WNI). Jamboree memakai tarif usia masing-masing; destinasi lain memakai tarif umum yang dipetakan eksplisit. Anak tidak otomatis pelajar atau gratis, dan batas usia tiket perlu konfirmasi pengelola. Durasi contoh tempat biasa 60 menit; bus 120 menit dan perahu 15 menit adalah estimasi sumber, belum dikonfirmasi untuk Desember.",

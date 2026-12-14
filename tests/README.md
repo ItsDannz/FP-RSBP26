@@ -8,7 +8,7 @@ swipl -q -s tests/test_rules.pl -g run_tests -t halt
 python -m scripts.evaluate_cq --output output/evaluasi-cq.json
 ```
 
-Tersedia 109 metode tes Python dan 50 tes Prolog:
+Tersedia 114 metode tes Python dan 50 tes Prolog:
 
 | Bagian | Cakupan |
 |---|---|
@@ -17,6 +17,7 @@ Tersedia 109 metode tes Python dan 50 tes Prolog:
 | `test_portal_catalog.py` | 23 tes cakupan 14 kartu, penggabungan Jamboree, sesi/unknown, harga hari dan kewarganegaraan, identitas pin Jamboree dan koordinat pada tautan tempat, matriks lengkap tanpa unknown, profil satu dewasa/satu anak dan subtotalnya, harga Senin Siola, sumber akses kursi roda, catatan penjualan, pelaporan durasi bersama jadwal unknown, pemeriksaan ulang API, pelestarian ketentuan saat catatan diringkas, pemisahan prioritas data menurut status, serta pencarian 870 kandidat melalui Prolog |
 | `test_real_sources.py` | 16 tes snapshot sumber, SHA-256 CSV Kaggle, jadwal API bertanggal, konflik tarif, koreksi koordinat, fasilitas unknown, estimasi baru, audit snapshot 13 Desember 2026, dan keputusan nyata melalui Prolog |
 | `test_travel_times.py` | Matriks berarah, pembulatan, nol/null, kegagalan refresh, pelestarian data dan moda, respons rusak, serta ID sumber |
+| `test_api.py` | Kontrak FastAPI: health, metadata, preset, detail destinasi, plan terbatas, filter, evaluasi rute, dan PDF itinerary |
 | `test_rules.pl` | Perhitungan, tiga status, 16 kasus acuan, rentang tanggal beserta prioritas/batasnya, penjelasan, peringkat, ringkasan pencarian, pelaporan jadwal/durasi yang sama-sama kosong, dan prioritas penutupan yang sudah terbukti |
 
 Tes integrasi menjalankan SWI-Prolog; jika runtime tidak tersedia, unittest menandainya sebagai skip. Tes OSRM memakai respons tiruan dan tidak membutuhkan jaringan. Tes Prolog memuat `kb/facts_simulate.pl` dan `fixtures/permintaan_simulasi.json`, tanpa mengganti `kb/facts.pl`. Pengujian integrasi juga memeriksa bahwa sumber KB tidak ditimpa.
