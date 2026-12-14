@@ -28,8 +28,10 @@ class ApiContractChecks(unittest.TestCase):
         payload = response.json()
         self.assertEqual(payload["status"], "ok")
         self.assertTrue(payload["swipl_available"])
+        kb = json.loads((ROOT / "data/kb-nyata.json").read_text())
         self.assertEqual(payload["counts"]["destinations"], 80)
-        self.assertEqual(payload["counts"]["sources"], 357)
+        self.assertEqual(payload["counts"]["sources"], len(kb["sources"]))
+        self.assertEqual(payload["counts"]["schedules"], len(kb["schedules"]))
 
     def test_metadata_presets_and_destination_detail(self):
         metadata = self.client.get("/api/kb/metadata")

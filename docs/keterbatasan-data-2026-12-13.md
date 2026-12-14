@@ -9,11 +9,10 @@ Dokumen ini merinci fasilitas yang masih `null` dan metode pembayaran yang belum
 
 ## Jadwal
 
-- Cakupan jadwal portal hanya **1–7 Desember 2026**.
-- Jadwal mingguan mulai **8 Desember 2026** dipakai untuk sebagian destinasi.
+- Jadwal portal bertanggal mencakup **1–7 Desember 2026** (snapshot awal) dan **16–22 Desember 2026** (hasil crawler 15 Desember 2026).
+- Total ada **51 status jadwal null**: 20 dari snapshot awal dan 31 dari crawler (termasuk tanggal 22 Desember yang belum tersedia saat crawl).
 - 575 jadwal DEST031–DEST080 tanpa date/day_of_week diperlakukan sebagai slot harian berdasarkan jam buka entitas; lihat metadata `schedule_interpretation`.
-- Ada **20 status jadwal null**: DEST004 (1), DEST010 (6), DEST011 (6), DEST013 (7).
-- Status null tidak diubah menjadi buka atau tutup.
+- Status null tidak diubah menjadi buka atau tutup. Hari libur, last entry, dan kunjungan multi-hari belum dimodelkan.
 
 ## Biaya makan
 

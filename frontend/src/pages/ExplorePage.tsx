@@ -48,15 +48,28 @@ export function ExplorePage({
   onInspectDestination,
 }: ExplorePageProps) {
   const { metadata } = useKnowledge()
+  const scheduleWindow = metadata?.metadata?.schedule_window
+  const clampDate = (value: string) => {
+    if (scheduleWindow?.from && scheduleWindow?.to &&
+        (value < scheduleWindow.from || value > scheduleWindow.to)) {
+      return scheduleWindow.from
+    }
+    return value
+  }
   const [searchQuery, setSearchQuery] = useState('')
   const [activeCategory, setActiveCategory] = useState<string>('all')
   const [settingFilter, setSettingFilter] = useState<'all' | 'indoor' | 'outdoor' | 'mixed'>('all')
   const [facilityFilter, setFacilityFilter] = useState<string>('all')
   const [freeOnly, setFreeOnly] = useState(false)
   const [hideClosed, setHideClosed] = useState(true)
-  const [checkDate, setCheckDate] = useState<string>(request.date)
+  const [checkDate, setCheckDate] = useState<string>(() => clampDate(request.date))
   const [viewMode, setViewMode] = useState<'grid' | 'map'>('grid')
   const [openStatusByDest, setOpenStatusByDest] = useState<Record<string, FilterDestinationItem>>({})
+
+  useEffect(() => {
+    if (!metadata) return
+    setCheckDate((prev) => clampDate(prev))
+  }, [metadata])
 
   // Quietly verify real open/closed status for the selected date via SWI-Prolog (schedule mode)
   useEffect(() => {
@@ -186,6 +199,11 @@ export function ExplorePage({
               type="date"
               aria-label="Cek jadwal buka pada tanggal"
               value={checkDate}
+              min={scheduleWindow?.from}
+              max={scheduleWindow?.to}
+              title={scheduleWindow?.from && scheduleWindow?.to
+                ? `Jadwal tersedia ${scheduleWindow.from} sampai ${scheduleWindow.to}`
+                : undefined}
               onChange={(e) => setCheckDate(e.target.value)}
               className="w-full min-h-[44px] rounded-xl border border-slate-300 px-3 text-xs font-medium text-ink bg-white"
             />

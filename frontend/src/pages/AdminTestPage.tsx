@@ -12,7 +12,7 @@ import {
   ShieldCheck,
   Terminal,
 } from 'lucide-react'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { FacilityBadge } from '../components/knowledge/FacilityBadge'
 import { RuleExplanationBox } from '../components/knowledge/RuleExplanationBox'
 import { WarningsBanner } from '../components/knowledge/WarningsBanner'
@@ -49,8 +49,18 @@ export function AdminTestPage({ onInspectDestination }: AdminTestPageProps) {
   const [singleError, setSingleError] = useState<string | null>(null)
 
   // Tab 2: Direct Prolog Filter & Candidate Inspector
+  const scheduleWindow = metadata?.metadata?.schedule_window
   const [filterMode, setFilterMode] = useState<'schedule' | 'visit' | 'auto'>('schedule')
   const [filterDate, setFilterDate] = useState('2026-12-07')
+
+  useEffect(() => {
+    if (!metadata) return
+    const window = metadata.metadata.schedule_window
+    setFilterDate((prev) => {
+      if (!window?.from || !window?.to) return prev
+      return prev < window.from || prev > window.to ? window.from : prev
+    })
+  }, [metadata])
   const [filterCats, setFilterCats] = useState<string[]>(['budaya', 'alam'])
   const [filterFacs, setFilterFacs] = useState<string[]>(['akses_kursi_roda', 'tempat_ibadah'])
   const [inspectorReport, setInspectorReport] = useState<FilterDestinationsResponse | null>(null)
@@ -500,6 +510,8 @@ export function AdminTestPage({ onInspectDestination }: AdminTestPageProps) {
               <input
                 type="date"
                 value={filterDate}
+                min={scheduleWindow?.from}
+                max={scheduleWindow?.to}
                 onChange={(e) => setFilterDate(e.target.value)}
                 className="w-full min-h-[40px] rounded-xl border border-slate-300 px-3"
               />

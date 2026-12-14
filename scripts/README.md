@@ -24,6 +24,14 @@ python -m scripts.collect_travel_times --kb data/kb-nyata.json --output output/k
 
 `unreachable` dengan durasi null berarti OSRM tidak menemukan rute. `unknown` dengan durasi null berarti estimasi belum diperoleh. Nilai 0 hanya dipertahankan jika memang dikembalikan OSRM, termasuk ketika dua lokasi memiliki koordinat sama; nilai itu perlu ditinjau, bukan diubah menjadi angka perkiraan. Estimasi tidak memasukkan lalu lintas langsung dan tidak membuktikan titik masuk sudah benar.
 
+## Crawler jadwal portal
+
+```bash
+python -m scripts.crawl_schedules --reference-date 2026-12-15 --days 7
+```
+
+Mengambil jadwal portal resmi untuk jendela **besok sampai +7 hari** (contoh 15 Desember → 16–22 Desember), menyimpan respons dan metadata di `data/raw/crawl-schedules-<tanggal>/`, memperbarui jadwal DEST001–DEST013 di KB, `katalog-portal.json`, dan menulis laporan `data/verification/schedule-crawl-<tanggal>.json`. Destinasi non-portal memakai pola jadwal mingguan/harian yang sudah berlaku.
+
 ## Benchmark pencarian
 
 ```bash

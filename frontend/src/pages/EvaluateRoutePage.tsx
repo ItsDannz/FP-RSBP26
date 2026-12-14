@@ -49,6 +49,7 @@ export function EvaluateRoutePage({
 
   if (!metadata) return null
 
+  const scheduleWindow = metadata.metadata.schedule_window
   const availableToAdd = metadata.destinations.filter((d) => !route.includes(d.id))
 
   const handleAddDest = () => {
@@ -242,6 +243,11 @@ export function EvaluateRoutePage({
                     id="ev-date"
                     type="date"
                     value={request.date}
+                    min={scheduleWindow?.from}
+                    max={scheduleWindow?.to}
+                    title={scheduleWindow?.from && scheduleWindow?.to
+                      ? `Jadwal tersedia ${scheduleWindow.from} sampai ${scheduleWindow.to}`
+                      : undefined}
                     onChange={(e) => onRequestChange({ ...request, date: e.target.value })}
                     className="w-full min-h-[40px] rounded-xl border border-slate-300 px-2 text-xs"
                   />

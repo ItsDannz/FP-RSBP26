@@ -71,6 +71,7 @@ export function PlannerPage({
   onInspectDestination,
 }: PlannerPageProps) {
   const { metadata } = useKnowledge()
+  const scheduleWindow = metadata?.metadata?.schedule_window
   const [report, setReport] = useState<PlanReportResponse | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -349,10 +350,20 @@ export function PlannerPage({
               id="plan-date"
               type="date"
               value={request.date}
+              min={scheduleWindow?.from}
+              max={scheduleWindow?.to}
+              title={scheduleWindow?.from && scheduleWindow?.to
+                ? `Jadwal tersedia ${scheduleWindow.from} sampai ${scheduleWindow.to}`
+                : undefined}
               onChange={(e) => onRequestChange({ ...request, date: e.target.value })}
               className="w-full min-h-[44px] rounded-xl border border-slate-300 px-3 text-sm text-ink bg-white"
               required
             />
+            {scheduleWindow?.from && scheduleWindow?.to && (
+              <p className="mt-1 text-[10px] text-slate-500">
+                Jadwal {scheduleWindow.from}–{scheduleWindow.to}
+              </p>
+            )}
           </div>
 
           <div className="lg:col-span-2">

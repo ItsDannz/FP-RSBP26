@@ -5,15 +5,15 @@
   "summary": {
     "destinations": 80,
     "locations": 101,
-    "schedules": 2122,
+    "schedules": 2213,
     "tariffs": 457,
     "travel_times": 10100,
-    "sources": 355,
+    "sources": 455,
     "facilities_total": 318,
     "facilities_null": 120,
     "access_point_verified_false": 80,
     "access_point_verified_null": 21,
-    "schedules_status_null": 20,
+    "schedules_status_null": 51,
     "schedule_dates": [
       "2026-12-01",
       "2026-12-02",
@@ -21,7 +21,14 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
     ],
     "tariffs_zero": 163,
     "tariffs_null": 4,
@@ -1060,15 +1067,34 @@
       "from": "2026-12-01",
       "until": "2026-12-07"
     },
-    "status_null": 20,
+    "status_null": 51,
     "status_null_by_destination": {
-      "DEST004": 1,
-      "DEST010": 6,
-      "DEST011": 6,
-      "DEST013": 7
+      "DEST001": 1,
+      "DEST002": 1,
+      "DEST003": 1,
+      "DEST004": 3,
+      "DEST005": 1,
+      "DEST006": 1,
+      "DEST007": 1,
+      "DEST008": 1,
+      "DEST009": 1,
+      "DEST010": 12,
+      "DEST011": 13,
+      "DEST012": 1,
+      "DEST013": 14
     },
     "weekly_schedule_start": "2026-12-08",
-    "note": "Status null tidak diubah menjadi buka/tutup. Jadwal mingguan mulai 8 Desember 2026 dipakai untuk sebagian destinasi; hari libur, last entry, dan kunjungan multi-hari belum dimodelkan."
+    "note": "Status null tidak diubah menjadi buka/tutup. Snapshot portal 1-7 Desember 2026 dan hasil crawler 16-22 Desember 2026 dicatat terpisah; tanggal 22 Desember belum tersedia di API pada saat crawl.",
+    "old_portal_snapshot_null": 20,
+    "crawler_2026_12_15_null": 31,
+    "window": {
+      "from": "2026-12-16",
+      "to": "2026-12-22",
+      "days": 7,
+      "reference_date": "2026-12-15",
+      "crawled_at": "2026-12-15T04:35:47+07:00",
+      "crawler_report": "verification/schedule-crawl-2026-12-15.json"
+    }
   },
   "food_cost_limitation": "Tarif kuliner Rp0 berarti tidak ada tiket masuk; biaya makan/konsumsi tidak dimodelkan dalam anggaran tiket paket."
 }

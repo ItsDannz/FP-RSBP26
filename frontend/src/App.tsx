@@ -19,9 +19,25 @@ function AppShell() {
   const [inspectedDestId, setInspectedDestId] = useState<string | null>(null)
   const [toast, setToast] = useState<string | null>(null)
 
+  const clampToScheduleWindow = (candidate: RequestPayload): RequestPayload => {
+    const scheduleWindow = metadata?.metadata?.schedule_window
+    if (scheduleWindow?.from && scheduleWindow?.to &&
+        (candidate.date < scheduleWindow.from || candidate.date > scheduleWindow.to)) {
+      return { ...candidate, date: scheduleWindow.from }
+    }
+    return candidate
+  }
+
   useEffect(() => {
     if (metadata && !request) {
-      setRequest(structuredClone(metadata.default_request))
+      setRequest(clampToScheduleWindow(structuredClone(metadata.default_request)))
+    }
+  }, [metadata, request])
+
+  useEffect(() => {
+    if (metadata && request) {
+      const next = clampToScheduleWindow(request)
+      if (next.date !== request.date) setRequest(next)
     }
   }, [metadata, request])
 
@@ -50,7 +66,7 @@ function AppShell() {
 
   const handleResetRequest = () => {
     if (!metadata) return
-    setRequest(structuredClone(metadata.default_request))
+    setRequest(clampToScheduleWindow(structuredClone(metadata.default_request)))
   }
 
   return (

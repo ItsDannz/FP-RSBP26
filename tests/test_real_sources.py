@@ -103,7 +103,8 @@ class VerifiedSources(unittest.TestCase):
     def test_all_dated_schedules_match_captured_portal_status_and_windows(self):
         original_schedules = [s for s in self.kb['schedules']
                               if s['destination_id'] in {'DEST001', 'DEST002', 'DEST003'}
-                              and s['status_basis'] == 'portal_reservasi_bertanggal']
+                              and s['status_basis'] == 'portal_reservasi_bertanggal'
+                              and '2026-12-01' <= (s.get('date') or '') <= '2026-12-07']
         self.assertEqual(len(original_schedules), 21)
         for schedule in original_schedules:
             with self.subTest(schedule=schedule['id']):

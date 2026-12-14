@@ -46,7 +46,9 @@ class PortalCatalogChecks(unittest.TestCase):
         self.assertEqual({t['amount_rp'] for t in tariffs if 'anak' in t['visitor_category']}, {5000})
 
     def test_unavailable_api_dates_are_not_converted_to_closed(self):
-        unknown = [s for s in self.kb['schedules'] if s['status'] is None]
+        unknown = [s for s in self.kb['schedules']
+                   if s['status'] is None and s.get('date')
+                   and '2026-12-01' <= s['date'] <= '2026-12-07']
         self.assertEqual(len(unknown), 20)
         for schedule in unknown:
             self.assertFalse(schedule['complete'])
@@ -58,13 +60,22 @@ class PortalCatalogChecks(unittest.TestCase):
                                 for c in captures))
         self.assertTrue(all(not r['available'] for e in self.catalog['entries']
                             for r in e['session_responses'] if r['date'] in {'2026-12-08','2026-12-09'}))
+        window = self.kb.get('metadata', {}).get('schedule_window')
+        if window:
+            self.assertEqual(window['days'], 7)
+            report = json.loads((ROOT / 'data' / window['crawler_report']).read_text())
+            self.assertEqual(report['reference_date'], window['reference_date'])
+            self.assertEqual(report['window']['from'], window['from'])
+            self.assertEqual(report['window']['to'], window['to'])
 
     def test_operational_windows_include_only_available_dated_sessions(self):
-        new_schedules = [s for s in self.kb['schedules'] if s['destination_id'] not in {'DEST001','DEST002','DEST003'}]
-        self.assertEqual(len(new_schedules), 1912)
-        portal_schedules = [s for s in new_schedules
+        snapshot_schedules = [s for s in self.kb['schedules']
+                              if s['destination_id'] not in {'DEST001','DEST002','DEST003'}
+                              and (not s.get('date') or s['date'] <= '2026-12-07')]
+        self.assertEqual(len(snapshot_schedules), 1912)
+        portal_schedules = [s for s in self.kb['schedules']
                             if s['status_basis'] == 'portal_reservasi_bertanggal']
-        self.assertEqual(len(portal_schedules), 70)
+        self.assertGreaterEqual(len(portal_schedules), 70)
         for schedule in portal_schedules:
             captures = [json.loads((ROOT/'data'/self.sources[sid]['local_file']).read_text())
                         for sid in schedule['source_ids']]
@@ -83,7 +94,7 @@ class PortalCatalogChecks(unittest.TestCase):
                 self.assertEqual(schedule['windows'], [])
                 self.assertTrue(all(c['rc']=='SUCCESS' and not c['data']['status']['is_open'] for c in captures))
 
-        non_portal_schedules = [s for s in new_schedules
+        non_portal_schedules = [s for s in snapshot_schedules
                                if s['status_basis'] != 'portal_reservasi_bertanggal']
         self.assertEqual(len(non_portal_schedules), 1842)
         for schedule in non_portal_schedules:
