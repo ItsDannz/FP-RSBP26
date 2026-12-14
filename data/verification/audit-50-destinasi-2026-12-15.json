@@ -652,16 +652,18 @@
       "SRC_HUB_LOKASI_SURABAYA_20261214"
     ],
     "new_destination_source_count_min": 2,
-    "new_destination_source_count_max": 6
+    "new_destination_source_count_max": 6,
+    "superseded_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261214",
+    "active_hub_source": "SRC_HUB_LOKASI_SURABAYA_20261215"
   },
   "fixes_applied": {
     "deduplicated_schedule_source_ids": 1640
   },
   "findings": [
     {
-      "severity": "high",
-      "finding": "20 lokasi hub memakai sumber SRC_HUB_LOKASI_SURABAYA_20261214 yang file raw-nya tidak tersedia di origin/main.",
-      "impact": "Koordinat hub dipakai untuk matriks 10.100 pasangan, tetapi bukti lokal tidak dapat diverifikasi."
+      "severity": "resolved",
+      "finding": "Bukti 20 lokasi hub sudah diambil dari OSM Nominatim pada 15 Desember 2026 (SRC_HUB_LOKASI_SURABAYA_20261215).",
+      "impact": "Semua 20 query berhasil; koordinat lama dipertahankan dan selisih terhadap OSM dicatat."
     },
     {
       "severity": "high",
@@ -702,6 +704,11 @@
       "severity": "low",
       "finding": "Laporan destinasi-csv mencatat durasi berbeda untuk DEST004, DEST010, DEST011, dan DEST013 dibanding data/permintaan-portal.json yang aktif.",
       "impact": "Laporan audit historis perlu dibaca bersama request aktif atau disinkronkan."
+    },
+    {
+      "severity": "medium",
+      "finding": "LOC097 Terminal 1 Bandara Juanda memiliki selisih 0,988 km antara koordinat lama dan kandidat OSM Terminal 1.",
+      "impact": "Perlu ditinjau apakah koordinat lama menunjuk terminal/area lain; koordinat belum diubah."
     }
   ],
   "duration_report_mismatch": [
@@ -725,5 +732,45 @@
       "request_duration_min": 60,
       "csv_report_duration_min": 90
     }
-  ]
+  ],
+  "hub_evidence": {
+    "source_id": "SRC_HUB_LOKASI_SURABAYA_20261215",
+    "file": "raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json",
+    "retrieved_at": "2026-12-15T04:00:37+07:00",
+    "hubs_verified": 20,
+    "distance_km": {
+      "LOC082": 0.091,
+      "LOC083": 0.033,
+      "LOC084": 0.154,
+      "LOC085": 0.033,
+      "LOC086": 0.147,
+      "LOC087": 0.068,
+      "LOC088": 0.131,
+      "LOC089": 0.27,
+      "LOC090": 0.342,
+      "LOC091": 0.363,
+      "LOC092": 0.141,
+      "LOC093": 0.132,
+      "LOC094": 0.143,
+      "LOC095": 0.02,
+      "LOC096": 0.04,
+      "LOC097": 0.988,
+      "LOC098": 0.037,
+      "LOC099": 0.101,
+      "LOC100": 0.031,
+      "LOC101": 0.113
+    },
+    "max_distance_km": 0.988,
+    "discrepancy_over_0_5_km": [
+      {
+        "location_id": "LOC097",
+        "name": "Bandara Internasional Juanda (Terminal 1)",
+        "query": "Terminal 1 Bandara Juanda",
+        "distance_km": 0.988,
+        "selected_display_name": "Terminal 1 Bandara Juanda, Jalan Tol Waru–Juanda, Segoro Tambak, Sedati, Sidoarjo, Jawa Timur, 61253, Indonesia",
+        "selected_osm": "node/10288593416"
+      }
+    ],
+    "note": "Koordinat lama tidak diubah; selisih terhadap kandidat OSM terdekat dicatat untuk ditinjau."
+  }
 }

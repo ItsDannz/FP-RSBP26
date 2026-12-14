@@ -4016,7 +4016,8 @@
       "verification_status": "terverifikasi_koordinat_surabaya",
       "notes": "20 titik lokasi awal/akhir (universitas, hotel, stasiun, bandara, mal, dan jalan protokol Surabaya) untuk pilihan keberangkatan dan kepulangan wisatawan.",
       "snapshot_status": "tidak_tersedia",
-      "snapshot_note": "File raw tidak ada di origin/main; koordinat 20 hub tetap dipakai dari sumber ini, tetapi bukti lokal belum tersedia."
+      "snapshot_note": "File raw tidak ada di origin/main; sudah digantikan bukti OSM Nominatim 15 Desember 2026.",
+      "superseded_by": "SRC_HUB_LOKASI_SURABAYA_20261215"
     },
     {
       "id": "SRC_OSRM_HUB_20261214",
@@ -4074,6 +4075,18 @@
       "retrieved_at": "2026-12-13",
       "verification_status": "terverifikasi_halaman_web",
       "notes": "Radar Surabaya 6 April 2026: durasi setiap rute Wisata Perahu Kalimas sekitar 15 menit."
+    },
+    {
+      "id": "SRC_HUB_LOKASI_SURABAYA_20261215",
+      "kind": "komunitas",
+      "url": "https://nominatim.openstreetmap.org/search",
+      "retrieved_at": "2026-12-15",
+      "verification_status": "terverifikasi_koordinat_osm",
+      "notes": "20 query OSM Nominatim untuk verifikasi koordinat hub LOC082-LOC101; respons lengkap dan kandidat terpilih disimpan.",
+      "local_file": "raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json",
+      "sha256": "d4c464e57dbf9b855696b1344678cec0aa399913822f4233b20ea211291a2124",
+      "snapshot_status": "diperbarui_20261215",
+      "snapshot_note": "Respons Nominatim 15 Desember 2026 untuk 20 hub; selisih terhadap koordinat lama dicatat pada laporan audit."
     }
   ],
   "locations": [
@@ -5086,7 +5099,7 @@
       "hub_category": "Universitas",
       "area": "Surabaya Timur",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5097,7 +5110,7 @@
       "hub_category": "Universitas",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5108,7 +5121,7 @@
       "hub_category": "Universitas",
       "area": "Surabaya Timur",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5119,7 +5132,7 @@
       "hub_category": "Universitas",
       "area": "Surabaya Selatan",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5130,7 +5143,7 @@
       "hub_category": "Universitas",
       "area": "Surabaya Selatan",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5141,7 +5154,7 @@
       "hub_category": "Universitas",
       "area": "Surabaya Timur",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5152,7 +5165,7 @@
       "hub_category": "Hotel",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5163,7 +5176,7 @@
       "hub_category": "Hotel",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5174,7 +5187,7 @@
       "hub_category": "Hotel",
       "area": "Surabaya Barat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5185,7 +5198,7 @@
       "hub_category": "Hotel",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5196,7 +5209,7 @@
       "hub_category": "Hotel & Mal",
       "area": "Surabaya Barat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5207,7 +5220,7 @@
       "hub_category": "Hotel & Mal",
       "area": "Surabaya Barat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5218,7 +5231,7 @@
       "hub_category": "Transportasi",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5229,7 +5242,7 @@
       "hub_category": "Transportasi",
       "area": "Surabaya Utara",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5240,7 +5253,7 @@
       "hub_category": "Transportasi",
       "area": "Surabaya Selatan",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5251,7 +5264,7 @@
       "hub_category": "Transportasi",
       "area": "Akses Selatan",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5262,7 +5275,7 @@
       "hub_category": "Pusat Keramaian",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5273,7 +5286,7 @@
       "hub_category": "Pusat Keramaian",
       "area": "Surabaya Timur",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5284,7 +5297,7 @@
       "hub_category": "Pusat Keramaian",
       "area": "Surabaya Selatan",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     },
     {
@@ -5295,7 +5308,7 @@
       "hub_category": "Jalan Utama",
       "area": "Surabaya Pusat",
       "source_ids": [
-        "SRC_HUB_LOKASI_SURABAYA_20261214"
+        "SRC_HUB_LOKASI_SURABAYA_20261215"
       ]
     }
   ],

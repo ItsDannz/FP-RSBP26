@@ -17,9 +17,39 @@ Branch: `integrasi/main-80`
 | Travel time total | 10100 |
 | Duplikat source_ids jadwal tersisa | 0 |
 
+## Bukti koordinat 20 hub
+
+Bukti OSM Nominatim sudah disimpan di `data/raw/hub-lokasi-2026-12-15/SRC_HUB_LOKASI_SURABAYA_20261215.json` (hash `d4c464e57dbf9b855696b1344678cec0aa399913822f4233b20ea211291a2124`).
+
+| ID | Distance OSM vs koordinat lama (km) |
+|---|---:|
+| LOC082 | 0.091 |
+| LOC083 | 0.033 |
+| LOC084 | 0.154 |
+| LOC085 | 0.033 |
+| LOC086 | 0.147 |
+| LOC087 | 0.068 |
+| LOC088 | 0.131 |
+| LOC089 | 0.270 |
+| LOC090 | 0.342 |
+| LOC091 | 0.363 |
+| LOC092 | 0.141 |
+| LOC093 | 0.132 |
+| LOC094 | 0.143 |
+| LOC095 | 0.020 |
+| LOC096 | 0.040 |
+| LOC097 | 0.988 |
+| LOC098 | 0.037 |
+| LOC099 | 0.101 |
+| LOC100 | 0.031 |
+| LOC101 | 0.113 |
+
+Maksimum selisih: **0.988 km**. Selisih > 0,5 km:
+- LOC097 Terminal 1 Bandara Juanda (0,988 km) — koordinat lama belum diubah, perlu ditinjau.
+
 ## Temuan utama
 
-- **HIGH** — 20 lokasi hub memakai sumber SRC_HUB_LOKASI_SURABAYA_20261214 yang file raw-nya tidak tersedia di origin/main. Koordinat hub dipakai untuk matriks 10.100 pasangan, tetapi bukti lokal tidak dapat diverifikasi.
+- **RESOLVED** — Bukti 20 lokasi hub sudah diambil dari OSM Nominatim pada 15 Desember 2026 (SRC_HUB_LOKASI_SURABAYA_20261215). Semua 20 query berhasil; koordinat lama dipertahankan dan selisih terhadap OSM dicatat.
 - **HIGH** — 18 destinasi menggunakan estimasi durasi default 90 menit tanpa sumber. Durasi kunjungan bukan fakta terverifikasi; perlu ditinjau atau diganti null.
 - **MEDIUM** — 575 jadwal tidak memiliki date maupun day_of_week (slot harian generik) dan 50 tarif tidak memiliki date/day_of_week. Granularitas hari tidak terdokumentasi; perlu konfirmasi apakah berlaku harian atau perlu dipisah per hari.
 - **MEDIUM** — 4 destinasi tutup permanen masih memiliki tarif (amount null) dan payment_methods_complete=true dengan payment_methods kosong. Status pembayaran destinasi tutup tidak konsisten; pertimbangkan null/false atau penanda khusus.
@@ -28,6 +58,7 @@ Branch: `integrasi/main-80`
 - **LOW** — 16 source dengan local_file belum memiliki .metadata.json. Metadata capture tidak tersedia untuk sebagian bukti.
 - **LOW** — Terdapat 1.640 duplicate source_ids pada jadwal; sudah dideduplikasi. Data menjadi lebih bersih setelah perbaikan.
 - **LOW** — Laporan destinasi-csv mencatat durasi berbeda untuk DEST004, DEST010, DEST011, dan DEST013 dibanding data/permintaan-portal.json yang aktif. Laporan audit historis perlu dibaca bersama request aktif atau disinkronkan.
+- **MEDIUM** — LOC097 Terminal 1 Bandara Juanda memiliki selisih 0,988 km antara koordinat lama dan kandidat OSM Terminal 1. Perlu ditinjau apakah koordinat lama menunjuk terminal/area lain; koordinat belum diubah.
 
 ## Destinasi tutup permanen
 
@@ -55,21 +86,15 @@ Branch: `integrasi/main-80`
 - Tarif amount 0: 37
 - Tarif tanpa date/day_of_week: 50
 
-## Temuan sumber dan lokasi
-
-- Lokasi baru: 70
-- `access_point_verified`: {'false': 50, 'null': 20}
-- Sumber tanpa local_file: 21
-- Local_file tanpa metadata: 16
-- Snapshot tidak tersedia: ['SRC_HUB_LOKASI_SURABAYA_20261214']
-
 ## Perbaikan yang diterapkan
 
 - Menghapus 1.640 `source_ids` duplikat pada jadwal.
+- Mengambil bukti 20 hub dari OSM Nominatim dan menautkannya ke LOC082–LOC101.
+- Menandai sumber hub lama sebagai `superseded_by` sumber baru.
 
 ## Rekomendasi
 
-1. Lengkapi bukti untuk 20 lokasi hub atau turunkan statusnya menjadi estimasi.
+1. Tinjau koordinat LOC097 karena selisih 0,988 km terhadap OSM Terminal 1.
 2. Tinjau 18 durasi default 90 menit tanpa sumber.
 3. Konfirmasi apakah 575 jadwal tanpa hari/tanggal berlaku harian.
 4. Putuskan status pembayaran untuk 4 destinasi tutup permanen.

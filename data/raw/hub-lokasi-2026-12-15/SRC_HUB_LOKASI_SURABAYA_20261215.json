@@ -1,0 +1,1888 @@
+{
+  "source": "OpenStreetMap Nominatim",
+  "endpoint": "https://nominatim.openstreetmap.org/search",
+  "retrieved_at": "2026-12-15T04:00:37+07:00",
+  "hubs": [
+    {
+      "location_id": "LOC082",
+      "name": "Institut Teknologi Sepuluh Nopember (ITS Sukolilo)",
+      "query": "Institut Teknologi Sepuluh Nopember",
+      "results": [
+        {
+          "place_id": 29867831,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 314745210,
+          "lat": "-7.2826954",
+          "lon": "112.7956782",
+          "category": "amenity",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 0.4322290442816154,
+          "addresstype": "amenity",
+          "name": "Institut Teknologi Sepuluh Nopember",
+          "display_name": "Institut Teknologi Sepuluh Nopember, Jalan Wisma Permai Tengah I, Wisma Permai, RW 06, Mulyorejo, Surabaya, Jawa Timur, 60115, Indonesia",
+          "address": {
+            "amenity": "Institut Teknologi Sepuluh Nopember",
+            "road": "Jalan Wisma Permai Tengah I",
+            "residential": "Wisma Permai",
+            "neighbourhood": "RW 06",
+            "suburb": "Mulyorejo",
+            "municipality": "Mulyorejo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60115",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2906332",
+            "-7.2744729",
+            "112.7893352",
+            "112.8013462"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29867831,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 314745210,
+        "lat": "-7.2826954",
+        "lon": "112.7956782",
+        "category": "amenity",
+        "type": "university",
+        "place_rank": 30,
+        "importance": 0.4322290442816154,
+        "addresstype": "amenity",
+        "name": "Institut Teknologi Sepuluh Nopember",
+        "display_name": "Institut Teknologi Sepuluh Nopember, Jalan Wisma Permai Tengah I, Wisma Permai, RW 06, Mulyorejo, Surabaya, Jawa Timur, 60115, Indonesia",
+        "address": {
+          "amenity": "Institut Teknologi Sepuluh Nopember",
+          "road": "Jalan Wisma Permai Tengah I",
+          "residential": "Wisma Permai",
+          "neighbourhood": "RW 06",
+          "suburb": "Mulyorejo",
+          "municipality": "Mulyorejo",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60115",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2906332",
+          "-7.2744729",
+          "112.7893352",
+          "112.8013462"
+        ]
+      },
+      "distance_km": 0.091,
+      "error": null
+    },
+    {
+      "location_id": "LOC083",
+      "name": "Universitas Airlangga Kampus B (Dharmawangsa)",
+      "query": "Kampus B Universitas Airlangga",
+      "results": [
+        {
+          "place_id": 29747134,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 448790950,
+          "lat": "-7.2723785",
+          "lon": "112.7585285",
+          "category": "amenity",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Kampus B Universitas Airlangga",
+          "display_name": "Kampus B Universitas Airlangga, Jalan Airlangga, RW 02, Airlangga, Gubeng, Surabaya, Jawa Timur, 60286, Indonesia",
+          "address": {
+            "amenity": "Kampus B Universitas Airlangga",
+            "road": "Jalan Airlangga",
+            "neighbourhood": "RW 02",
+            "village": "Airlangga",
+            "municipality": "Gubeng",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60286",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2739700",
+            "-7.2706076",
+            "112.7564353",
+            "112.7606072"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29747134,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 448790950,
+        "lat": "-7.2723785",
+        "lon": "112.7585285",
+        "category": "amenity",
+        "type": "university",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "amenity",
+        "name": "Kampus B Universitas Airlangga",
+        "display_name": "Kampus B Universitas Airlangga, Jalan Airlangga, RW 02, Airlangga, Gubeng, Surabaya, Jawa Timur, 60286, Indonesia",
+        "address": {
+          "amenity": "Kampus B Universitas Airlangga",
+          "road": "Jalan Airlangga",
+          "neighbourhood": "RW 02",
+          "village": "Airlangga",
+          "municipality": "Gubeng",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60286",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2739700",
+          "-7.2706076",
+          "112.7564353",
+          "112.7606072"
+        ]
+      },
+      "distance_km": 0.033,
+      "error": null
+    },
+    {
+      "location_id": "LOC084",
+      "name": "Universitas Airlangga Kampus C (Mulyorejo)",
+      "query": "Kampus C Universitas Airlangga",
+      "results": [
+        {
+          "place_id": 29545788,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 320182776,
+          "lat": "-7.2663606",
+          "lon": "112.7862198",
+          "category": "amenity",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Kampus C Universitas Airlangga",
+          "display_name": "Kampus C Universitas Airlangga, Jalan Dharmahusada Permai, RW 10, Mulyorejo, Surabaya, Jawa Timur, 60115, Indonesia",
+          "address": {
+            "amenity": "Kampus C Universitas Airlangga",
+            "road": "Jalan Dharmahusada Permai",
+            "neighbourhood": "RW 10",
+            "suburb": "Mulyorejo",
+            "municipality": "Mulyorejo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60115",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2708221",
+            "-7.2617689",
+            "112.7823025",
+            "112.7896272"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29545788,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 320182776,
+        "lat": "-7.2663606",
+        "lon": "112.7862198",
+        "category": "amenity",
+        "type": "university",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "amenity",
+        "name": "Kampus C Universitas Airlangga",
+        "display_name": "Kampus C Universitas Airlangga, Jalan Dharmahusada Permai, RW 10, Mulyorejo, Surabaya, Jawa Timur, 60115, Indonesia",
+        "address": {
+          "amenity": "Kampus C Universitas Airlangga",
+          "road": "Jalan Dharmahusada Permai",
+          "neighbourhood": "RW 10",
+          "suburb": "Mulyorejo",
+          "municipality": "Mulyorejo",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60115",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2708221",
+          "-7.2617689",
+          "112.7823025",
+          "112.7896272"
+        ]
+      },
+      "distance_km": 0.154,
+      "error": null
+    },
+    {
+      "location_id": "LOC085",
+      "name": "Universitas Kristen Petra (Siwalankerto)",
+      "query": "Universitas Kristen Petra Siwalankerto",
+      "results": [
+        {
+          "place_id": 29794331,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 689258417,
+          "lat": "-7.3394683",
+          "lon": "112.7375605",
+          "category": "amenity",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Universitas Kristen Petra",
+          "display_name": "Universitas Kristen Petra, Gang Pisang, RW 05, SiwalanKerto, Wonocolo, Surabaya, Jawa Timur, 60236, Indonesia",
+          "address": {
+            "amenity": "Universitas Kristen Petra",
+            "road": "Gang Pisang",
+            "neighbourhood": "RW 05",
+            "village": "SiwalanKerto",
+            "municipality": "Wonocolo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60236",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3406434",
+            "-7.3383910",
+            "112.7345499",
+            "112.7420859"
+          ]
+        },
+        {
+          "place_id": 29858171,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 35354381,
+          "lat": "-7.3394862",
+          "lon": "112.7385151",
+          "category": "building",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "building",
+          "name": "Universitas Kristen Petra",
+          "display_name": "Universitas Kristen Petra, 121-131, Jalan Siwalankerto, RW 05, SiwalanKerto, Wonocolo, Surabaya, Jawa Timur, 60236, Indonesia",
+          "address": {
+            "building": "Universitas Kristen Petra",
+            "house_number": "121-131",
+            "road": "Jalan Siwalankerto",
+            "neighbourhood": "RW 05",
+            "village": "SiwalanKerto",
+            "municipality": "Wonocolo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60236",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3398225",
+            "-7.3391755",
+            "112.7377836",
+            "112.7388479"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29794331,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 689258417,
+        "lat": "-7.3394683",
+        "lon": "112.7375605",
+        "category": "amenity",
+        "type": "university",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "amenity",
+        "name": "Universitas Kristen Petra",
+        "display_name": "Universitas Kristen Petra, Gang Pisang, RW 05, SiwalanKerto, Wonocolo, Surabaya, Jawa Timur, 60236, Indonesia",
+        "address": {
+          "amenity": "Universitas Kristen Petra",
+          "road": "Gang Pisang",
+          "neighbourhood": "RW 05",
+          "village": "SiwalanKerto",
+          "municipality": "Wonocolo",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60236",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.3406434",
+          "-7.3383910",
+          "112.7345499",
+          "112.7420859"
+        ]
+      },
+      "distance_km": 0.033,
+      "error": null
+    },
+    {
+      "location_id": "LOC086",
+      "name": "Universitas Negeri Surabaya (UNESA Ketintang)",
+      "query": "Universitas Negeri Surabaya Ketintang",
+      "results": [
+        {
+          "place_id": 29830274,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 689258419,
+          "lat": "-7.3133853",
+          "lon": "112.7273120",
+          "category": "amenity",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Universitas Negeri Surabaya",
+          "display_name": "Universitas Negeri Surabaya, Jalan Raya Ketintang Selatan, RW 09, Karah, Jambangan, Surabaya, Jawa Timur, 60223, Indonesia",
+          "address": {
+            "amenity": "Universitas Negeri Surabaya",
+            "road": "Jalan Raya Ketintang Selatan",
+            "neighbourhood": "RW 09",
+            "village": "Karah",
+            "municipality": "Jambangan",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60223",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3176832",
+            "-7.3104603",
+            "112.7239792",
+            "112.7301496"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29830274,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 689258419,
+        "lat": "-7.3133853",
+        "lon": "112.7273120",
+        "category": "amenity",
+        "type": "university",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "amenity",
+        "name": "Universitas Negeri Surabaya",
+        "display_name": "Universitas Negeri Surabaya, Jalan Raya Ketintang Selatan, RW 09, Karah, Jambangan, Surabaya, Jawa Timur, 60223, Indonesia",
+        "address": {
+          "amenity": "Universitas Negeri Surabaya",
+          "road": "Jalan Raya Ketintang Selatan",
+          "neighbourhood": "RW 09",
+          "village": "Karah",
+          "municipality": "Jambangan",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60223",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.3176832",
+          "-7.3104603",
+          "112.7239792",
+          "112.7301496"
+        ]
+      },
+      "distance_km": 0.147,
+      "error": null
+    },
+    {
+      "location_id": "LOC087",
+      "name": "Universitas Surabaya (UBAYA Tenggilis)",
+      "query": "Universitas Surabaya Tenggilis",
+      "results": [
+        {
+          "place_id": 29782256,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 463579114,
+          "lat": "-7.3199834",
+          "lon": "112.7679775",
+          "category": "amenity",
+          "type": "university",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Universitas Surabaya",
+          "display_name": "Universitas Surabaya, Jalan Tenggilis Mejoyo, RW 07, Kali Rungkut, Rungkut, Surabaya, Jawa Timur, 60293, Indonesia",
+          "address": {
+            "amenity": "Universitas Surabaya",
+            "road": "Jalan Tenggilis Mejoyo",
+            "neighbourhood": "RW 07",
+            "suburb": "Kali Rungkut",
+            "municipality": "Rungkut",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60293",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3230512",
+            "-7.3177413",
+            "112.7668734",
+            "112.7688244"
+          ]
+        },
+        {
+          "place_id": 29826341,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 80563225,
+          "lat": "-7.3152403",
+          "lon": "112.7671652",
+          "category": "amenity",
+          "type": "parking",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Parkir Universitas Surabaya",
+          "display_name": "Parkir Universitas Surabaya, Jalan Raya Panjang Jiwo Permai, RW 04, Panjang Jiwo, Tenggilis Mejoyo, Surabaya, Jawa Timur, 60299, Indonesia",
+          "address": {
+            "amenity": "Parkir Universitas Surabaya",
+            "road": "Jalan Raya Panjang Jiwo Permai",
+            "neighbourhood": "RW 04",
+            "village": "Panjang Jiwo",
+            "municipality": "Tenggilis Mejoyo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60299",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3165848",
+            "-7.3138553",
+            "112.7657979",
+            "112.7682691"
+          ]
+        },
+        {
+          "place_id": 29778017,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 1189920586,
+          "lat": "-7.3141801",
+          "lon": "112.7662757",
+          "category": "amenity",
+          "type": "hospital",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "amenity",
+          "name": "Rumah Sakit Universitas Surabaya",
+          "display_name": "Rumah Sakit Universitas Surabaya, Jalan Raya Panjang Jiwo Permai, RW 05, Panjang Jiwo, Tenggilis Mejoyo, Surabaya, Jawa Timur, 60299, Indonesia",
+          "address": {
+            "amenity": "Rumah Sakit Universitas Surabaya",
+            "road": "Jalan Raya Panjang Jiwo Permai",
+            "neighbourhood": "RW 05",
+            "village": "Panjang Jiwo",
+            "municipality": "Tenggilis Mejoyo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60299",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3146783",
+            "-7.3134838",
+            "112.7655626",
+            "112.7668681"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29782256,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 463579114,
+        "lat": "-7.3199834",
+        "lon": "112.7679775",
+        "category": "amenity",
+        "type": "university",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "amenity",
+        "name": "Universitas Surabaya",
+        "display_name": "Universitas Surabaya, Jalan Tenggilis Mejoyo, RW 07, Kali Rungkut, Rungkut, Surabaya, Jawa Timur, 60293, Indonesia",
+        "address": {
+          "amenity": "Universitas Surabaya",
+          "road": "Jalan Tenggilis Mejoyo",
+          "neighbourhood": "RW 07",
+          "suburb": "Kali Rungkut",
+          "municipality": "Rungkut",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60293",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.3230512",
+          "-7.3177413",
+          "112.7668734",
+          "112.7688244"
+        ]
+      },
+      "distance_km": 0.068,
+      "error": null
+    },
+    {
+      "location_id": "LOC088",
+      "name": "Hotel Majapahit Surabaya (Jl. Tunjungan)",
+      "query": "Hotel Majapahit Surabaya",
+      "results": [
+        {
+          "place_id": 29645297,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "relation",
+          "osm_id": 6669143,
+          "lat": "-7.2598656",
+          "lon": "112.7405492",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 0.32316133360556143,
+          "addresstype": "tourism",
+          "name": "Hotel Majapahit",
+          "display_name": "Hotel Majapahit, 65, Jalan Tunjungan, RW 04, Genteng, Surabaya, Jawa Timur, 60275, Indonesia",
+          "address": {
+            "tourism": "Hotel Majapahit",
+            "house_number": "65",
+            "road": "Jalan Tunjungan",
+            "neighbourhood": "RW 04",
+            "suburb": "Genteng",
+            "municipality": "Genteng",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60275",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2607050",
+            "-7.2590263",
+            "112.7393606",
+            "112.7409250"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29645297,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 6669143,
+        "lat": "-7.2598656",
+        "lon": "112.7405492",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 0.32316133360556143,
+        "addresstype": "tourism",
+        "name": "Hotel Majapahit",
+        "display_name": "Hotel Majapahit, 65, Jalan Tunjungan, RW 04, Genteng, Surabaya, Jawa Timur, 60275, Indonesia",
+        "address": {
+          "tourism": "Hotel Majapahit",
+          "house_number": "65",
+          "road": "Jalan Tunjungan",
+          "neighbourhood": "RW 04",
+          "suburb": "Genteng",
+          "municipality": "Genteng",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60275",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2607050",
+          "-7.2590263",
+          "112.7393606",
+          "112.7409250"
+        ]
+      },
+      "distance_km": 0.131,
+      "error": null
+    },
+    {
+      "location_id": "LOC089",
+      "name": "JW Marriott Hotel Surabaya (Jl. Embong Malang)",
+      "query": "JW Marriott Hotel Surabaya",
+      "results": [
+        {
+          "place_id": 29799131,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 30411581,
+          "lat": "-7.2598820",
+          "lon": "112.7346907",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "tourism",
+          "name": "JW Marriott Hotel Surabaya",
+          "display_name": "JW Marriott Hotel Surabaya, 85-89, Jalan Embong Malang, RW 08, Kedungdoro, Tegalsari, Surabaya, Jawa Timur, 60261, Indonesia",
+          "address": {
+            "tourism": "JW Marriott Hotel Surabaya",
+            "house_number": "85-89",
+            "road": "Jalan Embong Malang",
+            "neighbourhood": "RW 08",
+            "village": "Kedungdoro",
+            "municipality": "Tegalsari",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60261",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2603681",
+            "-7.2594007",
+            "112.7343033",
+            "112.7351580"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29799131,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 30411581,
+        "lat": "-7.2598820",
+        "lon": "112.7346907",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "tourism",
+        "name": "JW Marriott Hotel Surabaya",
+        "display_name": "JW Marriott Hotel Surabaya, 85-89, Jalan Embong Malang, RW 08, Kedungdoro, Tegalsari, Surabaya, Jawa Timur, 60261, Indonesia",
+        "address": {
+          "tourism": "JW Marriott Hotel Surabaya",
+          "house_number": "85-89",
+          "road": "Jalan Embong Malang",
+          "neighbourhood": "RW 08",
+          "village": "Kedungdoro",
+          "municipality": "Tegalsari",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60261",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2603681",
+          "-7.2594007",
+          "112.7343033",
+          "112.7351580"
+        ]
+      },
+      "distance_km": 0.27,
+      "error": null
+    },
+    {
+      "location_id": "LOC090",
+      "name": "Shangri-La Hotel Surabaya (Jl. Mayjen Sungkono)",
+      "query": "Shangri-La Hotel Surabaya",
+      "results": [
+        {
+          "place_id": 29521853,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 422089743,
+          "lat": "-7.2898370",
+          "lon": "112.7161828",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "tourism",
+          "name": "Shangri-La Surabaya",
+          "display_name": "Shangri-La Surabaya, No. 120, Jalan Bintang Diponggo, RW 10, Pakis, Sawahan, Surabaya, Jawa Timur, 60256, Indonesia",
+          "address": {
+            "tourism": "Shangri-La Surabaya",
+            "house_number": "No. 120",
+            "road": "Jalan Bintang Diponggo",
+            "neighbourhood": "RW 10",
+            "suburb": "Pakis",
+            "municipality": "Sawahan",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60256",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2902155",
+            "-7.2894202",
+            "112.7157978",
+            "112.7168459"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29521853,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 422089743,
+        "lat": "-7.2898370",
+        "lon": "112.7161828",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "tourism",
+        "name": "Shangri-La Surabaya",
+        "display_name": "Shangri-La Surabaya, No. 120, Jalan Bintang Diponggo, RW 10, Pakis, Sawahan, Surabaya, Jawa Timur, 60256, Indonesia",
+        "address": {
+          "tourism": "Shangri-La Surabaya",
+          "house_number": "No. 120",
+          "road": "Jalan Bintang Diponggo",
+          "neighbourhood": "RW 10",
+          "suburb": "Pakis",
+          "municipality": "Sawahan",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60256",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2902155",
+          "-7.2894202",
+          "112.7157978",
+          "112.7168459"
+        ]
+      },
+      "distance_km": 0.342,
+      "error": null
+    },
+    {
+      "location_id": "LOC091",
+      "name": "Bumi Surabaya City Resort (Jl. Basuki Rahmat)",
+      "query": "Hotel Bumi Surabaya",
+      "results": [
+        {
+          "place_id": 29742896,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "relation",
+          "osm_id": 5735295,
+          "lat": "-7.2719053",
+          "lon": "112.7409861",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "tourism",
+          "name": "Hotel Bumi Surabaya",
+          "display_name": "Hotel Bumi Surabaya, Karang Bulak, RW 11, Embong Kaliasin, Genteng, Surabaya, Jawa Timur, 60271, Indonesia",
+          "address": {
+            "tourism": "Hotel Bumi Surabaya",
+            "road": "Karang Bulak",
+            "neighbourhood": "RW 11",
+            "village": "Embong Kaliasin",
+            "municipality": "Genteng",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60271",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2722315",
+            "-7.2715747",
+            "112.7403180",
+            "112.7414776"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29742896,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 5735295,
+        "lat": "-7.2719053",
+        "lon": "112.7409861",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "tourism",
+        "name": "Hotel Bumi Surabaya",
+        "display_name": "Hotel Bumi Surabaya, Karang Bulak, RW 11, Embong Kaliasin, Genteng, Surabaya, Jawa Timur, 60271, Indonesia",
+        "address": {
+          "tourism": "Hotel Bumi Surabaya",
+          "road": "Karang Bulak",
+          "neighbourhood": "RW 11",
+          "village": "Embong Kaliasin",
+          "municipality": "Genteng",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60271",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2722315",
+          "-7.2715747",
+          "112.7403180",
+          "112.7414776"
+        ]
+      },
+      "distance_km": 0.363,
+      "error": null
+    },
+    {
+      "location_id": "LOC092",
+      "name": "Four Points by Sheraton Pakuwon Indah",
+      "query": "Four Points by Sheraton Pakuwon Indah Surabaya",
+      "results": [
+        {
+          "place_id": 29671161,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 7661755131,
+          "lat": "-7.2888552",
+          "lon": "112.6763632",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "tourism",
+          "name": "Four Points by Sheraton Surabaya, Pakuwon Indah",
+          "display_name": "Four Points by Sheraton Surabaya, Pakuwon Indah, 2, Jalan Mayor Jenderal Jonosewojo, Kawasan Superblock Pakuwon, Pakuwon Indah, Wiyung, Surabaya, Jawa Timur, 60216, Indonesia",
+          "address": {
+            "tourism": "Four Points by Sheraton Surabaya, Pakuwon Indah",
+            "house_number": "2",
+            "road": "Jalan Mayor Jenderal Jonosewojo",
+            "neighbourhood": "Kawasan Superblock Pakuwon",
+            "suburb": "Pakuwon Indah",
+            "municipality": "Wiyung",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60216",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2889052",
+            "-7.2888052",
+            "112.6763132",
+            "112.6764132"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29671161,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 7661755131,
+        "lat": "-7.2888552",
+        "lon": "112.6763632",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "tourism",
+        "name": "Four Points by Sheraton Surabaya, Pakuwon Indah",
+        "display_name": "Four Points by Sheraton Surabaya, Pakuwon Indah, 2, Jalan Mayor Jenderal Jonosewojo, Kawasan Superblock Pakuwon, Pakuwon Indah, Wiyung, Surabaya, Jawa Timur, 60216, Indonesia",
+        "address": {
+          "tourism": "Four Points by Sheraton Surabaya, Pakuwon Indah",
+          "house_number": "2",
+          "road": "Jalan Mayor Jenderal Jonosewojo",
+          "neighbourhood": "Kawasan Superblock Pakuwon",
+          "suburb": "Pakuwon Indah",
+          "municipality": "Wiyung",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60216",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2889052",
+          "-7.2888052",
+          "112.6763132",
+          "112.6764132"
+        ]
+      },
+      "distance_km": 0.141,
+      "error": null
+    },
+    {
+      "location_id": "LOC093",
+      "name": "Hotel Ciputra World Surabaya (Jl. Mayjen Sungkono)",
+      "query": "Hotel Ciputra World Surabaya",
+      "results": [
+        {
+          "place_id": 29669958,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 9813714674,
+          "lat": "-7.2936136",
+          "lon": "112.7188828",
+          "category": "tourism",
+          "type": "hotel",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "tourism",
+          "name": "Ciputra World Hotel Lobby",
+          "display_name": "Ciputra World Hotel Lobby, Jalan Kencanasari Timur XX, RW 06, Gunungsari, Dukuh Pakis, Surabaya, Jawa Timur, 60256, Indonesia",
+          "address": {
+            "tourism": "Ciputra World Hotel Lobby",
+            "road": "Jalan Kencanasari Timur XX",
+            "neighbourhood": "RW 06",
+            "suburb": "Gunungsari",
+            "municipality": "Dukuh Pakis",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60256",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2936636",
+            "-7.2935636",
+            "112.7188328",
+            "112.7189328"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29669958,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 9813714674,
+        "lat": "-7.2936136",
+        "lon": "112.7188828",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "tourism",
+        "name": "Ciputra World Hotel Lobby",
+        "display_name": "Ciputra World Hotel Lobby, Jalan Kencanasari Timur XX, RW 06, Gunungsari, Dukuh Pakis, Surabaya, Jawa Timur, 60256, Indonesia",
+        "address": {
+          "tourism": "Ciputra World Hotel Lobby",
+          "road": "Jalan Kencanasari Timur XX",
+          "neighbourhood": "RW 06",
+          "suburb": "Gunungsari",
+          "municipality": "Dukuh Pakis",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60256",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2936636",
+          "-7.2935636",
+          "112.7188328",
+          "112.7189328"
+        ]
+      },
+      "distance_km": 0.132,
+      "error": null
+    },
+    {
+      "location_id": "LOC094",
+      "name": "Stasiun Surabaya Gubeng",
+      "query": "Stasiun Gubeng Baru Surabaya",
+      "results": [
+        {
+          "place_id": 30177868,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 11039173136,
+          "lat": "-7.2656240",
+          "lon": "112.7532717",
+          "category": "highway",
+          "type": "bus_stop",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "highway",
+          "name": "Stasiun Gubeng Baru",
+          "display_name": "Stasiun Gubeng Baru, Jalan Gubeng Masjid, RW 07, Pacar Keling, Tambaksari, Surabaya, Jawa Timur, 60131, Indonesia",
+          "address": {
+            "highway": "Stasiun Gubeng Baru",
+            "road": "Jalan Gubeng Masjid",
+            "neighbourhood": "RW 07",
+            "suburb": "Pacar Keling",
+            "municipality": "Tambaksari",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60131",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2656740",
+            "-7.2655740",
+            "112.7532217",
+            "112.7533217"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 30177868,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11039173136,
+        "lat": "-7.2656240",
+        "lon": "112.7532717",
+        "category": "highway",
+        "type": "bus_stop",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "highway",
+        "name": "Stasiun Gubeng Baru",
+        "display_name": "Stasiun Gubeng Baru, Jalan Gubeng Masjid, RW 07, Pacar Keling, Tambaksari, Surabaya, Jawa Timur, 60131, Indonesia",
+        "address": {
+          "highway": "Stasiun Gubeng Baru",
+          "road": "Jalan Gubeng Masjid",
+          "neighbourhood": "RW 07",
+          "suburb": "Pacar Keling",
+          "municipality": "Tambaksari",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60131",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2656740",
+          "-7.2655740",
+          "112.7532217",
+          "112.7533217"
+        ]
+      },
+      "distance_km": 0.143,
+      "error": null
+    },
+    {
+      "location_id": "LOC095",
+      "name": "Stasiun Surabaya Pasar Turi",
+      "query": "Stasiun Pasar Turi Surabaya",
+      "results": [
+        {
+          "place_id": 29353365,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 422325280,
+          "lat": "-7.2482618",
+          "lon": "112.7311334",
+          "category": "building",
+          "type": "train_station",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "building",
+          "name": "Stasiun Pasar Turi",
+          "display_name": "Stasiun Pasar Turi, Jalan Lamongan, RW 03, Gundih, Bubutan, Surabaya, Jawa Timur, 60174, Indonesia",
+          "address": {
+            "building": "Stasiun Pasar Turi",
+            "road": "Jalan Lamongan",
+            "neighbourhood": "RW 03",
+            "village": "Gundih",
+            "municipality": "Bubutan",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60174",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2486528",
+            "-7.2477535",
+            "112.7306337",
+            "112.7316332"
+          ]
+        },
+        {
+          "place_id": 29308195,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 11107480331,
+          "lat": "-7.2487514",
+          "lon": "112.7309694",
+          "category": "highway",
+          "type": "bus_stop",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "highway",
+          "name": "Stasiun Pasar Turi",
+          "display_name": "Stasiun Pasar Turi, Jalan Lamongan, RW 03, Gundih, Bubutan, Surabaya, Jawa Timur, 60172, Indonesia",
+          "address": {
+            "highway": "Stasiun Pasar Turi",
+            "road": "Jalan Lamongan",
+            "neighbourhood": "RW 03",
+            "village": "Gundih",
+            "municipality": "Bubutan",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60172",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2488014",
+            "-7.2487014",
+            "112.7309194",
+            "112.7310194"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29353365,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 422325280,
+        "lat": "-7.2482618",
+        "lon": "112.7311334",
+        "category": "building",
+        "type": "train_station",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "building",
+        "name": "Stasiun Pasar Turi",
+        "display_name": "Stasiun Pasar Turi, Jalan Lamongan, RW 03, Gundih, Bubutan, Surabaya, Jawa Timur, 60174, Indonesia",
+        "address": {
+          "building": "Stasiun Pasar Turi",
+          "road": "Jalan Lamongan",
+          "neighbourhood": "RW 03",
+          "village": "Gundih",
+          "municipality": "Bubutan",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60174",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2486528",
+          "-7.2477535",
+          "112.7306337",
+          "112.7316332"
+        ]
+      },
+      "distance_km": 0.02,
+      "error": null
+    },
+    {
+      "location_id": "LOC096",
+      "name": "Terminal Purabaya (Bungurasih)",
+      "query": "Terminal Purabaya Bungurasih",
+      "results": [
+        {
+          "place_id": 29530488,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "relation",
+          "osm_id": 11625638,
+          "lat": "-7.3508505",
+          "lon": "112.7247293",
+          "category": "amenity",
+          "type": "bus_station",
+          "place_rank": 30,
+          "importance": 4.0000762951049326e-05,
+          "addresstype": "amenity",
+          "name": "Terminal Purabaya",
+          "display_name": "Terminal Purabaya, Antar Penumpang, Kedungrejo, Waru, Sidoarjo, Jawa Timur, 60234, Indonesia",
+          "address": {
+            "amenity": "Terminal Purabaya",
+            "road": "Antar Penumpang",
+            "village": "Kedungrejo",
+            "municipality": "Waru",
+            "county": "Sidoarjo",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60234",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3515354",
+            "-7.3501895",
+            "112.7237135",
+            "112.7256843"
+          ]
+        },
+        {
+          "place_id": 29580996,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 10288593413,
+          "lat": "-7.3507901",
+          "lon": "112.7247260",
+          "category": "amenity",
+          "type": "bus_station",
+          "place_rank": 30,
+          "importance": 4.0000762951049326e-05,
+          "addresstype": "amenity",
+          "name": "Terminal Purabaya",
+          "display_name": "Terminal Purabaya, Antar Penumpang, Kedungrejo, Waru, Sidoarjo, Jawa Timur, 60234, Indonesia",
+          "address": {
+            "amenity": "Terminal Purabaya",
+            "road": "Antar Penumpang",
+            "village": "Kedungrejo",
+            "municipality": "Waru",
+            "county": "Sidoarjo",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60234",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3508401",
+            "-7.3507401",
+            "112.7246760",
+            "112.7247760"
+          ]
+        },
+        {
+          "place_id": 29950765,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 11126772859,
+          "lat": "-7.3520631",
+          "lon": "112.7244465",
+          "category": "highway",
+          "type": "bus_stop",
+          "place_rank": 30,
+          "importance": 4.0000762951049326e-05,
+          "addresstype": "highway",
+          "name": "Terminal Purabaya",
+          "display_name": "Terminal Purabaya, Antar Penumpang, Kedungrejo, Waru, Sidoarjo, Jawa Timur, 60234, Indonesia",
+          "address": {
+            "highway": "Terminal Purabaya",
+            "road": "Antar Penumpang",
+            "village": "Kedungrejo",
+            "municipality": "Waru",
+            "county": "Sidoarjo",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60234",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3521131",
+            "-7.3520131",
+            "112.7243965",
+            "112.7244965"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29580996,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 10288593413,
+        "lat": "-7.3507901",
+        "lon": "112.7247260",
+        "category": "amenity",
+        "type": "bus_station",
+        "place_rank": 30,
+        "importance": 4.0000762951049326e-05,
+        "addresstype": "amenity",
+        "name": "Terminal Purabaya",
+        "display_name": "Terminal Purabaya, Antar Penumpang, Kedungrejo, Waru, Sidoarjo, Jawa Timur, 60234, Indonesia",
+        "address": {
+          "amenity": "Terminal Purabaya",
+          "road": "Antar Penumpang",
+          "village": "Kedungrejo",
+          "municipality": "Waru",
+          "county": "Sidoarjo",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60234",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.3508401",
+          "-7.3507401",
+          "112.7246760",
+          "112.7247760"
+        ]
+      },
+      "distance_km": 0.04,
+      "error": null
+    },
+    {
+      "location_id": "LOC097",
+      "name": "Bandara Internasional Juanda (Terminal 1)",
+      "query": "Terminal 1 Bandara Juanda",
+      "results": [
+        {
+          "place_id": 29409551,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 10288593416,
+          "lat": "-7.3746748",
+          "lon": "112.7941457",
+          "category": "aeroway",
+          "type": "terminal",
+          "place_rank": 30,
+          "importance": 4.0000762951049326e-05,
+          "addresstype": "aeroway",
+          "name": "Terminal 1 Bandara Juanda",
+          "display_name": "Terminal 1 Bandara Juanda, Jalan Tol Waru–Juanda, Segoro Tambak, Sedati, Sidoarjo, Jawa Timur, 61253, Indonesia",
+          "address": {
+            "aeroway": "Terminal 1 Bandara Juanda",
+            "road": "Jalan Tol Waru–Juanda",
+            "village": "Segoro Tambak",
+            "municipality": "Sedati",
+            "county": "Sidoarjo",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "61253",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3747248",
+            "-7.3746248",
+            "112.7940957",
+            "112.7941957"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29409551,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 10288593416,
+        "lat": "-7.3746748",
+        "lon": "112.7941457",
+        "category": "aeroway",
+        "type": "terminal",
+        "place_rank": 30,
+        "importance": 4.0000762951049326e-05,
+        "addresstype": "aeroway",
+        "name": "Terminal 1 Bandara Juanda",
+        "display_name": "Terminal 1 Bandara Juanda, Jalan Tol Waru–Juanda, Segoro Tambak, Sedati, Sidoarjo, Jawa Timur, 61253, Indonesia",
+        "address": {
+          "aeroway": "Terminal 1 Bandara Juanda",
+          "road": "Jalan Tol Waru–Juanda",
+          "village": "Segoro Tambak",
+          "municipality": "Sedati",
+          "county": "Sidoarjo",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "61253",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.3747248",
+          "-7.3746248",
+          "112.7940957",
+          "112.7941957"
+        ]
+      },
+      "distance_km": 0.988,
+      "error": null
+    },
+    {
+      "location_id": "LOC098",
+      "name": "Tunjungan Plaza (Jl. Basuki Rahmat)",
+      "query": "Tunjungan Plaza Surabaya",
+      "results": [
+        {
+          "place_id": 29475913,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "relation",
+          "osm_id": 6664927,
+          "lat": "-7.2623868",
+          "lon": "112.7390060",
+          "category": "shop",
+          "type": "mall",
+          "place_rank": 30,
+          "importance": 0.41300133700796254,
+          "addresstype": "shop",
+          "name": "Tunjungan Plaza",
+          "display_name": "Tunjungan Plaza, Jalan Tunjungan, RW 10, Kedungdoro, Tegalsari, Surabaya, Jawa Timur, 60011, Indonesia",
+          "address": {
+            "shop": "Tunjungan Plaza",
+            "road": "Jalan Tunjungan",
+            "neighbourhood": "RW 10",
+            "village": "Kedungdoro",
+            "municipality": "Tegalsari",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60011",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2638339",
+            "-7.2609476",
+            "112.7377103",
+            "112.7409241"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29475913,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 6664927,
+        "lat": "-7.2623868",
+        "lon": "112.7390060",
+        "category": "shop",
+        "type": "mall",
+        "place_rank": 30,
+        "importance": 0.41300133700796254,
+        "addresstype": "shop",
+        "name": "Tunjungan Plaza",
+        "display_name": "Tunjungan Plaza, Jalan Tunjungan, RW 10, Kedungdoro, Tegalsari, Surabaya, Jawa Timur, 60011, Indonesia",
+        "address": {
+          "shop": "Tunjungan Plaza",
+          "road": "Jalan Tunjungan",
+          "neighbourhood": "RW 10",
+          "village": "Kedungdoro",
+          "municipality": "Tegalsari",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60011",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2638339",
+          "-7.2609476",
+          "112.7377103",
+          "112.7409241"
+        ]
+      },
+      "distance_km": 0.037,
+      "error": null
+    },
+    {
+      "location_id": "LOC099",
+      "name": "Galaxy Mall Surabaya (Jl. Dharmahusada Indah Timur)",
+      "query": "Galaxy Mall Surabaya",
+      "results": [
+        {
+          "place_id": 29795319,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "relation",
+          "osm_id": 9502646,
+          "lat": "-7.2764017",
+          "lon": "112.7804951",
+          "category": "shop",
+          "type": "mall",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "shop",
+          "name": "Galaxy Mall",
+          "display_name": "Galaxy Mall, Jalan Dharma Husada Indah II, RW 09, Mulyorejo, Surabaya, Jawa Timur, 60115, Indonesia",
+          "address": {
+            "shop": "Galaxy Mall",
+            "road": "Jalan Dharma Husada Indah II",
+            "neighbourhood": "RW 09",
+            "suburb": "Mulyorejo",
+            "municipality": "Mulyorejo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60115",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2771843",
+            "-7.2737948",
+            "112.7793461",
+            "112.7832360"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29795319,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 9502646,
+        "lat": "-7.2764017",
+        "lon": "112.7804951",
+        "category": "shop",
+        "type": "mall",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "shop",
+        "name": "Galaxy Mall",
+        "display_name": "Galaxy Mall, Jalan Dharma Husada Indah II, RW 09, Mulyorejo, Surabaya, Jawa Timur, 60115, Indonesia",
+        "address": {
+          "shop": "Galaxy Mall",
+          "road": "Jalan Dharma Husada Indah II",
+          "neighbourhood": "RW 09",
+          "suburb": "Mulyorejo",
+          "municipality": "Mulyorejo",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60115",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2771843",
+          "-7.2737948",
+          "112.7793461",
+          "112.7832360"
+        ]
+      },
+      "distance_km": 0.101,
+      "error": null
+    },
+    {
+      "location_id": "LOC100",
+      "name": "Royal Plaza Surabaya (Jl. Ahmad Yani)",
+      "query": "Royal Plaza Surabaya",
+      "results": [
+        {
+          "place_id": 29482363,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 35343746,
+          "lat": "-7.3091349",
+          "lon": "112.7342835",
+          "category": "shop",
+          "type": "mall",
+          "place_rank": 30,
+          "importance": 6.516746776527073e-05,
+          "addresstype": "shop",
+          "name": "Royal Plaza",
+          "display_name": "Royal Plaza, 16-18, Jalan Jenderal Achmad Yani, RW 04, Wonokromo, Surabaya, Jawa Timur, 60231, Indonesia",
+          "address": {
+            "shop": "Royal Plaza",
+            "house_number": "16-18",
+            "road": "Jalan Jenderal Achmad Yani",
+            "neighbourhood": "RW 04",
+            "suburb": "Wonokromo",
+            "municipality": "Wonokromo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60231",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.3102870",
+            "-7.3080007",
+            "112.7334233",
+            "112.7350269"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 29482363,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 35343746,
+        "lat": "-7.3091349",
+        "lon": "112.7342835",
+        "category": "shop",
+        "type": "mall",
+        "place_rank": 30,
+        "importance": 6.516746776527073e-05,
+        "addresstype": "shop",
+        "name": "Royal Plaza",
+        "display_name": "Royal Plaza, 16-18, Jalan Jenderal Achmad Yani, RW 04, Wonokromo, Surabaya, Jawa Timur, 60231, Indonesia",
+        "address": {
+          "shop": "Royal Plaza",
+          "house_number": "16-18",
+          "road": "Jalan Jenderal Achmad Yani",
+          "neighbourhood": "RW 04",
+          "suburb": "Wonokromo",
+          "municipality": "Wonokromo",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60231",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.3102870",
+          "-7.3080007",
+          "112.7334233",
+          "112.7350269"
+        ]
+      },
+      "distance_km": 0.031,
+      "error": null
+    },
+    {
+      "location_id": "LOC101",
+      "name": "Kawasan Jl. Raya Darmo (Surabaya Pusat)",
+      "query": "Jalan Raya Darmo Surabaya",
+      "results": [
+        {
+          "place_id": 29517379,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 30411363,
+          "lat": "-7.2975725",
+          "lon": "112.7391342",
+          "category": "highway",
+          "type": "trunk",
+          "place_rank": 26,
+          "importance": 0.05339850080109861,
+          "addresstype": "trunk",
+          "name": "Jalan Raya Darmo",
+          "display_name": "Jalan Raya Darmo, RW 04, Darmo, Wonokromo, Surabaya, Jawa Timur, 60243, Indonesia",
+          "address": {
+            "road": "Jalan Raya Darmo",
+            "neighbourhood": "RW 04",
+            "village": "Darmo",
+            "municipality": "Wonokromo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60243",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2989557",
+            "-7.2955948",
+            "112.7377344",
+            "112.7394510"
+          ]
+        },
+        {
+          "place_id": 29845184,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 28740349,
+          "lat": "-7.2974652",
+          "lon": "112.7389222",
+          "category": "highway",
+          "type": "trunk",
+          "place_rank": 26,
+          "importance": 0.05339850080109861,
+          "addresstype": "trunk",
+          "name": "Jalan Raya Darmo",
+          "display_name": "Jalan Raya Darmo, RW 05, Darmo, Wonokromo, Surabaya, Jawa Timur, 60243, Indonesia",
+          "address": {
+            "road": "Jalan Raya Darmo",
+            "neighbourhood": "RW 05",
+            "village": "Darmo",
+            "municipality": "Wonokromo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60243",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2982371",
+            "-7.2961890",
+            "112.7378571",
+            "112.7391707"
+          ]
+        },
+        {
+          "place_id": 427478396,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 369652618,
+          "lat": "-7.2937555",
+          "lon": "112.7392066",
+          "category": "highway",
+          "type": "primary",
+          "place_rank": 26,
+          "importance": 0.05339850080109861,
+          "addresstype": "primary",
+          "name": "Jalan Raya Darmo",
+          "display_name": "Jalan Raya Darmo, RW 03, Darmo, Wonokromo, Surabaya, Jawa Timur, 60421, Indonesia",
+          "address": {
+            "road": "Jalan Raya Darmo",
+            "neighbourhood": "RW 03",
+            "village": "Darmo",
+            "municipality": "Wonokromo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60421",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2955948",
+            "-7.2919122",
+            "112.7391082",
+            "112.7393465"
+          ]
+        },
+        {
+          "place_id": 29818336,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 976689771,
+          "lat": "-7.2987445",
+          "lon": "112.7375555",
+          "category": "highway",
+          "type": "trunk",
+          "place_rank": 26,
+          "importance": 0.05339850080109861,
+          "addresstype": "trunk",
+          "name": "Jalan Raya Darmo",
+          "display_name": "Jalan Raya Darmo, RW 06, Sawunggaling, Wonokromo, Surabaya, Jawa Timur, 60243, Indonesia",
+          "address": {
+            "road": "Jalan Raya Darmo",
+            "neighbourhood": "RW 06",
+            "village": "Sawunggaling",
+            "municipality": "Wonokromo",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60243",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2993356",
+            "-7.2982371",
+            "112.7374783",
+            "112.7378571"
+          ]
+        },
+        {
+          "place_id": 427478018,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 222799176,
+          "lat": "-7.2800271",
+          "lon": "112.7408750",
+          "category": "highway",
+          "type": "primary",
+          "place_rank": 26,
+          "importance": 0.05339850080109861,
+          "addresstype": "primary",
+          "name": "Jalan Raya Darmo",
+          "display_name": "Jalan Raya Darmo, RW 06, Keputran, Tegalsari, Surabaya, Jawa Timur, 60265, Indonesia",
+          "address": {
+            "road": "Jalan Raya Darmo",
+            "neighbourhood": "RW 06",
+            "village": "Keputran",
+            "municipality": "Tegalsari",
+            "city": "Surabaya",
+            "state": "Jawa Timur",
+            "ISO3166-2-lvl4": "ID-JI",
+            "postcode": "60265",
+            "country": "Indonesia",
+            "country_code": "id"
+          },
+          "boundingbox": [
+            "-7.2803892",
+            "-7.2796651",
+            "112.7408010",
+            "112.7409491"
+          ]
+        }
+      ],
+      "selected": {
+        "place_id": 427478018,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 222799176,
+        "lat": "-7.2800271",
+        "lon": "112.7408750",
+        "category": "highway",
+        "type": "primary",
+        "place_rank": 26,
+        "importance": 0.05339850080109861,
+        "addresstype": "primary",
+        "name": "Jalan Raya Darmo",
+        "display_name": "Jalan Raya Darmo, RW 06, Keputran, Tegalsari, Surabaya, Jawa Timur, 60265, Indonesia",
+        "address": {
+          "road": "Jalan Raya Darmo",
+          "neighbourhood": "RW 06",
+          "village": "Keputran",
+          "municipality": "Tegalsari",
+          "city": "Surabaya",
+          "state": "Jawa Timur",
+          "ISO3166-2-lvl4": "ID-JI",
+          "postcode": "60265",
+          "country": "Indonesia",
+          "country_code": "id"
+        },
+        "boundingbox": [
+          "-7.2803892",
+          "-7.2796651",
+          "112.7408010",
+          "112.7409491"
+        ]
+      },
+      "distance_km": 0.113,
+      "error": null
+    }
+  ]
+}

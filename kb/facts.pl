@@ -362,6 +362,7 @@ source('SRC_ASUMSI_TUNAI_KULINER_20261213', 'asumsi', unknown, '2026-12-13', 'as
 source('SRC_CATATAN_PENGGUNA_KAZA_20261213', 'komunitas', unknown, '2026-12-13', 'catatan_pengguna').
 source('SRC_DETIK_SSCT_20261213', 'komunitas', 'https://www.detik.com/jatim/wisata/d-8741568/tur-hari-pahlawan-bus-ssct-surabaya-ke-lokasi-lokasi-bersejarah', '2026-12-13', 'terverifikasi_halaman_web').
 source('SRC_RADAR_KALIMAS_20261213', 'komunitas', 'https://radarsurabaya.jawapos.com/surabaya/2604060026/jadi-alternatif-destinasi-wisata-wisata-perahu-kalimas-surabaya-ramai-saat-liburan', '2026-12-13', 'terverifikasi_halaman_web').
+source('SRC_HUB_LOKASI_SURABAYA_20261215', 'komunitas', 'https://nominatim.openstreetmap.org/search', '2026-12-15', 'terverifikasi_koordinat_osm').
 
 :- dynamic location/4.
 location('LOC001', 'Jalan Tunjungan', -7.25918000729017, 112.73889475303784).
@@ -16768,26 +16769,26 @@ fact_source('LOC078', 'SRC_GMAPS_AUDIT_JADESTA_20261213').
 fact_source('LOC079', 'SRC_GMAPS_AUDIT_JADESTA_20261213').
 fact_source('LOC080', 'SRC_GMAPS_AUDIT_JADESTA_20261213').
 fact_source('LOC081', 'SRC_GMAPS_AUDIT_JADESTA_20261213').
-fact_source('LOC082', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC083', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC084', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC085', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC086', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC087', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC088', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC089', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC090', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC091', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC092', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC093', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC094', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC095', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC096', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC097', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC098', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC099', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC100', 'SRC_HUB_LOKASI_SURABAYA_20261214').
-fact_source('LOC101', 'SRC_HUB_LOKASI_SURABAYA_20261214').
+fact_source('LOC082', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC083', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC084', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC085', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC086', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC087', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC088', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC089', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC090', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC091', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC092', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC093', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC094', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC095', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC096', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC097', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC098', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC099', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC100', 'SRC_HUB_LOKASI_SURABAYA_20261215').
+fact_source('LOC101', 'SRC_HUB_LOKASI_SURABAYA_20261215').
 fact_source('DEST001', 'SRC001').
 fact_source('DEST001', 'SRC007').
 fact_source('DEST001', 'SRC008').

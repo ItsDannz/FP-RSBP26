@@ -1,0 +1,10 @@
+{
+  "url": "https://nominatim.openstreetmap.org/search",
+  "retrieved_at": "2026-12-15T04:00:37+07:00",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "d4c464e57dbf9b855696b1344678cec0aa399913822f4233b20ea211291a2124",
+  "size_bytes": 64774,
+  "capture_view": "osm_nominatim_search",
+  "note": "20 query Nominatim untuk verifikasi koordinat hub LOC082-LOC101."
+}
