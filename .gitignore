@@ -10,3 +10,7 @@ __pycache__/
 # Aset halaman mentah yang bukan bukti; simpan HTML/PDF/screenshot bagian bukti.
 data/raw/**/*_files/
 data/raw/**/*.css
+
+node_modules/
+__pycache__/
+*.pyc

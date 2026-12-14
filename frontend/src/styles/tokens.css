@@ -1,0 +1,90 @@
+/* Three-Layer Design Token Architecture (UI/UX Pro Max Skill + PRD v1.0 Semantic Palette) */
+
+:root {
+  /* === LAYER 1: PRIMITIVE TOKENS === */
+  --primitive-teal-700: #0f766e;
+  --primitive-teal-800: #115e59;
+  --primitive-teal-100: #ccfbf1;
+  --primitive-teal-50: #f0fdfa;
+
+  --primitive-slate-900: #0f172a;
+  --primitive-slate-700: #334155;
+  --primitive-slate-600: #475569;
+  --primitive-slate-500: #64748b;
+  --primitive-slate-200: #e2e8f0;
+  --primitive-slate-100: #f1f5f9;
+  --primitive-slate-50: #f8fafc;
+  --primitive-white: #ffffff;
+
+  --primitive-emerald-700: #047857;
+  --primitive-emerald-600: #059669;
+  --primitive-emerald-100: #d1fae5;
+  --primitive-emerald-50: #ecfdf5;
+
+  --primitive-amber-700: #b45309;
+  --primitive-amber-600: #d97706;
+  --primitive-amber-100: #fef3c7;
+  --primitive-amber-50: #fffbeb;
+
+  --primitive-red-700: #b91c1c;
+  --primitive-red-600: #dc2626;
+  --primitive-red-100: #fee2e2;
+  --primitive-red-50: #fef2f2;
+
+  /* Typography Primitives */
+  --font-heading: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing Scale (4px / 8px modular grid) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* === LAYER 2: SEMANTIC TOKENS === */
+  --color-brand-primary: var(--primitive-teal-700);
+  --color-brand-hover: var(--primitive-teal-800);
+  --color-brand-soft: var(--primitive-teal-50);
+  --color-brand-border: var(--primitive-teal-100);
+
+  --color-bg-canvas: var(--primitive-slate-50);
+  --color-bg-surface: var(--primitive-white);
+  --color-border-subtle: var(--primitive-slate-200);
+
+  --color-text-primary: var(--primitive-slate-900);
+  --color-text-secondary: var(--primitive-slate-700);
+  --color-text-muted: var(--primitive-slate-600);
+
+  /* PRD 4-Level Decision & Tri-State Tokens (WCAG AA >= 4.5:1) */
+  --color-status-feasible: var(--primitive-emerald-600);
+  --color-status-feasible-text: var(--primitive-emerald-700);
+  --color-status-feasible-bg: var(--primitive-emerald-50);
+  --color-status-feasible-border: var(--primitive-emerald-100);
+
+  --color-status-conditional: var(--primitive-amber-600);
+  --color-status-conditional-text: var(--primitive-amber-700);
+  --color-status-conditional-bg: var(--primitive-amber-50);
+  --color-status-conditional-border: var(--primitive-amber-100);
+
+  --color-status-uncertain: var(--primitive-slate-600);
+  --color-status-uncertain-bg: var(--primitive-slate-100);
+  --color-status-uncertain-border: var(--primitive-slate-200);
+
+  --color-status-infeasible: var(--primitive-red-600);
+  --color-status-infeasible-text: var(--primitive-red-700);
+  --color-status-infeasible-bg: var(--primitive-red-50);
+  --color-status-infeasible-border: var(--primitive-red-100);
+
+  --color-status-closed: var(--primitive-slate-700);
+  --color-status-closed-bg: var(--primitive-slate-200);
+
+  /* === LAYER 3: COMPONENT TOKENS === */
+  --radius-card: 1rem;
+  --radius-floating: 1.25rem;
+  --radius-pill: 9999px;
+  --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-normal: 220ms cubic-bezier(0.2, 0, 0, 1);
+}
