@@ -1,0 +1,941 @@
+{
+  "desa_urls": {
+    "Desa Wisata Wisata Sontoh Laut": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+    "Desa Wisata Wringinputih": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+    "Desa Wisata Kampung Jelita ( Jepang Bali Kita )": "https://jadesta.kemenpar.go.id/desa/kampung_jelita__jepang_bali_kita_",
+    "Desa Wisata Peneleh Heritage": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+    "Desa Wisata Wkp (kampung Kungfu)": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+    "Desa Wisata Kampung Lawas Maspati": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati"
+  },
+  "attractions": [
+    {
+      "atraksi_id": "92746",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Bird Park of Sontoh Laut (BPSL)",
+      "desa_wisata": "Desa Wisata Wisata Sontoh Laut",
+      "desa_label": "Desa Wisata Wisata Sontoh Laut, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+      "address": "Jl. Greges Barat Gg makam. Kecamatan Asemrowo Kota Surabaya",
+      "price": "Rp 9",
+      "facilities": [
+        "Musholla",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/92746",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_92746.html",
+      "sha256": "dd854779e4ed66bcf7f34edc5cd2a1833f4f05635743398c46aef77d43aa15b2"
+    },
+    {
+      "atraksi_id": "92745",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Jasa Sewa Perahu",
+      "desa_wisata": "Desa Wisata Wisata Sontoh Laut",
+      "desa_label": "Desa Wisata Wisata Sontoh Laut, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+      "address": "",
+      "price": "Rp 12",
+      "facilities": [
+        "Persewaan Alat"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/92745",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_92745.html",
+      "sha256": "8d5b3f9f65f4ee8cf16264a13f4a4ddc23617326ae542bea2a990cfc87869860"
+    },
+    {
+      "atraksi_id": "92744",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Pemandangan Teluk Lamong",
+      "desa_wisata": "Desa Wisata Wisata Sontoh Laut",
+      "desa_label": "Desa Wisata Wisata Sontoh Laut, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Persewaan Alat"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/92744",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_92744.html",
+      "sha256": "b3bc975fc676a2176c1e235c6b95ff608b33ac844ecffcfc4ba72ed12c727527"
+    },
+    {
+      "atraksi_id": "131653",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Ekowisata Bahari Desa Wisata Wringinputih; Penanaman Mangrove dan Susur Teluk Pangpang",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/131653",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_131653.html",
+      "sha256": "0cea96c7b4686d72eba4cefc3717be7cbe9a784dca162ba8421e8c2d1bed41a9"
+    },
+    {
+      "atraksi_id": "126947",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Gowes Tour Package",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "RT 02 RW 04 Krajan Wringinputih Muncar",
+      "price": "0",
+      "facilities": [
+        "ATMs",
+        "Kamar Mandi Umum",
+        "Musholla",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan",
+        "Wifi Area"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/126947",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_126947.html",
+      "sha256": "7a67ec36bc2323395031b798071b75d8f23ac57e651abbd8a20d1e83d8e73d58"
+    },
+    {
+      "atraksi_id": "83430",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Edukasi Pengenalan Mangrove",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kamar Mandi Umum",
+        "Musholla",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "Para pengunjung atau wisatawan dikenalkan dengan berbagai jenis mangrove yang ada dikawasan Teluk Pangpang Wringinputih. Mereka juga diajak untuk berkontribusi untuk \"sedekah oksigen\" yakni penanaman mangrove",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/83430",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_83430.html",
+      "sha256": "f8ff7eacb183b17f9d345b1ef1a23538d605dbfa48e3705c8c3c3ca389e60ae9"
+    },
+    {
+      "atraksi_id": "83427",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Hidden Paradise, Teluk Biru Taman Nasional Alas Purwo",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Persewaan Alat",
+        "Selfie Area"
+      ],
+      "description": "Teluk Biru; Serpihan Surga Tersembunyi di Banyuwangi. Banyuwangi memiliki banyak destinasi, mulai dari daya tarik wisata budaya, kesenian, sejarah, alam dan buatan. . Salah satu ODTWA, (Obyek Daya Tarik Wisata Alam) yang saat ini viral dan digandrungi remaja dan generasi milenial adalah Teluk Biru. . Teluk Biru adalah bagian dari Taman Nasional Alas Purwo yang terletak di sisi timur Semenanjung Sembulungan. Akses terdekat menuju Teluk Biru adalah melalui desa Wringinputih Muncar dengan \"meeting point\" di Sungai Setail, Dermaga Selayar, dermaga nelayan di dusun Krajan Wringinputih. . Para wisatawan yang berkunjung di Teluk Biru banyak yang mengatakan bahwa Teluk Biru adalah surga tersembunyi milik Banyuwangi yang masih alami dan benar benar masih \"virgin\". . Banyak destinasi yang menjadi pilihan para wisatawan yang akan berkunjung ke Teluk Biru diantaranya; konservasi mangrove Wringinputih, goa dan meriam peninggalan perang dunia kedua, Mercusuar Kelip, Goa Lawa, Budidaya Kerang Mutiara, Kayu Aking, Perpat, Teluk Biru, Slenggrong, Pantai Air Tawar dan masih banyak lagi. . Aktivitas yang bisa dilakukan mulai menikmati \"green canyon\", hutan evergreen, panorama tebing di sepanjang perjalanan, snorkeling, spot-spot selfie yang \"instagrammable\" dan bermain dan berjemur di pasir putih serta menikmati keindahan pantai dan air laut hijau toska dan biru sambil \"kungkum\" dengan ditemani secangkir kopi panas. . Tertarik dan penasaran \"the hidden paradise of Banyuwangi\"? . Ngetrip Seru Bersama... #SobatAmbyor #TripTelukBiru #TripAlasPurwo #PesonaWringinputih #PokdarwisWringinputih . More info Instagram @TripTelukBiru Call/ WhatsApp 0813-3260-1899",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/83427",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_83427.html",
+      "sha256": "ad25e5efc9b49e0e4002834e9015d0ada95c16fb77d0acdc726f921ac7a6a0b2"
+    },
+    {
+      "atraksi_id": "80225",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Sunrise Of Java, Teluk Pangpang",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Persewaan Alat",
+        "Tempat makan"
+      ],
+      "description": "Menikmati sinar mentari pagi di sela2 pohon manggrove",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/80225",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_80225.html",
+      "sha256": "b99236d7d961234b3be0beed3f6810f5b377e65ee818e2ebdc722c80c0146711"
+    },
+    {
+      "atraksi_id": "70940",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Fishing On Boat",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "ATMs"
+      ],
+      "description": "Yang hobi mancing tidak salah memilih lokasi atau spot mancing favorit di kawasan Teluk Pangpang Wringinputih dan seskitarnya. Dengan menggunakan perahu mancing wisatawan akan dimanjakan dengan strike2 hebih bersama para nahkoda dan joki handal",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70940",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70940.html",
+      "sha256": "d7601de4b8711324802d6e0dbe2f3fb26b853752ad17d0964cec4100a0cfc0b4"
+    },
+    {
+      "atraksi_id": "70930",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Snorkeling Teluk Biru",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Persewaan Alat",
+        "Tempat makan"
+      ],
+      "description": "Teluk Biru terletak di sisi timur Semenanjung Sembulungan, sekitar 25 KM dari Resort Sembulungan, Taman Nasional Alas Purwo Banyuwangi. . Akses terdekat menuju ke Teluk Biru adalah melalui desa Wringinputih Muncar dengan \"meeting point\" di Sungai Setail, Dermaga Selayar, dermaga nelayan di dusun Krajan Wringinputih. . Para wisatawan yang berkunjung di Teluk Biru banyak yang mengatakan bahwa Teluk Biru adalah surga tersembunyi milik Banyuwangi yang masih alami dan benar benar masih \"virgin\". . Banyak destinasi yang menjadi pilihan para wisatawan yang akan berkunjung ke Teluk Biru diantaranya; konservasi mangrove Wringinputih, goa dan meriam peninggalan perang dunia kedua, Mercusuar Kelip, Goa Lawa, Budidaya Kerang Mutiara, Kayu Aking, Perpat, Teluk Biru, Slenggrong, Pantai Air Tawar dan masih banyak lagi. . Aktivitas yang bisa dilakukan mulai menikmati \"green canyon\", hutan evergreen, panorama tebing di sepanjang perjalanan, snorkeling, spot-spot selfie yang \"instagrammable\" dan bermain dan berjemur di pasir putih serta menikmati keindahan pantai dan air laut hijau toska dan biru sambil \"kungkum\" dengan ditemani secangkir kopi panas. . Tertarik dan penasaran \"the hidden paradise of Banyuwangi\"? Included Services and Facilities: 1. Boat 2. Life Jacket 3. Snorkel Set 4. Guide/ ABK 5. Ticketting 6. Insurance 7. Parking Area 8. Breakfast 9. Nyamian Ndeso 10. Drinking Water",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70930",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70930.html",
+      "sha256": "f42e47d1abbd15bc83a8639774224cf607507dd1992a2e028ddc90697e5b475c"
+    },
+    {
+      "atraksi_id": "70923",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Wringinputih Bike Park",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "ATMs",
+        "Persewaan Alat",
+        "Tempat makan"
+      ],
+      "description": "Start from homestay, kemudian mengelilingi kawasan pedesaan, kawasan hutan mangrove dan tambak2 nelayan serta rerimbuban pohon2 kelapa kanan kiri. luar biasa",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70923",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70923.html",
+      "sha256": "4f24b8f6593b06cfcb8f8b090936aa61b0b5da5457f4109b316eae97fd81c568"
+    },
+    {
+      "atraksi_id": "70913",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Research And Education",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kamar Mandi Umum",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "Kawasan Konservasi Mangrove Teluk Pangpang sudah menjadi jujugan para peneliti baik dari lokal, regional, nasional bahkan internasional untuk penelitian",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70913",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70913.html",
+      "sha256": "54e2e3b7631e341e57a5c2bb7fe79b847fc12e1a89b123468119c00c299d8952"
+    },
+    {
+      "atraksi_id": "70903",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Mangrove Boat Trip",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kamar Mandi Umum",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan",
+        "Wifi Area"
+      ],
+      "description": "Wringinputih Mangrove Conservation sebagai Ekowisata dan Edukasi Mangrove di Banyuwangi Paket Edukasi dan Ekowisata Konservasi Mangrove PTP (Pesona Teluk Pangpang) Wringinputih Muncar Banyuwangi DESTINASI: 1. Konservasi Mangrove Pesona Teluk Pangpang 2. Trekking Mangrove Panorama Kili-Kili 3. Menara Kembar Pantai Cemara Kawang 4. Pengamatan Burung / Birdswatching 5. Istana Blekok dan Bangau Tongtong 6. Keliling 3 Pulau (Blekok, Biawak, Mrutu) 7. Susur Mangrove ala Amazon 8. Bagan dan Banjang (Alat Tangkap Tradisional dan Ramah Lingkungan) 9. Keliling Konservasi Mangrove seluas 540 Ha selama +/- 3,5 jam sepanjang 3 KM. Charge Include: 1. Boat 2. Life Jacket 3. Guide 4. Ticket 5. Parking 6. Mineral Water 600ml Charge Exclude: 1. Makan (SiBunas, SiPetir, SiBoker, SiPenyet) 2. Nyamian ala nDeso 3. Oleh2 Khas (Sirup Mangrove, Teh Mangrove, Kopi Mangrove, Keripik Mangrove) More info @pesonawringinputih @triptelukbiru WhatsApp 0813-3260-1899 Call 081-249-473-05",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70903",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70903.html",
+      "sha256": "9fb868e591c94dc3f717382e84679b18ad8c87cc3407b0d938bb395b4b24717d"
+    },
+    {
+      "atraksi_id": "70874",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Mangrove Trekking",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Musholla",
+        "Persewaan Alat",
+        "Tempat makan"
+      ],
+      "description": "Wringinputih Mangrove Conservation sebagai Ekowisata dan Edukasi Mangrove di Banyuwangi Paket Edukasi dan Ekowisata Konservasi Mangrove PTP (Pesona Teluk Pangpang) Wringinputih Muncar Banyuwangi DESTINASI: 1. Konservasi Mangrove Pesona Teluk Pangpang 2. Trekking Mangrove Panorama Kili-Kili 3. Menara Kembar Pantai Cemara Kawang 4. Pengamatan Burung / Birdswatching 5. Istana Blekok dan Bangau Tongtong 6. Keliling 3 Pulau (Blekok, Biawak, Mrutu) 7. Susur Mangrove ala Amazon 8. Bagan dan Banjang (Alat Tangkap Tradisional dan Ramah Lingkungan) 9. Keliling Konservasi Mangrove seluas 540 Ha selama +/- 3,5 jam sepanjang 3 KM. Charge Include: 1. Boat 2. Life Jacket 3. Guide 4. Ticket 5. Parking 6. Mineral Water 600ml Charge Exclude: 1. Makan (SiBunas, SiPetir, SiBoker, SiPenyet) 2. Nyamian ala nDeso 3. Oleh2 Khas (Sirup Mangrove, Teh Mangrove, Kopi Mangrove, Keripik Mangrove) More info @pesonawringinputih @triptelukbiru WhatsApp 0813-3260-1899 Call 081-249-473-05",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70874",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70874.html",
+      "sha256": "37658868ac9bc39065882a2eb87f7486af12a0b50232cb8713a6f47cb580d159"
+    },
+    {
+      "atraksi_id": "70861",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Mangrove Planting",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Musholla",
+        "Persewaan Alat",
+        "Tempat makan"
+      ],
+      "description": "Edukasi Penanaman Bibit Mangrove di Kawasan Konservasi Mangrove Teluk Pangpang Desa Wringinputih. Pengunjung melakukan penanaman bibit mangrove yang telah disediakan oleh tim dan didampingi oleh guide untuk edukasi dan penanaman bibit mangrove",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70861",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70861.html",
+      "sha256": "88174fd5f44a2ee36de84db52b65e7cd8e435ccb9ceab16a5dfa351ffe361e07"
+    },
+    {
+      "atraksi_id": "70086",
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "title": "Birding Tour",
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "desa_label": "Desa Wisata Wringinputih, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Musholla",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan",
+        "Wifi Area"
+      ],
+      "description": "Wringinputih Birding Tour . Selamat datang di Pangpang Bird Park! Kita memberikan pelayanan dan pengalaman yang spektakuler dalam tur pengamatan satwa burung di area Konservasi Hutan Mangrove Teluk Pangpang Wringinputih Muncar Banyuwangi. . Trip terbatas hanya untuk grup kecil 5-7 peserta. . Meeting Point Teluk Biru Homestay, Start from Dermaga Selayar Krajan Wringinputih Muncar Banyuwangi. More info 081332601899 @pesonawringinputih @telukpangpangid @triptelukbiru . #triptelukbiru #telukpangpang #WringinputihBirdingTour #PangpangBirdPark #PangpangBirdingTour",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/70086",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_70086.html",
+      "sha256": "8d145bb582b05ccf108e1ff2430665aec2132c53732d06e7b34662e147876dd4"
+    },
+    {
+      "atraksi_id": "162196",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Sewa Baju Jepang",
+      "desa_wisata": "Desa Wisata Kampung Jelita ( Jepang Bali Kita )",
+      "desa_label": "Desa Wisata Kampung Jelita ( Jepang Bali Kita ), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_jelita__jepang_bali_kita_",
+      "address": "Jl. Manukan Lor IV 1 /51",
+      "price": "Rp 25,000",
+      "facilities": [
+        "Persewaan Alat",
+        "Selfie Area",
+        "Wifi Area"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162196",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162196.html",
+      "sha256": "a61a1e0ea0286fccae3d2efd04686faa4332f51aa4382e3542ca8ff19dcef73b"
+    },
+    {
+      "atraksi_id": "162182",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Panggung Budaya",
+      "desa_wisata": "Desa Wisata Kampung Jelita ( Jepang Bali Kita )",
+      "desa_label": "Desa Wisata Kampung Jelita ( Jepang Bali Kita ), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_jelita__jepang_bali_kita_",
+      "address": "Jl. Manukan Lor IV 1 / 51",
+      "price": "0",
+      "facilities": [
+        "Selfie Area"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162182",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162182.html",
+      "sha256": "f4707debf6a5db511b321663f6b177b178eb8b72b4c9cdc2196655c3925ce43b"
+    },
+    {
+      "atraksi_id": "162180",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Spot Foto Nuansa Bali",
+      "desa_wisata": "Desa Wisata Kampung Jelita ( Jepang Bali Kita )",
+      "desa_label": "Desa Wisata Kampung Jelita ( Jepang Bali Kita ), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_jelita__jepang_bali_kita_",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Selfie Area"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162180",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162180.html",
+      "sha256": "78a067a2a38b9b1acccc68bca628966b8169e216e7c62f4ea4100f4bb0f341c8"
+    },
+    {
+      "atraksi_id": "162061",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "ECOPRINT",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "JL. LAWANG SEKETENG",
+      "price": "Rp 50",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat"
+      ],
+      "description": "Dalam kegiatan ini, peserta diperkenalkan pada teknik mencetak motif daun dan bunga pada kain dengan memanfaatkan pigmen alami tanpa bahan kimia berbahaya. Wisatawan akan mendapatkan penjelasan mengenai pemilihan bahan, proses penyusunan daun, teknik pengukusan (steaming), hingga hasil akhir berupa kain bermotif unik yang dapat dibawa pulang sebagai suvenir. Selain menjadi atraksi wisata yang interaktif, kelas ecoprint juga bertujuan meningkatkan kesadaran akan pentingnya pelestarian lingkungan melalui pemanfaatan bahan alami dan penerapan konsep kerajinan yang ramah lingkungan.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162061",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162061.html",
+      "sha256": "84830187536cea24b68c32f65c06c0d023a3a17fb6e8ff6a4e2501def25d7a2d"
+    },
+    {
+      "atraksi_id": "147042",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Rumah Kuno Arsitektur Jawa",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Tersebar di Kawasan Peneleh",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/147042",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_147042.html",
+      "sha256": "d2e32a1514ea4a2b36edf7b89cb0cffa90716aa37a4c51dea34baffa19653af4"
+    },
+    {
+      "atraksi_id": "147035",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Rumah Kuno Arsitektur Belanda",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Tersebar di Kawasan Peneleh",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/147035",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_147035.html",
+      "sha256": "8d6d4e3bc0931e011015a9623757bfe0cbb5ed3e4211de9ae4a3e9040469fcbc"
+    },
+    {
+      "atraksi_id": "147010",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Makam Sesepuh Kampung",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Tersebar di Kawasan Peneleh",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/147010",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_147010.html",
+      "sha256": "904a6cb056b1b86adebb4fe492ea38547a354e1c859817efcf8264d0c3dc2064"
+    },
+    {
+      "atraksi_id": "146980",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Rumah Lahir Bung Karno",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jalan Pandean IV No. 40.",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/146980",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_146980.html",
+      "sha256": "328e2053a7ea0ee1cc6371c85052f9a743724b5f1fa7edb61ee1d0d9d78a588d"
+    },
+    {
+      "atraksi_id": "146936",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Masjid Jami' Peneleh",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jalan Peneleh V No. 41.",
+      "price": "0",
+      "facilities": [
+        "Kamar Mandi Umum",
+        "Musholla"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/146936",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_146936.html",
+      "sha256": "3b30e43351b920d4fbe6e00d9cbee8959441f0e43686628281cfc7c8260ef581"
+    },
+    {
+      "atraksi_id": "146929",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Sumur Majapahit",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jalan Pandean I",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/146929",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_146929.html",
+      "sha256": "6d768e6a9f179050c9ed3925c89fdc998723bace97df2fe4c122b7449a723d2a"
+    },
+    {
+      "atraksi_id": "146903",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Makam Belanda / Makam Eropa",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jalan Makam Peneleh",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/146903",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_146903.html",
+      "sha256": "635f0618f076476370592238d65c94128cbf08fe224e414fcd456a56df11a7e1"
+    },
+    {
+      "atraksi_id": "146712",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Langgar Dukur Kayu 1893",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jalan Lawang Seketeng VI",
+      "price": "0",
+      "facilities": [
+        "Musholla",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/146712",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_146712.html",
+      "sha256": "84be83c104ed80fec0d97db17141ff12a16f5e0aded02b2c5718357c0f0b4a60"
+    },
+    {
+      "atraksi_id": "146705",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Rumah HOS Tjokroaminoto",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jalan Peneleh VII No. 29-31.",
+      "price": "Rp 5,000",
+      "facilities": [
+        "Kamar Mandi Umum"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/146705",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_146705.html",
+      "sha256": "153cceb042ec14dad69919eccefad94ead4b8892de1edcd84450a30c0a23c3e9"
+    },
+    {
+      "atraksi_id": "69133",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Ritual Sedekah Bumi",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "kapasan dalam rw 08",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69133",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69133.html",
+      "sha256": "3d01731686a797948e7a1685ddc5e8fb4ec4f81b12a2dda3dcb3c68ff771d138"
+    },
+    {
+      "atraksi_id": "69095",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Tarian Barongsai",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69095",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69095.html",
+      "sha256": "f8713573772564f84f61bd4aabfe76063a7f67c71fe5ff72e02787290fd0698f"
+    },
+    {
+      "atraksi_id": "69061",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Ritual Barongsai Menyucikan Kampung",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "kapasan dalam rw 08",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69061",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69061.html",
+      "sha256": "ef008004da6ed70964552b044ebd0c67ab52f3dbe020e40f2353cd9a12320747"
+    },
+    {
+      "atraksi_id": "114507",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Kesenian Tari Remo",
+      "desa_wisata": "Desa Wisata Kampung Lawas Maspati",
+      "desa_label": "Desa Wisata Kampung Lawas Maspati, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati",
+      "address": "Aula Jl. Maspati VI",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya"
+      ],
+      "description": "Setiap hari Sabtu dan Minggu, anak-anak dan remaja di Kampung Maspati sejenak melupakan gadgetnya untuk berlatih menari bersama dan melestarikan budaya Jawa Timur melalui kesenian tari, khususnya Tari Remo yang merupakan tarian selamat datang bagi para pengunjung Kampung Lawas Maspati.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/114507",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_114507.html",
+      "sha256": "27f686e80f2680daebfd621bf4f89b2af47efca5020941b4e17f9fb665c80243"
+    },
+    {
+      "atraksi_id": "87638",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Sekolah Ongko Loro",
+      "desa_wisata": "Desa Wisata Kampung Lawas Maspati",
+      "desa_label": "Desa Wisata Kampung Lawas Maspati, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati",
+      "address": "Jl. Maspati 5/38",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/87638",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_87638.html",
+      "sha256": "2f7a657633c581869f54dd0ecc1039419706be0bbe333ddd283848828b04b49a"
+    },
+    {
+      "atraksi_id": "92749",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Jaranan",
+      "desa_wisata": "Desa Wisata Wisata Sontoh Laut",
+      "desa_label": "Desa Wisata Wisata Sontoh Laut, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/92749",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_92749.html",
+      "sha256": "8e16caa9bf927d735f8e8d68b0d884c81df66da542271478759cb1b6667e6dbb"
+    },
+    {
+      "atraksi_id": "92748",
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "title": "Sedekah Laut",
+      "desa_wisata": "Desa Wisata Wisata Sontoh Laut",
+      "desa_label": "Desa Wisata Wisata Sontoh Laut, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/92748",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_92748.html",
+      "sha256": "ac7a8e6a8ee2f7ba20bb43e2f775881b5f42f001d66b80fb77f222a7713ac2b7"
+    },
+    {
+      "atraksi_id": "162178",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Spot Foto Nuansa Jepang",
+      "desa_wisata": "Desa Wisata Kampung Jelita ( Jepang Bali Kita )",
+      "desa_label": "Desa Wisata Kampung Jelita ( Jepang Bali Kita ), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_jelita__jepang_bali_kita_",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Kamar Mandi Umum",
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Wifi Area"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162178",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162178.html",
+      "sha256": "01ccf9e0aa91b5b1dde2597b38ed6669acd8a880166c17a055cf769842e8a92b"
+    },
+    {
+      "atraksi_id": "162069",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "ANGKLUNG MUSICAL",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "JL.LAWANG SEKETENG",
+      "price": "Rp 10",
+      "facilities": [
+        "Persewaan Alat"
+      ],
+      "description": "Pertunjukan ini dibawakan oleh kelompok seni lokal dengan membawakan lagu-lagu daerah maupun nasional yang melibatkan interaksi dengan penonton. Atraksi ini tersedia untuk rombongan dengan minimal 10 peserta, sehingga cocok sebagai bagian dari paket wisata edukasi, kunjungan sekolah, maupun kegiatan komunitas. Selain menjadi hiburan, pertunjukan angklung juga bertujuan memperkenalkan dan melestarikan warisan budaya Indonesia serta memberikan pengalaman wisata yang lebih menarik dan interaktif bagi pengunjung.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162069",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162069.html",
+      "sha256": "92f76b7d3465f489acaa5a44ecae1d060919550fd26617dfe38dec2a781f0c4a"
+    },
+    {
+      "atraksi_id": "162062",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Batik Mencanting",
+      "desa_wisata": "Desa Wisata Peneleh Heritage",
+      "desa_label": "Desa Wisata Peneleh Heritage, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/peneleh_heritage",
+      "address": "Jl. Plampitan XI No.44, Peneleh, Kec. Genteng, Surabaya, Jawa Timur 60274",
+      "price": "Rp 50",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat"
+      ],
+      "description": "Demonstrasi proses membatik Peserta diajarkan mulai dari pengenalan motif khas Peneleh, cara memegang dan menggunakan canting, proses menggambar pola dengan malam (lilin batik), hingga tahap pewarnaan dan pelorodan. Selama kegiatan, wisatawan didampingi oleh perajin atau instruktur lokal sehingga dapat memahami teknik membatik sekaligus filosofi di balik setiap motif. Selain menjadi atraksi yang interaktif, kelas membatik mencanting juga berperan dalam melestarikan warisan budaya serta mendukung pemberdayaan ekonomi masyarakat melalui pengembangan kerajinan batik lokal.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/162062",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_162062.html",
+      "sha256": "8067a71f6d9cc195e217f209de98f16142afe6791604cd9f01489cd257a10a9f"
+    },
+    {
+      "atraksi_id": "69112",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Kungfu",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "kapasan dalam rw08",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69112",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69112.html",
+      "sha256": "f96c4a25d8ca5ba07f241c0ff517aadb5982bfa646f5593902f56e861713479a"
+    },
+    {
+      "atraksi_id": "69109",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Pertunjukan Dewa Uang/rejeki",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "kapasan dalam rw08",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69109",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69109.html",
+      "sha256": "fd4f92a4b8e7803ee639e697149fca869994a3e80e6d925972258390ef104826"
+    },
+    {
+      "atraksi_id": "69107",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Show Musik Tradisional China",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "kapasan dalam rw 08",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69107",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69107.html",
+      "sha256": "d185587adaca8af4bd7fae3e963e4eb73e09708ae0e01a44bd4e07407de0889d"
+    },
+    {
+      "atraksi_id": "69092",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Permainan Barongsai Diatas Tonggak",
+      "desa_wisata": "Desa Wisata Wkp (kampung Kungfu)",
+      "desa_label": "Desa Wisata Wkp (kampung Kungfu), Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wkp_kampung_kungfu",
+      "address": "kapasan dalam rw 08",
+      "price": "0",
+      "facilities": [
+        "Kesenian dan Budaya",
+        "Persewaan Alat",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/69092",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_69092.html",
+      "sha256": "3b908721dddb05144236e6a3d5b1c2656852daa11346e471f807fee6799baf32"
+    },
+    {
+      "atraksi_id": "114575",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Permainan Tradisional",
+      "desa_wisata": "Desa Wisata Kampung Lawas Maspati",
+      "desa_label": "Desa Wisata Kampung Lawas Maspati, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati",
+      "address": "Jl. Maspati VI",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "Jalan-jalan di lorong Kampung Maspati disulap oleh warga menjadi arena bermain bagi anak-anak agar tidak melulu lekat dengan gadgetnya. Permainan seperti engkle, bakiak, dakon, lompat tali, ular tangga, dan masih banyak lagi.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/114575",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_114575.html",
+      "sha256": "e9143763d5cab6559865ca61892f493540b556859421ee744fbb14bbf07cea9f"
+    },
+    {
+      "atraksi_id": "114554",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Reduce Reuse Recycle",
+      "desa_wisata": "Desa Wisata Kampung Lawas Maspati",
+      "desa_label": "Desa Wisata Kampung Lawas Maspati, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "Dengan Kesadaran Warga untuk mengurangi Limbah Ban Bekas, Kardus dan Limbah Plastik, warga Kampung Maspati memanfaatkan kembali limbah rumah tangga mereka untuk barang-barang kerajinan dan modifikasi yang cantik dan menarik.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/114554",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_114554.html",
+      "sha256": "209ab9e47890a41fb4e45b5527d8bfe5a340df386c5da8bdd9c0f1f9dd727668"
+    },
+    {
+      "atraksi_id": "114528",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Outdoor Photo Spot",
+      "desa_wisata": "Desa Wisata Kampung Lawas Maspati",
+      "desa_label": "Desa Wisata Kampung Lawas Maspati, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati",
+      "address": "",
+      "price": "0",
+      "facilities": [
+        "Tidak tersedia"
+      ],
+      "description": "Selain berswafoto di depan rumah-rumah lawas dan lorong kampung yang asri, pengunjung dapat berswafoto ala-ala remaja kekinian di area outdoor yang colorful dan menarik.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/114528",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_114528.html",
+      "sha256": "4d7ac7f819169c7e9ebf9b39b0f7a06a64798e65a875652e9c44d02bea2ed001"
+    },
+    {
+      "atraksi_id": "87554",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Omah Tuo",
+      "desa_wisata": "Desa Wisata Kampung Lawas Maspati",
+      "desa_label": "Desa Wisata Kampung Lawas Maspati, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/kampung_lawas_maspati",
+      "address": "Jl. Maspati 5/31, Kel. Bubutan, Kec. Bubutan, 60174",
+      "price": "0",
+      "facilities": [
+        "Tempat makan"
+      ],
+      "description": "Omah Tuo merupakan rumah peninggalan dari zaman Belanda yang dibangun pada tahun 1907 dan berfungsi sebagai homestay sekaligus tempat nongkrong serta ngopi yang jadul namun klasik.",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/87554",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_87554.html",
+      "sha256": "dfa4708993f5c69370bfd74f2d247de6d6baa228fde2e93e60a25276f75b98d8"
+    },
+    {
+      "atraksi_id": "92747",
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "title": "Gazebo Tengah Laut",
+      "desa_wisata": "Desa Wisata Wisata Sontoh Laut",
+      "desa_label": "Desa Wisata Wisata Sontoh Laut, Kota Surabaya, Jawa Timur",
+      "desa_url": "https://jadesta.kemenpar.go.id/desa/wisata_sontoh_laut",
+      "address": "",
+      "price": "Rp 12",
+      "facilities": [
+        "Kamar Mandi Umum",
+        "Selfie Area",
+        "Tempat makan"
+      ],
+      "description": "",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/92747",
+      "local_file": "data/raw/jadesta-2026-12-13/jadesta/jadesta_atraksi_92747.html",
+      "sha256": "de90654494431153509d15fae4ad96a68c3bf5b092dba0eefd13bf23260efefd"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "dest_id": "DEST072",
+    "query_name": "Wisata Bahari Sontoh Laut Surabaya",
+    "gmaps_name": "Wisata Sontoh Laut",
+    "gmaps_url": "https://www.google.com/maps/place/Wisata+Sontoh+Laut/@-7.2278548,112.6817192,17z/data=!4m18!1m9!3m8!1s0x2dd7ff70e9232dcb:0x5b9d07786d2218e1!2sWisata+Sontoh+Laut!8m2!3d-7.2278548!4d112.6842941!9m1!1b1!16s%2Fg%2F11qg4kbkzb!3m7!1s0x2dd7ff70e9232dcb:0x5b9d07786d2218e1!8m2!3d-7.2278548!4d112.6842941!9m1!1b1!16s%2Fg%2F11qg4kbkzb?entry=ttu",
+    "lat": -7.2278548,
+    "lng": 112.6842941,
+    "address": "Jl. Greges Barat Gg. Makam, Tambak Sarioso, Kec. Asemrowo, Surabaya, Jawa Timur 60183",
+    "category": "Tourist attraction",
+    "operational_status": "open",
+    "opening_hours": "Setiap hari 07.00-17.00",
+    "setting": "outdoor",
+    "about_tab": {
+      "Accessibility": ["Wheelchair-accessible seating", "Wheelchair-accessible toilet"],
+      "Amenities": ["Gender-neutral toilets", "Toilet"],
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "prayer": "masjid_count=1 ('there is also a mosque nearby') + Jadesta: Musholla",
+      "parking": "parkir_count=1 + Jadesta: Areal Parkir",
+      "ticket": "tiket_count=1 ('no entrance fee or parking fee' on weekday; Suara Surabaya Rp2.000)"
+    }
+  },
+  {
+    "dest_id": "DEST073",
+    "query_name": "Kampung Jelita Surabaya",
+    "gmaps_name": "KAMPUNG JEBAL ( JEPANG BALI)",
+    "gmaps_url": "https://www.google.com/maps/place/KAMPUNG+JEBAL+(+JEPANG+BALI)/@-7.2586896,112.6247944,14z/data=!3m7!1s0x2dd7ff002568eff7:0x2231cdad6277d577!8m2!3d-7.2586896!4d112.6608433",
+    "lat": -7.2586896,
+    "lng": 112.6608433,
+    "address": "Jl. Manukan Lor IV I No.51, Banjar Sugihan, Kec. Tandes, Surabaya, Jawa Timur 60185",
+    "category": "Tourist attraction",
+    "operational_status": "open",
+    "opening_hours": "Setiap hari 08.00-17.00",
+    "setting": "outdoor",
+    "about_tab": {
+      "Amenities": ["Toilet"],
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "prayer": "Jadesta: Musholla (0 review hits)",
+      "parking": "Jadesta: Areal Parkir (1 review hit: narrow alley warning)",
+      "kids": "About: Good for kids"
+    }
+  },
+  {
+    "dest_id": "DEST074",
+    "query_name": "Kampung Lawas Maspati Surabaya",
+    "gmaps_name": "Kampoeng Lawas Maspati",
+    "gmaps_url": "https://www.google.com/maps/place/Kampoeng+Lawas+Maspati/@-7.2475283,112.7341726,17z/data=!3m7!1s0x2dd7f940a6a92b13:0x68a328ac980e56c6!8m2!3d-7.2475283!4d112.7341726",
+    "lat": -7.2475283,
+    "lng": 112.7341726,
+    "address": "Jl. Maspati Gg. VI, Bubutan, Kec. Bubutan, Surabaya, Jawa Timur 60174",
+    "category": "Tourist attraction",
+    "operational_status": "open",
+    "opening_hours": "24 hours (rekomendasi kunjungan wisata 07.00-17.00)",
+    "setting": "outdoor",
+    "about_tab": {
+      "Accessibility": ["Wheelchair-accessible car park"],
+      "Service options": ["On-site services"],
+      "Amenities": ["Toilet"],
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "prayer": "Jadesta: Musholla",
+      "kids": "anak_count=3 ('very child-friendly') + About: Good for kids",
+      "parking": "About: Wheelchair-accessible car park + Jadesta: Areal Parkir"
+    }
+  },
+  {
+    "dest_id": "DEST075",
+    "query_name": "Kampung Wisata Pecinan Kapasan Dalam Surabaya",
+    "gmaps_name": "Chinatown Food Market",
+    "gmaps_url": "https://www.google.com/maps/place/Chinatown+Food+Market/@-7.241182,112.748614,17z/data=!3m7!1s0x2dd7f96123106efb:0xf29fe73bfbc2161a!8m2!3d-7.241182!4d112.748614",
+    "lat": -7.241182,
+    "lng": 112.748614,
+    "address": "Jl. Kapasan Dalam I Kapasan Lor No.3, RT.002/RW.09, Kapasan, Kec. Simokerto, Surabaya, Jawa Timur 60141",
+    "category": "Chinese restaurant / Wisata Kampung Pecinan Surabaya",
+    "operational_status": "open",
+    "opening_hours": "Setiap hari 06.00-22.00",
+    "setting": "outdoor",
+    "about_tab": {
+      "Service options": ["Outdoor seating", "Dine-in", "Takeaway"],
+      "Amenities": ["Toilet"],
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "prayer": "Jadesta: Musholla",
+      "kids": "About: Good for kids"
+    }
+  },
+  {
+    "dest_id": "DEST076",
+    "query_name": "Kampung Lawang Seketeng Surabaya",
+    "gmaps_name": "Kampung Heritage Lawang Seketeng",
+    "gmaps_url": "https://www.google.com/maps/place/Kampung+Heritage+Lawang+Seketeng/@-7.2507235,112.7408726,17z/data=!3m7!1s0x2dd7f9e9a3391919:0x10bba7867a670c63!8m2!3d-7.2507235!4d112.7408726",
+    "lat": -7.2507235,
+    "lng": 112.7408726,
+    "address": "Jl. Lawang Seketeng Gg. 1, Peneleh, Kec. Genteng, Surabaya, Jawa Timur 60274",
+    "category": "Tourist attraction",
+    "operational_status": "open",
+    "opening_hours": "Setiap hari 09.00-17.00",
+    "setting": "outdoor",
+    "about_tab": {
+      "Amenities": ["Toilet"],
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "prayer": "Jadesta Peneleh Heritage: Musholla",
+      "kids": "About: Good for kids"
+    }
+  },
+  {
+    "dest_id": "DEST077",
+    "query_name": "Masjid Jami' Peneleh Surabaya",
+    "gmaps_name": "Masjid Jami Peneleh",
+    "gmaps_url": "https://www.google.com/maps/place/Masjid+Jami+Peneleh/@-7.2531352,112.7383277,17z/data=!3m7!1s0x2dd7f9003daa022b:0xdf0ec75ce9fa6f74!8m2!3d-7.2531352!4d112.7383277",
+    "lat": -7.2531352,
+    "lng": 112.7383277,
+    "address": "Jl. Peneleh V No.41, RT.006/RW.03, Peneleh, Kec. Genteng, Surabaya, Jawa Timur 60274",
+    "category": "Mosque",
+    "operational_status": "open",
+    "opening_hours": "24 jam (IDN Times; aktif ibadah, slot wisata 06.00-21.00)",
+    "setting": "indoor",
+    "about_tab": {
+      "Amenities": ["Toilet"]
+    },
+    "review_evidence": {
+      "prayer": "Masjid aktif (masjid_count=10) + Jadesta 146936: Musholla",
+      "kids": "anak_count=1 ('place for children to study the Koran')"
+    }
+  },
+  {
+    "dest_id": "DEST078",
+    "query_name": "Makam Belanda Peneleh Surabaya",
+    "gmaps_name": "Makam Peneleh Belanda",
+    "gmaps_url": "https://www.google.com/maps/place/Makam+Peneleh+Belanda/@-7.253371,112.7405217,17z/data=!3m7!1s0x2dd7f90005886291:0xd4eb05f1da8bfd23!8m2!3d-7.253371!4d112.7405217",
+    "lat": -7.253371,
+    "lng": 112.7405217,
+    "address": "Jl. Makam Peneleh No.35A, Peneleh, Kec. Genteng, Surabaya, Jawa Timur 60274",
+    "category": "Cemetery",
+    "operational_status": "open",
+    "opening_hours": "Detik 2025: Selasa-Minggu 08.00-15.00 (Senin tutup); IDN Times: setiap hari 09.00-17.00; GMaps: Senin-Jumat 24 jam, Sabtu-Minggu tutup",
+    "setting": "outdoor",
+    "about_tab": null,
+    "review_evidence": {
+      "kids": "Review memperingatkan beberapa makam berlubang / kurang terawat"
+    }
+  },
+  {
+    "dest_id": "DEST079",
+    "query_name": "Langgar Dukur Peneleh Surabaya",
+    "gmaps_name": "Langgar Dukur",
+    "gmaps_url": "https://www.google.com/maps/place/Langgar+Dukur/@-7.2509664,112.7415151,17z/data=!3m7!1s0x2dd7f97779d2805d:0xed10b5abcd885791!8m2!3d-7.2509664!4d112.7415151",
+    "lat": -7.2509664,
+    "lng": 112.7415151,
+    "address": "Lawang Seketeng IV, Jl. Grogol Gg. I No.5, RT.001/RW.15, Peneleh, Kec. Genteng, Surabaya, Jawa Timur 60274",
+    "category": "Historical landmark",
+    "operational_status": "open",
+    "opening_hours": "Setiap hari mengikuti waktu salat & jam kunjungan kampung 08.00-17.00",
+    "setting": "mixed",
+    "about_tab": {
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "prayer": "Langgar/musholla bersejarah 1893 (mushola_count=2, musholla_count=2) + Jadesta 146712: Musholla",
+      "kids": "About: Good for kids + Ketik: tempat mengaji anak-anak era Bung Karno kecil"
+    }
+  },
+  {
+    "dest_id": "DEST080",
+    "query_name": "Sumur Jobong Peneleh Surabaya",
+    "gmaps_name": "Sumur Jobong",
+    "gmaps_url": "https://www.google.com/maps/place/Sumur+Jobong/@-7.2516026,112.7399263,17z/data=!3m7!1s0x2dd7f9d895690769:0xda09cfe0f2fda7c4!8m2!3d-7.2516026!4d112.7399263",
+    "lat": -7.2516026,
+    "lng": 112.7399263,
+    "address": "Jl. Pandean Gg. I, Peneleh, Kec. Genteng, Surabaya, Jawa Timur 60274",
+    "category": "Tourist attraction",
+    "operational_status": "open",
+    "opening_hours": "24 hours (di gang permukiman; penutup besi dibuka atas izin pengelola siang 08.00-17.00)",
+    "setting": "mixed",
+    "about_tab": {
+      "Children": ["Good for kids"]
+    },
+    "review_evidence": {
+      "ticket": "tiket_count=1 ('open to the public and free of charge')",
+      "kids": "About: Good for kids"
+    }
+  }
+]
