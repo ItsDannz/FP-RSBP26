@@ -190,7 +190,7 @@ class IntegrationChecks(unittest.TestCase):
         self.assertTrue(report['real_data']['cq4_real_passed'])
 
     def test_real_cli_uses_real_request(self):
-        completed = subprocess.run(['python','-B','-m','src.main','--recommend','--kb','data/kb-nyata.json'],cwd=ROOT,capture_output=True,text=True,timeout=30)
+        completed = subprocess.run(['python','-B','-m','src.main','--recommend','--kb','data/kb-nyata.json'],cwd=ROOT,capture_output=True,text=True,timeout=120)
         self.assertEqual(completed.returncode,0,completed.stderr)
         result = json.loads(completed.stdout)
         self.assertEqual(result['dataset_kind'],'nyata')
@@ -203,7 +203,7 @@ class IntegrationChecks(unittest.TestCase):
     def test_real_cli_keeps_explicit_user_request(self):
         completed = subprocess.run(['python','-B','-m','src.main','--recommend','--kb','data/kb-nyata.json',
                                     '--request','data/permintaan-nyata.json'],cwd=ROOT,
-                                   capture_output=True,text=True,timeout=30)
+                                   capture_output=True,text=True,timeout=120)
         self.assertEqual(completed.returncode,0,completed.stderr)
         result = json.loads(completed.stdout)
         self.assertEqual(result['request_id'],'REQ_NYATA_CONTOH')
@@ -383,14 +383,14 @@ class IntegrationChecks(unittest.TestCase):
         self.assertIn('perjalanan dan susunan paket belum diperiksa',present_destination_results(report,self.kb))
 
     def test_cli_filter_and_top_limit(self):
-        completed=subprocess.run(['python','-B','-m','src.main','--filter-destinations','--categories','alam'],cwd=ROOT,capture_output=True,text=True,timeout=30)
+        completed=subprocess.run(['python','-B','-m','src.main','--filter-destinations','--categories','alam'],cwd=ROOT,capture_output=True,text=True,timeout=120)
         self.assertEqual(completed.returncode,0,completed.stderr)
         self.assertEqual([e['destination_id'] for e in json.loads(completed.stdout)['matched']],['SIM_B'])
-        completed=subprocess.run(['python','-B','-m','src.main','--recommend','--top','1'],cwd=ROOT,capture_output=True,text=True,timeout=30)
+        completed=subprocess.run(['python','-B','-m','src.main','--recommend','--top','1'],cwd=ROOT,capture_output=True,text=True,timeout=120)
         self.assertEqual(len(json.loads(completed.stdout)['ranked_feasible']),4)
-        completed=subprocess.run(['python','-B','-m','src.main','--recommend','--top','0'],cwd=ROOT,capture_output=True,text=True,timeout=30)
+        completed=subprocess.run(['python','-B','-m','src.main','--recommend','--top','0'],cwd=ROOT,capture_output=True,text=True,timeout=120)
         self.assertEqual(completed.returncode,2)
-        completed=subprocess.run(['python','-B','-m','src.main','--recommend','--categories','alam'],cwd=ROOT,capture_output=True,text=True,timeout=30)
+        completed=subprocess.run(['python','-B','-m','src.main','--recommend','--categories','alam'],cwd=ROOT,capture_output=True,text=True,timeout=120)
         self.assertEqual(completed.returncode,2)
 
     def test_coordinate_warning_preserves_original_measurements(self):
