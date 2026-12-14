@@ -1,0 +1,777 @@
+{
+  "recorded_at": "2026-12-13T13:31:36.215269+07:00",
+  "method": "Audit Google Maps (4 batch paralel) + arsip HTML 40 halaman web/resmi/berita + durasi terverifikasi (default 90 menit bila tanpa sumber) + jadwal mingguan entitas per-slot berlaku mulai 2026-12-01.",
+  "old_snapshot": "raw/destinasi-csv-2026-12-13/osrm-dan-arsip/kb-sebelum-destinasi-csv-2026-12-13.json",
+  "csv_filtering": {
+    "total_surabaya_rows": 46,
+    "already_in_kb": [
+      418,
+      419,
+      420
+    ],
+    "skipped_outside_surabaya": [
+      {
+        "csv_id": 433,
+        "name": "Museum Mpu Tantular",
+        "reason": "Berlokasi di Buduran, Sidoarjo (luar Kota Surabaya)."
+      }
+    ],
+    "merged_duplicates": [
+      {
+        "csv_id": 435,
+        "merged_into_csv_id": 394,
+        "destination_id": "DEST033",
+        "name": "Taman Air Mancur Menari Kenjeran"
+      }
+    ],
+    "confirmed_permanently_closed": [
+      {
+        "csv_id": 410,
+        "destination_id": "DEST049",
+        "name": "Ciputra Waterpark Surabaya",
+        "reason": "Tutup permanen sejak 2020 (Google Maps & Disbudpar Jatimprov)."
+      },
+      {
+        "csv_id": 421,
+        "destination_id": "DEST057",
+        "name": "Museum Kesehatan Dr. Adhyatma, MPH",
+        "reason": "Tutup permanen & dibongkar awal 2023 (Detik Jatim & Google Maps)."
+      },
+      {
+        "csv_id": 429,
+        "destination_id": "DEST065",
+        "name": "House of Sampoerna",
+        "reason": "Tutup permanen untuk umum sejak pandemi (Google Maps & Skycitytrans)."
+      },
+      {
+        "csv_id": 431,
+        "destination_id": "DEST067",
+        "name": "Taman Hiburan Rakyat",
+        "reason": "Tutup permanen sejak Agustus 2018 (Jatimnow & Google Maps)."
+      }
+    ],
+    "added_unique_destinations": 41
+  },
+  "counts": {
+    "destinations": 71,
+    "locations": 72,
+    "schedules": 2032,
+    "tariffs": 448,
+    "travel_times_before_osrm": 5112,
+    "sources": 315
+  },
+  "durations_by_destination": {
+    "DEST031": {
+      "name": "Ekowisata Mangrove Wonorejo",
+      "csv_id": 392,
+      "duration_min": 60,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST032": {
+      "name": "Taman Harmoni Keputih",
+      "csv_id": 393,
+      "duration_min": 60,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST033": {
+      "name": "Taman Air Mancur Menari Kenjeran",
+      "csv_id": 394,
+      "duration_min": 45,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST034": {
+      "name": "Taman Prestasi Surabaya",
+      "csv_id": 395,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST035": {
+      "name": "Monumen Kapal Selam Surabaya",
+      "csv_id": 396,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST036": {
+      "name": "Taman Kunang-Kunang",
+      "csv_id": 397,
+      "duration_min": 45,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST037": {
+      "name": "Taman Buah Surabaya (Sutorejo)",
+      "csv_id": 398,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST038": {
+      "name": "Taman Pelangi Surabaya",
+      "csv_id": 399,
+      "duration_min": 20,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST039": {
+      "name": "Hutan Bambu Keputih Surabaya",
+      "csv_id": 400,
+      "duration_min": 25,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST040": {
+      "name": "Taman Keputran",
+      "csv_id": 401,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST041": {
+      "name": "Food Junction Grand Pakuwon",
+      "csv_id": 402,
+      "duration_min": 120,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST042": {
+      "name": "Taman Barunawati",
+      "csv_id": 403,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST043": {
+      "name": "Kenjeran Park",
+      "csv_id": 404,
+      "duration_min": 120,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST044": {
+      "name": "Surabaya North Quay",
+      "csv_id": 405,
+      "duration_min": 90,
+      "basis": "sumber_web_1_2_jam",
+      "source_ids": [
+        "SRC_WEB_SNQ_INFO_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST045": {
+      "name": "Kebun Bibit Wonorejo",
+      "csv_id": 406,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST046": {
+      "name": "Taman Ekspresi Dan Perpustakaan",
+      "csv_id": 407,
+      "duration_min": 45,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST047": {
+      "name": "Kebun Binatang Surabaya",
+      "csv_id": 408,
+      "duration_min": 180,
+      "basis": "sumber_csv_dan_atourin_2_3_jam",
+      "source_ids": [
+        "SRC002",
+        "SRC_WEB_DURASI_KBS_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST048": {
+      "name": "Rumah Batik Surabaya (Kampung Batik Putat Jaya)",
+      "csv_id": 409,
+      "duration_min": 15,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST049": {
+      "name": "Ciputra Waterpark Surabaya",
+      "csv_id": 410,
+      "duration_min": 90,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": true
+    },
+    "DEST050": {
+      "name": "Masjid Muhammad Cheng Hoo Surabaya",
+      "csv_id": 411,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST051": {
+      "name": "Masjid Nasional Al-Akbar Surabaya",
+      "csv_id": 412,
+      "duration_min": 90,
+      "basis": "sumber_web_1_2_jam",
+      "source_ids": [
+        "SRC_ALAKBAR_WEB_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST052": {
+      "name": "Museum TNI AL Loka Jala Crana",
+      "csv_id": 413,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST053": {
+      "name": "Jembatan Merah Surabaya",
+      "csv_id": 414,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST054": {
+      "name": "Museum De Javasche Bank (Museum Bank Indonesia Surabaya)",
+      "csv_id": 415,
+      "duration_min": 60,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST055": {
+      "name": "Kampung Keraton Surabaya (Gapura Kraton Surabaya)",
+      "csv_id": 416,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST056": {
+      "name": "Klenteng Sanggar Agung",
+      "csv_id": 417,
+      "duration_min": 90,
+      "basis": "sumber_web_1_2_jam",
+      "source_ids": [
+        "SRC_WEB_SANGGARAGUNG_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST057": {
+      "name": "Museum Kesehatan Dr. Adhyatma, MPH",
+      "csv_id": 421,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": true
+    },
+    "DEST058": {
+      "name": "Monumen Jalesveva Jayamahe",
+      "csv_id": 422,
+      "duration_min": 15,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST059": {
+      "name": "Patung Sura dan Buaya",
+      "csv_id": 423,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST060": {
+      "name": "Pantai Ria Kenjeran",
+      "csv_id": 424,
+      "duration_min": 45,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST061": {
+      "name": "Waterpark Kenjeran Surabaya",
+      "csv_id": 425,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST062": {
+      "name": "Balai Kota Surabaya (Taman Surya)",
+      "csv_id": 426,
+      "duration_min": 60,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST063": {
+      "name": "Patung Buddha Empat Rupa",
+      "csv_id": 427,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST064": {
+      "name": "Monumen Bambu Runcing Surabaya",
+      "csv_id": 428,
+      "duration_min": 15,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST065": {
+      "name": "House of Sampoerna",
+      "csv_id": 429,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": true
+    },
+    "DEST066": {
+      "name": "Atlantis Land Surabaya",
+      "csv_id": 430,
+      "duration_min": 120,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST067": {
+      "name": "Taman Hiburan Rakyat",
+      "csv_id": 431,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": true
+    },
+    "DEST068": {
+      "name": "Taman Mundu",
+      "csv_id": 432,
+      "duration_min": 30,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST069": {
+      "name": "Taman Bungkul",
+      "csv_id": 434,
+      "duration_min": 45,
+      "basis": "sumber_web_bookcabin_30_60_mnt",
+      "source_ids": [
+        "SRC_WEB_DURASI_BUNGKUL_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST070": {
+      "name": "Taman Flora Bratang Surabaya",
+      "csv_id": 436,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST071": {
+      "name": "Gereja Katolik Kelahiran Santa Perawan Maria (Kepanjen)",
+      "csv_id": 437,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST001": {
+      "name": "Monumen Tugu Pahlawan",
+      "csv_id": null,
+      "duration_min": 30,
+      "basis": "sumber_csv_dan_translia",
+      "source_ids": [
+        "SRC002",
+        "SRC_WEB_DURASI_MUSEUM_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST002": {
+      "name": "Museum Sepuluh November",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_web_translia_1_jam",
+      "source_ids": [
+        "SRC_WEB_DURASI_MUSEUM_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST003": {
+      "name": "Museum Surabaya Gedung Siola",
+      "csv_id": null,
+      "duration_min": 45,
+      "basis": "sumber_csv_src002",
+      "source_ids": [
+        "SRC002"
+      ],
+      "permanently_closed": false
+    },
+    "DEST004": {
+      "name": "Taman Hiburan Pantai Kenjeran",
+      "csv_id": null,
+      "duration_min": 120,
+      "basis": "sumber_web_2_3_jam",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST005": {
+      "name": "Museum Dr. Soetomo",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_web_45_60_mnt",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST006": {
+      "name": "Museum Pendidikan",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_web_45_60_mnt",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST007": {
+      "name": "Museum H.O.S Tjokroaminoto",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_museum_kecil_60_mnt",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST008": {
+      "name": "Museum W.R. Soepratman",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_museum_kecil_60_mnt",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST009": {
+      "name": "Museum Olahraga",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_museum_kecil_60_mnt",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST010": {
+      "name": "Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour)",
+      "csv_id": null,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST011": {
+      "name": "Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL",
+      "csv_id": null,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST012": {
+      "name": "Rumah Kelahiran Bung Karno",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "sumber_museum_kecil_60_mnt",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST013": {
+      "name": "Jamboree Playland",
+      "csv_id": null,
+      "duration_min": 90,
+      "basis": "default_90_menit_tanpa_sumber",
+      "source_ids": [
+        "SRC_KEBIJAKAN_SLOT_DURASI_20261213"
+      ],
+      "permanently_closed": false
+    },
+    "DEST014": {
+      "name": "Soto Ayam Lamongan CAK HAR",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST015": {
+      "name": "Nasi Cumi Pasar Atom Ibu Atun",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST016": {
+      "name": "Rawon Kalkulator",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST017": {
+      "name": "Rawon Setan - Embong Malang",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST018": {
+      "name": "Sego Sambel Mak Yeye",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST019": {
+      "name": "Bebek Sinjay Kaza Mall",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST020": {
+      "name": "Sate Kelopo Ondomohen Bu Asih",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST021": {
+      "name": "LONTONG BALAP PAK GENDUT PKL SURABAYA",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST022": {
+      "name": "Rujak Cingur Delta (Kayoon)",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST023": {
+      "name": "Depot Bu Rudy Dharmahusada",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST024": {
+      "name": "Zangrandi Ice Cream - Yos Sudarso",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST025": {
+      "name": "Bebek Goreng Purnama \"Asli\"",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST026": {
+      "name": "Tahu Telor \"Pak Jayen\"",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST027": {
+      "name": "Tahu Campur H. ABD. Mahfud Asli Kalasan",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST028": {
+      "name": "Lontong Kupang Bu Wito",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST029": {
+      "name": "Semanggi Dempo",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    },
+    "DEST030": {
+      "name": "Sop Buntut Gelora Pancasila & Ayam Bebek Rindu",
+      "csv_id": null,
+      "duration_min": 60,
+      "basis": "durasi_makan_kuliner_60_menit",
+      "source_ids": [
+        "SRC_ASUMSI_SLOT_KULINER_20261205"
+      ],
+      "permanently_closed": false
+    }
+  }
+}

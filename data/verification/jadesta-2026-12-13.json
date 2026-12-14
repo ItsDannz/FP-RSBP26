@@ -1,0 +1,232 @@
+{
+  "generated_at": "2026-12-13",
+  "source_pages": [
+    {
+      "jenis_id": 59,
+      "jenis_name": "Wisata Alam",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/jenis/59",
+      "raw_count_surabaya_filter": 16
+    },
+    {
+      "jenis_id": 60,
+      "jenis_name": "Wisata Budaya",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/jenis/60",
+      "raw_count_surabaya_filter": 20
+    },
+    {
+      "jenis_id": 61,
+      "jenis_name": "Wisata Buatan",
+      "url": "https://jadesta.kemenpar.go.id/atraksi/jenis/61",
+      "raw_count_surabaya_filter": 12
+    }
+  ],
+  "raw_attractions_total": 48,
+  "excluded_out_of_city": [
+    {
+      "desa_wisata": "Desa Wisata Wringinputih",
+      "url": "https://jadesta.kemenpar.go.id/desa/wringinputih",
+      "attraction_count": 13,
+      "reason": "Terkonfirmasi berlokasi di Kecamatan Muncar, Kabupaten Banyuwangi (Teluk Pangpang / Teluk Biru / Taman Nasional Alas Purwo); salah terindeks pada filter Kota Surabaya di Jadesta.",
+      "proof_source_id": "SRC_JADESTA_DESA_WRINGINPUTIH_EXCLUDED_20261213"
+    }
+  ],
+  "deduplicated_to_existing_kb": [
+    {
+      "atraksi_id": "146705",
+      "name": "Rumah HOS Tjokroaminoto",
+      "existing_destination_id": "DEST007",
+      "existing_name": "Museum H.O.S Tjokroaminoto"
+    },
+    {
+      "atraksi_id": "146980",
+      "name": "Rumah Lahir Bung Karno",
+      "existing_destination_id": "DEST012",
+      "existing_name": "Rumah Kelahiran Bung Karno"
+    }
+  ],
+  "added_destinations": [
+    {
+      "destination_id": "DEST072",
+      "location_id": "LOC073",
+      "name": "Wisata Bahari Sontoh Laut (Desa Wisata Sontoh Laut)",
+      "categories": [
+        "alam",
+        "budaya",
+        "rekreasi"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 2000,
+      "schedule_slots_created": 7,
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": true
+      }
+    },
+    {
+      "destination_id": "DEST073",
+      "location_id": "LOC074",
+      "name": "Kampung Jelita (Jepang Bali Kita)",
+      "categories": [
+        "budaya",
+        "rekreasi",
+        "keluarga"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 6,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST074",
+      "location_id": "LOC075",
+      "name": "Kampung Lawas Maspati",
+      "categories": [
+        "budaya",
+        "edukasi",
+        "keluarga"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 7,
+      "facilities": {
+        "akses_kursi_roda": true,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST075",
+      "location_id": "LOC076",
+      "name": "Kampung Wisata Pecinan Kapasan Dalam (Kampung Kungfu)",
+      "categories": [
+        "budaya",
+        "edukasi",
+        "kuliner"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 11,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST076",
+      "location_id": "LOC077",
+      "name": "Desa Wisata Peneleh Heritage (Kampung Lawang Seketeng)",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 6,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST077",
+      "location_id": "LOC078",
+      "name": "Masjid Jami' Peneleh",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 10,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST078",
+      "location_id": "LOC079",
+      "name": "Makam Belanda Peneleh (Makam Eropa Peneleh)",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 5000,
+      "schedule_slots_created": 31,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": null,
+        "ramah_anak": null,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST079",
+      "location_id": "LOC080",
+      "name": "Langgar Dukur Kayu 1893 (Langgar Dukur Peneleh)",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 6,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": true,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    },
+    {
+      "destination_id": "DEST080",
+      "location_id": "LOC081",
+      "name": "Sumur Jobong (Sumur Majapahit Peneleh)",
+      "categories": [
+        "budaya",
+        "edukasi"
+      ],
+      "duration_min": 90,
+      "duration_basis": "default_90_menit_tanpa_sumber",
+      "amount_rp": 0,
+      "schedule_slots_created": 6,
+      "facilities": {
+        "akses_kursi_roda": null,
+        "tempat_ibadah": null,
+        "ramah_anak": true,
+        "toilet_disabilitas": null
+      }
+    }
+  ],
+  "kb_totals_after_jadesta": {
+    "destinations": 80,
+    "locations": 81,
+    "schedules": 2122,
+    "tariffs": 457,
+    "sources": 347
+  },
+  "archive_folder": "data/raw/jadesta-2026-12-13/"
+}
