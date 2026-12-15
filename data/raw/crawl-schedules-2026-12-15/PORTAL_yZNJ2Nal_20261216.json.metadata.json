@@ -1,8 +1,8 @@
 {
   "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261216",
-  "retrieved_at": "2026-12-15T05:22:49+07:00",
+  "retrieved_at": "2026-12-15T23:25:33+07:00",
   "status": 200,
   "content_type": "application/json",
-  "sha256": "bb19bae3fdd43a2dcd26b1c74ec0dabb0dbbc152f9642bc0d098ae55b15dd978",
+  "sha256": "20690052e532555c74b239a997a46c364dc2a939fa49285ed570111185272534",
   "size_bytes": 570
 }

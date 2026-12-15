@@ -39,7 +39,7 @@
       "to": "2026-12-22",
       "days": 7,
       "reference_date": "2026-12-15",
-      "crawled_at": "2026-12-15T05:22:49+07:00",
+      "crawled_at": "2026-12-15T23:25:33+07:00",
       "crawler_report": "verification/schedule-crawl-2026-12-15.json"
     }
   },
@@ -4115,981 +4115,981 @@
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261216.json",
-      "sha256": "86cbc29f681106a928ada2e75b5ff35aa4d0b6dafdd24a2a008da6045af4ee31"
+      "sha256": "605362a61b7e85eed2669b51e28d67d8317bcc210df85b64929ea50b38d0a4a8"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261216.json",
-      "sha256": "cf9fb45f6aaae631887968f944570718f81d621018525bdbb5aec924d0322edc"
+      "sha256": "38ac60a0f204e7f4384337b2553bcce849187a472176b13136f12c9a6c77f52d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261216.json",
-      "sha256": "8c9f5843c2622539e5ef05c1237d094d44663399d62e8dbcee877d0a3854fab8"
+      "sha256": "65724a6665daabc905c83ea61f921fb23837ddc151ba5394d8ecfb6f9a389234"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261216.json",
-      "sha256": "35e0654b8a989ea9b9a70cb53299b190668315bf838e4b73cdd2a888ff7237a4"
+      "sha256": "b7bf9bb643baabec38ed628b0da812056a31498d6d971a383ed3ed98e13eccdb"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261216.json",
-      "sha256": "4be818588c26691186eab979c2b29a0153ce3740f7280c070fd5e1ac728a7e84"
+      "sha256": "b4bb0bf437a57f1127006d082227620d250cdcbc3280da3a76a496632dfe3422"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261216.json",
-      "sha256": "2b514ccd4e8ec284bf92b2dd8f274c884af4f7eae482ab8c1bff273154ce7ab1"
+      "sha256": "40ccec95ec3019d2685e6c530d022a49b9679c9cc494db85ec9b62f3a8850bc5"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261216.json",
-      "sha256": "4d1655b7fd5d59691409ac5e85813662e685abfacc769498588bd9f3f1920cf5"
+      "sha256": "37b2f7adffaf79a00f1c54ff0e29d2a473e8245cd53544f32c15a79c5d1e1c01"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261216.json",
-      "sha256": "393cfbd2589393c39ac9b826c76baaebc01c03f45e54c69145a524a92dd07eca"
+      "sha256": "cb4af587c7d9b420a3a7c93a1cc839faf3487fe477ae05e9d087e9e8edca0947"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261216.json",
-      "sha256": "38b09e9341a70191c5f2d6201e2b5f04451e0c7a495e7aebc8ffab3baf839471"
+      "sha256": "9819b7c75fb153b9d5bad3f43fda6139fc047d488520973f91f6fa610b8077f8"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261216.json",
-      "sha256": "bb19bae3fdd43a2dcd26b1c74ec0dabb0dbbc152f9642bc0d098ae55b15dd978"
+      "sha256": "20690052e532555c74b239a997a46c364dc2a939fa49285ed570111185272534"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-16; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261216.json",
-      "sha256": "580249e4e475f4c2b3bcb175354a75419c3cfa898ab9af717ce623a6b37f4d35"
+      "sha256": "9dca759efea57ee24521bd02e572edcd941df55edf84aecb992c4ae6f3c16ba8"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261216.json",
-      "sha256": "d33cd427bcc69875122f9588135fbf63cd4e6006094527e943470c739b3972d7"
+      "sha256": "cd601949c87c6ee357ca25712633842e4add783663cd7a2aa33d1f6a5c158c6f"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261216.json",
-      "sha256": "f8077cd10e17a160b224e35d33b62f2f0c7a5791652772d44395f1775b3844b5"
+      "sha256": "e4e3ede01e37837ed5b60c71e9a9842e1a8d4a6466994e2519e9adc36e8aa09a"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261216",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261216",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-16; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261216.json",
-      "sha256": "3731462672a9d99b7d9c6492127633d7c76fdd28137039823bf83cd57091be58"
+      "sha256": "2deb22938052f3638f5a8e0517ab36605223087190be13e67a457976a9cfee43"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261217.json",
-      "sha256": "2613bef125ea226fc6b2892f18f126a2221611e9fc9bae85d8287f4f0ccc8b1d"
+      "sha256": "4299234ec959cbd45a5e93bbb7075d331b6bc76ee89e4749c5ed64511958a1c4"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261217.json",
-      "sha256": "e4c1d255cf4649fe94dbc810bfd01ee46fda4dfb01ce40039ca5d59b1924e1b0"
+      "sha256": "86961786bd1b748394c12cdb67518b456a16d5faaf38cc98b6bafdf65471245c"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261217.json",
-      "sha256": "8db19d685fb6605d190c8bde84d4b1b12d5b011886c769e7fce1c3e753991888"
+      "sha256": "86a14488ff61f2f4fbd4239c870d1aa6144056173bafe03a4ba47e356f00aad0"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261217.json",
-      "sha256": "5b1e9a272fab9817ab07d6ab0a31aaaaf6f37f462b8a69daa062c06259616b75"
+      "sha256": "d96f4a74d6024ed0ec181aa007fd88a171874b9f39e8958826e16ce02ba0c034"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261217.json",
-      "sha256": "967d2eaacee87118ba07ae499d8c0a122ec4577cf6ccafdba665006e1ab21a40"
+      "sha256": "d6cbdc19d1ac6924c188365038f7e66a73bc97f2ced87f88e0d0c1212d997b01"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261217.json",
-      "sha256": "3bad49cf76cdb04191599da308192e2e3dd97c2ce47a6b3764e6bf5cb3d63404"
+      "sha256": "ea05291a4435085eb32629c553c416562b15a444a034c2033035c0c01c81345d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261217.json",
-      "sha256": "e8172958984ef8b050c1cd89b8ca79f2b585d7e712f8870e94d3bd266bf1f5ee"
+      "sha256": "c1cddb25df40a0eb6fe2e7ff22d30a6393ae8269035762c4a4bb4769ca999aba"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261217.json",
-      "sha256": "f08d884f09ababc6827fb1e662c87b27a4b4445c8d613add708957d8ec8c3026"
+      "sha256": "351e7c50956ab873dc3b26c79ff165e5be7f6fb5cb7ee9608aca32fe5d087aeb"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261217.json",
-      "sha256": "0447b0ea273ce9df5459fb5dd43f33ae26d1621e125b3ac17bdf2025cac45d3d"
+      "sha256": "4109217d81b487c6b7e3becc74ab0dab7a3114ba3e4caeb1313e30e19d954336"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-17; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261217.json",
-      "sha256": "a42aab760d8fd22fb88e5c39edceace6b39a8a965142ca06c9608f00ed64e474"
+      "sha256": "68d8d2c03d2b25357fc7c5262b9d042a8e6b619d10b231daacfe9fa61b08ffa7"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-17; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261217.json",
-      "sha256": "7da33d631823bfcd80acaf988bad592d80e2427252da5f81809e3b5a8c3452ff"
+      "sha256": "91f01bd79bf746e9bde1d7afa3a53f6bce795c3dbb91e79e1ab80ee19f596122"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261217.json",
-      "sha256": "9783aed98bc93fe8d9a81908342f9797f49eb9fe69b8401d68e8e280d80ea40c"
+      "sha256": "98975512b399fab9593dcdeab6a4c58865fc787575d3886e9ed789088708e3a9"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-17; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261217.json",
-      "sha256": "1a8af432239dd2f20a83d2575bceadbd0b818fcaadf129d05f1099a155612a34"
+      "sha256": "4e6bebff7c8dbe44daf9d292437ed42f3ceab9cc6b196e08cc75273b6b788621"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261217",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261217",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-17; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261217.json",
-      "sha256": "9224d238ce63689f8a79191b866e787aad352abe9775cb4ced5a3619e514a76d"
+      "sha256": "a0473163ee2ad1bfdd76a7f6a58331a699c43980dc1590fa6d19c5b4299a9db2"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261218.json",
-      "sha256": "ffbe4a4f3a19a7e01a1ab2d91a5233dc5311410aed19b95db9f7c64072797fb6"
+      "sha256": "a804fed92d5e75320600c6b274f8134dc2b4db40dee3ec16ea6b0d1fffbfd0a7"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261218.json",
-      "sha256": "dcbf4fe5f5df03c03f7b278e4e5834758f983292631d04e208481a537a8d46a8"
+      "sha256": "8bf21621b510aae7089d724c41b22daaa43ce7f8dbb21060deb5e444e8507528"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261218.json",
-      "sha256": "2533b49414c287ad6642777f0a78f8045c67b5b4f3d9dcea0a350be42ed69f30"
+      "sha256": "ef6f33f7242dae0ac656560aac366f0f98b20062c7f3fb3b3fe95ae9dbf0a5c0"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261218.json",
-      "sha256": "28164c899a3a7ff2705874aceb627aea8f0f0704e3bb6ce9767159bb8f9b81f2"
+      "sha256": "3708b37c177714e759dd3451e81edf1ef1dab56c102eed36b363b43ddf1be24f"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261218.json",
-      "sha256": "e05bad4a2de036758e8a06ac37b42a7e597149ed9c0e9065802d69abac3a96a4"
+      "sha256": "bb0394efa9448271e358be9886f630360cab88af6cc5a9edf7d5a230f1823d99"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261218.json",
-      "sha256": "3cfe8a1cffcb9500f4a80ab0ac10fbb95b1649809c8d33576c707dff6058663b"
+      "sha256": "0ebc48519768bdbb01d7a3b26b4f0f8560213abb35f6692345f228783ead7d02"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261218.json",
-      "sha256": "6337672e7967bf42faf3c682c30a97ea2e709dd322438cc8f2f9c18133661ef4"
+      "sha256": "d397c47e61364e0043a26a175472023ce9ab2285aee45b369f4b554b148f8a8e"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261218.json",
-      "sha256": "33838f13f931f81ceb79e3cbd2558042a7da7fb6dfd3074bbeba62916624aac4"
+      "sha256": "dea7f596bc120a25e882c51d2d0ae7e50b23e5c072f0eafa33d9995363784e38"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261218.json",
-      "sha256": "4bfe03cf541760aca2124bc205e2a91a97962186f75ff4a4ced25e64c9cb06b7"
+      "sha256": "6e5b554676cb411dd66328089aa49151d47e9fbd06d354e16eb46ef9a3e48b19"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-18; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261218.json",
-      "sha256": "d3090292570dbe8ff5680f8d80487121404f0133b27a44174fed98e8acfa944c"
+      "sha256": "411e715fcbeb616653d6c3426410d5aaa3bee66678d31ceca1471e6019334283"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-18; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261218.json",
-      "sha256": "b136f3a3bdf914466819f20fcb85696a46f2ec75c9768e58d514af7fc28e96c1"
+      "sha256": "f13d3e8d1ce7e31974ee642d7b210a247c3dbc594900c82f7fb27885694a9454"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-18; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261218.json",
-      "sha256": "457dd30fa0aedc70a062115c94ca06d6405cbc2986e0a93860a65ce0cb94b470"
+      "sha256": "f2cd341f141ec441692c86ac9177e1690b0c9ce31d915283b60d5ab174368640"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-18; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261218.json",
-      "sha256": "bfea8c5d3f4893011ce1e71403393281a2bc02d5c3d7d1fbf6d0ff0bec6e209a"
+      "sha256": "fa37f2b9e75f9aa5b62d77cebdacab62ae68e47e35275587cc71d2225ecc041f"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261218",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261218",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-18; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261218.json",
-      "sha256": "20a40302f1c281cf74a58c979403b5a06cc3f3d805db2805b32f6faa5db0757d"
+      "sha256": "684648b32db057499f4cc10f44fe8fd2033ba98f15cabbc04672ee5eee78ef08"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261219.json",
-      "sha256": "bf5a11e343c17a9e37a88ab693daeba905cf6e32569431b0571130b9beacfdc2"
+      "sha256": "d18130f530616d2b95334834cbdf1710cf06394cff1c172b20fdf6ede1f3790d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261219.json",
-      "sha256": "dc1131e4011746d8fca0f703963316caf527bf47e5abda71068ac1c4c04ac964"
+      "sha256": "92720e00891b9da9667727c95000c53b33e996c9ad44f9bdc3a5de1350416aa6"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261219.json",
-      "sha256": "38ed7c6ac517f00fd531693b792410f8b1519b4974f7258f2c6626fffa37ec7a"
+      "sha256": "b3f7f3dfd29dd8852f1a97065c5689932caa67df1fc4cf16a21555d2f9461832"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261219.json",
-      "sha256": "7a3d1cf6de12b9f765ba058a7a94d573388aa0369b47ba74325e45f1d0448dde"
+      "sha256": "1ec636f47665621ab264048546aaa552670ca3f36e080638c3fb1c03e98a7f6b"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261219.json",
-      "sha256": "901c82904f2fe8be851428a7fa937b2749bf488b2aadfc13852b74fd62c2ab5c"
+      "sha256": "b91e69c00ff5e783f25aeb681f5b48dc35826e008e8dfdf9bf3d9fb252543010"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261219.json",
-      "sha256": "f9c42826eff41dcb814a052de9f9dafae645db599c72b44632e54d61dc1b87fb"
+      "sha256": "b453c9d43275265f23a1c50167f7fff52972d75ce4aa74885ee2bf27e996555d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261219.json",
-      "sha256": "a5bea41895a1ce2e199d2d0bfd678393548aeb53492673333d966950b721b081"
+      "sha256": "7870ba128453ef0fbae87e75278f6443a5ab3b66acd13b5b416275a93c872f80"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261219.json",
-      "sha256": "2449611e7bf8dfac9e1297d3bbee1bb5951fa969a81f6cf7bdadb16b5623cd58"
+      "sha256": "e3b60b46e9212d6f3271f83d7635a1f7ee7c02df529b848d7a93195de4286b22"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261219.json",
-      "sha256": "f0c225e0e9ec77441ab04adb38467c4e602710ccbfdc4811668b9b7d30229ddc"
+      "sha256": "d3b7bb48efbf4c4fc43491ff72e388052313185b8ad04ea00596f06bb1aec527"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-19; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261219.json",
-      "sha256": "3681d21cf8d65689cb3d724f44c32b006a41987386c7cdd310d4fda84a24f87e"
+      "sha256": "ee9151b1810595790c003cec061d3fe0807ee09dd72ea1da1f138f9a15291967"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-19; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261219.json",
-      "sha256": "3f443b13112f7e2f49e7220aca8dd0b94ffe5fd182f3cef67ce99ec28e17e1ec"
+      "sha256": "393094f88aad0b2b1342a0162c77175df54d1262b35a933ee56dd36c2b26fcf5"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-19; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261219.json",
-      "sha256": "f0617bbb5b4a3099f49b25fe08b81579b926d9c9ec764da23d9dbfee89268501"
+      "sha256": "8a0d0a6df808d895a55370e6ef76ece22652101ecb0749886cc925f6851c15d2"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-19; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261219.json",
-      "sha256": "e7e7e08ad5aa8091e6670a4ffcb08682dee67feb2a43eb007298f9885535c991"
+      "sha256": "1f510355ea24e9bf25693fb7d2a6dcc40dbc55efb8116d31d0b1a46dcdd36a50"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261219",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261219",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-19; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261219.json",
-      "sha256": "21db2ed2dc4aa73029c7657a0cf0f003f1f3180763db44dfb515f79b1203239f"
+      "sha256": "08aaed4d5801e31dab69ec449457d15fa5dc5431018f1a720a0942d5f98f1946"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261220.json",
-      "sha256": "e5dc087819fabb163cdab3221dc1ac6fbbef549e1bb90698f7f21e0c38da1aef"
+      "sha256": "504981db784a9cdaf2cf89d3d19739a270caa6aa6d46da34ef2a4491ffca1d24"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261220.json",
-      "sha256": "1ff638bd34adbddfcf56a0c3ad1566e3359325c820d7faa724e95ca294bd72a4"
+      "sha256": "08758e1f807771e0ff5d85495b4443abe566da3f4bc33b2cf8d9181a1a3605bb"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261220.json",
-      "sha256": "502ab32e6c87387e9afe9cd8637c8dd472e6391ae469615241d266bfec375b59"
+      "sha256": "c24c309954c302e9e142a13311d400073146e666be2a1eab463d9294a0204cd9"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261220.json",
-      "sha256": "2009127cd2cdace3b523c22bec6ba329c38aa488fa943981de072d73ee9fa2be"
+      "sha256": "e4a8901266156c4658245ca0dae0186727fe50a5245bdf9d6db95da392d7d2cc"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261220.json",
-      "sha256": "feefafa509a7f12aca5d1230aeb2273c1652ea1647c1e87f3b7cb869e951f6ea"
+      "sha256": "397f1a153c156ba141efda5a2d04b8228a243ed71c7f4dce6f8716ea0d9981f0"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261220.json",
-      "sha256": "1b5ef209b7f5f827dc199d6619e06527047d2d5cee4d20ab2340ae8f95327ce3"
+      "sha256": "dce40375f009ed0d8422c3f0f19feb24d3894efc292c4056873cc7aeed0d897f"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261220.json",
-      "sha256": "7db338b9e7f9acdecd28a638a3709761ad3e60553a95df5eac58b24f1a6bd265"
+      "sha256": "e52c5717755e1d788aa01785bb93245358f64d4087c00d0d1d148b73a368fc54"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261220.json",
-      "sha256": "a6e513e82d5bbbd5edea3b08c5b9630224652e9fc2dda15131219a2229733f9e"
+      "sha256": "5f4f4a376704f2af05b6755a8dd950960ab3002c70f5a75da881bca581caa3ed"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261220.json",
-      "sha256": "6a7c1e3bcc7f7879275b7183bb975232e03b021b63beb798d7f91195f787c6c8"
+      "sha256": "eb2f74871d322657e71bcf299b2f21898a6e087aefb45881cb3fc5d8197660bd"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-20; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261220.json",
-      "sha256": "5b8bf562d92c009b8647b0c2ebfcc6fffa2a92960a7531b4f172a2f5f00ef85b"
+      "sha256": "32dac0296eb700e28c9f22c743304827bd5e086846ae13771e8ba752d851d954"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-20; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261220.json",
-      "sha256": "9bb637c980d9020f339ee4d8955fb99d4dada01000fa64acd579381be144d365"
+      "sha256": "bf66f9c5ca8eaf74765903b19ade2fe700f62f607cc3136886da9817066bb13f"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-20; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261220.json",
-      "sha256": "37df7a9d9128fde798dfb301b177c3a62036986593ce715117d2b6c6c6a72c0e"
+      "sha256": "9b85c2d9d98a23c3613ca149dd03046253eff8648886c07a19244eda6a93780b"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-20; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261220.json",
-      "sha256": "0864f32051a97ea7ebcacb71977c15c38cea979e31685f4cbca6fecac0e4132d"
+      "sha256": "3d52d14d06e170c9647ecb592b02c3703be052cad4eb6ea8271b9a827479d516"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261220",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261220",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-20; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261220.json",
-      "sha256": "c9bddbb01f004e6343f25ce8297a9b2d71d50d55386f6574b05788a36db3a0e6"
+      "sha256": "3d533724c976603c7138c1677ec18f0aaeaaf98f7bbc53db6aa77bcdc1bab96b"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261221.json",
-      "sha256": "2767c1938ccf5b49c98d323face15330421b541fea1cfeab857184aa7c5da61c"
+      "sha256": "2c898d50f49a098020456358c69b4f91f47c1e6dfb043c4259b13bc6907f4715"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261221.json",
-      "sha256": "08e8cc50b28cd1dbfac745fe4f95f4ac3b10e3fd89c98927b1d942fcb40ab79f"
+      "sha256": "c2352fb68de54d7b536f42b3c93a6b7b08be06227b67e1a404b0c81f5272fa8f"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261221.json",
-      "sha256": "b3fd5bfcd44c7eecb094f81b82d44f6981ede28a766e3a99e26f8416669a618f"
+      "sha256": "094080980be963f95c976429cde892093e0bdd20619aeb8c47baf8286753f63d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261221.json",
-      "sha256": "e9deee906d9b2803f01c1de70ebb2692c19e571972d2703ce4b5c75507ba90a5"
+      "sha256": "c3dcc9c124ccf621a5188e45b96e4378404c202a083a7f1ba893d643e188d748"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261221.json",
-      "sha256": "289dadf3f9965afc37f2c359159031a0e9bb18e95139c343d4b3a2bfbe148526"
+      "sha256": "91787884e1c9c9c4a2ea04b171eca58377dff4fac75cfb94e3fef5870ebb43ce"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261221.json",
-      "sha256": "eb7c297f2586471c58583b22771d0c4a0f5edb04541472ce0f0c8ab01a107772"
+      "sha256": "6071b3f38f22881fd46b15c5010b9a76d042115f77f0a1e5dd9a047cb392644d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261221.json",
-      "sha256": "3146e7393c5bc58bf75f246c017878b52c24315b41ad1b5f677108651321c4be"
+      "sha256": "160ed983c29522b8fbfce055942d64f68aa9297acd4ded977458ffff6ecc06d4"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261221.json",
-      "sha256": "4678f1967da2165a8c2bf40e6d30741cdc4cbd87db994ea969d62e7d517f3abf"
+      "sha256": "422adcb7c8e9f4e8c159fea827e2ded208188caa357f8bbf85c4a9c0643d06c1"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261221.json",
-      "sha256": "466e81648e39cc00efa8eb610cad41600e5d047b207c35db493fd4620866b0cb"
+      "sha256": "054e1af54749b775c86a2c88e80ab65e4996c9cad89078f389c0fce6bc2ab522"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-21; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261221.json",
-      "sha256": "c9807bd709ee4905cd5af0c4506ba0a2fe2b112cca3a844113b8420f348faf13"
+      "sha256": "27e11a66c499a3082e762ebe74b6c9f36a2d26a0c271c9f2a2ade2ecc7534b64"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-21; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261221.json",
-      "sha256": "7da38b3c0a444df90ac6408804ba752f15e4b7455466a86f606288917c676165"
+      "sha256": "57fc121b99c208f3be72f91ac7f05d2427996cd8040543561cff58e1b41e9f89"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "terverifikasi_api_bertanggal",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-21; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261221.json",
-      "sha256": "33c2d6ff7b33e29fac267d2e95e1816accac1cedc60ba0cd1aa989ec066b03a5"
+      "sha256": "d29d7f496c54bbc9778bd8d5aeecb52d8acd5f591ad29fa8c418f45e81f7352d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-21; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261221.json",
-      "sha256": "ef5dddbcfff3e6ba7c399e44971aebaaf3c0cb5c78b1e291704441c889bae1e7"
+      "sha256": "871f1a4e25374e2263a510c4fb01b8a128a8294f45ebc1519aaa74d2e344ff95"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261221",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261221",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-21; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261221.json",
-      "sha256": "2da9b215dec15b7efa411c96e06ef16b07a659d7ef84df49af8f5e6960272968"
+      "sha256": "d7ef9858f78cae17c6c4764705ba832735f1f30593b110dcfa45cb1f78594110"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_oDOPbN7g_20261222.json",
-      "sha256": "eabd38180dabd457d1eaa615327151892a9bab9365f7fe03181d4b524765ff65"
+      "sha256": "4bbbe67ed1671ef4df0d105838a6abc831fef2985b3defc0c2bacd0db0d45f23"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_354e7v6l_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_354e7v6l_20261222.json",
-      "sha256": "1863864decefcf1a556e518bcbc4fa3534a93d93985fa1b04ead29e64eedd5be"
+      "sha256": "5bc991368a7e7cdb9682a697ea0f25d7c384286f112b6dd66fc70cae5686d756"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_9yOkPv8Z_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_9yOkPv8Z_20261222.json",
-      "sha256": "71df10390cdfb167599041c45457a9828854eb8b3db32a09bda927902f8d5896"
+      "sha256": "d07feb9efee377bb9d8ab69f756350a44f7f6b6a5345f84ea2cbe9f47250e151"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0L4ZJ4lM_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0L4ZJ4lM_20261222.json",
-      "sha256": "6170cca39e63869bfdf25028277646048c9b2368a0af666724496add0effee97"
+      "sha256": "7b4a9c52af9328b2e1d7bdfd344dd29cc08384a2db88dcbe4497105cf48a0579"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_k0NoQOQB_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_k0NoQOQB_20261222.json",
-      "sha256": "09532d6bb1d8baaa286b4d578600d5abc5ffe591e33ab16d8581e8028b365fe0"
+      "sha256": "e2eb3a41cde6429c0ca296d8277698356e147e99b6e2e2b911f29057d7d90dc3"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_RWv5k4ED_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_RWv5k4ED_20261222.json",
-      "sha256": "1a3694d3aeaab94c5171dcd68368ca6a8d9b0a3a5a78d0f0b004b18239be1f2e"
+      "sha256": "d969c0b343a5af05e4f2999638a49df9a60fc4f68ecbd145092fd98f8e886d0e"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_Ykv7dNZ6_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_Ykv7dNZ6_20261222.json",
-      "sha256": "8b5fdddc4861f4c33dc80cf5406de5ecc84bac9331cb607bd6ae9c8412b23489"
+      "sha256": "4622e0b9093a37f80db841871eebf9304842adb4e29c795d471f2cecb5972d2a"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_zV4xJv8y_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_zV4xJv8y_20261222.json",
-      "sha256": "a6ac2147e919c4d0b1ea56491233288a8a1aa050080ccedea9a36c4da4ba6d86"
+      "sha256": "afd0ae9c5b7614c5700429d4530c57ae017c854832ac9ac42c51bc73b4a8bddf"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_rn4dGN87_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_rn4dGN87_20261222.json",
-      "sha256": "19d336982601fc935524563173c705a83ea7fa2e9451ff102d0d423fe3bd3592"
+      "sha256": "8e72a5f3ebc0dbb1a625aa590b95c200b66d387533071763219507ea9d08b24b"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_yZNJ2Nal_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_yZNJ2Nal_20261222.json",
-      "sha256": "fcbba1191f2abc369f5d46c1903d27160d98abcd40a0bf3861983fe6bfbd9b0d"
+      "sha256": "2f4eccaf794c5be2894dbdaad59832afc019c829097b65acf428656456a2cc98"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_n9OVm4KJ_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_n9OVm4KJ_20261222.json",
-      "sha256": "efbac06c1dd9cb2f0b8d71abe51939ae930956a7c0f80881fcc5d2cc26acdc8d"
+      "sha256": "96ca84027e55603abf432c3ba758d12a290c99a14e2004fbc29c9735be4b9f65"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_0gv2ZvxQ_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_0gv2ZvxQ_20261222.json",
-      "sha256": "38629ec0e96c9160fc6682e49753ebb664de50eb7894dbc37bc1dd3de2e48da0"
+      "sha256": "46ca682765ee721c4eeb813acd47ab63c1e6a4832b75b91a9f8473d9f5fb299d"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_pXvWxNEm_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_pXvWxNEm_20261222.json",
-      "sha256": "66490fa46f1436496958ad6e234e8f6476c191b5ab19fb9a67bfce8ace25b725"
+      "sha256": "537ef5af6df46a8ed427b66e9fa17b9baf31ed53bd0997f9ebd5a1394543582b"
     },
     {
       "id": "SRC_PORTAL_CRAWL_20261215_q240eO15_20261222",
       "kind": "resmi",
       "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261222",
-      "retrieved_at": "2026-12-15T05:22:49+07:00",
+      "retrieved_at": "2026-12-15T23:25:33+07:00",
       "verification_status": "tanggal_tidak_tersedia_di_api",
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-22; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-15/PORTAL_q240eO15_20261222.json",
-      "sha256": "65bf05ca96d07d3b6edac06119e72df662f432acf502ee3847e60a713ed2f8a0"
+      "sha256": "c349de7126afd8a0844b9ed83990fd4ee7ee714cdfb7353010eea524f393a29a"
     }
   ],
   "locations": [
@@ -60455,26 +60455,25 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": "open",
-      "windows": [
-        {
-          "open_min": 420,
-          "close_min": 540
-        }
-      ],
-      "complete": true,
+      "status": null,
+      "windows": [],
+      "complete": false,
       "source_ids": [
         "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261220"
       ],
       "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Tiket online sementara tutup tetapi sesi kunjungan masih ditampilkan buka. Ketersediaan perlu dikonfirmasi sebelum dinyatakan layak/tutup.",
+      "portal_status_messages": [
+        "Tiket Online sedang Tutup.<br>Buka pukul 00:01 - 22:00 WIB"
+      ],
       "ticket_sales_status": [
         {
           "source_id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261220",
           "status": {
-            "name": "open",
-            "label": "Buka",
-            "message": "",
-            "is_open": true
+            "name": "close",
+            "label": "Tutup",
+            "message": "Tiket Online sedang Tutup.<br>Buka pukul 00:01 - 22:00 WIB",
+            "is_open": false
           }
         }
       ]

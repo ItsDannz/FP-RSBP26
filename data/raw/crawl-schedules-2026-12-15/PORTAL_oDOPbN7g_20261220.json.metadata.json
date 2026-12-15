@@ -1,8 +1,8 @@
 {
   "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261220",
-  "retrieved_at": "2026-12-15T05:22:49+07:00",
+  "retrieved_at": "2026-12-15T23:25:33+07:00",
   "status": 200,
   "content_type": "application/json",
-  "sha256": "e5dc087819fabb163cdab3221dc1ac6fbbef549e1bb90698f7f21e0c38da1aef",
-  "size_bytes": 1544
+  "sha256": "504981db784a9cdaf2cf89d3d19739a270caa6aa6d46da34ef2a4491ffca1d24",
+  "size_bytes": 1605
 }

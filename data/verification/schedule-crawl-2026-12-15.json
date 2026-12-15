@@ -1,6 +1,6 @@
 {
   "report_id": "schedule-crawl-2026-12-15",
-  "crawled_at": "2026-12-15T05:22:49+07:00",
+  "crawled_at": "2026-12-15T23:25:33+07:00",
   "reference_date": "2026-12-15",
   "window": {
     "from": "2026-12-16",
@@ -12,9 +12,9 @@
     "portal_destinations": 13,
     "dates": 7,
     "schedules_written": 91,
-    "open": 32,
+    "open": 31,
     "closed": 28,
-    "unknown": 31,
+    "unknown": 32,
     "raw_files": 98
   },
   "results": [
@@ -837,13 +837,8 @@
       "date": "2026-12-20",
       "destination_id": "DEST001",
       "schedule_id": "SCH_DEST001_20261220",
-      "status": "open",
-      "windows": [
-        {
-          "open_min": 420,
-          "close_min": 540
-        }
-      ],
+      "status": null,
+      "windows": [],
       "source_ids": [
         "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261220"
       ]

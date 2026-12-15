@@ -1,8 +1,8 @@
 {
   "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261220",
-  "retrieved_at": "2026-12-15T05:22:49+07:00",
+  "retrieved_at": "2026-12-15T23:25:33+07:00",
   "status": 200,
   "content_type": "application/json",
-  "sha256": "2009127cd2cdace3b523c22bec6ba329c38aa488fa943981de072d73ee9fa2be",
+  "sha256": "e4a8901266156c4658245ca0dae0186727fe50a5245bdf9d6db95da392d7d2cc",
   "size_bytes": 1069
 }

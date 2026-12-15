@@ -1713,7 +1713,7 @@
           "date": "2026-12-20",
           "source_id": "SRC_PORTAL_CRAWL_20261215_oDOPbN7g_20261220",
           "rc": "SUCCESS",
-          "available": true,
+          "available": false,
           "message": "Success"
         },
         {
