@@ -172,38 +172,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0L4ZJ4lM_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0L4ZJ4lM_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20261228",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0L4ZJ4lM_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20261229",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0L4ZJ4lM_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20261230",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0L4ZJ4lM_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20261231",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20270101",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0L4ZJ4lM_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -379,38 +393,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_354e7v6l_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20261227",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_354e7v6l_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_354e7v6l_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20261229",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_354e7v6l_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20261230",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_354e7v6l_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20261231",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20270101",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_354e7v6l_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -586,38 +614,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_k0NoQOQB_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20261227",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_k0NoQOQB_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_k0NoQOQB_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20261229",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_k0NoQOQB_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20261230",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_k0NoQOQB_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20261231",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20270101",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_k0NoQOQB_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -794,38 +836,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_RWv5k4ED_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_RWv5k4ED_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_RWv5k4ED_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20261229",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_RWv5k4ED_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20261230",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_RWv5k4ED_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20261231",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20270101",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_RWv5k4ED_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -1001,38 +1057,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_9yOkPv8Z_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_9yOkPv8Z_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_9yOkPv8Z_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20261229",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_9yOkPv8Z_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20261230",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_9yOkPv8Z_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20261231",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20270101",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_9yOkPv8Z_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -1208,38 +1278,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_Ykv7dNZ6_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_Ykv7dNZ6_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20261228",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_Ykv7dNZ6_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20261229",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_Ykv7dNZ6_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20261230",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_Ykv7dNZ6_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20261231",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20270101",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_Ykv7dNZ6_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -1416,38 +1500,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_zV4xJv8y_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20261227",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_zV4xJv8y_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_zV4xJv8y_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20261229",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_zV4xJv8y_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20261230",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_zV4xJv8y_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20261231",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20270101",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_zV4xJv8y_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -1623,38 +1721,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_rn4dGN87_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_rn4dGN87_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_rn4dGN87_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20261229",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_rn4dGN87_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20261230",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_rn4dGN87_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20261231",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20270101",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_rn4dGN87_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -1831,38 +1943,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_yZNJ2Nal_20261227",
-          "rc": "ERR_BAD_REQUEST",
-          "available": false,
-          "message": "Tanggal 27-12-2026 tidak dalam jangka waktu sesi"
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20261227",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_yZNJ2Nal_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20261228",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 28-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_yZNJ2Nal_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20261229",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 29-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_yZNJ2Nal_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20261230",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 30-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_yZNJ2Nal_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20261231",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20270101",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 01-01-2027 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_yZNJ2Nal_20270102",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -2037,38 +2163,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_n9OVm4KJ_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20261227",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 27-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_n9OVm4KJ_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20261228",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 28-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_n9OVm4KJ_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20261229",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 29-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_n9OVm4KJ_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20261230",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 30-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_n9OVm4KJ_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20261231",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20270101",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 01-01-2027 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_n9OVm4KJ_20270102",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -2245,38 +2385,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0gv2ZvxQ_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0gv2ZvxQ_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0gv2ZvxQ_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20261229",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0gv2ZvxQ_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20261230",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_0gv2ZvxQ_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20261231",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20270101",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_0gv2ZvxQ_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -2453,38 +2607,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_oDOPbN7g_20261227",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20261227",
           "rc": "SUCCESS",
           "available": true,
           "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_oDOPbN7g_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20261228",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_oDOPbN7g_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20261229",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_oDOPbN7g_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20261230",
           "rc": "SUCCESS",
           "available": false,
           "message": "Success"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_oDOPbN7g_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20261231",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20270101",
+          "rc": "SUCCESS",
+          "available": false,
+          "message": "Success"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_oDOPbN7g_20270102",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
-          "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -2659,38 +2827,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_pXvWxNEm_20261227",
-          "rc": "ERR_BAD_REQUEST",
-          "available": false,
-          "message": "Tanggal 27-12-2026 tidak dalam jangka waktu sesi"
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20261227",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_pXvWxNEm_20261228",
-          "rc": "ERR_BAD_REQUEST",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20261228",
+          "rc": "SUCCESS",
           "available": false,
-          "message": "Tanggal 28-12-2026 tidak dalam jangka waktu sesi"
+          "message": "Success"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_pXvWxNEm_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20261229",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 29-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_pXvWxNEm_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20261230",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 30-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_pXvWxNEm_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20261231",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20270101",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 01-01-2027 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_pXvWxNEm_20270102",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
@@ -2865,38 +3047,52 @@
         },
         {
           "date": "2026-12-27",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_q240eO15_20261227",
-          "rc": "ERR_BAD_REQUEST",
-          "available": false,
-          "message": "Tanggal 27-12-2026 tidak dalam jangka waktu sesi"
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20261227",
+          "rc": "SUCCESS",
+          "available": true,
+          "message": "Success"
         },
         {
           "date": "2026-12-28",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_q240eO15_20261228",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20261228",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 28-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-29",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_q240eO15_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20261229",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 29-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-30",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_q240eO15_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20261230",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 30-12-2026 tidak dalam jangka waktu sesi"
         },
         {
           "date": "2026-12-31",
-          "source_id": "SRC_PORTAL_CRAWL_20261224_q240eO15_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20261231",
           "rc": "ERR_BAD_REQUEST",
           "available": false,
           "message": "Tanggal 31-12-2026 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-01",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20270101",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 01-01-2027 tidak dalam jangka waktu sesi"
+        },
+        {
+          "date": "2027-01-02",
+          "source_id": "SRC_PORTAL_CRAWL_20261226_q240eO15_20270102",
+          "rc": "ERR_BAD_REQUEST",
+          "available": false,
+          "message": "Tanggal 02-01-2027 tidak dalam jangka waktu sesi"
         }
       ],
       "visit_requirements": [
