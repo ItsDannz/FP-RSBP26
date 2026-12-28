@@ -1344,6 +1344,104 @@ source('SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270103', 'resmi', 'https://tiketwis
 source('SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270103', '2026-12-27T09:16:37+07:00', 'tanggal_tidak_tersedia_di_api').
 source('SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270103', '2026-12-27T09:16:37+07:00', 'tanggal_tidak_tersedia_di_api').
 source('SRC_PORTAL_CRAWL_20261227_q240eO15_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270103', '2026-12-27T09:16:37+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20261229', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261229', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20261230', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261230', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20261231', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261231', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20270101', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270101', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20270102', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270102', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'terverifikasi_api_bertanggal').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20270103', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270103', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_354e7v6l_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
+source('SRC_PORTAL_CRAWL_20261228_q240eO15_20270104', 'resmi', 'https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270104', '2026-12-28T09:41:36+07:00', 'tanggal_tidak_tersedia_di_api').
 
 :- dynamic location/4.
 location('LOC001', 'Jalan Tunjungan', -7.25918000729017, 112.73889475303784).
@@ -4512,10 +4610,10 @@ schedule('SCH_DEST006_20261229', 'DEST006', '2026-12-29', unknown, unknown, unkn
 schedule('SCH_DEST007_20261229', 'DEST007', '2026-12-29', unknown, unknown, unknown, 'open', true).
 schedule('SCH_DEST008_20261229', 'DEST008', '2026-12-29', unknown, unknown, unknown, 'closed', true).
 schedule('SCH_DEST009_20261229', 'DEST009', '2026-12-29', unknown, unknown, unknown, 'open', true).
-schedule('SCH_DEST010_20261229', 'DEST010', '2026-12-29', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST010_20261229', 'DEST010', '2026-12-29', unknown, unknown, unknown, 'closed', true).
 schedule('SCH_DEST011_20261229', 'DEST011', '2026-12-29', unknown, unknown, unknown, unknown, false).
 schedule('SCH_DEST012_20261229', 'DEST012', '2026-12-29', unknown, unknown, unknown, 'open', true).
-schedule('SCH_DEST013_20261229', 'DEST013', '2026-12-29', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST013_20261229', 'DEST013', '2026-12-29', unknown, unknown, unknown, 'open', true).
 schedule('SCH_DEST001_20261230', 'DEST001', '2026-12-30', unknown, unknown, unknown, 'closed', true).
 schedule('SCH_DEST002_20261230', 'DEST002', '2026-12-30', unknown, unknown, unknown, 'closed', true).
 schedule('SCH_DEST003_20261230', 'DEST003', '2026-12-30', unknown, unknown, unknown, 'open', true).
@@ -4568,19 +4666,32 @@ schedule('SCH_DEST010_20270102', 'DEST010', '2027-01-02', unknown, unknown, unkn
 schedule('SCH_DEST011_20270102', 'DEST011', '2027-01-02', unknown, unknown, unknown, unknown, false).
 schedule('SCH_DEST012_20270102', 'DEST012', '2027-01-02', unknown, unknown, unknown, 'open', true).
 schedule('SCH_DEST013_20270102', 'DEST013', '2027-01-02', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST001_20270103', 'DEST001', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST002_20270103', 'DEST002', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST003_20270103', 'DEST003', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST004_20270103', 'DEST004', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST005_20270103', 'DEST005', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST006_20270103', 'DEST006', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST007_20270103', 'DEST007', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST008_20270103', 'DEST008', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST009_20270103', 'DEST009', '2027-01-03', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST001_20270103', 'DEST001', '2027-01-03', unknown, unknown, unknown, 'closed', true).
+schedule('SCH_DEST002_20270103', 'DEST002', '2027-01-03', unknown, unknown, unknown, 'closed', true).
+schedule('SCH_DEST003_20270103', 'DEST003', '2027-01-03', unknown, unknown, unknown, 'open', true).
+schedule('SCH_DEST004_20270103', 'DEST004', '2027-01-03', unknown, unknown, unknown, 'open', true).
+schedule('SCH_DEST005_20270103', 'DEST005', '2027-01-03', unknown, unknown, unknown, 'closed', true).
+schedule('SCH_DEST006_20270103', 'DEST006', '2027-01-03', unknown, unknown, unknown, 'open', true).
+schedule('SCH_DEST007_20270103', 'DEST007', '2027-01-03', unknown, unknown, unknown, 'open', true).
+schedule('SCH_DEST008_20270103', 'DEST008', '2027-01-03', unknown, unknown, unknown, 'closed', true).
+schedule('SCH_DEST009_20270103', 'DEST009', '2027-01-03', unknown, unknown, unknown, 'open', true).
 schedule('SCH_DEST010_20270103', 'DEST010', '2027-01-03', unknown, unknown, unknown, unknown, false).
 schedule('SCH_DEST011_20270103', 'DEST011', '2027-01-03', unknown, unknown, unknown, unknown, false).
-schedule('SCH_DEST012_20270103', 'DEST012', '2027-01-03', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST012_20270103', 'DEST012', '2027-01-03', unknown, unknown, unknown, 'open', true).
 schedule('SCH_DEST013_20270103', 'DEST013', '2027-01-03', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST001_20270104', 'DEST001', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST002_20270104', 'DEST002', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST003_20270104', 'DEST003', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST004_20270104', 'DEST004', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST005_20270104', 'DEST005', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST006_20270104', 'DEST006', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST007_20270104', 'DEST007', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST008_20270104', 'DEST008', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST009_20270104', 'DEST009', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST010_20270104', 'DEST010', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST011_20270104', 'DEST011', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST012_20270104', 'DEST012', '2027-01-04', unknown, unknown, unknown, unknown, false).
+schedule('SCH_DEST013_20270104', 'DEST013', '2027-01-04', unknown, unknown, unknown, unknown, false).
 
 :- dynamic visit_window/3.
 visit_window('SCH_DEST003_20261201', 480, 600).
@@ -6920,6 +7031,8 @@ visit_window('SCH_DEST009_20261229', 720, 900).
 visit_window('SCH_DEST012_20261229', 480, 600).
 visit_window('SCH_DEST012_20261229', 600, 780).
 visit_window('SCH_DEST012_20261229', 780, 900).
+visit_window('SCH_DEST013_20261229', 480, 720).
+visit_window('SCH_DEST013_20261229', 720, 1020).
 visit_window('SCH_DEST003_20261230', 480, 600).
 visit_window('SCH_DEST003_20261230', 600, 720).
 visit_window('SCH_DEST003_20261230', 720, 900).
@@ -6988,6 +7101,23 @@ visit_window('SCH_DEST009_20270102', 720, 900).
 visit_window('SCH_DEST012_20270102', 480, 600).
 visit_window('SCH_DEST012_20270102', 600, 780).
 visit_window('SCH_DEST012_20270102', 780, 900).
+visit_window('SCH_DEST003_20270103', 480, 600).
+visit_window('SCH_DEST003_20270103', 600, 720).
+visit_window('SCH_DEST003_20270103', 720, 900).
+visit_window('SCH_DEST004_20270103', 420, 960).
+visit_window('SCH_DEST006_20270103', 480, 600).
+visit_window('SCH_DEST006_20270103', 600, 720).
+visit_window('SCH_DEST006_20270103', 720, 900).
+visit_window('SCH_DEST006_20270103', 900, 1260).
+visit_window('SCH_DEST007_20270103', 480, 600).
+visit_window('SCH_DEST007_20270103', 600, 720).
+visit_window('SCH_DEST007_20270103', 720, 900).
+visit_window('SCH_DEST009_20270103', 480, 600).
+visit_window('SCH_DEST009_20270103', 600, 720).
+visit_window('SCH_DEST009_20270103', 720, 900).
+visit_window('SCH_DEST012_20270103', 480, 600).
+visit_window('SCH_DEST012_20270103', 600, 780).
+visit_window('SCH_DEST012_20270103', 780, 900).
 
 :- dynamic tariff/8.
 tariff('TAR_DEST001_UMUM', 'DEST001', 'umum', unknown, unknown, '2026-12-01', '2026-12-06', 5000).
@@ -26057,90 +26187,104 @@ fact_source('SCH_DEST011_20261228', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261228
 fact_source('SCH_DEST012_20261228', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261228').
 fact_source('SCH_DEST013_20261228', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261228').
 fact_source('SCH_DEST013_20261228', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20261228').
-fact_source('SCH_DEST001_20261229', 'SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261229').
-fact_source('SCH_DEST002_20261229', 'SRC_PORTAL_CRAWL_20261227_354e7v6l_20261229').
-fact_source('SCH_DEST003_20261229', 'SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261229').
-fact_source('SCH_DEST004_20261229', 'SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261229').
-fact_source('SCH_DEST005_20261229', 'SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261229').
-fact_source('SCH_DEST006_20261229', 'SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261229').
-fact_source('SCH_DEST007_20261229', 'SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261229').
-fact_source('SCH_DEST008_20261229', 'SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261229').
-fact_source('SCH_DEST009_20261229', 'SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261229').
-fact_source('SCH_DEST010_20261229', 'SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261229').
-fact_source('SCH_DEST011_20261229', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261229').
-fact_source('SCH_DEST012_20261229', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261229').
-fact_source('SCH_DEST013_20261229', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261229').
-fact_source('SCH_DEST013_20261229', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20261229').
-fact_source('SCH_DEST001_20261230', 'SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261230').
-fact_source('SCH_DEST002_20261230', 'SRC_PORTAL_CRAWL_20261227_354e7v6l_20261230').
-fact_source('SCH_DEST003_20261230', 'SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261230').
-fact_source('SCH_DEST004_20261230', 'SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261230').
-fact_source('SCH_DEST005_20261230', 'SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261230').
-fact_source('SCH_DEST006_20261230', 'SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261230').
-fact_source('SCH_DEST007_20261230', 'SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261230').
-fact_source('SCH_DEST008_20261230', 'SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261230').
-fact_source('SCH_DEST009_20261230', 'SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261230').
-fact_source('SCH_DEST010_20261230', 'SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261230').
-fact_source('SCH_DEST011_20261230', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261230').
-fact_source('SCH_DEST012_20261230', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261230').
-fact_source('SCH_DEST013_20261230', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261230').
-fact_source('SCH_DEST013_20261230', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20261230').
-fact_source('SCH_DEST001_20261231', 'SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261231').
-fact_source('SCH_DEST002_20261231', 'SRC_PORTAL_CRAWL_20261227_354e7v6l_20261231').
-fact_source('SCH_DEST003_20261231', 'SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261231').
-fact_source('SCH_DEST004_20261231', 'SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261231').
-fact_source('SCH_DEST005_20261231', 'SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261231').
-fact_source('SCH_DEST006_20261231', 'SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261231').
-fact_source('SCH_DEST007_20261231', 'SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261231').
-fact_source('SCH_DEST008_20261231', 'SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261231').
-fact_source('SCH_DEST009_20261231', 'SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261231').
-fact_source('SCH_DEST010_20261231', 'SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261231').
-fact_source('SCH_DEST011_20261231', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261231').
-fact_source('SCH_DEST012_20261231', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261231').
-fact_source('SCH_DEST013_20261231', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261231').
-fact_source('SCH_DEST013_20261231', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20261231').
-fact_source('SCH_DEST001_20270101', 'SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270101').
-fact_source('SCH_DEST002_20270101', 'SRC_PORTAL_CRAWL_20261227_354e7v6l_20270101').
-fact_source('SCH_DEST003_20270101', 'SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270101').
-fact_source('SCH_DEST004_20270101', 'SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270101').
-fact_source('SCH_DEST005_20270101', 'SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270101').
-fact_source('SCH_DEST006_20270101', 'SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270101').
-fact_source('SCH_DEST007_20270101', 'SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270101').
-fact_source('SCH_DEST008_20270101', 'SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270101').
-fact_source('SCH_DEST009_20270101', 'SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270101').
-fact_source('SCH_DEST010_20270101', 'SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270101').
-fact_source('SCH_DEST011_20270101', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270101').
-fact_source('SCH_DEST012_20270101', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270101').
-fact_source('SCH_DEST013_20270101', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270101').
-fact_source('SCH_DEST013_20270101', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20270101').
-fact_source('SCH_DEST001_20270102', 'SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270102').
-fact_source('SCH_DEST002_20270102', 'SRC_PORTAL_CRAWL_20261227_354e7v6l_20270102').
-fact_source('SCH_DEST003_20270102', 'SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270102').
-fact_source('SCH_DEST004_20270102', 'SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270102').
-fact_source('SCH_DEST005_20270102', 'SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270102').
-fact_source('SCH_DEST006_20270102', 'SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270102').
-fact_source('SCH_DEST007_20270102', 'SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270102').
-fact_source('SCH_DEST008_20270102', 'SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270102').
-fact_source('SCH_DEST009_20270102', 'SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270102').
-fact_source('SCH_DEST010_20270102', 'SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270102').
-fact_source('SCH_DEST011_20270102', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270102').
-fact_source('SCH_DEST012_20270102', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270102').
-fact_source('SCH_DEST013_20270102', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270102').
-fact_source('SCH_DEST013_20270102', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20270102').
-fact_source('SCH_DEST001_20270103', 'SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270103').
-fact_source('SCH_DEST002_20270103', 'SRC_PORTAL_CRAWL_20261227_354e7v6l_20270103').
-fact_source('SCH_DEST003_20270103', 'SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270103').
-fact_source('SCH_DEST004_20270103', 'SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270103').
-fact_source('SCH_DEST005_20270103', 'SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270103').
-fact_source('SCH_DEST006_20270103', 'SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270103').
-fact_source('SCH_DEST007_20270103', 'SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270103').
-fact_source('SCH_DEST008_20270103', 'SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270103').
-fact_source('SCH_DEST009_20270103', 'SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270103').
-fact_source('SCH_DEST010_20270103', 'SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270103').
-fact_source('SCH_DEST011_20270103', 'SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270103').
-fact_source('SCH_DEST012_20270103', 'SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270103').
-fact_source('SCH_DEST013_20270103', 'SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270103').
-fact_source('SCH_DEST013_20270103', 'SRC_PORTAL_CRAWL_20261227_q240eO15_20270103').
+fact_source('SCH_DEST001_20261229', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261229').
+fact_source('SCH_DEST002_20261229', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20261229').
+fact_source('SCH_DEST003_20261229', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261229').
+fact_source('SCH_DEST004_20261229', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261229').
+fact_source('SCH_DEST005_20261229', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261229').
+fact_source('SCH_DEST006_20261229', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261229').
+fact_source('SCH_DEST007_20261229', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261229').
+fact_source('SCH_DEST008_20261229', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261229').
+fact_source('SCH_DEST009_20261229', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261229').
+fact_source('SCH_DEST010_20261229', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261229').
+fact_source('SCH_DEST011_20261229', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261229').
+fact_source('SCH_DEST012_20261229', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261229').
+fact_source('SCH_DEST013_20261229', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261229').
+fact_source('SCH_DEST013_20261229', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20261229').
+fact_source('SCH_DEST001_20261230', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261230').
+fact_source('SCH_DEST002_20261230', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20261230').
+fact_source('SCH_DEST003_20261230', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261230').
+fact_source('SCH_DEST004_20261230', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261230').
+fact_source('SCH_DEST005_20261230', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261230').
+fact_source('SCH_DEST006_20261230', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261230').
+fact_source('SCH_DEST007_20261230', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261230').
+fact_source('SCH_DEST008_20261230', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261230').
+fact_source('SCH_DEST009_20261230', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261230').
+fact_source('SCH_DEST010_20261230', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261230').
+fact_source('SCH_DEST011_20261230', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261230').
+fact_source('SCH_DEST012_20261230', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261230').
+fact_source('SCH_DEST013_20261230', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261230').
+fact_source('SCH_DEST013_20261230', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20261230').
+fact_source('SCH_DEST001_20261231', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261231').
+fact_source('SCH_DEST002_20261231', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20261231').
+fact_source('SCH_DEST003_20261231', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261231').
+fact_source('SCH_DEST004_20261231', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261231').
+fact_source('SCH_DEST005_20261231', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261231').
+fact_source('SCH_DEST006_20261231', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261231').
+fact_source('SCH_DEST007_20261231', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261231').
+fact_source('SCH_DEST008_20261231', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261231').
+fact_source('SCH_DEST009_20261231', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261231').
+fact_source('SCH_DEST010_20261231', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261231').
+fact_source('SCH_DEST011_20261231', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261231').
+fact_source('SCH_DEST012_20261231', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261231').
+fact_source('SCH_DEST013_20261231', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261231').
+fact_source('SCH_DEST013_20261231', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20261231').
+fact_source('SCH_DEST001_20270101', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270101').
+fact_source('SCH_DEST002_20270101', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20270101').
+fact_source('SCH_DEST003_20270101', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270101').
+fact_source('SCH_DEST004_20270101', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270101').
+fact_source('SCH_DEST005_20270101', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270101').
+fact_source('SCH_DEST006_20270101', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270101').
+fact_source('SCH_DEST007_20270101', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270101').
+fact_source('SCH_DEST008_20270101', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270101').
+fact_source('SCH_DEST009_20270101', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270101').
+fact_source('SCH_DEST010_20270101', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270101').
+fact_source('SCH_DEST011_20270101', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270101').
+fact_source('SCH_DEST012_20270101', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270101').
+fact_source('SCH_DEST013_20270101', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270101').
+fact_source('SCH_DEST013_20270101', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20270101').
+fact_source('SCH_DEST001_20270102', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270102').
+fact_source('SCH_DEST002_20270102', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20270102').
+fact_source('SCH_DEST003_20270102', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270102').
+fact_source('SCH_DEST004_20270102', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270102').
+fact_source('SCH_DEST005_20270102', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270102').
+fact_source('SCH_DEST006_20270102', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270102').
+fact_source('SCH_DEST007_20270102', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270102').
+fact_source('SCH_DEST008_20270102', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270102').
+fact_source('SCH_DEST009_20270102', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270102').
+fact_source('SCH_DEST010_20270102', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270102').
+fact_source('SCH_DEST011_20270102', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270102').
+fact_source('SCH_DEST012_20270102', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270102').
+fact_source('SCH_DEST013_20270102', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270102').
+fact_source('SCH_DEST013_20270102', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20270102').
+fact_source('SCH_DEST001_20270103', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270103').
+fact_source('SCH_DEST002_20270103', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20270103').
+fact_source('SCH_DEST003_20270103', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270103').
+fact_source('SCH_DEST004_20270103', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270103').
+fact_source('SCH_DEST005_20270103', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270103').
+fact_source('SCH_DEST006_20270103', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270103').
+fact_source('SCH_DEST007_20270103', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270103').
+fact_source('SCH_DEST008_20270103', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270103').
+fact_source('SCH_DEST009_20270103', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270103').
+fact_source('SCH_DEST010_20270103', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270103').
+fact_source('SCH_DEST011_20270103', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270103').
+fact_source('SCH_DEST012_20270103', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270103').
+fact_source('SCH_DEST013_20270103', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270103').
+fact_source('SCH_DEST013_20270103', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20270103').
+fact_source('SCH_DEST001_20270104', 'SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270104').
+fact_source('SCH_DEST002_20270104', 'SRC_PORTAL_CRAWL_20261228_354e7v6l_20270104').
+fact_source('SCH_DEST003_20270104', 'SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270104').
+fact_source('SCH_DEST004_20270104', 'SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270104').
+fact_source('SCH_DEST005_20270104', 'SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270104').
+fact_source('SCH_DEST006_20270104', 'SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270104').
+fact_source('SCH_DEST007_20270104', 'SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270104').
+fact_source('SCH_DEST008_20270104', 'SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270104').
+fact_source('SCH_DEST009_20270104', 'SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270104').
+fact_source('SCH_DEST010_20270104', 'SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270104').
+fact_source('SCH_DEST011_20270104', 'SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270104').
+fact_source('SCH_DEST012_20270104', 'SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270104').
+fact_source('SCH_DEST013_20270104', 'SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270104').
+fact_source('SCH_DEST013_20270104', 'SRC_PORTAL_CRAWL_20261228_q240eO15_20270104').
 fact_source('TAR_DEST001_UMUM', 'SRC010').
 fact_source('TAR_DEST001_UMUM', 'SRC011').
 fact_source('TAR_DEST002_UMUM', 'SRC010').

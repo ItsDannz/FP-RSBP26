@@ -35,12 +35,12 @@
     "tariff_interval_interpretation": "50 tarif DEST031-DEST080 tanpa date/day_of_week berlaku umum mulai valid_from; hanya DEST066 yang membedakan hari biasa/akhir pekan.",
     "hub_coordinate_note": "LOC097 diperbarui ke koordinat OSM Terminal 1 Bandara Juanda (-7.3746748, 112.7941457); 200 travel time terkait dihitung ulang via OSRM.",
     "schedule_window": {
-      "from": "2026-12-28",
-      "to": "2027-01-03",
+      "from": "2026-12-29",
+      "to": "2027-01-04",
       "days": 7,
-      "reference_date": "2026-12-27",
-      "crawled_at": "2026-12-27T09:16:37+07:00",
-      "crawler_report": "verification/schedule-crawl-2026-12-27.json"
+      "reference_date": "2026-12-28",
+      "crawled_at": "2026-12-28T09:41:36+07:00",
+      "crawler_report": "verification/schedule-crawl-2026-12-28.json"
     }
   },
   "sources": [
@@ -13910,6 +13910,986 @@
       "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2027-01-03; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
       "local_file": "raw/crawl-schedules-2026-12-27/PORTAL_q240eO15_20270103.json",
       "sha256": "e4f4be7dc22abef92c2e7c02bd79c5cb8dff3d1f50c06a2d980c108e5573f7f2"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20261229.json",
+      "sha256": "3fe4c6bc57af7aec1657edc918bc17940129dc57571a31841de46c2bb40f9c61"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20261229.json",
+      "sha256": "99c76428ecd00b2f604c4f0abff10be1363fc1366a72794319740dd7822ad02b"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20261229.json",
+      "sha256": "48607c1be32543c7ee7715e058737c8a86e85d28d1e800e46dff33b4858bb0c1"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20261229.json",
+      "sha256": "7d81685db292760e3948fd2c2dea4ad6be44b896e3c15126fe0b513c7a28bff0"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20261229.json",
+      "sha256": "28eb754a895bcca7d6521ba46ca6f0d003c97c0ced1a971820cfa26abb71a988"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20261229.json",
+      "sha256": "e2bff20c54a4a9c85af4962ec62136a6b1b345015eec96b7f8035d26aef20e63"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20261229.json",
+      "sha256": "0e03c7984a9ce36bbf3544d94e7db391d7187e8a938e71bda0ed89e8f5f6c56a"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20261229.json",
+      "sha256": "da1a538de926ea7fc2edc35280c8baac542dd477e91c8e1fb8c6e1c816b1d6e5"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20261229.json",
+      "sha256": "a57a72713cc0ed6142ec853750766311c640d5222918c012dbc4b55e3b1763aa"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20261229.json",
+      "sha256": "c5fe7fb5c1dc8710b9026c48773c7b1133f75bc248d4c3cf530d73f31eb715af"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-29; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20261229.json",
+      "sha256": "027b3356a517582e2f415176d66e63a0268cff7d6e99a8610341adfc8a664374"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20261229.json",
+      "sha256": "b97102df7164aa06f93ee46c675f3d466b8322914f7f1a05fd6237da7ad72879"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20261229.json",
+      "sha256": "e8ea8a648bbfe231275a61d85a21e081ed5ad965f9162ce46796996c2a249249"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20261229",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261229",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-29; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20261229.json",
+      "sha256": "eb204c546272a8de6c77e1e50be1c5f7f9f9ea865df6ed8f8be0129f4ed986ee"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20261230.json",
+      "sha256": "19f1dea2486b127c7471f5f529b298ace92cadc0ef7683182a0b3e8c19407fbd"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20261230.json",
+      "sha256": "a53156132446891a621f3abcbfd646f941c92778b91f3ef454c9053a7eba98f2"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20261230.json",
+      "sha256": "2c3f437213bb9e1f2e3c934a6ae4ba263be0b2da5e421349830ade05b1bfc619"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20261230.json",
+      "sha256": "331b7423e2fddb7a436793605a1d9b4dbd66e859fb105813e732d592b854f111"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20261230.json",
+      "sha256": "cf35f7cdfa6ff44de0e55757cf15edf4889cfa816225f5c8b9b140ace0457ffa"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20261230.json",
+      "sha256": "ddfa08c0db2a315b13a05125559654626278f660abadfa9967fed374a5b09c8b"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20261230.json",
+      "sha256": "1deb78de7f68dd23319c53014e87cf4b13c4768907a11cb02e544c0c8ad27c8a"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20261230.json",
+      "sha256": "fcd5c2c6704288907955f5c424cb1c82d3920f48f0f92c65b09e8f8aff7e7199"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20261230.json",
+      "sha256": "848058ee6cff25a360136c27265d1628e6e0dd6d021e4fa9e3f5a7799aeb7ac9"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-30; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20261230.json",
+      "sha256": "579eb0a135b16df14c6da67ef731662b45765e96ebd7145b1fd876c276a628bc"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-30; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20261230.json",
+      "sha256": "a25794e1b0295a0e8acef4bce1bee286dc45c93bcca2476fd981bfd047bd6bb3"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20261230.json",
+      "sha256": "f3e4b68de0156dd9182804ddeab18170517d83eaca953e7818eba88ffc4b2ecc"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-30; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20261230.json",
+      "sha256": "d0281354aae1ca40df19af0b2f662ea079b53062ad79e5a830e7073e2adf9321"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20261230",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261230",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-30; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20261230.json",
+      "sha256": "74d4bc4477c4b4601230f61d7b52398c6da95e062856711a325962f40949a6e4"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20261231.json",
+      "sha256": "44bbb16e37778feaf768aa51c02606809c8b6291f8cb1131e0fc4b2d66cb35e4"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20261231.json",
+      "sha256": "3469b7c5aca8ab417ab462956d3f078e0d79c0cc9863d2b762ba851fd8234e02"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20261231.json",
+      "sha256": "c69bad9431dbed5b2c067c21e7519bb37018966d458710d20327a938753b82a8"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20261231.json",
+      "sha256": "41c21bcf0532ad1fc16fa1787be0bdf9da18bb116c52315627ae341d2d6b401c"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20261231.json",
+      "sha256": "1b1f4514e2b09b5c5f7a5b62eb580d5d0df02f2d9ecf2ab6f35a6fe07fbbbe54"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20261231.json",
+      "sha256": "de0d904085d60b50e01c29b0c1e1cf5880d940a33cdea9fd1a3332d63c6a9ae1"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20261231.json",
+      "sha256": "aa9c5e4a468c05ae4c5a18a7d0d9cf6a31b27306659e3cec546140786244cb5b"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20261231.json",
+      "sha256": "d2aa50ec62c01a711cbbf1673ee3cf7924159ec4870fc9a889efb222e63b5319"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20261231.json",
+      "sha256": "c89a6cddda1e00b096470def6466fa40662a44156e199c638787de15407a5081"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2026-12-31; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20261231.json",
+      "sha256": "180b5360b831f5c52ba68592e4326706cde5b8b998bfa39d804d907d59d14ecd"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2026-12-31; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20261231.json",
+      "sha256": "bf9887ef2cd110646ebf132c628d8b9e82b3b14300c48680d462d2a72b155692"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2026-12-31; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20261231.json",
+      "sha256": "05f5b6e8550e466da3c67d66449c11b09a79dd8e554c54416e6d712fb96dfcf9"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2026-12-31; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20261231.json",
+      "sha256": "6fe96ab2b3540e3f317dfd1b2307916c95d50c1689700a86cf1abb67d82cc07d"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20261231",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20261231",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2026-12-31; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20261231.json",
+      "sha256": "06f875c90964e7d30c6d650f8be580534798797f766945bddb197fbb469392ef"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20270101.json",
+      "sha256": "6d25e0644dfafd5d2109d0d2ad9fe6a79b9a3ea2873e69b6a8afb25fe44b52b6"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20270101.json",
+      "sha256": "8b8992505f9307bd43ade88fb0c39364a3f546a49fa7db6916ef286313f03423"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20270101.json",
+      "sha256": "4554a89b165f13d7598d1cbc8d1515788a988a7f96de092f0d74a4ff8c8b02e5"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20270101.json",
+      "sha256": "01e0081318857662178914de932056f1e50f6f1e9d01d393be7eeb3657f65b2a"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20270101.json",
+      "sha256": "18e575beff5cd689c51388d48065ba07fbe682e9fb8e69a1a572eba332170205"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20270101.json",
+      "sha256": "c8f2f473faad173852c4deb939cbb760d3ab2824ecaa67a4f72698fe7da106ee"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20270101.json",
+      "sha256": "133b888f34741a4f54aa16db0f52f03fe0981a04302f8d2a75674a63e919dd80"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20270101.json",
+      "sha256": "27857e84843e19053b1a344c98a65fbe7a03de31abcca55cf53583c9d2c3527c"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20270101.json",
+      "sha256": "d5ecc5cbb6e7184f61ce70a21eb8f2dafb57f04512e8f4f8365026f17286cc63"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2027-01-01; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20270101.json",
+      "sha256": "00531eaf831d5db3eac8363e6a2e666d06bbe84f958897b8a5157b0dce1febd0"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2027-01-01; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20270101.json",
+      "sha256": "b0340c1a0fb22e6c6c8db7eb591a1ec5c250f300afbdea4bc52145478c077469"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2027-01-01; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20270101.json",
+      "sha256": "82b14e2ab86e29e6c1f476698854c2e1e950c2a3336d67e001f4ea1f13061415"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2027-01-01; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20270101.json",
+      "sha256": "ceccb898940b65ce0e9bac371ff2e20737f8b06009d9cbc23476646c7ae64e60"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270101",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270101",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2027-01-01; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20270101.json",
+      "sha256": "eeab796b941e0392ce6128c00d606aa5054f287404889bb6b7ef7f10f152452d"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20270102.json",
+      "sha256": "a87a9a85f8decfb9afbd4240df3b45d25edf063ca8d77b9fdb9888c5b64b3f38"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20270102.json",
+      "sha256": "a64b04e01a805b05561ff7bbd2725f5baf876b3e7a46e818352e70ba1086da5d"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20270102.json",
+      "sha256": "2a4c0ca74802c0b1c994c4e8d3c4a8e0bfbdf0e129ad564d6c69f55f2fcce96a"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20270102.json",
+      "sha256": "d535399d9e0ff3019aa43edb506a2401860ada7f2bd7e46122c10ae3505f7d99"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20270102.json",
+      "sha256": "2a26a9a062db7ec4820da00c859962ac0c4010c0c0780e2b00a98511e7a32890"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20270102.json",
+      "sha256": "04cf03f7a31167cd82ae5deeb2b4f19c041cd25b45e586bc2d08c9398b8dbb44"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20270102.json",
+      "sha256": "65ebb01deedb3cadbfafa618d0fd6ecb91470f36d3cfc1becd759ed59b38bd72"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20270102.json",
+      "sha256": "cecdd16238b93ea2de0751910df04ca1ac99c78759dbc48e051c221ded8be4dd"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20270102.json",
+      "sha256": "ae42b389e27c7d19ca24d5b0e73a4d4b1d76b4866c75881261f5125fa193fc2d"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2027-01-02; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20270102.json",
+      "sha256": "268c39b3e47e978df43863deaa3cb0e8f3c8b51dbfa7d688a35e460017824314"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2027-01-02; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20270102.json",
+      "sha256": "3213d67e67c66df09853ee0e1ee9cadeef40773a088336b1c4a2ce64f39f75de"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2027-01-02; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20270102.json",
+      "sha256": "45765711b5812bfb3190baa9d859e3ea0852b73d0750ef333fdd3266736d345f"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2027-01-02; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20270102.json",
+      "sha256": "126f085b642c2f01f49557a7792c56c9973de02aed8de726996126c58caca5aa"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270102",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270102",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2027-01-02; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20270102.json",
+      "sha256": "cdda40e848852a0da77d5025f6e208043f18eef82a4e596d667df65b4eacdd31"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20270103.json",
+      "sha256": "4bf71f72755236c124f81fdd18305dcbd0ce667e6b60f10fec2422caf0533e4e"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20270103.json",
+      "sha256": "09ae3591939b67a45397057c76daf9986eaca932fd1890781493b54c99b73daa"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20270103.json",
+      "sha256": "e6ab53dbe3bf3ecedcae4e6339247c4a9d9fc4f9cba8a39f4e61d9aa07a67f76"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20270103.json",
+      "sha256": "b0c923284afaaa1c422c8dd948d1251953592727cb39179cc0c9896ffc7d2c46"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20270103.json",
+      "sha256": "3e5529c33175ebb3185d65b8a87fc2ed75e52940f42dd84712c5271695969123"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20270103.json",
+      "sha256": "9232fe0d04e292fadc5b10ab5ef3c0469c8821488fc863e607cdb1b736f9d4f4"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20270103.json",
+      "sha256": "e9c1ad86459c09207b2678a4ec482ff7c58e2314d6bb21645894dc3781c0dc29"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20270103.json",
+      "sha256": "91c5563e2915e20d4cb77ed4e8e93da06d8af657090133ae2c8895f045f2bf85"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20270103.json",
+      "sha256": "95f85352252ba0a95eb5a82a8ac298da23af370496c282c7d700e51adef49990"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2027-01-03; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20270103.json",
+      "sha256": "eecc8916217f7cc04fa16ebe4df1ba1b767626f0609e77c1a043a8e6563a7461"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2027-01-03; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20270103.json",
+      "sha256": "a22792804875b6e757b582fb2e2ed85d88db4c66b4498b2602f7047b6d83303c"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "terverifikasi_api_bertanggal",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2027-01-03; rc=SUCCESS. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20270103.json",
+      "sha256": "4cf5b5d630b7a4d2b9aeadad3b718714cbc44cae2fd1d7e1b5a2b42e8b414276"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2027-01-03; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20270103.json",
+      "sha256": "a50634d805f28534fdaa92e92550d8c03cca7314a5a27d9eff8f38ef7205d100"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270103",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270103",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2027-01-03; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20270103.json",
+      "sha256": "07a84a8f8dc68fc2d52b42f211337045de3390ae97f1a5d1e4384b37ce9b027e"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/oDOPbN7g/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Monumen Tugu Pahlawan tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_oDOPbN7g_20270104.json",
+      "sha256": "45ac75f73eb4df660ed23377556f8123abe4aa6a4f8f8e713e391c148e4dce25"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/354e7v6l/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum Sepuluh Nopember tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_354e7v6l_20270104.json",
+      "sha256": "85d9507095116fefda887b6bffe2d70fd4f698499a043e9c1783e3a58b4842e6"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/9yOkPv8Z/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum Surabaya Gedung Siola tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_9yOkPv8Z_20270104.json",
+      "sha256": "2de34730a42cc1cd44489594c63385ea0c42b7fdc36770b0c1fc6b26b921aec8"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0L4ZJ4lM/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Taman Hiburan Pantai Kenjeran tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0L4ZJ4lM_20270104.json",
+      "sha256": "35e0d207dfb174ea1c2b3929f0406538a476582bae6b035b7eefc64c50ccce7b"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/k0NoQOQB/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum Dr. Soetomo tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_k0NoQOQB_20270104.json",
+      "sha256": "6ec921c470caa7e481de2f01d7836e164f25c3d80a46e1a12d9cc61a7a6f4f09"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/RWv5k4ED/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum Pendidikan tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_RWv5k4ED_20270104.json",
+      "sha256": "cccbd0634ebaef22dd200f827906b23a0c90d25b6df9f999baf46de28ad60b45"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/Ykv7dNZ6/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum H.O.S Tjokroaminoto tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_Ykv7dNZ6_20270104.json",
+      "sha256": "55bbdfb49af3b05e79c05fbe06ec69bd99c35d04d4696e3d8d5effde90b6be91"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/zV4xJv8y/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum W.R. Soepratman tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_zV4xJv8y_20270104.json",
+      "sha256": "420d5e3f4b2f0023eb600e418f4fa6ca5e4358b72f81cde6f5a6ab6c8f6dad11"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/rn4dGN87/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Museum Olahraga tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_rn4dGN87_20270104.json",
+      "sha256": "bbf2135c7475770cc9f75de48d6e2fc8976b3ddc8c3737c3d54a22c4783987cc"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/yZNJ2Nal/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Bus SSCT - Balai Pemuda (Surabaya Sightseeing and City Tour) tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_yZNJ2Nal_20270104.json",
+      "sha256": "5b63c373ceaad118c6bc784703923de2b0a0c66346134d2a9f4bdac3440774f8"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/n9OVm4KJ/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Wisata Perahu Kalimas Rute Taman Prestasi - MONKASEL tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_n9OVm4KJ_20270104.json",
+      "sha256": "ff14644dd62550f5a422bdbab9e0386f2dee6b8c8ea4f7f12f17cca075f33e23"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/0gv2ZvxQ/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Rumah Kelahiran Bung Karno tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_0gv2ZvxQ_20270104.json",
+      "sha256": "00c1c9ac90a9def7e0697b62dfb94bcf839bb5583f45736259c02cddfd8603de"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/pXvWxNEm/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS DEWASA tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_pXvWxNEm_20270104.json",
+      "sha256": "53e462998a4a3158584c38f7c2b30f72198c8bfde0e94c71b331a483c7ec665b"
+    },
+    {
+      "id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270104",
+      "kind": "resmi",
+      "url": "https://tiketwisata.surabaya.go.id/api/destination/q240eO15/daily-shifts/20270104",
+      "retrieved_at": "2026-12-28T09:41:36+07:00",
+      "verification_status": "tanggal_tidak_tersedia_di_api",
+      "notes": "Respons crawler sesi Jamboree Playland KHUSUS ANAK tanggal 2027-01-04; rc=ERR_BAD_REQUEST. HTTP 200 belum membuktikan sesi tersedia.",
+      "local_file": "raw/crawl-schedules-2026-12-28/PORTAL_q240eO15_20270104.json",
+      "sha256": "91d1fe41b46595c94e5a45189e2cc6cce9b7dbfaf374f113d4c569430d5a95c5"
     }
   ],
   "locations": [
@@ -73016,12 +73996,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261229"
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261229",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73042,12 +74022,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_354e7v6l_20261229"
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_354e7v6l_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261229",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73081,12 +74061,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261229"
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73112,12 +74092,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261229"
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73138,12 +74118,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261229"
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261229",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73181,12 +74161,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261229"
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73220,12 +74200,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261229"
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73246,12 +74226,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261229"
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261229",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73285,12 +74265,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261229"
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73307,18 +74287,22 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
+      "status": "closed",
       "windows": [],
-      "complete": false,
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261229"
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261229",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261229",
+          "status": {
+            "name": "close",
+            "label": "Tutup",
+            "message": "",
+            "is_open": false
+          }
         }
       ]
     },
@@ -73333,13 +74317,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261229"
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261229",
           "status": null
         }
       ]
@@ -73368,12 +74352,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261229"
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73390,18 +74374,26 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 1020
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261229",
-        "SRC_PORTAL_CRAWL_20261227_q240eO15_20261229"
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261229",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20261229"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Sebagian respons API tidak tersedia atau tidak konsisten.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261229",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261229",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73410,8 +74402,13 @@
           }
         },
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_q240eO15_20261229",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20261229",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -73426,12 +74423,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261230"
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261230",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73452,12 +74449,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_354e7v6l_20261230"
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_354e7v6l_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261230",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73491,12 +74488,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261230"
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261230",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73522,12 +74519,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261230"
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261230",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73548,12 +74545,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261230"
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261230",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73591,12 +74588,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261230"
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261230",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73630,12 +74627,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261230"
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261230",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73656,12 +74653,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261230"
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261230",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73695,12 +74692,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261230"
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261230",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73721,13 +74718,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261230"
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261230",
           "status": null
         }
       ]
@@ -73743,13 +74740,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261230"
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261230",
           "status": null
         }
       ]
@@ -73778,12 +74775,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261230"
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261230",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73804,18 +74801,23 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261230",
-        "SRC_PORTAL_CRAWL_20261227_q240eO15_20261230"
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261230",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20261230"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "verification_notes": "Sebagian respons API tidak tersedia atau tidak konsisten.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261230",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261230",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         },
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_q240eO15_20261230",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20261230",
           "status": null
         }
       ]
@@ -73831,12 +74833,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261231"
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20261231",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73857,12 +74859,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_354e7v6l_20261231"
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_354e7v6l_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20261231",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73896,12 +74898,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261231"
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20261231",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73927,12 +74929,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261231"
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20261231",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -73953,12 +74955,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261231"
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20261231",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -73996,12 +74998,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261231"
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20261231",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74035,12 +75037,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261231"
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20261231",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74061,12 +75063,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261231"
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20261231",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74100,12 +75102,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261231"
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20261231",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74126,13 +75128,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261231"
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20261231",
           "status": null
         }
       ]
@@ -74148,13 +75150,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261231"
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20261231",
           "status": null
         }
       ]
@@ -74183,12 +75185,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261231"
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20261231",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74209,18 +75211,18 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261231",
-        "SRC_PORTAL_CRAWL_20261227_q240eO15_20261231"
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261231",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20261231"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20261231",
           "status": null
         },
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_q240eO15_20261231",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20261231",
           "status": null
         }
       ]
@@ -74236,12 +75238,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270101"
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270101",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74262,12 +75264,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_354e7v6l_20270101"
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_354e7v6l_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270101",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74301,12 +75303,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270101"
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270101",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74332,12 +75334,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270101"
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270101",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74358,12 +75360,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270101"
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270101",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74401,12 +75403,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270101"
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270101",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74440,12 +75442,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270101"
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270101",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74466,12 +75468,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270101"
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270101",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74505,12 +75507,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270101"
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270101",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74531,13 +75533,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270101"
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270101",
           "status": null
         }
       ]
@@ -74553,13 +75555,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270101"
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270101",
           "status": null
         }
       ]
@@ -74588,12 +75590,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270101"
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270101",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74614,18 +75616,18 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270101",
-        "SRC_PORTAL_CRAWL_20261227_q240eO15_20270101"
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270101",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20270101"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270101",
           "status": null
         },
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_q240eO15_20270101",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270101",
           "status": null
         }
       ]
@@ -74641,12 +75643,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270102"
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270102",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74667,12 +75669,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_354e7v6l_20270102"
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_354e7v6l_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270102",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74706,12 +75708,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270102"
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270102",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74737,12 +75739,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270102"
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270102",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74763,12 +75765,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270102"
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270102",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74806,12 +75808,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270102"
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270102",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74845,12 +75847,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270102"
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270102",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74871,12 +75873,12 @@
       "windows": [],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270102"
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270102",
           "status": {
             "name": "close",
             "label": "Tutup",
@@ -74910,12 +75912,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270102"
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270102",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -74936,13 +75938,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270102"
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270102",
           "status": null
         }
       ]
@@ -74958,13 +75960,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270102"
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270102",
           "status": null
         }
       ]
@@ -74993,12 +75995,12 @@
       ],
       "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270102"
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270102",
           "status": {
             "name": "open",
             "label": "Buka",
@@ -75019,18 +76021,18 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270102",
-        "SRC_PORTAL_CRAWL_20261227_q240eO15_20270102"
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270102",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20270102"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270102",
           "status": null
         },
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_q240eO15_20270102",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270102",
           "status": null
         }
       ]
@@ -75042,18 +76044,22 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
+      "status": "closed",
       "windows": [],
-      "complete": false,
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270103"
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_oDOPbN7g_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270103",
+          "status": {
+            "name": "close",
+            "label": "Tutup",
+            "message": "",
+            "is_open": false
+          }
         }
       ]
     },
@@ -75064,18 +76070,22 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
+      "status": "closed",
       "windows": [],
-      "complete": false,
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_354e7v6l_20270103"
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_354e7v6l_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270103",
+          "status": {
+            "name": "close",
+            "label": "Tutup",
+            "message": "",
+            "is_open": false
+          }
         }
       ]
     },
@@ -75086,18 +76096,35 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270103"
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_9yOkPv8Z_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270103",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -75108,18 +76135,27 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270103"
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0L4ZJ4lM_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270103",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -75130,18 +76166,22 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
+      "status": "closed",
       "windows": [],
-      "complete": false,
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270103"
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_k0NoQOQB_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270103",
+          "status": {
+            "name": "close",
+            "label": "Tutup",
+            "message": "",
+            "is_open": false
+          }
         }
       ]
     },
@@ -75152,18 +76192,39 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        },
+        {
+          "open_min": 900,
+          "close_min": 1260
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270103"
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_RWv5k4ED_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270103",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -75174,18 +76235,35 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270103"
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_Ykv7dNZ6_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270103",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -75196,18 +76274,22 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
+      "status": "closed",
       "windows": [],
-      "complete": false,
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270103"
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_zV4xJv8y_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270103",
+          "status": {
+            "name": "close",
+            "label": "Tutup",
+            "message": "",
+            "is_open": false
+          }
         }
       ]
     },
@@ -75218,18 +76300,35 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270103"
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_rn4dGN87_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270103",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -75244,13 +76343,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270103"
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_yZNJ2Nal_20270103",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270103",
           "status": null
         }
       ]
@@ -75266,13 +76365,13 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270103"
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_n9OVm4KJ_20270103",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270103",
           "status": null
         }
       ]
@@ -75284,18 +76383,35 @@
       "day_of_week": null,
       "valid_from": null,
       "valid_until": null,
-      "status": null,
-      "windows": [],
-      "complete": false,
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 780
+        },
+        {
+          "open_min": 780,
+          "close_min": 900
+        }
+      ],
+      "complete": true,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270103"
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
-      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_0gv2ZvxQ_20270103",
-          "status": null
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270103",
+          "status": {
+            "name": "open",
+            "label": "Buka",
+            "message": "",
+            "is_open": true
+          }
         }
       ]
     },
@@ -75310,18 +76426,309 @@
       "windows": [],
       "complete": false,
       "source_ids": [
-        "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270103",
-        "SRC_PORTAL_CRAWL_20261227_q240eO15_20270103"
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270103",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20270103"
       ],
       "status_basis": "portal_reservasi_bertanggal",
       "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
       "ticket_sales_status": [
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_pXvWxNEm_20270103",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270103",
           "status": null
         },
         {
-          "source_id": "SRC_PORTAL_CRAWL_20261227_q240eO15_20270103",
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270103",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST001_20270104",
+      "destination_id": "DEST001",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_oDOPbN7g_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST002_20270104",
+      "destination_id": "DEST002",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_354e7v6l_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST003_20270104",
+      "destination_id": "DEST003",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_9yOkPv8Z_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST004_20270104",
+      "destination_id": "DEST004",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0L4ZJ4lM_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST005_20270104",
+      "destination_id": "DEST005",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_k0NoQOQB_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST006_20270104",
+      "destination_id": "DEST006",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_RWv5k4ED_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST007_20270104",
+      "destination_id": "DEST007",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_Ykv7dNZ6_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST008_20270104",
+      "destination_id": "DEST008",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_zV4xJv8y_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST009_20270104",
+      "destination_id": "DEST009",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_rn4dGN87_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST010_20270104",
+      "destination_id": "DEST010",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_yZNJ2Nal_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST011_20270104",
+      "destination_id": "DEST011",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_n9OVm4KJ_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST012_20270104",
+      "destination_id": "DEST012",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_0gv2ZvxQ_20270104",
+          "status": null
+        }
+      ]
+    },
+    {
+      "id": "SCH_DEST013_20270104",
+      "destination_id": "DEST013",
+      "date": "2027-01-04",
+      "day_of_week": null,
+      "valid_from": null,
+      "valid_until": null,
+      "status": null,
+      "windows": [],
+      "complete": false,
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270104",
+        "SRC_PORTAL_CRAWL_20261228_q240eO15_20270104"
+      ],
+      "status_basis": "portal_reservasi_bertanggal",
+      "verification_notes": "Respons API tidak memuat sesi bertanggal yang dapat dipakai.",
+      "ticket_sales_status": [
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_pXvWxNEm_20270104",
+          "status": null
+        },
+        {
+          "source_id": "SRC_PORTAL_CRAWL_20261228_q240eO15_20270104",
           "status": null
         }
       ]
