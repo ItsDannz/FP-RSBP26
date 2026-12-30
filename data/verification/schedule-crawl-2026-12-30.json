@@ -1,0 +1,1328 @@
+{
+  "report_id": "schedule-crawl-2026-12-30",
+  "crawled_at": "2026-12-30T10:17:56+07:00",
+  "reference_date": "2026-12-30",
+  "window": {
+    "from": "2026-12-31",
+    "to": "2027-01-06",
+    "days": 7
+  },
+  "scope": "DEST001-DEST013 portal; destinasi non-portal memakai pola mingguan/harian yang sudah berlaku.",
+  "summary": {
+    "portal_destinations": 13,
+    "dates": 7,
+    "schedules_written": 91,
+    "open": 33,
+    "closed": 29,
+    "unknown": 29,
+    "raw_files": 98
+  },
+  "results": [
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20261231",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20261231",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20261231",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        },
+        {
+          "open_min": 900,
+          "close_min": 1260
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20261231",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20261231",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20261231",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 780
+        },
+        {
+          "open_min": 780,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20261231"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20261231",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 1020
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20261231",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20261231"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20270101",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20270101",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20270101",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20270101",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20270101",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20270101",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        },
+        {
+          "open_min": 900,
+          "close_min": 1260
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20270101",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20270101",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20270101",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20270101",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20270101",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20270101",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 780
+        },
+        {
+          "open_min": 780,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20270101",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20270101",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20270101"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20270102",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20270102",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20270102",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20270102",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20270102",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20270102",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        },
+        {
+          "open_min": 900,
+          "close_min": 1260
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20270102",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20270102",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20270102",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20270102",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20270102",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20270102",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 780
+        },
+        {
+          "open_min": 780,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20270102",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20270102",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20270102"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20270103",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20270103",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20270103",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20270103",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20270103",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20270103",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        },
+        {
+          "open_min": 900,
+          "close_min": 1260
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20270103",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20270103",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20270103",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20270103",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20270103",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20270103",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 780
+        },
+        {
+          "open_min": 780,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20270103",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20270103",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20270103"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20270104",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20270104",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 600,
+          "close_min": 720
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20270104",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20270104",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20270104",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20270104",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20270104",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20270104"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20270105",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20270105",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20270105",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20270105",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 420,
+          "close_min": 960
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20270105",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20270105",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        },
+        {
+          "open_min": 900,
+          "close_min": 1260
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20270105",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20270105",
+      "status": "closed",
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20270105",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 720
+        },
+        {
+          "open_min": 720,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20270105",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20270105",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20270105",
+      "status": "open",
+      "windows": [
+        {
+          "open_min": 480,
+          "close_min": 600
+        },
+        {
+          "open_min": 600,
+          "close_min": 780
+        },
+        {
+          "open_min": 780,
+          "close_min": 900
+        }
+      ],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20270105",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20270105",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20270105"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST001",
+      "schedule_id": "SCH_DEST001_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_oDOPbN7g_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST002",
+      "schedule_id": "SCH_DEST002_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_354e7v6l_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST003",
+      "schedule_id": "SCH_DEST003_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_9yOkPv8Z_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST004",
+      "schedule_id": "SCH_DEST004_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0L4ZJ4lM_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST005",
+      "schedule_id": "SCH_DEST005_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_k0NoQOQB_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST006",
+      "schedule_id": "SCH_DEST006_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_RWv5k4ED_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST007",
+      "schedule_id": "SCH_DEST007_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_Ykv7dNZ6_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST008",
+      "schedule_id": "SCH_DEST008_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_zV4xJv8y_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST009",
+      "schedule_id": "SCH_DEST009_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_rn4dGN87_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST010",
+      "schedule_id": "SCH_DEST010_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_yZNJ2Nal_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST011",
+      "schedule_id": "SCH_DEST011_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_n9OVm4KJ_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST012",
+      "schedule_id": "SCH_DEST012_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_0gv2ZvxQ_20270106"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "destination_id": "DEST013",
+      "schedule_id": "SCH_DEST013_20270106",
+      "status": null,
+      "windows": [],
+      "source_ids": [
+        "SRC_PORTAL_CRAWL_20261230_pXvWxNEm_20270106",
+        "SRC_PORTAL_CRAWL_20261230_q240eO15_20270106"
+      ]
+    }
+  ]
+}
